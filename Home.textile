@@ -1,6 +1,6 @@
 h2. WET Project Wiki
 
-p. Future links to English content.
+* "Proposed changes from v2.x to v3.x":https://github.com/wet-boew/wet-boew/wiki/Proposed-changes-from-v2.x-to-v3.x
 
 h2[fr]. Wiki du projet de la BOEW
 
