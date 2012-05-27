@@ -1,46 +1,43 @@
 p[fr]. Dates de début pour les examens des sous-projets de la BOEW v3.0 par des pairs et par les groupes de travail principaux.
 
 [fr]. |_.Date|_.Projets|
-[fr]. |/10.2 mai, 2012|"Barre de menu":https://ircan-rican.gc.ca/projects/wet-boew-menubar|
-[fr]. |"Couche présentation de CSS":http://ircan-rican.gc.ca/projects/gcwwwprescss (Cadre fondamental de la BOEW)|
-[fr]. |"Gadget des fils de syndication":http://ircan-rican.gc.ca/projects/gcwwwrss|
-[fr]. |"Intégration jQuery":http://ircan-rican.gc.ca/projects/gcwwwjquery (Cadre fondamental de la BOEW)|
-[fr]. |"Interface à onglets":http://ircan-rican.gc.ca/projects/gcwwwtab-ong|
-[fr]. |"Rayage du zèbre":http://ircan-rican.gc.ca/projects/gcwwwlist|
-[fr]. |"Soutien des graphiques":http://ircan-rican.gc.ca/projects/gcwwwgraph|
-[fr]. |"Support de balisage principal pour HTML5":http://ircan-rican.gc.ca/projects/gcwwwmark-bali (Cadre fondamental de la BOEW)|
-[fr]. |"Système de grille CSS":http://ircan-rican.gc.ca/projects/gcwwwcssgri|
-[fr]. |"Thème de la facilité d'emploi Web GC":http://ircan-rican.gc.ca/projects/wet-boew-gcwu-fegc|
-[fr]. |/2.14 mai, 2012|"Affichage des formules mathématiques ou scientifiques":http://ircan-rican.gc.ca/projects/gcwwwformul|
-[fr]. |"Gadget de partage":http://ircan-rican.gc.ca/projects/gcwwwshare-part|
-[fr]. |/3.12 juin, 2012|"Barre de progression":https://ircan-rican.gc.ca/projects/gcwwwprogress |
-[fr]. |"Mise en surbrillance des termes recherchés":http://ircan-rican.gc.ca/projects/gcwwwsthi-str|
-[fr]. |"Suivi des modifications":http://ircan-rican.gc.ca/projects/wet-boew-tc-sm|
-[fr]. |/28.BOEW v3.0|"Amélioration des boîtes de dialogue":http://ircan-rican.gc.ca/projects/gcwww-dialog|
-[fr]. |"Barre d'outils flottée":http://ircan-rican.gc.ca/projects/gcwwwcomment-ff|
-[fr]. |"Commande de barre coulissante":http://ircan-rican.gc.ca/projects/gcwwwslid-coul|
-[fr]. |"Contenu en arborescence affichable/masquable":http://ircan-rican.gc.ca/projects/gcwwwexpand-affich|
-[fr]. |"Coulisse coda":http://ircan-rican.gc.ca/projects/gcwwwscr-def-coda (ajouté à Interface à onglets)|
-[fr]. |"Effet Lightbox":http://ircan-rican.gc.ca/projects/gcwwwlightbox|
-[fr]. |"Évaluer cette page":http://ircan-rican.gc.ca/projects/gcwwwrate-evaluer|
-[fr]. |"Exemples optimaux de contenu":http://ircan-rican.gc.ca/projects/wet-boew-opt-cont|
-[fr]. |"Expiration de la session":http://ircan-rican.gc.ca/projects/wet-boew-st-es|
-[fr]. |"Feuille de réponse":http://ircan-rican.gc.ca/projects/gcwwwcomment-ff|
-[fr]. |"Gadget d'onglet coulissant":http://ircan-rican.gc.ca/projects/wet-sotw-goc|
-[fr]. |"Géocarte":http://ircan-rican.gc.ca/projects/gcwwwmap-carte-geo|
-[fr]. |"Géociblage":http://ircan-rican.gc.ca/projects/gcwwwgeo|
-[fr]. |"Interface du calendrier":http://ircan-rican.gc.ca/projects/gcwwwcal|
-[fr]. |"Lecteur multimédia":http://ircan-rican.gc.ca/projects/gcwwwmulti|
-[fr]. |"Modèle de page Web archivée":http://ircan-rican.gc.ca/projects/wet-boew-archived|
-[fr]. |"Notes en bas de page accessibles":http://ircan-rican.gc.ca/projects/wet-boew-footnotebas|
-[fr]. |"Nouvelle fenêtre/Nouvel onglet":http://ircan-rican.gc.ca/projects/gcwwwnewwin-nouvfen|
-[fr]. |"Panorama":http://ircan-rican.gc.ca/projects/wet-boew-panorama (ajouté à Interface à onglets)|
-[fr]. |"Remplissage automatique des champs de saisie":http://ircan-rican.gc.ca/projects/gcwwwtextauto|
-[fr]. |"Sélecteur de langue":http://ircan-rican.gc.ca/projects/wet-boew-lang|
-[fr]. |"Support de balisage principal pour XHTML 1.0 Strict":http://ircan-rican.gc.ca/projects/gcwwwxhtml10strict (WET core framework)|
-[fr]. |"Thème d'intranet GC":http://ircan-rican.gc.ca/projects/wet-boew-theme-gc-intranet|
-[fr]. |"Validation de formulaire":http://ircan-rican.gc.ca/projects/wet-boew-formvalid|
-[fr]. |"Variante pour .NET":http://ircan-rican.gc.ca/projects/dotnetrendering|
-[fr]. |"Variante pour Drupal":http://ircan-rican.gc.ca/projects/gcwwwdrupal-git|
-[fr]. |"Varante pour PHP":http://ircan-rican.gc.ca/projects/gcwwwwsl-php|
-[fr]. |"Variante pour SSI":http://ircan-rican.gc.ca/projects/gcwwwwsl-ssi|
+[fr]. |/7.11 mai, 2012|Cadre fondamental (HTML5+CSS+jQuery|
+[fr]. |Barre de menu|
+[fr]. |Gadget des fils de syndication|
+[fr]. |Interface à onglets|
+[fr]. |Rayage du zèbre|
+[fr]. |Système de grille CSS|
+[fr]. |Thème de la facilité d'emploi Web GC|
+[fr]. ||/2.24 mai, 2012|Modèle de page Web archivée|
+[fr]. |Mise en surbrillance de texte|
+[fr]. |/31.BOEW v3.0|Affichage des formules mathématiques ou scientifiques|
+[fr]. |Amélioration des boîtes de dialogue|
+[fr]. |Barre d'outils flottée|
+[fr]. |Barre de progression|
+[fr]. |Commande de barre coulissante|
+[fr]. |Contenu en arborescence affichable/masquable|
+[fr]. |Coulisse coda|
+[fr]. |Effet Lightbox|
+[fr]. |Évaluer cette page|
+[fr]. |Exemples optimaux de contenu|
+[fr]. |Expiration de la session|
+[fr]. |Feuille de réponse|
+[fr]. |Gadget d'onglet coulissant|
+[fr]. |Gadget de partage|
+[fr]. |Géocarte|
+[fr]. |Géociblage|
+[fr]. |Interface du calendrier|
+[fr]. |Lecteur multimédia|
+[fr]. |Notes en bas de page accessibles|
+[fr]. |Nouvelle fenêtre/Nouvel onglet|
+[fr]. |Panorama|
+[fr]. |Remplissage automatique des champs de saisie|
+[fr]. |Sélecteur de langue|
+[fr]. |Soutien des graphiques|
+[fr]. |Suivi des modifications|
+[fr]. |Thème d'intranet GC|
+[fr]. |Validation de formulaire|
+[fr]. |Variante pour .NET|
+[fr]. |Variante pour Drupal|
+[fr]. |Varante pour PHP|
+[fr]. |Variante pour SSI|
