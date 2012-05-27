@@ -74,7 +74,7 @@ h2. Navigation enhancement
 |_.Project|_.Proposed changes|_.Reduction in maintenance (estimate)|_.Target date|_.Status|
 |Accessible footnotes |Adding smart return links (returns to point of origin in multiple reference footnotes)|0%|WET v3.0||
 |Floating toolbar|No changes necessary|0%|WET v3.0||
-|/2.Menu bar|Will use HTML5 menu + command + hr/li/label/select/optgroup/option/select with menu polyfill|/2.50%|/2.WET v3.0|In testing. HTML5 elements not implemented yet (may not be needed).|
+|/2.Menu bar|Will use HTML5 menu + command + hr/li/label/select/optgroup/option/select with menu polyfill|/2.50%|/2.WET v3.0|/2.In testing. HTML5 elements not implemented yet (may not be needed).|
 |*DONE:* Support for Horizontal sub-menu dropped|
 |Open new window/tab|No changes necessary|0%|WET v3.0||
 |Slide out tab widget|No changes necessary|0%|WET v3.0||
