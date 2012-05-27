@@ -13,8 +13,8 @@ h2. Display enhancement features
 |/2.Archived Web Page template|Change to CSS-only solution for top red bar (e.g., position:fixed)|/2.90%|/2.WET v3.0|/2.In testing. Only ported to WET v3.0 so far. Change to CSS-only and update to wording and approach not completed yet.|
 |Wording and approach to be updated based upon UXWG testing|
 |Charts and graphs support|TBD|TBD|WET v3.0||
-|/2.Custom typography|Returning to active status|/2.TBD|/2.WET v3.1|
-|Will use WebFonts||
+|/2.Custom typography|Returning to active status|/2.TBD|/2.WET v3.1|/2.|
+|Will use WebFonts|
 |/2.CSS Grid System|Move entirely to media queries (no JS)|/2.20%|/2.April 30, 2012|
 |*DONE:* Include mobile viewports|In testing|
 |/2.Lightbox effect|*DONE:* Returning to active status|/2.n/a|/2.WET v3.0|
