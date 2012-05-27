@@ -15,13 +15,13 @@ h2. Display enhancement features
 |Charts and graphs support|TBD|TBD|WET v3.0||
 |/2.Custom typography|Returning to active status|/2.TBD|/2.WET v3.1|/2.|
 |Will use WebFonts|
-|/2.CSS Grid System|Move entirely to media queries (no JS)|/2.20%|/2.April 30, 2012|
-|*DONE:* Include mobile viewports|In testing|
-|/2.Lightbox effect|*DONE:* Returning to active status|/2.n/a|/2.WET v3.0|
-|Will use FancyBox||
-|/2.Mathematical/scientific formula display|*DONE:* Returning to active status|/2.95%|/2.WET v3.0|
-|*DONE:* Will use MathJax, relying on MathJax CDN|Performance issues need to be addressed.|
-|Progress bar|Use HTML5 progress element with a 3rd party progress bar polyfill|80%|WET v3.0|
+|/2.CSS Grid System|Move entirely to media queries (no JS)|/2.20%|/2.April 30, 2012|/2.In testing|
+|*DONE:* Include mobile viewports|
+|/2.Lightbox effect|*DONE:* Returning to active status|/2.n/a|/2.WET v3.0|/2.|
+|Will use FancyBox|
+|/2.Mathematical/scientific formula display|*DONE:* Returning to active status|/2.95%|/2.WET v3.0|/2.Performance issues need to be addressed.|
+|*DONE:* Will use MathJax, relying on MathJax CDN|
+|Progress bar|Use HTML5 progress element with a 3rd party progress bar polyfill|80%|WET v3.0||
 |/3.Text highlighting|*DONE:* Cutting out search form and merging highlighting based on query string into the core|/3.75%|/3.June 12, 2012|/3.In testing|
 |*DONE:* Adding HTML5 mark element on all highlighted words|
 |Investigate how to navigate between highlighted words|
