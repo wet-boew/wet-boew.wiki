@@ -1,7 +1,7 @@
 h2. WET Project Wiki
 
-Future links to English content.
+p. Future links to English content.
 
 h2[fr]. Wiki du projet de la BOEW
 
-[fr]Liens futurs au contenu français.
+p[fr]. Liens futurs au contenu français.
