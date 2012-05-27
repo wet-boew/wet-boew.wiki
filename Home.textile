@@ -1,5 +1,7 @@
-_[fr][[Wiki#Wiki-du-projet-de-la-BOEW|Sauter vers le français]]_
-
 h1. WET Project Wiki
 
+Future links to English content.
+
 h1[fr]. Wiki du projet de la BOEW
+
+Future links to French content.
