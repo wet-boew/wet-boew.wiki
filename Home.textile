@@ -1,7 +1,7 @@
-h1. WET Project Wiki
+h2. WET Project Wiki
 
 Future links to English content.
 
-h1[fr]. Wiki du projet de la BOEW
+h2[fr]. Wiki du projet de la BOEW
 
-Future links to French content.
+Liens futurs au contenu français.
