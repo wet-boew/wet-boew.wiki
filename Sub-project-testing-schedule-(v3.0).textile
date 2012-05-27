@@ -8,10 +8,9 @@ p. Starting dates for core working group testing of the WET v3.0 sub-projects.
 |Tabbed interface|
 |Web feeds widget|
 |Zebra striping|
-|/2.May 24, 2012|Core framework (HTML5+CSS+jQuery|
-|Archived Web page template|
+|/2.May 24, 2012|Archived Web page template|
 |Text highlighting|
-|/28.WET v3.0|.NET variant|
+|/31.WET v3.0|.NET variant|
 |Accessible footnotes|
 |Auto-complete for text input fields|
 |Calendar interface|
