@@ -4,4 +4,4 @@ Future links to English content.
 
 h2[fr]. Wiki du projet de la BOEW
 
-Liens futurs au contenu français.
+[fr]Liens futurs au contenu français.
