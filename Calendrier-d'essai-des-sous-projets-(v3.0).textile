@@ -8,7 +8,7 @@ p[fr]. Dates de début pour les examens des sous-projets de la BOEW v3.0 par des
 [fr]. |Rayage du zèbre|
 [fr]. |Système de grille CSS|
 [fr]. |Thème de la facilité d'emploi Web GC|
-[fr]. ||/2.24 mai, 2012|Modèle de page Web archivée|
+[fr]. |/2.24 mai, 2012|Modèle de page Web archivée|
 [fr]. |Mise en surbrillance de texte|
 [fr]. |/31.BOEW v3.0|Affichage des formules mathématiques ou scientifiques|
 [fr]. |Amélioration des boîtes de dialogue|
