@@ -17,7 +17,7 @@ h2. Display enhancement features
 |Will use WebFonts||
 |/2.CSS Grid System|Move entirely to media queries (no JS)|/2.20%|/2.April 30, 2012|
 |*DONE:* Include mobile viewports|In testing|
-|/2.Lightbox effect|Returning to active status|/2.n/a|/2.WET v3.0|
+|/2.Lightbox effect|*DONE:* Returning to active status|/2.n/a|/2.WET v3.0|
 |Will use FancyBox||
 |/2.Mathematical/scientific formula display|*DONE:* Returning to active status|/2.95%|/2.WET v3.0|
 |*DONE:* Will use MathJax, relying on MathJax CDN|Performance issues need to be addressed.|
