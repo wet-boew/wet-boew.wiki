@@ -1,14 +1,42 @@
-
 h2. Core framework
 
 |_.Sub project|_.Lead(s)|_.Description|
+|CSS Grid System|||
+|jQuery integration|"laurentgoderre":https://github.com/laurentgoderre||
 |Sass integration|"sylus":https://github.com/sylus||
 
 h2. Plugins and widgets
 
 |_.Sub project|_.Lead(s)|_.Description|
+|Accessible footnotes|||
+|Calendar interface|"berubs":https://github.com/berubs||
 |Charts and graphs support|"duboisp":https://github.com/duboisp||
+|Geomap|||
+|Feedback form|||
+|Filterable content|||
+|Form validation|||
 |Lightbox effect|"ericpoirier":https://github.com/ericpoirier||
+|Menu bar|"pjackson28":https://github.com/pjackson28
+|Multimedia player|"laurentgoderre":https://github.com/laurentgoderre||
+|Share widget|||
+|Slide-out tab widget|"berubs":https://github.com/berubs||
+|Tabbed interface|"berubs":https://github.com/berubs||
+|Text highlighting|"pjackson28":https://github.com/pjackson28||
+|Web feeds widget|||
+|Zebra striping|||
+
+h2. HTML5 polyfills
+
+|_.Sub project|_.Lead(s)|_.Description|
+|Expandable/collapsible content|"canasa":https://github.com/canasa||
+|Geo-targeting|||
+|Progress bar|"markrcmp":https://github.com/markrcmp||
+|Slider control|||
+
+h2. Themes
+
+|_.Sub project|_.Lead(s)|_.Description|
+|GC Web Usability theme|"pjackson28":https://github.com/pjackson28||
 
 h2. Variants
 
