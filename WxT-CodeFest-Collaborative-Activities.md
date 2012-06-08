@@ -12,6 +12,7 @@ Here are the current [WxT CodeFest](http://wet-codefest-boew.eventbrite.com/?ref
 * Twitter hashtag: [#xxxxx](http://twitter.com/#!/search/%23xxxxx)
 * etc.
 
+**Important:** Please use workspaces that enable remote non-GC attendees to participate. For example, use cloud-based tools such as GitHub wiki, [Twiddla](http://twiddla.com), and Twitter.
 ***
 
 
