@@ -1,4 +1,4 @@
-Here are the current WxT CodeFest collaboration activities. Please join one of the existing activities listed below or add your own using the following format:
+Here are the current [WxT CodeFest](http://wet-codefest-boew.eventbrite.com/?ref=enivtefor&invite=MjEyMjI3Mi93cy1ud0B0YnMtc2N0LmdjLmNhLzA%3D&utm_source=eb_email&utm_medium=email&utm_campaign=inviteformal&utm_term=attend) collaboration activities. Please join one of the existing activities listed below or add your own using the following format:
 
 ## WxT activity 1
 
