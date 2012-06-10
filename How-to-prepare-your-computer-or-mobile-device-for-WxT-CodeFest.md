@@ -1,4 +1,4 @@
-A main goal of the WxT CodeFest is to enable and encourage collaboration on various activities involving the Web Experience Toolkit. It will be much easier to collaborate on these activities if you prepare the computers and mobile devices you will be using at WxT CodeFest in advance. The following suggestions from the Web community will help you to prepare. If you have any other suggestions then please add them to the page. 
+A major goal of the WxT CodeFest is to enable and encourage collaboration on various activities involving the Web Experience Toolkit. It will be much easier to collaborate on these activities if you prepare the computers and mobile devices you will be using at WxT CodeFest in advance. The following suggestions from the Web community will help you to prepare. If you have any other suggestions then please add them to the page. 
 
 ## Laptop/desktop computer
 * Modern Web browser (since GitHub has some display issues in really old browsers such as IE7) 
