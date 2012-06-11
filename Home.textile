@@ -3,6 +3,7 @@ h2. WET Project Wiki
 * "Sub projects":https://github.com/wet-boew/wet-boew/wiki/Sub-projects
 * "Proposed changes from v2.x to v3.x":https://github.com/wet-boew/wet-boew/wiki/Proposed-changes-from-v2.x-to-v3.x
 * "Sub project testing schedule (v3.0)":https://github.com/wet-boew/wet-boew/wiki/Sub-project-testing-schedule-(v3.0)
+* [WxT CodeFest](https://github.com/wet-boew/wet-boew/wiki/WxT-CodeFest)
 
 h2[fr]. Wiki du projet de la BOEW
 
