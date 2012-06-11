@@ -2,7 +2,7 @@ Here are the current [WxT CodeFest](http://wet-codefest-boew.eventbrite.com/?ref
 
 ## WxT activity 1
 
-**Lead:** Person X (Department, Location)
+**Lead:** Person X (Department/company, Location)
 
 **Description:** Bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla.
 
