@@ -2,4 +2,4 @@ A major goal of the WxT CodeFest is to enable and encourage collaboration on var
 
 
 
-1. Chad Farquharson, Canada Revenue Agency, Vancouver, British Columnbia
+1. **Chad Farquharson**: Canada Revenue Agency (Vancouver, British Columnbia)
