@@ -9,7 +9,7 @@ Volunteers are needed to ensure [WxT CodeFest](http://wet-codefest-boew.eventbri
 * Testing wi-fi
 
 ###Volunteers###
-1. Laila Martin, Treasury Board Secretariat
+1. Laila Martin (Twitter: [@lai_leb](http://twitter.com/#!/lai_leb)) - Treasury Board Secretariat (Ottawa, Ontario)
 2. Paul Jackson, Treasury Board Secretariat
 3. Laurent Goderre, Treasury Board Secretriat
 4. Laura Wesley, Treasury Board Secretariat 
@@ -42,7 +42,7 @@ Volunteers are needed to ensure [WxT CodeFest](http://wet-codefest-boew.eventbri
 2. Laurent Goderre, Treasury Board Secretariat
 
 ####Mobile devices####
-1. Laila Martin (iPad/iPhone), Treasury Board Secretariat
+1. Laila Martin - iPad/iPhone (Twitter: [@lai_leb](http://twitter.com/#!/lai_leb)) - Treasury Board Secretariat (Ottawa, Ontario)
 
 ##Community managers (12:00 - 6:00)##
 
