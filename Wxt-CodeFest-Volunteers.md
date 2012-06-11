@@ -4,33 +4,39 @@
 
 **Setup**   
 
-        Laila Martin, laila.martin@tbs-sct.gc.ca    
+        Laila Martin, laila.martin@tbs-sct.gc.ca
+        Add name and email here....       
 
 
 **Registration**   
 
-        First Name Last Name, Email Address
+        Laila Martin, laila.martin@tbs-sct.gc.ca
+        Add name and email here.... 
 
 
 
 **Tech support** (laptops, mobile devices setup, troubleshooting)   
 
-        First Name Last Name, Email Address
+        Laila Martin, laila.martin@tbs-sct.gc.ca
+        Add name and email here.... 
 
 
 *Community managers** (get people involved in the CodeFest)   
 
-        First Name Last Name, Email Address 
+        Laila Martin, laila.martin@tbs-sct.gc.ca
+        Add name and email here....  
 
 
 **Dedicated tweeters**   
 
-        First Name Last Name, Email Address
+        Laila Martin, laila.martin@tbs-sct.gc.ca
+        Add name and email here.... 
 
 
 **Update the [Activities Page](https://github.com/wet-boew/wet-boew/wiki/WxT-CodeFest-Collaborative-) throughout the day**     
 
-        First Name Last Name, Email Address
+        Laila Martin, laila.martin@tbs-sct.gc.ca
+        Add name and email here.... 
 
 
 **Take Down**   
