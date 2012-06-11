@@ -27,7 +27,7 @@ Volunteers are needed to ensure [WxT CodeFest](http://wet-codefest-boew.eventbri
 2. Keeping the [Activities Page](https://github.com/wet-boew/wet-boew/wiki/WxT-CodeFest-Collaborative-) up-to-date
 
 ###Volunteers###
-1. **Pirth Singh** (GitHub: [@pirth](https://github.com/pirth)) - Treasury Board Secretariat (Ottawa, Ontario)
+1. **Pirth Singh** (GitHub: [@pirth](https://github.com/pirth), Twitter: [@pirth](http://twitter.com/#!/pirth)) - Treasury Board Secretariat (Ottawa, Ontario)
 2. **Mary Beth Baker** (GitHub: [@MaryBethBaker](https://github.com/MaryBethBaker), Twitter: [@bethmaru](http://twitter.com/#!/bethmaru)) - Citizenship and Immigration Canada (Ottawa, Ontario)
 3. **Laura Wesley** (GitHub: [@laurawesley](https://github.com/laurawesley), Twitter: [@resultsjunkie](http://twitter.com/#!/resultsjunkie)) - Treasury Board Secretariat (Ottawa, Ontario)
 
