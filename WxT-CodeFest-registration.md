@@ -11,4 +11,4 @@ A major goal of the WxT CodeFest is to enable and encourage collaboration on var
 3. **Laura Wesley** (GitHub: [@laurawesley](https://github.com/laurawesley), Twitter: [@resultsjunkie](http://twitter.com/#!/resultsjunkie)) - Treasury Board Secretariat (Ottawa, Ontario)
 4. **Laila Martin** (GitHub: [@LailaMartin](https://github.com/LailaMartin), Twitter: [@lai_leb](http://twitter.com/#!/lai_leb)) - Treasury Board Secretariat (Ottawa, Ontario)
 5. **Mary Beth Baker** (GitHub: [@MaryBethBaker](https://github.com/MaryBethBaker), Twitter: [@bethmaru](http://twitter.com/#!/bethmaru)) - Citizenship and Immigration Canada (Ottawa, Ontario)
-6. **Pirth Singh** (GitHub: [@pirth](https://github.com/pirth)) - Treasury Board Secretariat (Ottawa, Ontario)
+6. **Pirth Singh** (GitHub: [@pirth](https://github.com/pirth), Twitter: [@pirth](http://twitter.com/#!/pirth)) - Treasury Board Secretariat (Ottawa, Ontario)
