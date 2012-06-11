@@ -21,7 +21,7 @@
         Add name and email here.... 
 
 
-*Community managers** (get people involved in the CodeFest)   
+**Community managers** (get people involved in the CodeFest)   
 
         Laila Martin, laila.martin@tbs-sct.gc.ca
         Add name and email here....  
