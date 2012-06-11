@@ -1,45 +1,66 @@
-## Volunteers needed for the WxT CodeFest being held on Tuesday July 10th, 2012!!!
-## Please sign up:
+Volunteers are needed to ensure [WxT CodeFest](http://wet-codefest-boew.eventbrite.com/) is a big success. Please answer the call and sign up for one or more of the important volunteer roles below. The intention is to create a schedule to spread out the work so volunteers have time to participate in the many collaborative activities.
 
-**Setup**   
+## Initial setup (11:00 - 12:00) and Take down (6:00 - 6:30) ##
 
-        Laila Martin, laila.martin@tbs-sct.gc.ca
-        Add name and email here....       
+###Activities###
+* Assembling booths
+* Setting up signs
+* Arranging tables and chairs
+* Testing wi-fi
 
+###Volunteers###
+1. Laila Martin, Treasury Board Secretariat
+2. Paul Jackson, Treasury Board Secretariat
+3. Laurent Goderre, Treasury Board Secretriat
+4. Laura Wesley, Treasury Board Secretariat 
 
-**Registration**   
+## Registration (11:45 - 6:00) ##
 
-        Laila Martin, laila.martin@tbs-sct.gc.ca
-        Mary Beth Baker, marybeth.baker@cic.gc.ca
-        Add name and email here.... 
+###Activities###
+1. Greet and register attendees
+2. Keeping the [Activities Page](https://github.com/wet-boew/wet-boew/wiki/WxT-CodeFest-Collaborative-) up-to-date
 
+###Volunteers###
+1. Pirth Singh, Treasury Board Secretariat
+2. Mary Beth Baker, Citizenship and Immigration Canada
+3. Laura Wesley, Treasury Board Secretariat
 
+##Tech support (12:00 - 6:00)##
 
-**Tech support** (laptops, mobile devices setup, troubleshooting)   
+###Activities###
+1. Assisting participants with configuring and troubleshooting their laptops and mobile devices
+2. Assisting participants with using Git and GitHub
 
-        Laila Martin, laila.martin@tbs-sct.gc.ca
-        Add name and email here.... 
+###Volunteers###
 
+####Laptop/Desktop####
+1. Paul Jackson, Treasury Board Secretariat
+2. Laurent Goderre, Treasury Board Secretariat
 
-**Community managers** (get people involved in the CodeFest)   
+####Git/GitHub####
+1. Paul Jackson, Treasury Board Secretariat
+2. Laurent Goderre, Treasury Board Secretariat
 
-        Laila Martin, laila.martin@tbs-sct.gc.ca
-        Add name and email here....  
+####Mobile devices####
+1. Laila Martin (iPad/iPhone), Treasury Board Secretariat
 
+##Community managers (12:00 - 6:00)##
 
-**Dedicated tweeters**   
+###Activities###
+* Get people involved in collaborative activities at WxT CodeFest
 
-        Laila Martin, laila.martin@tbs-sct.gc.ca
-        Add name and email here.... 
+###Volunteers###
+1. Paul Jackson, Treasury Board Secretariat
+2. Laura Wesley, Treasury Board Secretariat
 
+##Dedicated Tweeters (12:00 - 6:00)##
 
-**Update the [Activities Page](https://github.com/wet-boew/wet-boew/wiki/WxT-CodeFest-Collaborative-) throughout the day**     
+###Activities###
+* Write tweets giving status updates on WxT CodeFest
+* Write tweets describing collaborative activities at WxT CodeFest
+* Taking photos of the event and tweeting them
+* Responding to general WxT CodeFest questions on Twitter
 
-        Laila Martin, laila.martin@tbs-sct.gc.ca
-        Add name and email here.... 
-
-
-**Take Down**   
-
-        Laila Martin, laila.martin@tbs-sct.gc.ca
-        Add name and email here.... 
+###Volunteers###
+1. Laura Wesley, Treasury Board Secretariat
+2. Mary Beth Baker, Citizenship and Immigration Canada
