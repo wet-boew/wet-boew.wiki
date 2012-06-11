@@ -16,7 +16,7 @@ Volunteers are needed to ensure [WxT CodeFest](http://wet-codefest-boew.eventbri
 
 ###Volunteers###
 1. Laila Martin (Twitter: [@lai_leb](http://twitter.com/#!/lai_leb)) - Treasury Board Secretariat (Ottawa, Ontario)
-2. Paul Jackson, Treasury Board Secretariat
+2. Paul Jackson (GitHub: [@pjackson28](https://github.com/pjackson28), Twitter: [@pjackson28](http://twitter.com/#!/lai_leb)) - Treasury Board Secretariat (Ottawa, Ontario)
 3. Laurent Goderre, Treasury Board Secretriat
 4. Laura Wesley, Treasury Board Secretariat 
 
@@ -40,11 +40,11 @@ Volunteers are needed to ensure [WxT CodeFest](http://wet-codefest-boew.eventbri
 ###Volunteers###
 
 ####Laptop/Desktop####
-1. Paul Jackson, Treasury Board Secretariat
+1. **Paul Jackson** (GitHub: [@pjackson28](https://github.com/pjackson28), Twitter: [@pjackson28](http://twitter.com/#!/lai_leb)) - Treasury Board Secretariat (Ottawa, Ontario)
 2. Laurent Goderre, Treasury Board Secretariat
 
 ####Git/GitHub####
-1. Paul Jackson, Treasury Board Secretariat
+1. **Paul Jackson** (GitHub: [@pjackson28](https://github.com/pjackson28), Twitter: [@pjackson28](http://twitter.com/#!/lai_leb)) - Treasury Board Secretariat (Ottawa, Ontario)
 2. Laurent Goderre, Treasury Board Secretariat
 
 ####Mobile devices####
@@ -56,7 +56,7 @@ Volunteers are needed to ensure [WxT CodeFest](http://wet-codefest-boew.eventbri
 * Get people involved in collaborative activities at WxT CodeFest
 
 ###Volunteers###
-1. Paul Jackson, Treasury Board Secretariat
+1. **Paul Jackson** (GitHub: [@pjackson28](https://github.com/pjackson28), Twitter: [@pjackson28](http://twitter.com/#!/lai_leb)) - Treasury Board Secretariat (Ottawa, Ontario)
 2. Laura Wesley, Treasury Board Secretariat
 
 ##Dedicated Tweeters (12:00 - 6:00)##
