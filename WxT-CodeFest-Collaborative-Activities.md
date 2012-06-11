@@ -2,7 +2,7 @@ Here are the current [WxT CodeFest](http://wet-codefest-boew.eventbrite.com/?ref
 
 ## WxT activity 1
 
-**Lead:** Person X (GitHub: [GitHub handle](https://github.com/GitHubhandle), Twitter: [Twitter handle](http://twitter.com/#!/Twitterhandle)) - Department/company, Location
+**Lead:** Person X (GitHub: [GitHub handle](https://github.com/GitHubhandle), Twitter: [Twitter handle](http://twitter.com/#!/Twitterhandle)) - Department/company (Location)
 
 
 **Description:** Bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla.
