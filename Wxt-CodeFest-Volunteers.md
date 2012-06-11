@@ -1,6 +1,5 @@
 
-# Volunteers needed for the WxT CodeFest being held on Tuesday July 10th, 2012!!!
-
+## Volunteers needed for the WxT CodeFest being held on Tuesday July 10th, 2012!!!
 ## Please sign up:
 
 **Setup**   
