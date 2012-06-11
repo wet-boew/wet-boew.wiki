@@ -1,5 +1,11 @@
 Volunteers are needed to ensure [WxT CodeFest](http://wet-codefest-boew.eventbrite.com/) is a big success. Please answer the call and sign up for one or more of the important volunteer roles below. The intention is to create a schedule to spread out the work so volunteers have time to participate in the many collaborative activities.
 
+**Recommended format:** 
+
+**Name** (GitHub: [GitHub handle](https://github.com/GitHubhandle), Twitter: [Twitter handle](http://twitter.com/#!/Twitterhandle)) - Department/Company (Location)
+
+***
+
 ## Initial setup (11:00 - 12:00) and Take down (6:00 - 6:30) ##
 
 ###Activities###
