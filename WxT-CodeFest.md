@@ -3,4 +3,4 @@
 * [WxT CodeFest registration](https://github.com/wet-boew/wet-boew/wiki/WxT-CodeFest-registration)
 * [WxT CodeFest remote participant registration](https://github.com/wet-boew/wet-boew/wiki/WxT-CodeFest-remote-participant-registration)
 * [WxT CodeFest Volunteers](https://github.com/wet-boew/wet-boew/wiki/WxT-CodeFest-Volunteers)
-* [How to prepare your computer or mobile device for WxT CodeFest]
+* [How to prepare your computer or mobile device for WxT CodeFest](https://github.com/wet-boew/wet-boew/wiki/How-to-prepare-your-computer-or-mobile-device-for-WxT-CodeFest)
