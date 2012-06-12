@@ -18,4 +18,18 @@ Here are the current [WxT CodeFest](http://wet-codefest-boew.eventbrite.com/?ref
 **Important:** Please use workspaces that enable remote non-GC attendees to participate. For example, use cloud-based tools such as GitHub wiki, [Twiddla](http://twiddla.com), and Twitter.
 ***
 
+## Brainstorm new WxT Components
+
+**Lead:** Laila Martin (GitHub: [@LailaMartin](https://github.com/LailaMartin), Twitter: [@lai_leb](http://twitter.com/#!/lai_leb)) - Treasury Board Secretariat (Ottawa / Ontario)
+
+
+**Description:** A brainstorming session to come up with new WxT components.  
+
+**Workspaces:**
+* [GitHub wiki page](https://github.com/wet-boew/wet-boew/wiki/WxT-Brainstorming-Session---new-components)
+* [Twiddla white board](http://twiddla.com/xxxxx) (TBD)
+* Twitter hashtag: [#WxTNewIdeas](http://twitter.com/#!/search/%23WxTNewIdeas)
+
+
+
 
