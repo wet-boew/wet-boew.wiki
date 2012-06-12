@@ -14,3 +14,4 @@ A major goal of the WxT CodeFest is to enable and encourage collaboration on var
 6. **Pirth Singh** (GitHub: [@pirth](https://github.com/pirth), Twitter: [@pirth](http://twitter.com/#!/pirth)) - Treasury Board Secretariat (Ottawa, Ontario)
 7. **Jeff Gordon** (GitHub: [@jeffdavidgordon](https://github.com/jeffdavidgordon), Twitter: [@jeffdavidgordon](http://twitter.com/#!/jeffdavidgordon)) - Royal Canadian Mounted Police (Ottawa, Ontario)
 8. **Thomas Gohard** (GitHub: [@thomasgohard](https://github.com/thomasgohard), Twitter: [@thomasgohard](http://twitter.com/#!/thomasgohard)) - Industry Canada (Ottawa, Ontario)
+9. **Stephane Berube** (GitHub: [@berubs](https://github.com/berubs), Twitter: [@stephaneberube](http://twitter.com/#!/stephaneberube)) - Industry Canada (Ottawa, Ontario)
