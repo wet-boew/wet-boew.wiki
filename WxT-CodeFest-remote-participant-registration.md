@@ -8,5 +8,5 @@ A major goal of the WxT CodeFest is to enable and encourage collaboration on var
 
 1. **Chad Farquharson** (GitHub: [cfarquharson](https://github.com/cfarquharson)) - Canada Revenue Agency (Vancouver, British Columbia)
 2. **Nick Schonning** (GitHub: [nschonni](https://github.com/nschonni), Twitter: [nschonni](http://twitter.com/#!/nschonni)) - Citizenship and Immigration Canada (Toronto, Ontario)
-1. **Adam Soltys** (GitHub: [asoltys](https://github.com/asoltys)) - Public Works and Government Services Canada (Vancouver, British Columbia)
+1. **Adam Soltys** (GitHub: [asoltys](https://github.com/asoltys), Twitter: [adamsoltys](http://twitter.com/#!/adamsoltys)) - Public Works and Government Services Canada (Vancouver, British Columbia)
 
