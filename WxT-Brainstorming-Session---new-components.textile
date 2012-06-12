@@ -1,4 +1,6 @@
-|Number|Idea                   |Description                                                               |
+h2. Current list of ideas
+
+|Number|Idea|Description|
 |1|||
 |2|||
 |3|||
