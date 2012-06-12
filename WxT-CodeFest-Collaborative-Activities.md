@@ -27,7 +27,7 @@ Here are the current [WxT CodeFest](http://wet-codefest-boew.eventbrite.com/?ref
 
 **Workspaces:**
 * [GitHub wiki page](https://github.com/wet-boew/wet-boew/wiki/WxT-Brainstorming-Session---new-components)
-* [Twiddla white board](http://twiddla.com/xxxxx) (TBD)
+* [Twiddla white board](http://www.twiddla.com/863222) 
 * Twitter hashtag: [#WxTNewIdeas](http://twitter.com/#!/search/%23WxTNewIdeas)
 
 
