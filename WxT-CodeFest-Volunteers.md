@@ -25,7 +25,7 @@ Volunteers are needed to ensure [WxT CodeFest](http://wet-codefest-boew.eventbri
 
 ###Activities###
 1. Greet and register attendees
-2. Keeping the [Activities Page](https://github.com/wet-boew/wet-boew/wiki/WxT-CodeFest-Collaborative-) up-to-date
+2. Keeping the [Activities Page](https://github.com/wet-boew/wet-boew/wiki/WxT-CodeFest-Collaborative-Activities) up-to-date
 
 ###Volunteers###
 1. **Pirth Singh** (GitHub: [@pirth](https://github.com/pirth), Twitter: [@pirth](http://twitter.com/#!/pirth)) - Treasury Board Secretariat (Ottawa, Ontario)
