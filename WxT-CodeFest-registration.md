@@ -15,3 +15,4 @@ A major goal of the WxT CodeFest is to enable and encourage collaboration on var
 7. **Jeff Gordon** (GitHub: [@jeffdavidgordon](https://github.com/jeffdavidgordon), Twitter: [@jeffdavidgordon](http://twitter.com/#!/jeffdavidgordon)) - Royal Canadian Mounted Police (Ottawa, Ontario)
 8. **Thomas Gohard** (GitHub: [@thomasgohard](https://github.com/thomasgohard), Twitter: [@thomasgohard](http://twitter.com/#!/thomasgohard)) - Industry Canada (Ottawa, Ontario)
 9. **Stephane Berube** (GitHub: [@berubs](https://github.com/berubs), Twitter: [@stephaneberube](http://twitter.com/#!/stephaneberube)) - Industry Canada (Ottawa, Ontario)
+10. **Roch Lambert** (GitHub: [@rlambert27](https://github.com/rlambert27), Twitter: [@rlambert27](http://twitter.com/#!/rlambert27)) - Human Resources and Skills Development Canada (Gatineau, Québec)
