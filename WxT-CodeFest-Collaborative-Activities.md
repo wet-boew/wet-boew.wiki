@@ -29,7 +29,7 @@ Here are the current [WxT CodeFest](http://wet-codefest-boew.eventbrite.com/?ref
 **Description:** Working on the Role-Based Accessibility Matrix (test and improve upon the work already being done for it).
 
 **Workspaces:**
-To Be determined.
+To be determined.
 
 ## Brainstorm new WxT Components
 
