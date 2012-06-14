@@ -1,0 +1,23 @@
+'''Description:''' Explore how best to implement [HTML data http://www.w3.org/TR/2012/WD-html-data-guide-20120112/] (e.g., Microdata, RDFa 1.1) in WET, including applying HTML data to the core template as well as different page types (e.g., news releases, contact us pages, proactive disclosure pages). *Twitter hashtag:* [#WxtHTMLdata http://twitter.com/#!/search/%23WxtHTMLdata]
+
+== Question 1: What syntax should we use? ==
+'''Options:'''
+* [http://www.w3.org/TR/microdata/ HTML Microdata - W3C]
+* [http://www.w3.org/TR/rdfa-core/ RDFa Core 1.1 - W3C]
+* [http://www.w3.org/TR/rdfa-lite/ RDFa Lite 1.1 - W3C]
+
+== Question 2: What schema should we use? ==
+'''Options:'''
+* [http://www.schema.org Schema.org]
+
+== Question 3: What HTML data should we apply to the core WET template? ==
+
+== Question 4: What HTML data should we apply to other page types (e.g., news pages, contact us, proactive disclosure)? ==
+
+== References ==
+* [http://www.w3.org/TR/html-data-guide/ HTML data guide - W3C]
+* [http://www.schema.org Schema.org]
+* [http://www.w3.org/TR/microdata/ HTML Microdata - W3C]
+* [http://www.w3.org/TR/rdfa-core/ RDFa Core 1.1 - W3C]
+* [http://www.w3.org/TR/rdfa-lite/ RDFa Lite 1.1 - W3C]
+* [http://support.google.com/webmasters/bin/answer.py?hl=en&answer=99170 Rich snippets - Google]
