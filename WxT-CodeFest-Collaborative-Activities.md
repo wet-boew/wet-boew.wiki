@@ -14,6 +14,9 @@ Here are the current [WxT CodeFest](http://wet-codefest-boew.eventbrite.com/?ref
 * Twitter hashtag: [#xxxxx](http://twitter.com/#!/search/%23xxxxx)
 * etc.
 
+**References:** (optional)
+* [Reference 1](http://url.com)
+
 ***
 **Important:** Please use workspaces that enable remote non-GC attendees to participate. For example, use cloud-based tools such as GitHub wiki, [Twiddla](http://twiddla.com), and Twitter.
 ***
@@ -44,13 +47,21 @@ Here are the current [WxT CodeFest](http://wet-codefest-boew.eventbrite.com/?ref
 
 ## HTML Data for WET
 
-**Lead:** Marie-Claude Côté (GitHub: [@mccote](https://github.com/jmccote), Twitter: [@mccote]](http://twitter.com/#!/mccote)) - Treasury Board of Canada Secretariat (Ottawa / Ontario)
+**Lead:** Marie-Claude Côté (GitHub: [@mccote](https://github.com/jmccote), Twitter: [@mccote](http://twitter.com/#!/mccote)) - Treasury Board of Canada Secretariat (Ottawa / Ontario)
 
-**Description:** Explore which HTML data schemas may be relevant for use in the GC.
+**Description:** Explore how best to implement [HTML data](http://www.w3.org/TR/2012/WD-html-data-guide-20120112/) (e.g., Microdata, RDFa 1.1) in WET, including applying HTML data to the core template as well as different page types (e.g., news releases, contact us pages, proactive disclosure pages).
 
 **Workspaces:**
 * [GitHub wiki page](https://github.com/wet-boew/wet-boew/wiki/HTML-data-WET)
 * Twitter hashtag: [#WxtHTMLdata](http://twitter.com/#!/search/%23WxtHTMLdata)
+
+**References:**
+* [HTML data guide - W3C](http://www.w3.org/TR/2012/WD-html-data-guide-20120112/)
+* [Schema.org](http://www.schema.org)
+* [HTML Microdata - W3C](http://www.w3.org/TR/microdata/)
+* [RDFa Core 1.1 - W3C](http://www.w3.org/TR/rdfa-core/)
+* [RDFa Lite 1.1 - W3C](http://www.w3.org/TR/rdfa-lite/)
+* [Rich snippets - Google](http://support.google.com/webmasters/bin/answer.py?hl=en&answer=99170)
 
 
 
