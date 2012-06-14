@@ -36,6 +36,9 @@ Here are the current [WxT CodeFest](http://wet-codefest-boew.eventbrite.com/?ref
 **Lead:** Jeff Gordon (GitHub: [@jeffdavidgordon](https://github.com/jeffdavidgordon), Twitter: [@jeffdavidgordon](http://twitter.com/#!/jeffdavidgordon)) - Royal Canadian Mounted Police (Ottawa / Ontario)
 
 **Description:** Review the optimal content examples for correctness.
+**Workspaces:**
+* [GitHub wiki page](https://github.com/wet-boew/wet-boew/wiki/Optimal-Content-Examples)
+* Twitter hashtag: [#WxtOptContent](http://twitter.com/#!/search/%23WxTOptContent)
 
 
 
