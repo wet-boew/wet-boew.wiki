@@ -42,4 +42,16 @@ Here are the current [WxT CodeFest](http://wet-codefest-boew.eventbrite.com/?ref
 * Twitter hashtag: [#WxtOptContent](http://twitter.com/#!/search/%23WxTOptContent)
 
 
+## HTML Data for WET
+
+**Lead:** Marie-Claude Côté (GitHub: [@mccote](https://github.com/jmccote), Twitter: [@mccote]](http://twitter.com/#!/mccote)) - Treasury Board of Canada Secretariat (Ottawa / Ontario)
+
+**Description:** Explore which HTML data schemas may be relevant for use in the GC.
+
+**Workspaces:**
+* [GitHub wiki page](https://github.com/wet-boew/wet-boew/wiki/HTML-data-WET)
+* Twitter hashtag: [#WxtHTMLdata](http://twitter.com/#!/search/%23WxtHTMLdata)
+
+
+
 
