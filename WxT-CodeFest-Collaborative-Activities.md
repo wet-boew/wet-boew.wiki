@@ -21,6 +21,16 @@ Here are the current [WxT CodeFest](http://wet-codefest-boew.eventbrite.com/?ref
 **Important:** Please use workspaces that enable remote non-GC attendees to participate. For example, use cloud-based tools such as GitHub wiki, [Twiddla](http://twiddla.com), and Twitter.
 ***
 
+## WxT Accessibility Responsibility Breakdown
+
+**Lead:** Denis Boudreau (GitHub: [dboudreau](https://github.com/dboudreau), Twitter: [@dboudreau] (http://twitter.com/#!/dboudreau)) - Consultant/AccessibilitéWeb (Montreal)
+
+
+**Description:** Working on the Role-Based Accessibility Matrix (test and improve upon the work already being done for it).
+
+**Workspaces:**
+To Be determined.
+
 ## Brainstorm new WxT Components
 
 **Lead:** Laila Martin (GitHub: [@LailaMartin](https://github.com/LailaMartin), Twitter: [@lai_leb](http://twitter.com/#!/lai_leb)) - Treasury Board Secretariat (Ottawa / Ontario)
