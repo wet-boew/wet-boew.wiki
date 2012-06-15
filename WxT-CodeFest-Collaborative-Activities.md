@@ -33,8 +33,8 @@ To be determined.
 **References:**
 * [Accessibility responsibility breakdown - English (WET v2.3)](http://alpha.gcwwwtemplates.tbs-sct.ircan.gc.ca/theme-gcwu-fegc/accessRespBreakdown-eng.html)
 * [Accessibility responsibility breakdown - French (WET v2.3)](http://alpha.gcwwwtemplates.tbs-sct.ircan.gc.ca/theme-gcwu-fegc/accessRespBreakdown-fra.html)
-* [Planning accessibility - Accessibility responsibility breakdown - English](http://alpha.gcwwwtemplates.tbs-sct.ircan.gc.ca/theme-gcwu-fegc/accessRespBreakdown-planAccess-eng.html)
-* [Planning accessibility - Accessibility responsibility breakdown - French](http://alpha.gcwwwtemplates.tbs-sct.ircan.gc.ca/theme-gcwu-fegc/accessRespBreakdown-planAccess-fra.html)
+* [Planning accessibility - Accessibility responsibility breakdown - English (WET v2.3)](http://alpha.gcwwwtemplates.tbs-sct.ircan.gc.ca/theme-gcwu-fegc/accessRespBreakdown-planAccess-eng.html)
+* [Planning accessibility - Accessibility responsibility breakdown - French (WET v2.3)](http://alpha.gcwwwtemplates.tbs-sct.ircan.gc.ca/theme-gcwu-fegc/accessRespBreakdown-planAccess-fra.html)
 
 ## Brainstorm new WxT Components
 
