@@ -25,16 +25,18 @@ Here are the current [WxT CodeFest](http://wet-codefest-boew.eventbrite.com/?ref
 
 **Lead:** Denis Boudreau (GitHub: [dboudreau](https://github.com/dboudreau), Twitter: [@dboudreau] (http://twitter.com/#!/dboudreau)) - Consultant/AccessibilitéWeb (Montreal)
 
-
 **Description:** Working on the Role-Based Accessibility Matrix (test and improve upon the work already being done for it).
 
 **Workspaces:**
 To be determined.
 
+**References:**
+* [Project page (WET v2.3 on IRCan)](http://ircan-rican.gc.ca/projects/wet-boew-arb-rra)
+* [Working example (WET v2.3 on IRCan)](http://alpha.gcwwwtemplates.tbs-sct.ircan.gc.ca/theme-gcwu-fegc/accessRespBreakdown-eng.html)
+
 ## Brainstorm new WxT Components
 
 **Lead:** Laila Martin (GitHub: [@LailaMartin](https://github.com/LailaMartin), Twitter: [@lai_leb](http://twitter.com/#!/lai_leb)) - Treasury Board Secretariat (Ottawa / Ontario)
-
 
 **Description:** Coming up with new WxT components.  
 
