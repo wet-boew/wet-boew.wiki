@@ -12,7 +12,7 @@ The following documentation will provide new users and contributors to the WET t
 
 **Demo** - Examples of pages using all the build components.  You can name this whatever you want.
 
-**Src** - The initial files and source code for the project.  Code is not yet merged or compressed.
+**Src** - The initial files and source code for the project. Structured tree of files with ant scripts. Code is not yet merged or compressed.
 
 # Building the "Build" folder
 
