@@ -65,7 +65,7 @@ To be determined.
 
 **Lead:** Marie-Claude Côté (GitHub: [@mccote](https://github.com/jmccote), Twitter: [@mccote](http://twitter.com/#!/mccote)) - Treasury Board of Canada Secretariat (Ottawa / Ontario)
 
-**Description:** Explore how best to implement [HTML data](http://www.w3.org/TR/2012/WD-html-data-guide-20120112/) (e.g., Microdata, RDFa 1.1) in WET, including applying HTML data to the core template as well as different page types (e.g., news releases, contact us pages, proactive disclosure pages).
+**Description:** Explore how best to implement [HTML data](http://www.w3.org/TR/html-data-guide/) (e.g., [Microdata](http://www.w3.org/TR/microdata/), [RDFa Core 1.1](http://www.w3.org/TR/rdfa-core/), [RDFa Lite 1.1](http://www.w3.org/TR/rdfa-lite/), etc.) in WET, including applying HTML data to the core template as well as different page types (e.g., news releases, contact us pages, proactive disclosure pages).
 
 **Workspaces:**
 * [GitHub wiki page](https://github.com/wet-boew/wet-boew/wiki/HTML-Data-for-WET)
