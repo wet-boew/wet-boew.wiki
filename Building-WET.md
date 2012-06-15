@@ -24,6 +24,12 @@ The following documentation will provide new users and contributors to the WET t
 
 **(optional)Eclipse**
 
+**GIT BASH**
+
+COMMAND LINE: Set up your environment variables to run ANT on the command line.  ANT_HOME should point to the directory where ant is located and JAVA_HOME should point to your Java directory.  Append ANT_HOME and JAVA_HOME to your PATH variable.
+
+Run build.xml from the root.  This will run a series of different ant scripts depending upon what you want included in your final build folder.
+
 Documentation on how to build wet from a first-time user perspective.
 
 More to come!
