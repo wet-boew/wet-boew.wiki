@@ -55,7 +55,7 @@ To be determined.
 
 '''Workspaces:'''
 * [https://github.com/wet-boew/wet-boew/wiki/Optimal-Content-Examples GitHub wiki page]
-* Twitter hashtag: [http://twitter.com/#!/search/%23WxTOptContent #WxtOptContent]
+* Twitter hashtag: [http://twitter.com/#!/search/%23WxTOptContent #WxTOptContent]
 
 '''References:'''
 * [http://wet-boew.github.com/wet-boew/demos/opt-cont/index-eng.html Optimal content examples]
@@ -68,7 +68,7 @@ To be determined.
 
 '''Workspaces:'''
 * [https://github.com/wet-boew/wet-boew/wiki/HTML-Data-for-WET GitHub wiki page]
-* Twitter hashtag: [http://twitter.com/#!/search/%23WxtHTMLdata #WxtHTMLdata]
+* Twitter hashtag: [http://twitter.com/#!/search/%23WxtHTMLdata #WxTHTMLdata]
 
 '''References:'''
 * [http://www.w3.org/TR/html-data-guide/ HTML data guide - W3C]
