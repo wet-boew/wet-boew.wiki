@@ -2,7 +2,9 @@
 
 Web Experience Toolkit (WET) includes reusable components for building and maintaining innovative Web sites that are accessible, usable, and interoperable. These reusable components are open source software and free for use by departments and external Web communities.
 
-WET 3.0 allows developers to process the final build folder using ant scripts which compress, move, concatenate and modify code.
+WET 3.0 allows developers to process the final build folder using ant scripts which compress, move, concatenate and modify code.  This final build folder can be used by publishers to style and provide functionality to their websites.
+
+The following documentation will provide new users and contributors to the WET template with the resources needed.
 
 # Folder structure
 
@@ -11,6 +13,16 @@ WET 3.0 allows developers to process the final build folder using ant scripts wh
 **Demo** - Examples of finished web pages using all the build components.
 
 **Src** - The initial files and source code for the project.
+
+# Building the "Build" folder
+
+## Software Requirements
+
+**ANT** - Version 1.8.x
+
+**Java SE** - Version 6+
+
+**(optional)Eclipse**
 
 Documentation on how to build wet from a first-time user perspective.
 
