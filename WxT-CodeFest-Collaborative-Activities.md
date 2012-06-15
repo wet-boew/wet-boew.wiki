@@ -62,11 +62,11 @@ To be determined.
 **Description:** Explore how best to implement [HTML data](http://www.w3.org/TR/2012/WD-html-data-guide-20120112/) (e.g., Microdata, RDFa 1.1) in WET, including applying HTML data to the core template as well as different page types (e.g., news releases, contact us pages, proactive disclosure pages).
 
 **Workspaces:**
-* [GitHub wiki page](https://github.com/wet-boew/wet-boew/wiki/HTML-data-WET)
+* [GitHub wiki page](https://github.com/wet-boew/wet-boew/wiki/HTML-Data-for-WET)
 * Twitter hashtag: [#WxtHTMLdata](http://twitter.com/#!/search/%23WxtHTMLdata)
 
 **References:**
-* [HTML data guide - W3C](http://www.w3.org/TR/2012/WD-html-data-guide-20120112/)
+* [HTML data guide - W3C](http://www.w3.org/TR/html-data-guide/)
 * [Schema.org](http://www.schema.org)
 * [HTML Microdata - W3C](http://www.w3.org/TR/microdata/)
 * [RDFa Core 1.1 - W3C](http://www.w3.org/TR/rdfa-core/)
