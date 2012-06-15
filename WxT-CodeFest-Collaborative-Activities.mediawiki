@@ -1,0 +1,79 @@
+Here are the current [http://wet-codefest-boew.eventbrite.com/?ref=enivtefor&invite=MjEyMjI3Mi93cy1ud0B0YnMtc2N0LmdjLmNhLzA%3D&utm_source=eb_email&utm_medium=email&utm_campaign=inviteformal&utm_term=attend WxT CodeFest] collaboration activities. Please join one of the existing activities listed below or add your own using the following format:
+
+== WxT activity 1 (example format) ==
+
+'''Lead:''' Person X (GitHub: [https://github.com/GitHubhandle GitHub handle], Twitter: [http://twitter.com/#!/Twitterhandle Twitter handle] - Department/company (Location)
+
+'''Description:''' Bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla.
+
+'''Workspaces:'''
+* [https://github.com/xxxxx/xxxxx GitHub repository/branch]
+* [https://github.com/wet-boew/wet-boew/xxxxx GitHub wiki page]
+* [http://twiddla.com/xxxxx Twiddla white board]
+* Twitter hashtag: [#xxxxx](http://twitter.com/#!/search/%23xxxxx)
+* etc.
+
+'''References:''' (optional)
+* [http://url.com Reference 1]
+
+----
+'''Important:''' Please use workspaces that enable remote non-GC attendees to participate. For example, use cloud-based tools such as GitHub wiki, [http://twiddla.com Twiddla], and Twitter.
+----
+
+== WxT Accessibility Responsibility Breakdown ==
+
+'''Lead:''' Denis Boudreau (GitHub: [https://github.com/dboudreau @dboudreau], Twitter: [http://twitter.com/#!/dboudreau @dboudreau]) - Consultant/AccessibilitéWeb (Montreal)
+
+'''Description:''' Working on the Role-Based Accessibility Matrix (test and improve upon the work already being done for it).
+
+'''Workspaces:'''
+To be determined.
+
+'''References:'''
+* [http://alpha.gcwwwtemplates.tbs-sct.ircan.gc.ca/theme-gcwu-fegc/accessRespBreakdown-eng.html Accessibility responsibility breakdown - English (WET v2.3)]
+* [http://alpha.gcwwwtemplates.tbs-sct.ircan.gc.ca/theme-gcwu-fegc/accessRespBreakdown-fra.html Accessibility responsibility breakdown - French (WET v2.3)]
+* [http://alpha.gcwwwtemplates.tbs-sct.ircan.gc.ca/theme-gcwu-fegc/accessRespBreakdown-planAccess-eng.html Planning accessibility - Accessibility responsibility breakdown - English (WET v2.3)]
+* [http://alpha.gcwwwtemplates.tbs-sct.ircan.gc.ca/theme-gcwu-fegc/accessRespBreakdown-planAccess-fra.html Planning accessibility - Accessibility responsibility breakdown - French (WET v2.3)]
+
+== Brainstorm new WxT Components ==
+
+'''Lead:''' Laila Martin (GitHub: [https://github.com/LailaMartin @LailaMartin], Twitter: [http://twitter.com/#!/lai_leb @lai_leb]) - Treasury Board Secretariat (Ottawa / Ontario)
+
+'''Description:''' Coming up with new WxT components.  
+
+'''Workspaces:'''
+* [https://github.com/wet-boew/wet-boew/wiki/WxT-Brainstorming-Session---new-components GitHub wiki page]
+* [http://www.twiddla.com/863222 Twiddla white board] 
+* Twitter hashtag: [http://twitter.com/#!/search/%23WxTNewIdeas #WxTNewIdeas]
+
+
+== Optimal Content Examples ==
+
+'''Lead:''' Jeff Gordon (GitHub: [https://github.com/jeffdavidgordon @jeffdavidgordon], Twitter: [http://twitter.com/#!/jeffdavidgordon @jeffdavidgordon]) - Royal Canadian Mounted Police (Ottawa / Ontario)
+
+'''Description:''' Review the optimal content examples for correctness.
+
+'''Workspaces:'''
+* [https://github.com/wet-boew/wet-boew/wiki/Optimal-Content-Examples GitHub wiki page]
+* Twitter hashtag: [http://twitter.com/#!/search/%23WxTOptContent #WxtOptContent]
+
+'''References:'''
+* [http://wet-boew.github.com/wet-boew/demos/opt-cont/index-eng.html Optimal content examples]
+
+== HTML Data for WET ==
+
+'''Lead:''' Marie-Claude Côté (GitHub: [https://github.com/jmccote @mccote], Twitter: [http://twitter.com/#!/mccote @mccote]) - Treasury Board of Canada Secretariat (Ottawa / Ontario)
+
+'''Description:''' Explore how best to implement [http://www.w3.org/TR/html-data-guide/ HTML data] (e.g., [http://www.w3.org/TR/microdata/ Microdata], [http://www.w3.org/TR/rdfa-core/ RDFa Core 1.1], [http://www.w3.org/TR/rdfa-lite/ RDFa Lite 1.1], etc.) in WET, including applying HTML data to the core template as well as different page types (e.g., news releases, contact us pages, proactive disclosure pages).
+
+'''Workspaces:'''
+* [https://github.com/wet-boew/wet-boew/wiki/HTML-Data-for-WET GitHub wiki page]
+* Twitter hashtag: [http://twitter.com/#!/search/%23WxtHTMLdata #WxtHTMLdata]
+
+'''References:'''
+* [http://www.w3.org/TR/html-data-guide/ HTML data guide - W3C]
+* [http://www.schema.org Schema.org]
+* [http://www.w3.org/TR/microdata/ HTML Microdata - W3C]
+* [http://www.w3.org/TR/rdfa-core/ RDFa Core 1.1 - W3C]
+* [http://www.w3.org/TR/rdfa-lite/ RDFa Lite 1.1 - W3C]
+* [http://support.google.com/webmasters/bin/answer.py?hl=en&answer=99170 Rich snippets - Google]
