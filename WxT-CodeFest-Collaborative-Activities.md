@@ -56,6 +56,8 @@ To be determined.
 * [GitHub wiki page](https://github.com/wet-boew/wet-boew/wiki/Optimal-Content-Examples)
 * Twitter hashtag: [#WxtOptContent](http://twitter.com/#!/search/%23WxTOptContent)
 
+**References:**
+* [Optimal content examples](http://wet-boew.github.com/wet-boew/demos/opt-cont/index-eng.html)
 
 ## HTML Data for WET
 
