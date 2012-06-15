@@ -10,9 +10,9 @@ The following documentation will provide new users and contributors to the WET t
 
 **Build** - The final "build" of the web project.  Includes all of the base files that the web project will need (css, js, etc)
 
-**Demo** - Examples of finished web pages using all the build components.
+**Demo** - Examples of pages using all the build components.  You can name this whatever you want.
 
-**Src** - The initial files and source code for the project.
+**Src** - The initial files and source code for the project.  Code is not yet merged or compressed.
 
 # Building the "Build" folder
 
