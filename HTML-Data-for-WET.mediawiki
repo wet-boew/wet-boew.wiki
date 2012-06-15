@@ -1,4 +1,4 @@
-'''Description:''' Explore how best to implement [HTML data http://www.w3.org/TR/2012/WD-html-data-guide-20120112/] (e.g., Microdata, RDFa 1.1) in WET, including applying HTML data to the core template as well as different page types (e.g., news releases, contact us pages, proactive disclosure pages). *Twitter hashtag:* [#WxtHTMLdata http://twitter.com/#!/search/%23WxtHTMLdata]
+'''Description:''' Explore how best to implement [http://www.w3.org/TR/html-data-guide/ HTML data] (e.g., [http://www.w3.org/TR/microdata/ Microdata], [http://www.w3.org/TR/rdfa-core/ RDFa Core 1.1 - W3C], [http://www.w3.org/TR/rdfa-lite/ RDFa Lite 1.1 - W3C], etc.) in WET, including applying HTML data to the core template as well as different page types (e.g., news releases, contact us pages, proactive disclosure pages). '''Twitter hashtag:''' [http://twitter.com/#!/search/%23WxtHTMLdata #WxtHTMLdata]
 
 == Question 1: What syntax should we use? ==
 
