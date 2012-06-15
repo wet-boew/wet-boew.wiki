@@ -8,8 +8,9 @@ WET 3.0 allows developers to process the final build folder using ant scripts wh
 
 **Build** - The final "build" of the web project.  Includes all of the base files that the web project will need (css, js, etc)
 
-**Demo** - Examples of finished web pages using all the build components
-**Src** - The initial files and source code for the project (not yet built).
+**Demo** - Examples of finished web pages using all the build components.
+
+**Src** - The initial files and source code for the project.
 
 Documentation on how to build wet from a first-time user perspective.
 
