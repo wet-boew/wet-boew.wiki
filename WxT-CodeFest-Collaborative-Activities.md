@@ -31,9 +31,7 @@ Here are the current [WxT CodeFest](http://wet-codefest-boew.eventbrite.com/?ref
 To be determined.
 
 **References:**
-* [Project page (WET v2.3 on IRCan)](http://ircan-rican.gc.ca/projects/wet-boew-arb-rra)
-* [Working example (WET v2.3 on IRCan)](http://alpha.gcwwwtemplates.tbs-sct.ircan.gc.ca/theme-gcwu-fegc/accessRespBreakdown-eng.html)
-* [Feature guide (WET v2.3 on IRCan)](http://ircan-rican.gc.ca/projects/wet-boew-arb-rra/wiki/Accessibility_responsibility_breakdown_-_Feature_guide)
+* [Working example (WET v2.3)](http://alpha.gcwwwtemplates.tbs-sct.ircan.gc.ca/theme-gcwu-fegc/accessRespBreakdown-eng.html)
 
 ## Brainstorm new WxT Components
 
