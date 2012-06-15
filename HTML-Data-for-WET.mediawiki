@@ -31,7 +31,7 @@
 |
 |
 |-
-|
+| 
 |
 |
 |}
@@ -43,11 +43,11 @@
 ! Schema properties
 ! Example
 |-
-|
+| 
 |
 |
 |-
-|
+| 
 |
 |
 |}
@@ -60,11 +60,11 @@
 ! Schema properties
 ! Example
 |-
-|
+| 
 |
 |
 |-
-|
+| 
 |
 |
 |}
