@@ -8,7 +8,7 @@ La propriété du droit d'auteur de tout logiciel tiers distribué avec la Répa
 
 (c) Droit d'auteur – Coopérative AccessibilitéWeb, 2011
 
-La présente autorise toute personne d'obtenir gratuitement une copie du présent logiciel et des documents connexes (le « logiciel »), de traiter le logiciel sans restriction, y compris, mais sans s'y limiter, les droits d'utiliser, de copier, de modifier, de fusionner, de publier, de distribuer, d'accorder une sous licence et de vendre des copies dudit logiciel, et de permettre aux personnes auxquelles le logiciel est fourni de le faire, selon les conditions suivantes&#160;:
+La présente autorise toute personne d'obtenir gratuitement une copie du présent logiciel et des documents connexes (le «&#160;logiciel&#160;»), de traiter le logiciel sans restriction, y compris, mais sans s'y limiter, les droits d'utiliser, de copier, de modifier, de fusionner, de publier, de distribuer, d'accorder une sous licence et de vendre des copies dudit logiciel, et de permettre aux personnes auxquelles le logiciel est fourni de le faire, selon les conditions suivantes&#160;:
 
 L'avis de droit d'auteur ci dessus et le présent avis de permission seront inclus dans toutes les copies et les sections importantes du logiciel.
 
