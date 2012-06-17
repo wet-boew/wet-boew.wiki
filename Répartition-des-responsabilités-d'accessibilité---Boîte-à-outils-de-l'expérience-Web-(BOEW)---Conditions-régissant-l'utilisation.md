@@ -1,10 +1,10 @@
 Sauf indication contraire, le code source de la Répartition des responsabilités d'accessibilité est protégé par le droit d'auteur de la Coopérative AccessibilitéWeb et distribué sous la licence MIT.
 
-Le logo « Coopérative AccessibilitéWeb » et les éléments graphiques connexes liés à cette distribution sont protégés en vertu des lois portant sur les marques de commerce et le droit d'auteur.  
+Le logo «&#160;Coopérative AccessibilitéWeb&#160;» et les éléments graphiques connexes liés à cette distribution sont protégés en vertu des lois portant sur les marques de commerce et le droit d'auteur.  
 
 La propriété du droit d'auteur de tout logiciel tiers distribué avec la Répartition des responsabilités d'accessibilité est conservée par les détenteurs du droit d'auteur mentionnés dans ces fichiers. Nous demandons aux utilisateurs de lire les licences des tiers indiqués à titre de référence dans ces logiciels.
 
-== Licence MIT
+## Licence MIT
 
 (c) Droit d'auteur – Coopérative AccessibilitéWeb, 2011
 
