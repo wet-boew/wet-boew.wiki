@@ -44,6 +44,7 @@ Volunteers are needed to ensure [WxT CodeFest](http://wet-codefest-boew.eventbri
 ####Laptop/Desktop####
 1. **Paul Jackson** (GitHub: [@pjackson28](https://github.com/pjackson28), Twitter: [@pjackson28](http://twitter.com/#!/pjackson28)) - Treasury Board Secretariat (Ottawa, Ontario)
 2. **Laurent Goderre** (GitHub: [@LaurentGoderre](https://github.com/LaurentGoderre), Twitter: [@LaurentGoderre](http://twitter.com/#!/LaurentGoderre)) - Treasury Board Secretariat (Ottawa, Ontario)
+3. **Roch Lambert** (GitHub: [@rlambert27](https://github.com/rlambert27), Twitter: [@rlambert27](http://twitter.com/#!/rlambert27)) - Human Resources and Skills Development Canada (Gatineau, Quebec) 
 
 ####Git/GitHub####
 1. **Paul Jackson** (GitHub: [@pjackson28](https://github.com/pjackson28), Twitter: [@pjackson28](http://twitter.com/#!/pjackson28)) - Treasury Board Secretariat (Ottawa, Ontario)
@@ -61,7 +62,6 @@ Volunteers are needed to ensure [WxT CodeFest](http://wet-codefest-boew.eventbri
 1. **Paul Jackson** (GitHub: [@pjackson28](https://github.com/pjackson28), Twitter: [@pjackson28](http://twitter.com/#!/pjackson28)) - Treasury Board Secretariat (Ottawa, Ontario)
 2. **Laura Wesley** (GitHub: [@laurawesley](https://github.com/laurawesley), Twitter: [@resultsjunkie](http://twitter.com/#!/resultsjunkie)) - Treasury Board Secretariat (Ottawa, Ontario)
 3. **Laila Martin** (GitHub: [@LailaMartin](https://github.com/LailaMartin), Twitter: [@lai_leb](http://twitter.com/#!/lai_leb)) - Treasury Board Secretariat (Ottawa, Ontario)
-4. **Roch Lambert** (GitHub: [@rlambert27](https://github.com/rlambert27), Twitter: [@rlambert27](http://twitter.com/#!/rlambert27)) - Human Resources and Skills Development Canada (Gatineau, Quebec) 
 
 ##Dedicated Tweeters (12:00 - 6:00)##
 
