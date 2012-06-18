@@ -77,3 +77,13 @@ To be determined.
 * [http://www.w3.org/TR/rdfa-core/ RDFa Core 1.1 - W3C]
 * [http://www.w3.org/TR/rdfa-lite/ RDFa Lite 1.1 - W3C]
 * [http://support.google.com/webmasters/bin/answer.py?hl=en&answer=99170 Rich snippets - Google]
+
+== Multimedia player ==
+
+'''Lead:''' Laurent Goderre (GitHub: [https://github.com/LaurentGoderre @LaurentGoderre], Twitter: [http://twitter.com/#!/LaurentGoderre @LaurentGoderre] - Treasury Board of Canada Secretariat (Ottawa / Ontario)
+
+'''Description:''' Finish the migration of the multimedia player to version 3. 
+
+'''Workspaces:'''
+* [https://github.com/wet-boew/wet-boew/tree/feature-multimedia-player GitHub repository/branch]
+* [https://github.com/wet-boew/wet-boew-multimedia-fallback Flash fallback GitHub repository/branch]
