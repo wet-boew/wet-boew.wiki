@@ -86,4 +86,4 @@ To be determined.
 
 '''Workspaces:'''
 * [https://github.com/wet-boew/wet-boew/tree/feature-multimedia-player GitHub repository/branch]
-* [https://github.com/wet-boew/wet-boew-multimedia-fallback Flash fallback GitHub repository/branch]
+* [https://github.com/wet-boew/wet-boew-multimedia-fallback repository/branch (Flash fallback GitHub )]
