@@ -5,9 +5,9 @@ The following documentation will provide new users and contributors to the WET t
 
 # Folder structure
 
-**Build** - This directory contains the resulting files/directories created by the WET 3.0 build process. This folder includes most of the files that the web project will need. (Such as the css and javascript)
+**Build** This directory contains the resulting files/directories created by the WET 3.0 build process. This folder includes most of the files that the web project will need. (Such as the css and javascript)
 * **Grids:** CSS and images for Grid add-on
-* **Js:** Javascript files used in your webpage.
+* **Js:** Includes javascript files used in your webpage.
 * **Lib:** Contains jar files used as part of the build process.  These shouldn’t be uploaded to your server with your final website.  Keep them where they are just in case you decide to build your project again.
 * There may be other folders with theme specific files.
 
@@ -60,4 +60,4 @@ Open up eclipse and create a new web project.  Import your project into Eclipse.
 
 ##Adding new Functionality
 
-In order to add new functionality, such as a JQuery plugin, you may want to add it to the src folder to build with an ant script.  To add a new plugin go to src/js/workers and add your code.  Make sure that you follow the coding conventions used in the other js files so that it'll properly compile.
+In order to add new functionality, such as a JQuery plugin, you may want to add it to the src folder to build with an ant script.  To add a new plugin go to src/js/workers and add your code.  Make sure to follow the coding conventions used in the other js files so your code will properly compile during the build process.
