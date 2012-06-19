@@ -87,3 +87,34 @@ To be determined.
 '''Workspaces:'''
 * [https://github.com/wet-boew/wet-boew/tree/feature-multimedia-player GitHub repository/branch]
 * [https://github.com/wet-boew/wet-boew-multimedia-fallback GitHub repository/branch (Flash fallback)]
+
+== Drupal Variant ==
+
+'''Lead:''' William Hearn (GitHub: [https://github.com/sylus @sylus], Twitter: [http://twitter.com/#!/william_hearn @william_hearn] - Statistics Canada (Ottawa / Ontario)
+
+'''Description:''' Evaluate and improve various UX aspects from the Drupal Distribution. 
+
+'''Workspaces:'''
+* [https://github.com/wet-boew/wet-boew-drupal/tree GitHub repository/branch]
+* TBD
+
+'''References:'''
+* [http://www.drupal.org Drupal.org]
+* [http://drupal.org/documentation/develop Developing for Drupal]
+* [http://jquery.com jQuery]
+
+== SASS / SCSS ==
+
+'''Lead:''' William Hearn (GitHub: [https://github.com/sylus @sylus], Twitter: [http://twitter.com/#!/william_hearn @william_hearn] - Statistics Canada (Ottawa / Ontario)
+
+'''Description:''' Evaluate how best SASS + Compass can be utilized in WET with a focus on the Grid System. 
+
+'''Workspaces:'''
+* [https://github.com/wet-boew/wet-boew/tree GitHub repository/branch]
+* TBD
+
+'''References:'''
+* [http://sass-lang.com/ SASS]
+* [http://compass-style.org Compass]
+* [http://susy.oddbird.net Susy]
+* [http://www.gridsetapp.com GridSetApp]
