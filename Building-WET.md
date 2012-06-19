@@ -41,6 +41,15 @@ If you’d prefer using a GUI to run your scripts and view your files, download 
 **GIT HUB** - User name and password required.  Also, in order to contribute to the project, you will need GIT BASH. 
 
 ##Running Ant script on the command line
+
+## Software Requirements
+
+**ANT** - Version 1.8.x
+http://ant.apache.org/bindownload.cgi 
+
+**Java SE** - Version 6+
+http://www.oracle.com/technetwork/java/javase/downloads/index.html 
+
 In order to run Ant from within any directory on the command line, you need to set up your environment variables.  ANT_HOME should point to the directory where ant is located and JAVA_HOME should point to your Java directory.  Append %ANT_HOME %/bin and %JAVA_HOME%/bin to your PATH variable.  You can test if ant and java are running properly by typing ant –version and java –version into the command line.  If you get a version number as the output then it has been installed correctly. 
 
 [[https://github.com/MaddyDaigle/Wiki_Images/raw/master/antfun.JPG|right|frame|alt=ANT_Home environment variable being set.]]
@@ -48,6 +57,11 @@ In order to run Ant from within any directory on the command line, you need to s
 Run build.xml from the root by navigating to your wet-boew folder and typing “ant” in the command line.  This will run a series of different ant scripts depending upon what you want included in your final build folder.   Notice that there are a series of paths in the root build.xml which point to different build.xml files in other nested folders.
 
 ##Running Ant script using Eclipse
+
+If you’d prefer using a GUI to run your scripts and view your files, download the “Eclipse IDE for Java EE Developers” as it will have everything you need to run your project. 
+
+**Eclipse** - http://www.eclipse.org/downloads/ 
+
 Open up eclipse and create a new web project.  Import your project into Eclipse.  You should see all the directories and files the wet project on the left hand side.  Run the build.xml file by right clicking on it and selecting Run As -> Ant Build.
 
 [[https://github.com/MaddyDaigle/Wiki_Images/raw/master/eclipsefun.JPG|right|frame|alt=Ant script being run from Eclipse.]]
