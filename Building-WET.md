@@ -40,7 +40,10 @@ If you’d prefer using a GUI to run your scripts and view your files, download 
 
 **GIT HUB** - User name and password required.  Also, in order to contribute to the project, you will need GIT BASH. 
 
-##Running Ant on the command line
+##Running Ant script on the command line
 In order to run Ant from within any directory on the command line, you need to set up your environment variables.  ANT_HOME should point to the directory where ant is located and JAVA_HOME should point to your Java directory.  Append %ANT_HOME %/bin and %JAVA_HOME%/bin to your PATH variable.  You can test if ant and java are running properly by typing ant –version and java –version into the command line.  If you get a version number as the output then it has been installed correctly. 
 
 Run build.xml from the root by navigating to your wet-boew folder and typing “ant” in the command line.  This will run a series of different ant scripts depending upon what you want included in your final build folder.   Notice that there are a series of paths in the root build.xml which point to different build.xml files in other nested folders.
+
+##Running Ant script using Eclipse
+Open up eclipse and create a new web project.  Import your project into Eclipse.  You should see all the directories and files the wet project on the left hand side.  Run the build.xml file by right clicking on it and selecting Run As -> Ant Build.
