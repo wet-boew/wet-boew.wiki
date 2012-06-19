@@ -119,3 +119,17 @@ To be determined.
 * [http://susy.oddbird.net Susy]
 * [http://www.gridsetapp.com GridSetApp]
 * [http://www.zengrids.com ZenGrids]
+
+
+
+== Complex Data Table and Charts and Graph ==
+
+'''Lead:''' Pierre Dubois (GitHub: [https://github.com/duboisp @duboisp], Twitter: [http://twitter.com/#!/duboi5p @jduboi5p]) - Industry Canada - Canadian Intellectual Property Office (Gatineau / Québec)
+
+'''Description:''' Evaluate the usable complex data table structure. Review the new jQuery selector for table. How the charts and graph should handle complex data table. (more to come later)
+
+'''Workspaces:'''
+* [https://github.com/duboisp/wet-boew GitHub repository/branch]
+
+'''References:'''
+* [http://duboisp.github.com/wet-boew/demos/table-parser/Key-Description-Cell-Table-Row.html “Keys” and “Description” cell in a table row - Table Usability]
