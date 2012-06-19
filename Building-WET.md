@@ -28,21 +28,11 @@ The build process allow developers to add new functionality (such as javascript 
 
 ## Software Requirements
 
-**ANT** - Version 1.8.x
-http://ant.apache.org/bindownload.cgi 
-
-**Java SE** - Version 6+
-http://www.oracle.com/technetwork/java/javase/downloads/index.html 
-
-**(optional)Eclipse** - http://www.eclipse.org/downloads/ 
-
-If you’d prefer using a GUI to run your scripts and view your files, download the “Eclipse IDE for Java EE Developers” as it will have everything you need to run your project. 
-
 **GIT HUB** - User name and password required.  Also, in order to contribute to the project, you will need GIT BASH. 
 
 ##Running Ant script on the command line
 
-## Software Requirements
+### Software Requirements
 
 **ANT** - Version 1.8.x
 http://ant.apache.org/bindownload.cgi 
@@ -60,7 +50,9 @@ Run build.xml from the root by navigating to your wet-boew folder and typing “
 
 If you’d prefer using a GUI to run your scripts and view your files, download the “Eclipse IDE for Java EE Developers” as it will have everything you need to run your project. 
 
-**Eclipse** - http://www.eclipse.org/downloads/ 
+###Software Requirements
+
+**Eclipse (Eclipse IDE for Java EE Developers)** - http://www.eclipse.org/downloads/ 
 
 Open up eclipse and create a new web project.  Import your project into Eclipse.  You should see all the directories and files the wet project on the left hand side.  Run the build.xml file by right clicking on it and selecting Run As -> Ant Build.
 
