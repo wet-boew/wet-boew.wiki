@@ -57,3 +57,7 @@ If you’d prefer using a GUI to run your scripts and view your files, download 
 Open up eclipse and create a new web project.  Import your project into Eclipse.  You should see all the directories and files the wet project on the left hand side.  Run the build.xml file by right clicking on it and selecting Run As -> Ant Build.
 
 [[https://github.com/MaddyDaigle/Wiki_Images/raw/master/eclipsefun.JPG|right|frame|alt=Ant script being run from Eclipse.]]
+
+##Adding new Functionality
+
+In order to add new functionality, such as a JQuery plugin, you may want to add it to the src folder to build with an ant script.
