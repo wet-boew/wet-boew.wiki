@@ -4,6 +4,7 @@ h2. Core framework
 |CSS Grid System|||
 |jQuery integration|"laurentgoderre":https://github.com/laurentgoderre||
 |Sass integration|"sylus":https://github.com/sylus||
+|Table Parser|"duboisp":https://github.com/duboisp|Table analysing utility with custom JQuery selector|
 
 h2. Plugins and widgets
 
