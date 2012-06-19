@@ -49,3 +49,5 @@ Run build.xml from the root by navigating to your wet-boew folder and typing “
 
 ##Running Ant script using Eclipse
 Open up eclipse and create a new web project.  Import your project into Eclipse.  You should see all the directories and files the wet project on the left hand side.  Run the build.xml file by right clicking on it and selecting Run As -> Ant Build.
+
+[[https://github.com/MaddyDaigle/Wiki_Images/raw/master/eclipsefun.JPG|right|frame|alt=Ant script being run from Eclipse.]]
