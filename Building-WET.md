@@ -1,7 +1,7 @@
 # Overview
 
 WET 3.0 allows developers to process the final build folder using ant scripts which compress, move, concatenate and modify code.  This final build folder can be used by publishers to style and provide functionality to their websites.
-The following documentation will provide new users and contributors to the WET template with the resources needed.
+The following documentation will provide new users and contributors to the WET template with the resources needed to create a website with WET.
 
 # Folder structure
 
