@@ -5,7 +5,7 @@ The following documentation will provide new users and contributors to the WET t
 
 # Folder structure
 
-**Build** - This directory contains the resulting files/directories created by the WET 3.0 build process. This folder includes most of the files that the web project will need. (Such as the css and javasctipt)
+**Build** - This directory contains the resulting files/directories created by the WET 3.0 build process. This folder includes most of the files that the web project will need. (Such as the css and javascript)
 * Grids: CSS and images for Grid add-on
 * Js: Javascript files used in your webpage.
 * Lib: Contains jar files used as part of the build process.  These shouldn’t be uploaded to your server with your final website.  Keep them where they are just in case you decide to build your project again.
@@ -15,7 +15,16 @@ The following documentation will provide new users and contributors to the WET t
 
 **Src** - This folder includes the initial files and source code for the WE 3.0 project. The src folder is a structured tree of files with ant scripts and ruby code used to build the project.   Although this folder is used to create the final build folder, it is not used in your website.
 
-# Building the "Build" folder
+# Building the WET template
+
+## About
+
+The build process allow developers to add new functionality (such as javascript plugins) to an initial source folder and process these files as necessary.  Publishers and developers are also free to add new functionality without using the build process.  However, there are many benefits to adding code to the src folder and building it:
+
+* Cleaner code
+* Minimized code
+* Less files
+* Easy Code conversion (ex:  SASS to CSS)
 
 ## Software Requirements
 
