@@ -1,3 +1,37 @@
-Documentation on how to build wet from a first-time user perspective.
+# Overview
 
-More to come!
+WET 3.0 allows developers to process the final build folder using ant scripts which compress, move, concatenate and modify code.  This final build folder can be used by publishers to style and provide functionality to their websites.
+The following documentation will provide new users and contributors to the WET template with the resources needed.
+
+# Folder structure
+
+**Build** - This directory contains the resulting files/directories created by the WET 3.0 build process. This folder includes most of the files that the web project will need. (Such as the css and javasctipt)
+* Grids: CSS and images for Grid add-on
+* Js: Javascript files used in your webpage.
+* Lib: Contains jar files used as part of the build process.  These shouldn’t be uploaded to your server with your final website.  Keep them where they are just in case you decide to build your project again.
+* There may be other folders with theme specific files.
+
+**Demo** - Sample web pages using various build components located in the build folder.  You can name this folder whatever you want.  This folder will have your html pages.  This folder may also contain other components which are not part of the build process.
+
+**Src** - This folder includes the initial files and source code for the WE 3.0 project. The src folder is a structured tree of files with ant scripts and ruby code used to build the project.   Although this folder is used to create the final build folder, it is not used in your website.
+
+# Building the "Build" folder
+
+## Software Requirements
+
+**ANT** - Version 1.8.x
+http://ant.apache.org/bindownload.cgi 
+
+**Java SE** - Version 6+
+http://www.oracle.com/technetwork/java/javase/downloads/index.html 
+
+**(optional)Eclipse**
+http://www.eclipse.org/downloads/ 
+If you’d prefer using a GUI to run your scripts and view your files, download the “Eclipse IDE for Java EE Developers” as it will have everything you need to run your project. 
+
+**GIT HUB** - User name and password required.  Also, in order to contribute to the project, you will need GIT BASH. 
+
+##Running Ant on the command line
+In order to run Ant from within any directory on the command line, you need to set up your environment variables.  ANT_HOME should point to the directory where ant is located and JAVA_HOME should point to your Java directory.  Append %ANT_HOME %/bin and %JAVA_HOME%/bin to your PATH variable.  You can test if ant and java are running properly by typing ant –version and java –version into the command line.  If you get a version number as the output then it has been installed correctly. 
+
+Run build.xml from the root by navigating to your wet-boew folder and typing “ant” in the command line.  This will run a series of different ant scripts depending upon what you want included in your final build folder.   Notice that there are a series of paths in the root build.xml which point to different build.xml files in other nested folders.
