@@ -60,4 +60,4 @@ Open up eclipse and create a new web project.  Import your project into Eclipse.
 
 ##Adding new Functionality
 
-In order to add new functionality, such as a JQuery plugin, you may want to add it to the src folder to build with an ant script.
+In order to add new functionality, such as a JQuery plugin, you may want to add it to the src folder to build with an ant script.  To add a new plugin go to src/js/workers and add your code.  Make sure that you follow the coding conventions used in the other js files so that it'll properly compile.
