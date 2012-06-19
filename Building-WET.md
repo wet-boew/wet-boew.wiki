@@ -25,8 +25,8 @@ http://ant.apache.org/bindownload.cgi
 **Java SE** - Version 6+
 http://www.oracle.com/technetwork/java/javase/downloads/index.html 
 
-**(optional)Eclipse**
-http://www.eclipse.org/downloads/ 
+**(optional)Eclipse** - http://www.eclipse.org/downloads/ 
+
 If you’d prefer using a GUI to run your scripts and view your files, download the “Eclipse IDE for Java EE Developers” as it will have everything you need to run your project. 
 
 **GIT HUB** - User name and password required.  Also, in order to contribute to the project, you will need GIT BASH. 
