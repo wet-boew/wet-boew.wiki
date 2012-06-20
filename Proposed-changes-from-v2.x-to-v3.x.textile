@@ -37,7 +37,7 @@ h2. Form interface features
 |Project will be sunset|
 |/2.Deselectable radio buttons|Being merged into the core (need to investigate appropriate HTML5 attributes)|/2.100%|/2.WET v3.0|/2.|
 |Project will be sunset|
-|Form enhancement|TBD|TBD|WET v3.0||
+|Form enhancement|PPDF (Progresive Form Field Disclosure) first release|TBD|WET v3.0|on hold|
 |Form validation|TBD|TBD|WET v3.0||
 |Slider control|Will use HTML5 input type=”range” with slider polyfill|80%|WET v3.0||
 
@@ -94,7 +94,7 @@ h2. Utility
 |_.Project|_.Proposed changes|_.Reduction in maintenance (estimate)|_.Target date|_.Status|
 |Language selector project|No changes necessary|0%|WET v3.0||
 |Optimal content examples|Will add more examples|0%|WET v3.0||
-|Optimal content development tools|No changes necessary|n/a|WET v3.0||
+|Optimal content development tools|Automated tool for complex table validity|n/a|WET v3.0|On hold until the release of the table parser|
 |Session timeout|No changes necessary|0%|WET v3.0||
 
 h2. Web management
