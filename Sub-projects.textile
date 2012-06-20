@@ -24,7 +24,7 @@ h2. Plugins and widgets
 |Tabbed interface|"berubs":https://github.com/berubs||
 |Text highlighting|"pjackson28":https://github.com/pjackson28||
 |Web feeds widget|||
-|Zebra striping|||
+|Zebra striping|"duboisp":https://github.com/duboisp||
 
 h2. HTML5 polyfills
 
