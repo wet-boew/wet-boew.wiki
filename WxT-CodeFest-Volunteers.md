@@ -20,7 +20,7 @@ Volunteers are needed to ensure [WxT CodeFest](http://wet-codefest-boew.eventbri
 3. **Laurent Goderre** (GitHub: [@LaurentGoderre](https://github.com/LaurentGoderre), Twitter: [@LaurentGoderre](http://twitter.com/#!/LaurentGoderre)) - Treasury Board Secretariat (Ottawa, Ontario)
 4. **Laura Wesley** (GitHub: [@laurawesley](https://github.com/laurawesley), Twitter: [@resultsjunkie](http://twitter.com/#!/resultsjunkie)) - Treasury Board Secretariat (Ottawa, Ontario)
 5. **Stephane Berube** (GitHub: [@berubs](https://github.com/berubs), Twitter: [@stephaneberube](http://twitter.com/#!/stephaneberube)) - Industry Canada (Ottawa, Ontario)
-6. **Pierre Dubois** (GitHub: [https://github.com/duboisp @duboisp], Twitter: [http://twitter.com/#!/duboi5p @duboi5p]) - Industry Canada - Canadian Intellectual Property Office (Gatineau / Québec)
+6. **Pierre Dubois** (GitHub: [@duboisp](https://github.com/duboisp), Twitter: [@duboi5p](http://twitter.com/#!/duboi5p) - Industry Canada - Canadian Intellectual Property Office (Gatineau / Québec)
 
 ## Registration (11:45 - 6:00) ##
 
