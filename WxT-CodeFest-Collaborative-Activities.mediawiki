@@ -133,3 +133,4 @@ To be determined.
 
 '''References:'''
 * [http://duboisp.github.com/wet-boew/demos/table-parser/Key-Description-Cell-Table-Row.html “Keys” and “Description” cell in a table row - Table Usability]
+* [http://duboisp.github.com/wet-boew/demos/table-parser/Summary-Cell.html "Summary" Cell]
