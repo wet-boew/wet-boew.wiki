@@ -1,4 +1,4 @@
-Here are the current [http://wet-codefest-boew.eventbrite.com/?ref=enivtefor&invite=MjEyMjI3Mi93cy1ud0B0YnMtc2N0LmdjLmNhLzA%3D&utm_source=eb_email&utm_medium=email&utm_campaign=inviteformal&utm_term=attend WxT CodeFest] collaboration activities. Please join one of the existing activities listed below or add your own using the following format. For help on how to lead a collaboration activity, please [https://github.com/wet-boew/wet-boew/wiki/WxT-CodeFest-Collaboration-Activity-best-practices consult the collaboration best practices].
+Here are the current [http://wet-codefest-boew.eventbrite.com/?ref=enivtefor&invite=MjEyMjI3Mi93cy1ud0B0YnMtc2N0LmdjLmNhLzA%3D&utm_source=eb_email&utm_medium=email&utm_campaign=inviteformal&utm_term=attend WxT CodeFest] collaboration activities. Please join one of the existing activities listed below or add your own using the following format. For help on how to lead a collaboration activity, please consult the [https://github.com/wet-boew/wet-boew/wiki/WxT-CodeFest-Collaboration-Activity-best-practices collaboration best practices].
 
 == WxT activity 1 (example format) ==
 
@@ -17,7 +17,7 @@ Here are the current [http://wet-codefest-boew.eventbrite.com/?ref=enivtefor&inv
 * [http://url.com Reference 1]
 
 ----
-'''Important:''' Please use workspaces that enable remote non-GC attendees to participate. For example, use cloud-based tools such as GitHub wiki, [http://twiddla.com Twiddla], and Twitter.
+'''Important:''' Please use workspaces that enable remote non-GC attendees to participate. For example, use cloud-based tools such as GitHub wiki, [http://twiddla.com Twiddla], and Twitter. For more recommendations, please consult the [https://github.com/wet-boew/wet-boew/wiki/WxT-CodeFest-Collaboration-Activity-best-practices collaboration best practices].
 ----
 
 == WxT Accessibility Responsibility Breakdown ==
