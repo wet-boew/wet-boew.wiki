@@ -54,24 +54,16 @@ Volunteers are needed to ensure [WxT CodeFest](http://wet-codefest-boew.eventbri
 ####Mobile devices####
 1. **Laila Martin** - iPad/iPhone (GitHub: [@LailaMartin](https://github.com/LailaMartin), Twitter: [@lai_leb](http://twitter.com/#!/lai_leb)) - Treasury Board Secretariat (Ottawa, Ontario)
 
-##Community managers (12:00 - 6:00)##
+##Collaboration assistants (12:00 - 6:00)##
 
 ###Activities###
-* Get people involved in collaborative activities at WxT CodeFest
+* Helping people to get involved with collaborative activities at WxT CodeFest
+* Assisting a collaborative activity by:
+** Managing the activity's chat room and Twitter conversations, including communicating and responding on behalf of the activity lead (as needed)
+** Assisting remote and local participants with collaborating on the activity
 
 ###Volunteers###
 1. **Paul Jackson** (GitHub: [@pjackson28](https://github.com/pjackson28), Twitter: [@pjackson28](http://twitter.com/#!/pjackson28)) - Treasury Board Secretariat (Ottawa, Ontario)
 2. **Laura Wesley** (GitHub: [@laurawesley](https://github.com/laurawesley), Twitter: [@resultsjunkie](http://twitter.com/#!/resultsjunkie)) - Treasury Board Secretariat (Ottawa, Ontario)
 3. **Laila Martin** (GitHub: [@LailaMartin](https://github.com/LailaMartin), Twitter: [@lai_leb](http://twitter.com/#!/lai_leb)) - Treasury Board Secretariat (Ottawa, Ontario)
-
-##Dedicated Tweeters (12:00 - 6:00)##
-
-###Activities###
-* Write tweets giving status updates on WxT CodeFest
-* Write tweets describing collaborative activities at WxT CodeFest
-* Taking photos of the event and tweeting them
-* Responding to general WxT CodeFest questions on Twitter
-
-###Volunteers###
-1. **Laura Wesley** (GitHub: [@laurawesley](https://github.com/laurawesley), Twitter: [@resultsjunkie](http://twitter.com/#!/resultsjunkie)) - Treasury Board Secretariat (Ottawa, Ontario)
-2. **Mary Beth Baker** (GitHub: [@MaryBethBaker](https://github.com/MaryBethBaker), Twitter: [@bethmaru](http://twitter.com/#!/bethmaru)) - Citizenship and Immigration Canada (Ottawa, Ontario)
+4. **Mary Beth Baker** (GitHub: [@MaryBethBaker](https://github.com/MaryBethBaker), Twitter: [@bethmaru](http://twitter.com/#!/bethmaru)) - Citizenship and Immigration Canada (Ottawa, Ontario)
