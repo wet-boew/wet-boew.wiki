@@ -17,3 +17,4 @@ A major goal of the WxT CodeFest is to enable and encourage collaboration on var
 9. **Stephane Berube** (GitHub: [@berubs](https://github.com/berubs), Twitter: [@stephaneberube](http://twitter.com/#!/stephaneberube)) - Industry Canada (Ottawa, Ontario)
 10. **Roch Lambert** (GitHub: [@rlambert27](https://github.com/rlambert27), Twitter: [@rlambert27](http://twitter.com/#!/rlambert27)) - Human Resources and Skills Development Canada (Gatineau, Québec)
 11. **William Hearn** (GitHub: [@sylus](https://github.com/sylus), Twitter: [@william_hearn](http://twitter.com/#!/william_hearn)) - Statistics Canada (Ottawa, Ontario)
+12. **Andrew Sinkinson** (GitHub: [@sinkinsona](https://github.com/sinkinsona), Twitter: [@sinkinsona](http://twitter.com/#!/sinkinsona)) - Statistics Canada (Ottawa, Ontario)
