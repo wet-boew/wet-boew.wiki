@@ -1,6 +1,6 @@
 == Best practices ==
 
-* Set up a chat room for your activity to enable open questions and dialog with remote participants. Someone should be dedicated to monitoring the chat room at all times during the activity. Recommended chat rooms are  Twiddla, Chatr and PiratePad.
+* Set up a chat room for your activity to enable open questions and dialog with remote participants. Someone should be dedicated to monitoring the chat room at all times during the activity. Please see the [#Chat-rooms chat room recommendations].
 * Make sure to a hash tag for your activity and someone tweeting regular updates during your activity. Recommended format for the hash tag is #WxTxxxxxxx.
 * Videographers should be arranged for presentations so it can be streamed live and shared afterwards.
 * Use your own wireless connection (e.g., tethering) if possible to minimize load on the room's wi-fi, especially if you are streaming video or audio
@@ -10,19 +10,19 @@
 == Recommended tools ==
 The following are the tools that the collaborative activity leads recommend after testing and experimentation during CodeFest dry runs.
 
-=== Chat clients ===
+=== Chat rooms ===
 * [http://www.twiddla.com Twiddla]
 ** '''Description:''' A browser based [http://en.wikipedia.org/wiki/Paint_chat paint chat] tool with voice support (requires Java) and a focus towards hosting web meetings. Provides registration-free chat rooms that allow its participants to draw together over documents, Web pages, or images in real-time while they chat.
 ** '''Supported devices:''' Desktops, laptops and tablets (difficult to use on smartphones due to the small screens)
-** '''Average bandwidth usage:''' Send: 2 kb/s, Receive: 4 kb/s
+** '''Average bandwidth usage:''' Send: '''2 kb/s''', Receive: '''4 kb/s'''
 * [http://beelabs.ca/Chatr/wxg Chatr]
 ** '''Description:''' Simple text chat client.
 ** '''Supported devices:''' Desktops, laptops, tablets and smartphones
-** '''Average bandwidth usage:''' Send: &lt; 1 kb/s, Receive: &lt; 1 kb/s
+** '''Average bandwidth usage:''' Send: '''&lt; 1 kb/s''', Receive: '''&lt; 1 kb/s'''
 * [http://piratepad.net PiratePad]
 ** '''Description:''' [http://en.wikipedia.org/wiki/Paint_chat Etherpad] variant allowing authors to simultaneously edit a text document, and see all of the participants' edits in real-time, with the ability to display each author's text in their own color. There is also a chat box in the sidebar to allow meta communication.
 ** '''Supported devices:''' Desktops, laptops, tablets and smartphones
-** '''Average bandwidth usage:''' Send: 4 kb/s, Receive: 4 kb/s
+** '''Average bandwidth usage:''' Send: '''4 kb/s''', Receive: '''4 kb/s'''
 * [http://www.skype.com/ Skype] '''Warning:''' Heavy bandwidth usage. Use sparingly and use your own wireless connection where possible (to avoid slowing down the wi-fi connection).
 ** '''Description:''' Communicate by voice, video, and instant messaging over the Internet.
 ** '''Average bandwidth usage:''' Send: '''24 kb/s''', Receive: '''295 kb/s'''
