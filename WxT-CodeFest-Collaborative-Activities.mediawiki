@@ -142,7 +142,7 @@ To be determined.
 
 '''Lead:''' Laura Wesley (GitHub: [https://github.com/laurawesley @laurawesley], Twitter: [http://twitter.com/#!/ResultsJunkie @ResultsJunkie], (E-mail: laura.wesley (at) tbs-sct.gc.ca) - Lead, Web Usability @ TBS (Ottawa)
 
-'''Description:''' If anyone wants to run an automated remote usability test before or during CodeFest let me know. I have a subscription to [http://www.optimalworkshop.com/chalkmark.htm Optimal Workshop &#40;Chalkmark&#41;] so contact me so we can set it up in advance. 
+'''Description:''' If anyone wants to run an automated remote usability test before or during CodeFest let me know. I have a subscription to [http://www.optimalworkshop.com/chalkmark.htm Optimal Workshop (Chalkmark)] so contact me so we can set it up in advance. 
 
 '''Workspaces:'''
 * I'll send URLs of the tests themselves through Twitter, and post them here 
