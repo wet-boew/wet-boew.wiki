@@ -10,7 +10,7 @@ Here are the current [http://wet-codefest-boew.eventbrite.com/?ref=enivtefor&inv
 * [https://github.com/xxxxx/xxxxx GitHub repository/branch]
 * [https://github.com/wet-boew/wet-boew/xxxxx GitHub wiki page]
 * [http://twiddla.com/xxxxx Twiddla white board]
-* Twitter hashtag: [#xxxxx](http://twitter.com/#!/search/%23xxxxx)
+* Twitter hashtag: [http://twitter.com/#!/search/%23WxTxxxxx #WxTxxxxx]
 * etc.
 
 '''References:''' (optional)
