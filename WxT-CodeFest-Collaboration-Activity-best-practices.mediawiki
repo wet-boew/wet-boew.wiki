@@ -1,6 +1,8 @@
+The following are the recommended best practices for leading a collaborative activity at WxT CodeFest. These best practices were suggested by the leads of the various collaborative activities. Please feel free to add more best practices.
+
 == Best practices ==
 
-* Set up a chat room for your activity to enable open questions and dialog with remote participants. Someone should be dedicated to monitoring the chat room at all times during the activity. Please see the [https://github.com/wet-boew/wet-boew/wiki/WxT-CodeFest-Collaboration-Activity-best-practices#wiki-Chat_rooms chat room recommendations].
+* Set up a chat room for your activity to enable open questions and dialog with remote participants. Someone should be dedicated to monitoring the chat room at all times during the activity. Please see the [https://github.com/wet-boew/wet-boew/wiki/WxT-CodeFest-Collaboration-Activity-best-practices/_edit#wiki-Chat_rooms chat room recommendations].
 * Make sure to a hash tag for your activity and someone tweeting regular updates during your activity. Recommended format for the hash tag is #WxTxxxxxxx.
 * Videographers should be arranged for presentations so it can be streamed live and shared afterwards.
 * Use your own wireless connection (e.g., tethering) if possible to minimize load on the room's wi-fi, especially if you are streaming video or audio
@@ -26,3 +28,8 @@ The following are the tools that the collaborative activity leads recommend afte
 * [http://www.skype.com/ Skype] '''Warning:''' Heavy bandwidth usage. Use sparingly and use your own wireless connection where possible (to avoid slowing down the wi-fi connection).
 ** '''Description:''' Communicate by voice, video, and instant messaging over the Internet.
 ** '''Average bandwidth usage:''' Send: '''24 kb/s''', Receive: '''295 kb/s'''
+
+=== Wikis ===
+* [https://github.com/wet-boew/wet-boew/wiki GitHub wiki]
+** '''Description:''' Basic cloud-based wiki build into the GitHub website. Supports numerous wiki syntaxes including MediaWiki, Textile, and Markdown.
+** '''Supported devices:''' Desktops, laptops, tablets and smartphones
