@@ -26,9 +26,11 @@ The build process allow developers to add new functionality (such as javascript 
 * Less files
 * Easy Code conversion (ex:  SASS to CSS)
 
+The files used in the build are located in the src folder.  A series of ant and jruby scripts are used to process these files and folders into a build folder.  In order to build the project, the build.xml file in the root is run.  This script runs a series of other ant scripts in sub folders which modify the contents of the src folder.
+
 ## Software Requirements
 
-**GIT HUB** - User name and password required.  Also, in order to contribute to the project, you will need to download git.
+**GIT HUB** - User name and password required.  Also, in order to contribute to the project, you will need to download GIT.
 
 ##Running Ant script on the command line
 
