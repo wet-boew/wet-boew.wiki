@@ -30,8 +30,8 @@ Here are the current [http://wet-codefest-boew.eventbrite.com/?ref=enivtefor&inv
 To be determined.
 
 '''References:'''
-* [http://wet-boew.github.com/wet-boew/demos/arb-rra/arb-rra-eng.html responsibility breakdown - English]
-* [http://wet-boew.github.com/wet-boew/demos/arb-rra/arb-rra-fra.html Accessibility responsibility breakdown - French (WET v2.3)]
+* [http://wet-boew.github.com/wet-boew/demos/arb-rra/arb-rra-eng.html Accessibility responsibility breakdown - English]
+* [http://wet-boew.github.com/wet-boew/demos/arb-rra/arb-rra-fra.html Accessibility responsibility breakdown - French]
 * [http://wet-boew.github.com/wet-boew/demos/arb-rra/arb-rra-planAccess-eng.html Planning accessibility - Accessibility responsibility breakdown - English]
 * [http://wet-boew.github.com/wet-boew/demos/arb-rra/arb-rra-planAccess-fra.html Planning accessibility - Accessibility responsibility breakdown - French]
 
