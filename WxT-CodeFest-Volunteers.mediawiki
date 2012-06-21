@@ -2,7 +2,7 @@ Volunteers are needed to ensure [http://wet-codefest-boew.eventbrite.com/ WxT Co
 
 '''Recommended format:'''
 
-**Name** (GitHub: [https://github.com/GitHubhandle GitHub handle], Twitter: [http://twitter.com/#!/Twitterhandle Twitter handle]) - Department/Company (Location)
+'''Name''' (GitHub: [https://github.com/GitHubhandle GitHub handle], Twitter: [http://twitter.com/#!/Twitterhandle Twitter handle]) - Department/Company (Location)
 
 -----
 
