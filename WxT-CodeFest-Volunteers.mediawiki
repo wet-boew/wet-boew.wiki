@@ -24,7 +24,7 @@ Volunteers are needed to ensure [http://wet-codefest-boew.eventbrite.com/ WxT Co
 # '''Pierre Dubois''' (GitHub: [https://github.com/duboisp @duboisp], Twitter: [http://twitter.com/#!/duboi5p @duboi5p] - Industry Canada - Canadian Intellectual Property Office (Gatineau / Québec)
 # '''Thomas Gohard''' (GitHub: [https://github.com/thomasgohard @thomasgohard], Twitter: [http://twitter.com/#!/thomasgohard @thomasgohard]) - Industry Canada (Ottawa / Ontario)
 # '''Samuel Lalonde-Boisvert''' (GitHub: [https://github.com/samboisvert @samboisvert], Twitter: [http://twitter.com/#!/samboisvert @samboisvert]) - Canadian Radio-television and Telecommunications Commission (Gatineau / Québec)
-
+# '''Simon Piche''' (GitHub: [https://github.com/piches @piches], Twitter: [https://twitter.com/#!/piche_simon @piche_simon]) -  Transport Canada (Ottawa / Ontario)
 == Registration (11:45 - 6:00) ==
 ===Activities===
 # Greet and register attendees
