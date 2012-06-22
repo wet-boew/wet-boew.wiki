@@ -150,3 +150,15 @@ To be determined.
 
 '''References:''' (optional)
 * [http://www.optimalworkshop.com/chalkmark.htm Optimal Workshop (Chalkmark)] 
+
+
+== Rapid Test-to-Design Process with Excel Spreadsheets ==
+
+'''Lead:''' Lisa Fast (GitHub: [https://github.com/neoinsight @neoinsight] Twitter: [http://twitter.com/#!/neoinsight @neoinsight] - E-mail: lisa (at) neoinsight.com) - Web Usability Specialist & Partner at Neo Insight (Ottawa)
+
+'''Description:''' We'll walk through a process for fast iterative user-centred design and testing with WET and Excel spreadsheets. Once a WET home-page and mega-menus are created, a top-down approach enables us to front-end a WET site for usability testing, and quickly iterate through changes in the menu designs via Excel spreadsheets. We've used this approach successfully for several departments, collecting task-based input from hundreds of site users and producing a working WET mega-menu design and the spreadsheets to drive it to transition from development to production with high success rates for top tasks. The spreadsheet method also keeps and tests both languages together throughout the design process, increasing the speed and ease of implementation. Finally, the spreadsheets can also be used to drive a TreeJack test in Optimal Workshop - as described by Laura in the activity above. We'll explore how WET could be improved to better facilitate user and task-centred processes, particularly for Mobile usability testing.
+
+'''References:''' 
+* [http://www.neoinsight.com/insights-articles/firstclick-tests-spot-3-problems.html#menu-process Rapid Mega-Menu Process]
+
+
