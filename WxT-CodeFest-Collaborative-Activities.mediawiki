@@ -131,7 +131,7 @@ To be determined.
 * How to use the grouping tag (colgroup, col, thead, tbody, tfoot)
 * How the charts and graph should handle complex data table.
 * jQuery Data Table Selector
-* jQuery Data Table Object
+* jQuery Data Table Function
 * Complex Table Parsed Data
 
 '''Workspaces:'''
