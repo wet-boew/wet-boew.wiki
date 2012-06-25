@@ -126,14 +126,21 @@ To be determined.
 
 '''Lead:''' Pierre Dubois (GitHub: [https://github.com/duboisp @duboisp], Twitter: [http://twitter.com/#!/duboi5p @duboi5p]) - Industry Canada - Canadian Intellectual Property Office (Gatineau / Québec)
 
-'''Description:''' Evaluate the usable complex data table structure. Review the new jQuery selector for table. How the charts and graph should handle complex data table. (more to come later)
+'''Description:''' 
+* Zebra for Tables
+* How to use the grouping tag [colgroup, col, thead, tbody, tfoot]
+* How the charts and graph should handle complex data table.
+* jQuery Data Table Selector
+* jQuery Data Table Object
+* Complex Table Parsed Data
 
 '''Workspaces:'''
 * [https://github.com/duboisp/wet-boew GitHub repository/branch]
-* Twitter hashtag: [http://twitter.com/#!/search/%23WxTDataTable #WxTDataTable]
+* Twitter hashtag: [http://twitter.com/#!/search/%23WxT #WxT]
 * [http://www.twiddla.com/869749 Twiddla white board] 
 
 '''References:'''
+* [http://duboisp.github.com/wet-boew/demos/table-parser/Witch_Zebra_You_Like.html.html Witch Zebra You Like]
 * [http://duboisp.github.com/wet-boew/demos/table-parser/Key-Description-Cell-Table-Row.html “Keys” and “Description” cell in a table row - Table Usability]
 * [http://duboisp.github.com/wet-boew/demos/table-parser/Summary-Cell.html "Summary" Cell - Table Usability]
 * [http://duboisp.github.com/wet-boew/demos/table-parser/Data-Cell.html “Data” Cell - Table Usability]
