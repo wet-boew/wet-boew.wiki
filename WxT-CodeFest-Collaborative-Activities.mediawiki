@@ -51,7 +51,7 @@ To be determined.
 
 '''Lead:''' Jeff Gordon (GitHub: [https://github.com/jeffdavidgordon @jeffdavidgordon], Twitter: [http://twitter.com/#!/jeffdavidgordon @jeffdavidgordon]) - Royal Canadian Mounted Police (Ottawa / Ontario)
 
-'''Description:''' Review the optimal content examples for correctness.
+'''Description:''' Review and enhance the optimal content examples.  Add new examples, review and correct existing ones.  Anything to make web publishers life easier through examples.
 
 '''Workspaces:'''
 * [https://github.com/wet-boew/wet-boew/wiki/Optimal-Content-Examples GitHub wiki page]
