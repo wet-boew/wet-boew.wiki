@@ -15,7 +15,7 @@ p. Starting dates for core working group testing of the WET v3.0 sub-projects.
 |Form validation|
 |June 26, 2012|GC intranet theme|
 |July 3, 2012|Drupal variant|
-|/27.WET v3.0|.NET variant|
+|/25.WET v3.0|.NET variant|
 |Accessible footnotes|
 |Auto-complete for text input fields|
 |Calendar interface|
