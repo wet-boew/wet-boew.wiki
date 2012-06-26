@@ -10,7 +10,12 @@ p[fr]. Dates de début pour les examens des sous-projets de la BOEW v3.0 par des
 [fr]. |Thème de la facilité d'emploi Web GC|
 [fr]. |/2.24 mai, 2012|Modèle de page Web archivée|
 [fr]. |Mise en surbrillance de texte|
-[fr]. |/31.BOEW v3.0|Affichage des formules mathématiques ou scientifiques|
+[fr]. |4 juin, 2012|Gadget de partage|
+[fr]. |/2.25 juin, 2012|Feuille de réponse|
+[fr]. |Validation de formulaire|
+[fr]. |June 26, 2012|Thème d'intranet GC|
+[fr]. |July 3, 2012|Variante pour Drupal|
+[fr]. |/25.BOEW v3.0|Affichage des formules mathématiques ou scientifiques|
 [fr]. |Amélioration des boîtes de dialogue|
 [fr]. |Barre d'outils flottée|
 [fr]. |Barre de progression|
@@ -21,23 +26,17 @@ p[fr]. Dates de début pour les examens des sous-projets de la BOEW v3.0 par des
 [fr]. |Évaluer cette page|
 [fr]. |Exemples optimaux de contenu|
 [fr]. |Expiration de la session|
-[fr]. |Feuille de réponse|
 [fr]. |Gadget d'onglet coulissant|
-[fr]. |Gadget de partage|
 [fr]. |Géocarte|
 [fr]. |Géociblage|
 [fr]. |Interface du calendrier|
 [fr]. |Lecteur multimédia|
 [fr]. |Notes en bas de page accessibles|
-[fr]. |Nouvelle fenêtre/Nouvel onglet|
 [fr]. |Panorama|
 [fr]. |Remplissage automatique des champs de saisie|
 [fr]. |Sélecteur de langue|
 [fr]. |Soutien des graphiques|
 [fr]. |Suivi des modifications|
-[fr]. |Thème d'intranet GC|
-[fr]. |Validation de formulaire|
 [fr]. |Variante pour .NET|
-[fr]. |Variante pour Drupal|
 [fr]. |Varante pour PHP|
 [fr]. |Variante pour SSI|
