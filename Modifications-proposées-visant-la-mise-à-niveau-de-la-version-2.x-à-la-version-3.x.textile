@@ -11,8 +11,8 @@ h2. Amélioration de l’affichage
 
 |_.Projet|_.Modifications proposées|_.Réduction de la maintenance (estimation)|_.Date cible|_.État|
 |/2.Modèle de page Web archivée|Passer à une solution uniquement CSS pour la barre rouge supérieure (top red bar) (c.-à-d. position : fixe).|/2.9 0%|/2.May 24, 2012|/2.À l’essai. Modification proposée pour une solution uniquement CSS es ten cours de révision.|
-|FAIT :* Formulation (wording) et approche à mettre à jour en fonction du résultat des essais du GTEU.|
-|Charts and graphs support|Use the new table parser|10%|WET v3.0|Development in progress for the new table parser|
+|*FAIT :* Formulation (wording) et approche à mettre à jour en fonction du résultat des essais du GTEU.|
+|Prise en charge des graphiques|Use the new table parser|10 %|BOEW v3.0|Development in progress for the new table parser|
 |/2.Custom typography|Returning to active status|/2.TBD|/2.WET v3.1|/2.|
 |Will use WebFonts|
 |/2.CSS Grid System|*DONE:* Move entirely to media queries (no JS)|/2.20%|/2.April 30, 2012|/2.In testing|
