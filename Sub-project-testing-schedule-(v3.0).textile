@@ -10,33 +10,32 @@ p. Starting dates for core working group testing of the WET v3.0 sub-projects.
 |Zebra striping|
 |/2.May 24, 2012|Archived Web page template|
 |Text highlighting|
-|/31.WET v3.0|.NET variant|
+|June 4, 2012|Share widget|
+|/2.June 25, 2012|Feedback form|
+|Form validation|
+|June 26, 2012|GC intranet theme|
+|July 3, 2012|Drupal variant|
+|/27.WET v3.0|.NET variant|
 |Accessible footnotes|
 |Auto-complete for text input fields|
 |Calendar interface|
 |Charts and graphs support|
 |Coda slider (merged into Tabbed interface)|
 |Dialog box enhancement|
-|Drupal variant|
 |Expandable/collapsible content|
 |Floating toolbar|
-|Feedback form|
-|Form validation|
-|GC intranet theme|
 |Geo-targeting|
 |Geomap|
 |Language selector|
 |Lightbox effect|
 |Mathematical/scientific formula display|
 |Multimedia player|
-|Open new window/tab|
 |Optimal content examples|
 |Panorama (merged into Tabbed interface)|
 |PHP variant|
 |Progress bar|
 |Rate this page|
 |Session timeout|
-|Share widget|
 |Slide out tab widget|
 |Slider control|
 |SSI variant|
