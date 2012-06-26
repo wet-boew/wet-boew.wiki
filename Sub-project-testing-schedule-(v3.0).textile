@@ -1,7 +1,7 @@
 p. Starting dates for core working group testing of the WET v3.0 sub-projects.
 
 |_.Date|_.Projects|
-|/7.May 11, 2012|Core framework (HTML5+CSS+jQuery|
+|/7.May 11, 2012|Core framework (HTML5+CSS+jQuery)|
 |CSS Grid System|
 |GC Web Usability theme|
 |Menu bar|
