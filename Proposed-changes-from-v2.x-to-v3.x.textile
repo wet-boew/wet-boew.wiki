@@ -10,8 +10,8 @@
 h2. Display enhancement features
 
 |_.Project|_.Proposed changes|_.Reduction in maintenance (estimate)|_.Target date|_.Status|
-|/2.Archived Web Page template|Change to CSS-only solution for top red bar (e.g., position:fixed)|/2.90%|/2.WET v3.0|/2.In testing. Only ported to WET v3.0 so far. Change to CSS-only and update to wording and approach not completed yet.|
-|Wording and approach to be updated based upon UXWG testing|
+|/2.Archived Web Page template|Change to CSS-only solution for top red bar (e.g., position:fixed)|/2.90%|/2.May 24, 2012|/2.In testing. Proposed change to CSS-only solution under review.|
+|*DONE:* Wording and approach to be updated based upon UXWG testing|
 |Charts and graphs support|Use the new table parser|10%|WET v3.0|Development in progress for the new table parser|
 |/2.Custom typography|Returning to active status|/2.TBD|/2.WET v3.1|/2.|
 |Will use WebFonts|
@@ -22,11 +22,11 @@ h2. Display enhancement features
 |/2.Mathematical/scientific formula display|*DONE:* Returning to active status|/2.95%|/2.WET v3.0|/2.Performance issues need to be addressed.|
 |*DONE:* Will use MathJax, relying on MathJax CDN|
 |Progress bar|Use HTML5 progress element with a 3rd party progress bar polyfill|80%|WET v3.0||
-|/3.Text highlighting|*DONE:* Cutting out search form and merging highlighting based on query string into the core|/3.75%|/3.June 12, 2012|/3.In testing|
+|/3.Text highlighting|*DONE:* Cutting out search form and merging highlighting based on query string into the core|/3.75%|/3.May 24, 2012|/3.In testing|
 |*DONE:* Adding HTML5 mark element on all highlighted words|
 |Investigate how to navigate between highlighted words|
 |Tracked changes|Merge with search term highlighting (continues to use ins and del elements, and leverages navigation feature)|100%|WET v3.0||
-|Zebra striping|Adding table column highlighting|0%|April 30, 2012|In testing. Table column highlighting not implemented yet.|
+|Zebra striping|Adding table column highlighting|0%|May 11, 2012|In testing. Table column highlighting not implemented yet.|
 
 h2. Form interface features
 
@@ -37,17 +37,17 @@ h2. Form interface features
 |Project will be sunset|
 |/2.Deselectable radio buttons|Being merged into the core (need to investigate appropriate HTML5 attributes)|/2.100%|/2.WET v3.0|/2.|
 |Project will be sunset|
-|Form enhancement|PPDF (Progresive Form Field Disclosure) first release|TBD|WET v3.0|on hold|
-|Form validation|TBD|TBD|WET v3.0||
+|Form enhancement|PPDF (Progresive Form Field Disclosure) first release|TBD|WET v3.0|On hold|
+|Form validation|*DONE:* Add mobile support|10%|June 25, 2012|In testing|
 |Slider control|Will use HTML5 input type=”range” with slider polyfill|80%|WET v3.0||
 
 h2. Information sharing
 
 |_.Project|_.Proposed changes|_.Reduction in maintenance (estimate)|_.Target date|_.Status|
-|Feedback form |No changes necessary|n/a|WET v3.0||
+|Feedback form |*DONE:* Add mobile support|n/a|June 25, 2012|In testing|
 |Rate this page project|Likely to return to active status|n/a|WET v3.0||
-|Share widget |Addressing outstanding issues|0%|WET v3.0||
-|Web feeds widget |*DONE:* Enhance with Twitter support and EC weather support|0%|April 30, 2012|In testing|
+|Share widget |*DONE:* Addressing outstanding issues|0%|June 4, 2012|In testing|
+|Web feeds widget |*DONE:* Enhance with Twitter support and EC weather support|0%|May 11, 2012|In testing|
 
 h2. Interface enhancement
 
@@ -74,11 +74,12 @@ h2. Navigation enhancement
 |_.Project|_.Proposed changes|_.Reduction in maintenance (estimate)|_.Target date|_.Status|
 |Accessible footnotes |Adding smart return links (returns to point of origin in multiple reference footnotes)|0%|WET v3.0||
 |Floating toolbar|No changes necessary|0%|WET v3.0||
-|/2.Menu bar|Will use HTML5 menu + command + hr/li/label/select/optgroup/option/select with menu polyfill|/2.50%|/2.WET v3.0|/2.In testing. HTML5 elements not implemented yet (may not be needed).|
+|/2.Menu bar|*DONE:* Adding mobile support.|/2.50%|/2.May 11, 2012|/2.In testing. HTML5 elements not implemented yet (may not be needed).|
 |*DONE:* Support for Horizontal sub-menu dropped|
-|Open new window/tab|No changes necessary|0%|WET v3.0||
+|Open new window/tab|Project will be discontinued|100%|WET v3.0||
 |Slide out tab widget|No changes necessary|0%|WET v3.0||
-|Tabbed interface|Merging in Coda slider and Panorama|0%|May 14, 2012|In testing. Coda slider and Panorama not merged in yet.|
+|/2.Tabbed interface|*DONE:* Adding mobile support.|/2.0%|/2.May 11, 2012|/2.In testing. Coda slider and Panorama not merged in yet.|
+|Merging in Coda slider and Panorama|
 
 h2. Personalisation
 
@@ -107,15 +108,15 @@ h2. Web management
 h2. WET themes
 
 |_.Project|_.Proposed changes|_.Reduction in maintenance (estimate)|_.Target date|_.Status|
-|GC intranet theme|Adding mobile-specific layout and design|0%|WET v3.0||
-|GC Web Usability theme|*DONE:* Adding mobile-specific layout and design|0%|May 14, 2012|In testing|
+|GC intranet theme|*DONE:* Adding mobile-specific layout and design|0%|June 26, 2012||
+|GC Web Usability theme|*DONE:* Adding mobile-specific layout and design|0%|May 11, 2012|In testing|
 
 h2. Framework variants
 
 |_.Project|_.Proposed changes|_.Reduction in maintenance (estimate)|_.Target date|_.Status|
 |.NET variant|Adding mobile-specific layout and design|0%|WET v3.0||
-|Drupal variant|No changes necessary|0%|WET v3.0||
-|/2.Mobile device variant|*DONE:* Merging into the core (due to mobile-first approach)|/2.100%|/2.May 14, 2012|/2.In testing|
+|Drupal variant|*DONE:* Migrate to new framework.|0%|July 3, 2012||
+|/2.Mobile device variant|*DONE:* Merging into the core (due to mobile-first approach)|/2.100%|/2.May 11, 2012|/2.In testing|
 |*DONE:* Project will be discontinued|
 |PHP variant|No changes necessary|0%|WET v3.0||
 |SSI variant|No changes necessary|0%|WET v3.0||
@@ -160,6 +161,7 @@ h2. Discontinued
 * Moodle variant
 * Movable content project (duplicates Customizable interface)
 * Multimedia conversion service
+* Open new window/tab
 * Perl variant
 * Save page to alternate format
 * Select field enhancement (duplicates WebForms2 functionality that is being added to the core)
