@@ -60,6 +60,9 @@ To be determined.
 '''References:'''
 * [http://wet-boew.github.com/wet-boew/demos/opt-cont/index-eng.html Optimal content examples]
 
+'''Information for the Dry Run'''
+* Details to follow!
+
 == HTML Data for WET ==
 
 '''Lead:''' Marie-Claude Côté (GitHub: [https://github.com/jmccote @mccote], Twitter: [http://twitter.com/#!/mccote @mccote]) - Treasury Board of Canada Secretariat (Ottawa / Ontario)
