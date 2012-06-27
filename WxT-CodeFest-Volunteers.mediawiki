@@ -35,6 +35,7 @@ Volunteers are needed to ensure [http://wet-codefest-boew.eventbrite.com/ WxT Co
 # '''Mary Beth Baker''' (GitHub: [https://github.com/MaryBethBaker @MaryBethBaker], Twitter: [http://twitter.com/#!/bethmaru @bethmaru]) - Citizenship and Immigration Canada (Ottawa, Ontario)
 # '''Laura Wesley''' (GitHub: [https://github.com/laurawesley @laurawesley], Twitter: [http://twitter.com/#!/resultsjunkie @resultsjunkie]) - Treasury Board Secretariat (Ottawa, Ontario)
 # '''Laila Martin''' (GitHub: [https://github.com/LailaMartin @LailaMartin], Twitter: [http://twitter.com/#!/lai_leb @lai_leb]) - Treasury Board Secretariat (Ottawa, Ontario)
+# '''Lisa Fast''' (GitHub: [https://github.com/neoinsight @neoinsight], Twitter: [http://twitter.com/#!/neoinsight @neoinsight]) - Neo Insight User Experience Strategy, Design & Evaluation (Ottawa, Ontario)
 
 ==Tech support (12:00 - 6:00)==
 
