@@ -36,7 +36,7 @@ h2. Form interface features
 |/2.Checkbox list enhancement|Being merged into the core and CSS Grid System|/2.100%|/2.WET v3.0|/2.|
 |Project will be sunset|
 |/2.Deselectable radio buttons|*DONE:* Being merged into the core (need to investigate appropriate HTML5 attributes)|/2.100%|/2.June 28, 2012|/2.Loaded globally through settings.js.|
-|Project will be sunset|
+|*DONE:* Project will be sunset|
 |Form enhancement|PPDF (Progresive Form Field Disclosure) first release|TBD|WET v3.0|On hold|
 |Form validation|*DONE:* Add mobile support|10%|June 25, 2012|In testing|
 |Slider control|Will use HTML5 input type=”range” with slider polyfill|80%|WET v3.0||
