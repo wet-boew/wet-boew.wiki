@@ -20,10 +20,10 @@ For a list of recommended collaboration tools, including chat rooms and wikis, p
 
 '''Note:''' [https://getfirebug.com/firebuglite Firebug Lite] is available for IE, Opera, Opera, Safari, and Chrome.
 
-=== Mobile devices ===
+== Mobile devices ==
 There are several tools available for collaborating with a smartphone or tablet but there may be limitations in comparison to a laptop or desktop computer.
 
-==== Twiddla ====
+=== Twiddla ===
 * '''Smartphones:''' 
 ** Very limited view of the workspace (drag toolbar to move workspace and change device orientation to reset position). Best to keep work in the upper left quadrant.
 ** EtherPad is not available on iPhone.
@@ -34,10 +34,10 @@ There are several tools available for collaborating with a smartphone or tablet 
 * '''Tablets:'''
 ** No limitations other than can't add mathematical formulas, widgets/code and text annotations (can view when added by someone else).
 
-==== Coding ====
+=== Coding ===
 Most mobile devices may be limited to just using Github's Web interface for simple code editing.
 
-==== Chat rooms (Chatr, PiratePad, Twiddla) ====
+=== Chat rooms (Chatr, PiratePad, Twiddla) ===
 * '''Smartphones:'''
 ** No known limitations with Chatr or PiratePad on any smartphone
 ** No know limitations for iPhone in the Twiddla chat room.
@@ -46,11 +46,12 @@ Most mobile devices may be limited to just using Github's Web interface for simp
 ** No known limitations in Chatr or Twiddla.
 ** Best to use PiratePad in portrait mode. On-screen keyboard may overlap text to be edited when tablet is in Landscape mode. No other limitations known.
 
-==== Wikis ====
+=== Wikis ===
 * '''Smartphones:'''
-** Editing is sluggish in BlackBerry Torch or earlier.
+** No known limitations for iPhone in GitHub wiki.
+** GitHub wiki editing is sluggish in BlackBerry Torch or earlier.
 * '''Tablets:'''
-** No known limitations.
+** No known limitations in GitHub wiki.
 
 
 
