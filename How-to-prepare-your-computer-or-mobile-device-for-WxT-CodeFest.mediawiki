@@ -1,0 +1,56 @@
+A major goal of the WxT CodeFest is to enable and encourage collaboration on various activities involving the Web Experience Toolkit. It will be much easier to collaborate on these activities if you prepare the computers and mobile devices you will be using at WxT CodeFest in advance. The following suggestions from the Web community will help you to prepare. If you have any other suggestions then please add them to the page. 
+
+== Recommended collaboration tools ==
+For a list of recommended collaboration tools, including chat rooms and wikis, please refer to the [ WxT CodeFest Collaboration Activity best practices https://github.com/wet-boew/wet-boew/wiki/WxT-CodeFest-Collaboration-Activity-best-practices#wiki-Recommended_tools].
+
+== Laptop/desktop computers ==
+* Modern Web browser (since GitHub has some display issues in really old browsers such as IE7) 
+
+=== Recommended software for developers ===
+* [https://help.github.com/articles/set-up-git Git client]
+* [http://www.oracle.com/technetwork/java/javase/downloads/index.html Java SE 6 or Later]
+* [http://ant.apache.org/bindownload.cgi Apache Ant 1.8.x]
+* Source code editor (e.g., [http://notepad-plus-plus.org/ Notepad++], [http://netbeans.org/ NetBeans], [http://www.eclipse.org/ Eclipse], [http://www.aptana.com/ Aptana]. If you are unable to install a source code editor then consider using a cloud-based source code editor such as [http://c9.io Cloud9 IDE].
+* Web browser with developer tools:
+** [http://www.mozilla.org/en-US/firefox/new/ Firefox] + [https://getfirebug.com/downloads/ Firebug]
+** [https://www.google.com/chrome Google Chrome]
+** [http://windows.microsoft.com/en-US/internet-explorer/downloads/ie-9/worldwide-languages Internet Explorer 9]
+** [http://www.opera.com/ Opera]
+** [http://www.apple.com/safari/ Safari]
+
+'''Note:''' [https://getfirebug.com/firebuglite Firebug Lite] is available for IE, Opera, Opera, Safari, and Chrome.
+
+=== Mobile devices ===
+There are several tools available for collaborating with a smartphone or tablet but there may be limitations in comparison to a laptop or desktop computer.
+
+==== Twiddla ====
+* '''Smartphones:''' 
+** Very limited view of the workspace (drag toolbar to move workspace and change device orientation to reset position). Best to keep work in the upper left quadrant.
+** EtherPad is not available on iPhone.
+** Can't import your background (Web page, image, document, etc) but can view the background imported by someone else.
+** Drawing tools very limited on iPhone. Can't change colour or shape, can only draw and move displayed components.
+** Can't add grids, shapes, mathematical formulas, widgets/code and text annotations (can view when added by someone else).
+** Unusable in BlackBerry Torch and earlier. At most a read-only view of a small portion of the workspace.
+* '''Tablets:'''
+** No limitations other than can't add mathematical formulas, widgets/code and text annotations (can view when added by someone else).
+
+==== Coding ====
+Most mobile devices may be limited to just using Github's Web interface for simple code editing.
+
+==== Chat rooms (Chatr, PiratePad, Twiddla) ====
+* '''Smartphones:'''
+** No known limitations with Chatr or PiratePad on any smartphone
+** No know limitations for iPhone in the Twiddla chat room.
+** Very difficult to use Twiddla Chat in BlackBerry Torch or earlier
+* '''Tablets:'''
+** No known limitations in Chatr or Twiddla.
+** Best to use PiratePad in portrait mode. On-screen keyboard may overlap text to be edited when tablet is in Landscape mode. No other limitations known.
+
+==== Wikis ====
+* '''Smartphones:'''
+** Editing is sluggish in BlackBerry Torch or earlier.
+* '''Tablets:'''
+** No known limitations.
+
+
+
