@@ -19,4 +19,3 @@ A major goal of the WxT CodeFest is to enable and encourage collaboration on var
 11. **William Hearn** (GitHub: [@sylus](https://github.com/sylus), Twitter: [@william_hearn](http://twitter.com/#!/william_hearn)) - Statistics Canada (Ottawa, Ontario)
 12. **Andrew Sinkinson** (GitHub: [@sinkinsona](https://github.com/sinkinsona), Twitter: [@sinkinsona](http://twitter.com/#!/sinkinsona)) - Statistics Canada (Ottawa, Ontario)
 13. **Mike Gifford** (GitHub: [@mgifford](https://github.com/mgifford), Twitter: [@mgifford](http://twitter.com/#!/mgifford) - [OpenConcept Consulting Inc.](http://openconcept.ca) (Ottawa, Ontario)
-14. **Joel Brockbank** (GitHub: [@joel-osc](https://github.com/joel-osc)) - [OpenPus](http://openplus.ca) (Ottawa, Ontario)
