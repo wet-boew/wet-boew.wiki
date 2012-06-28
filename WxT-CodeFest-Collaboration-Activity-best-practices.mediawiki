@@ -15,7 +15,7 @@ The following are the tools that the collaborative activity leads recommend afte
 === Chat rooms ===
 * [http://www.twiddla.com Twiddla]
 ** '''Description:''' A browser based [http://en.wikipedia.org/wiki/Paint_chat paint chat] tool with voice support (requires Java) and a focus towards hosting web meetings. Provides registration-free chat rooms that allow its participants to draw together over documents, Web pages, or images in real-time while they chat.
-** '''Supported devices:''' Desktops, laptops and tablets (difficult to use on smartphones due to the small screens)
+** '''Supported devices:''' Desktops, laptops and tablets (can be difficult to use on smartphones due to the small screens, should keep work to upper left quadrant if smartphones are involved)
 ** '''Average bandwidth usage:''' Send: '''2 kb/s''', Receive: '''4 kb/s'''
 * [http://beelabs.ca/Chatr/wxg Chatr]
 ** '''Description:''' Simple text chat client.
