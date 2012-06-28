@@ -1,0 +1,10 @@
+The WxT Codefest will be a day full of unknowns, but here are a few things to expect:
+
+|_.Time|_.Event|
+|12:00 - 1:00pm|Registration, networking and setting up devices|
+|1:00 - 1:05pm|Welcome to CodeFest (Eliquo and Adobe)|
+|1:05 - 1:20pm|CodeFest 101 - What to expect (Mary Beth Baker and Paul Jackson)|
+|1:20 - 5:20pm|[CodeFest Collaborative Activities](https://github.com/wet-boew/wet-boew/wiki/WxT-CodeFest-Collaborative-Activities) (including design, coding, testing and networking)|
+|5:20 - 5:50pm|Collaborative activity summaries (3 minute update by each collaborative activity lead)|
+|5:50 - 6:00pm|CodeFest wrap-up|
+|6:00 - 7:30pm|[W2P meets the WxT CodeFest](http://tweetvite.com/event/w2pWetBoew) (Networking event, Heart and Crown, 347 Preston, actual start time is 5:00pm)|
