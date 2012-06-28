@@ -4,7 +4,7 @@ Here are the current [http://wet-codefest-boew.eventbrite.com/?ref=enivtefor&inv
 
 '''Lead:''' Person X (GitHub: [https://github.com/GitHubhandle GitHub handle], Twitter: [http://twitter.com/#!/Twitterhandle Twitter handle] - Department/company (Location)
 
-'''Description:''' Bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla.
+'''Description:''' Example activity summary or description goes here.
 
 '''Workspaces:'''
 * [https://github.com/xxxxx/xxxxx GitHub repository/branch]
