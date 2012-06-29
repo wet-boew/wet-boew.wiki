@@ -171,4 +171,17 @@ To be determined.
 '''References:''' 
 * [http://www.neoinsight.com/insights-articles/firstclick-tests-spot-3-problems.html#menu-process Rapid Mega-Menu Process]
 
+== Mobile usability testing ==
+
+'''Lead:''' Thomas Gohard (GitHub: [https://github.com/thomasgohard @thomasgohard], Twitter: [http://twitter.com/#!/ThomasGohard @thomasgohard] - Industry Canada (Ottawa / Ontario)
+
+'''Description:''' Want to do usability testing on mobile devices? We'll have a mobile usability test lab set up. Bring your mobile devices and test plans and ask CodeFest participants to volunteer to test your designs. Want to observe? Read the observer's guide, observe a test and take notes. Recordings and notes will be made available to the test owners.
+
+'''Workspaces:'''
+* TBD.
+
+'''References:'''
+* [http://sensible.com/downloads-rsme.html Rocket Surgery Made Easy sample usability testing artefacts]
+* [http://www.howto.gov/web-content/usability/first-fridays First Fridays Product Testing Program]
+* More to come.
 
