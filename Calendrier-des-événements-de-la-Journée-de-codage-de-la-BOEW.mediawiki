@@ -14,7 +14,7 @@ La Journée de codage de la Boîte à outils de l’expérience Web (BOEW) sera 
 |Journée de codage – À quoi doit-on s’attendre? (Mary Beth Baker et Paul Jackson)
 |-
 |13&#160;h&#160;20 - 17&#160;h&#160;20
-|[https://github.com/wet-boew/wet-boew/wiki/WxT-CodeFest-Collaborative-Activities Activités de collaboration de la Journée de codage] (conception, codage, essais et mise en réseau)
+|[https://github.com/wet-boew/wet-boew/wiki/Activit%C3%A9s-de-collaboration-de-la-Journ%C3%A9e-de-codage-de-la-Bo%C3%AEte-%C3%A0-outils-de-l%E2%80%99exp%C3%A9rience-Web-(BOEW) Activités de collaboration de la Journée de codage] (conception, codage, essais et mise en réseau)
 |-
 |17&#160;h&#160;20 - 17&#160;h&#160;50
 |Résumé des activités de collaboration (compte rendu de trois minutes de chaque responsable d’une activité de collaboration)
