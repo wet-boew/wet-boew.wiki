@@ -1,0 +1,27 @@
+La Journée de codage de la Boîte à outils de l’expérience Web (BOEW) sera remplie de surprises, mais voici quelques-uns des événements prévus&#160;: 
+
+{|
+! Heure
+! Événement 
+|-
+|12&#160;h - 13&#160;h
+|Inscription, réseautage et installation des appareils
+|-
+|13&#160;h - 13&#160;h&#160;05
+|Mot de bienvenue à la Journée de codage (Eliquo et Adobe)
+|-
+|13&#160;h&#160;05 - 13&#160;h&#160;20
+|Journée de codage – À quoi doit-on s’attendre? (Mary Beth Baker et Paul Jackson)
+|-
+|13&#160;h&#160;20 - 17&#160;h&#160;20
+|[https://github.com/wet-boew/wet-boew/wiki/WxT-CodeFest-Collaborative-Activities Activités de collaboration de la Journée de codage] (conception, codage, essais et mise en réseau)
+|-
+|17&#160;h&#160;20 - 17&#160;h&#160;50
+|Résumé des activités de collaboration (compte rendu de trois minutes de chaque responsable d’une activité de collaboration)
+|-
+|17&#160;h&#160;50 - 18&#160;h
+|Récapitulation de la Journée de codage
+|-
+|18&#160;h - 19&#160;h&#160;30
+|[http://tweetvite.com/event/w2pWetBoew W2P meets the WxT CodeFest] (activité de réseautage, Heart and Crown, 347, rue Preston, à compte de 17&#160;h)
+|}
