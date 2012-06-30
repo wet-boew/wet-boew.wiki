@@ -1,7 +1,7 @@
 Le principal but de la Journée de codage de la BOEW est de permettre et de promouvoir la collaboration à diverses activités portant sur la Boîte à outils de l'expérience Web (BOEW). Pour faciliter votre participation à ces activités, configurez à l'avance les ordinateurs et les appareils mobiles que vous utiliserez à la Journée de codage de la BOEW. Les suggestions suivantes de la collectivité du Web vous aideront à vous préparer. Si vous avez d'autres suggestions, veuillez les ajouter sur cette page. 
 
 == Outils de collaboration recommandés ==
-Vous pouvez consulter la liste des outils de collaboration recommandés, notamment les sites de dialogue en ligne et les wikis à partir de la page des pratiques exemplaires pour les [https://github.com/wet-boew/wet-boew/wiki/WxT-CodeFest-Collaboration-Activity-best-practices#wiki-Recommended_tools activités de collaboration de la Journée de codage de la BOEW] (Page en anglais seulement).
+Vous pouvez consulter la liste des outils de collaboration recommandés, notamment les sites de dialogue en ligne et les wikis à partir de la page des [https://github.com/wet-boew/wet-boew/wiki/Activit%C3%A9s-de-collaboration---Pratiques-exemplaires pratiques exemplaires pour les activités de collaboration de la Journée de codage de la BOEW].
 
 == Ordinateurs portables et ordinateurs de bureau ==
 * Navigateur Web moderne (car GitHub a des problèmes d'affichage avec les anciens navigateurs comme IE7) 
