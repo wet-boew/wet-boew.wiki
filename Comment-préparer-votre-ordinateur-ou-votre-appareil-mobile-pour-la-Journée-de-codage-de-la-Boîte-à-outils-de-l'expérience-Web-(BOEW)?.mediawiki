@@ -1,0 +1,54 @@
+Le principal but de la Journée de codage de la BOEW est de permettre et de promouvoir la collaboration à diverses activités portant sur la Boîte à outils de l'expérience Web (BOEW). Pour faciliter votre participation à ces activités, configurez à l'avance les ordinateurs et les appareils mobiles que vous utiliserez à la Journée de codage de la BOEW. Les suggestions suivantes de la collectivité du Web vous aideront à vous préparer. Si vous avez d'autres suggestions, veuillez les ajouter sur cette page. 
+
+== Outils de collaboration recommandés ==
+Vous pouvez consulter la liste des outils de collaboration recommandés, notamment les sites de dialogue en ligne et les wikis à partir de la page des pratiques exemplaires pour les [https://github.com/wet-boew/wet-boew/wiki/WxT-CodeFest-Collaboration-Activity-best-practices#wiki-Recommended_tools activités de collaboration de la Journée de codage de la BOEW] (Page en anglais seulement).
+
+== Ordinateurs portables et ordinateurs de bureau ==
+* Navigateur Web moderne (car GitHub a des problèmes d'affichage avec les anciens navigateurs comme IE7) 
+
+=== Logiciel recommandé pour les développeurs ===
+* [https://help.github.com/articles/set-up-git Utilisateur de Git]
+* [http://www.oracle.com/technetwork/java/javase/downloads/index.html •	Java SE 6 ou plus récent]
+* [http://ant.apache.org/bindownload.cgi Apache Ant 1.8.x]
+* Éditeur de code source (p. ex., [http://notepad-plus-plus.org/ Notepad++], [http://netbeans.org/ NetBeans], [http://www.eclipse.org/ Eclipse], [http://www.aptana.com/ Aptana]. . Si ne vous ne parvenez pas à installer un éditeur de code source, essayez alors d'utiliser un éditeur de code source infonuagique comme [http://c9.io Cloud9 IDE].
+* Navigateur Web avec outils de développeur&#160;:
+** [http://www.mozilla.org/en-US/firefox/new/ Firefox] + [https://getfirebug.com/downloads/ Firebug]
+** [https://www.google.com/chrome Google Chrome]
+** [http://windows.microsoft.com/en-US/internet-explorer/downloads/ie-9/worldwide-languages Internet Explorer 9]
+** [http://www.opera.com/ Opera]
+** [http://www.apple.com/safari/ Safari]
+
+'''Nota&#160;:''' [https://getfirebug.com/firebuglite Firebug Lite]Firebug Lite est disponible pour IE, Opera, Opera, Safari et Chrome.
+
+== Appareils mobiles ==
+Plusieurs outils sont disponibles pour participer avec un téléphone intelligent ou une tablette, mais cela peut présenter des inconvénients par rapport à l'ordinateur portable ou à l'ordinateur de bureau.
+
+=== Twiddla ===
+* '''Téléphones intelligents&#160;:'''
+** Vue très restreinte de l'espace de travail (faire glisser la barre d'outils pour déplacer l'espace de travail et modifier l'orientation de la page sur l'appareil pour réinitialiser la position). Il est préférable de garder son travail dans le quadrant supérieur gauche.
+** EtherPad n'est pas disponible sur iPhone.
+** Vous ne pouvez importer votre arrière-plan (page Web, image, document, etc.), mais vous pouvez visualiser un arrière-plan importé par quelqu'un d'autre.
+** Outils de dessin très limités sur iPhone. Impossibilité de changer les couleurs et les formes, vous pouvez seulement dessiner et déplacer les éléments affichés.
+** Impossibilité d'ajouter des grilles, des formes, des formules mathématiques, des widgets ou des codes et des annotations textuelles (ces éléments peuvent être visualisés lorsqu'ils sont ajoutés par quelqu'un d'autre).
+** Ne fonctionne pas dans BlackBerry Torch ni dans les versions précédentes. Dans le meilleur des cas, une petite partie de l'espace de travail pourra être visualisée en lecture seule.
+* '''Tablettes&#160;:'''
+** Pas de restriction hormis l'impossibilité d'ajouter des formules mathématiques, des widgets ou des codes et des annotations textuelles (ces éléments peuvent être visualisés lorsqu'ils sont ajoutés par quelqu'un d'autre).
+
+=== Encodage ===
+La plupart des appareils mobiles sont limités à l'utilisation de l'interface Web de Github pour la simple édition de code source.
+
+=== Sites de dialogue en ligne (Chatr, PiratePad, Twiddla) ===
+* '''Téléphones intelligents&#160;:'''
+** À notre connaissance, aucune restriction avec Chatr ou PiratePad sur les téléphones intelligents.
+** À notre connaissance, aucune restriction pour l'iPhone à partir du site de dialogue en ligne Twiddla.
+** Il est très difficile d'utiliser Twiddla Chat avec BlackBerry Torch ou avec les versions précédentes.
+* '''Tablettes&#160;:'''
+** À notre connaissance, aucune restriction avec Chatr ou Twiddla.
+** Il est préférable d'utiliser PiratePad en mode portrait. Le clavier qui apparaît sur l'écran peut chevaucher le texte à modifier lorsque la tablette est en mode paysage. Aucune autre restriction connue.
+
+=== Wikis ===
+* '''Téléphones intelligents&#160;:'''
+** À notre connaissance, aucune restriction concernant l'utilisation du wiki GitHub sur l'iPhone.
+** L'édition du wiki GitHub est lente dans BlackBerry Torch ou dans les versions précédentes.
+* '''Tablettes&#160;:'''
+** À notre connaissance, aucune restriction concernant l'utilisation du wiki GitHub
