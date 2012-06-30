@@ -5,4 +5,4 @@
 * [WxT CodeFest registration](https://github.com/wet-boew/wet-boew/wiki/WxT-CodeFest-registration)
 * [WxT CodeFest remote participant registration](https://github.com/wet-boew/wet-boew/wiki/WxT-CodeFest-remote-participant-registration)
 * [WxT CodeFest Volunteers](https://github.com/wet-boew/wet-boew/wiki/WxT-CodeFest-Volunteers)
-* [How to prepare your computer or mobile device for WxT CodeFest](https://github.com/wet-boew/wet-boew/wiki/How-to-prepare-your-computer-or-mobile-device-for-WxT-CodeFest)
+* [Comment préparer votre ordinateur ou votre appareil mobile pour la Journée de codage de la Boîte à outils de l'expérience Web (BOEW)?](https://github.com/wet-boew/wet-boew/wiki/Comment-pr%C3%A9parer-votre-ordinateur-ou-votre-appareil-mobile-pour-la-Journ%C3%A9e-de-codage-de-la-Bo%C3%AEte-%C3%A0-outils-de-l%27exp%C3%A9rience-Web-%28BOEW%29%3F)
