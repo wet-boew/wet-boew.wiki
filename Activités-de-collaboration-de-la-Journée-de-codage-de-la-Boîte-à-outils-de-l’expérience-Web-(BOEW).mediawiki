@@ -123,7 +123,7 @@ Voici une liste des activités de collaboration actuelles de la [http://wet-code
 * [http://www.gridsetapp.com GridSetApp]
 * [http://www.zengrids.com ZenGrids]
 
-== Complex Data Table and Charts and Graph ==
+== Tableau de données complexes, diagrammes et graphique ==
 
 '''Responsable&#160;:''' Pierre Dubois (GitHub&#160;: [https://github.com/duboisp @duboisp], Twitter&#160;: [http://twitter.com/#!/duboi5p @duboi5p]) - Industrie Canada - Office de la propriété intellectuelle du Canada (Gatineau / Québec)
 
