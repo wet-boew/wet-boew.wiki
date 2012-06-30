@@ -1,6 +1,6 @@
 * [WxT CodeFest event details and signup (Eventbrite)](http://wet-codefest-boew.eventbrite.com/)
 * [Calendrier des événements de la Journée de codage de la BOEW](https://github.com/wet-boew/wet-boew/wiki/Calendrier-des-%C3%A9v%C3%A9nements-de-la-Journ%C3%A9e-de-codage-de-la-BOEW)
-* [WxT CodeFest Collaborative Activities](https://github.com/wet-boew/wet-boew/wiki/WxT-CodeFest-Collaborative-Activities)
+* [Activités de collaboration de la Journée de codage de la Boîte à outils de l’expérience Web (BOEW)](https://github.com/wet-boew/wet-boew/wiki/Activit%C3%A9s-de-collaboration-de-la-Journ%C3%A9e-de-codage-de-la-Bo%C3%AEte-%C3%A0-outils-de-l%E2%80%99exp%C3%A9rience-Web-%28BOEW%29)
 * [WxT CodeFest Collaborative Activites best practices](https://github.com/wet-boew/wet-boew/wiki/WxT-CodeFest-Collaboration-Activity-best-practices)
 * [WxT CodeFest registration](https://github.com/wet-boew/wet-boew/wiki/WxT-CodeFest-registration)
 * [WxT CodeFest remote participant registration](https://github.com/wet-boew/wet-boew/wiki/WxT-CodeFest-remote-participant-registration)
