@@ -123,8 +123,6 @@ To be determined.
 * [http://www.gridsetapp.com GridSetApp]
 * [http://www.zengrids.com ZenGrids]
 
-
-
 == Complex Data Table and Charts and Graph ==
 
 '''Lead:''' Pierre Dubois (GitHub: [https://github.com/duboisp @duboisp], Twitter: [http://twitter.com/#!/duboi5p @duboi5p]) - Industry Canada - Canadian Intellectual Property Office (Gatineau / Québec)
@@ -158,9 +156,8 @@ To be determined.
 * I'll send URLs of the tests themselves through Twitter, and post them here 
 * Twitter hashtag: [http://twitter.com/#!/search/#WxT #WxT]
 
-'''References:''' (optional)
+'''References:'''
 * [http://www.optimalworkshop.com/chalkmark.htm Optimal Workshop (Chalkmark)] 
-
 
 == Rapid Test-to-Design Process with Excel Spreadsheets ==
 
