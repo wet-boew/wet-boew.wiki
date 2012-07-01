@@ -29,7 +29,8 @@ h2. Plugins and widgets
 h2. HTML5 polyfills
 
 |_.Sub project|_.Lead(s)|_.Description|
-|Expandable/collapsible content|"@canasa":https://github.com/canasa||
+|Auto-complete for text input fields (input list + datalist)|"@ericpoirier":https://github.com/ericpoirier||
+|Expandable/collapsible content (details/summary)|"@canasa":https://github.com/canasa||
 |Geo-targeting|||
 |Progress bar|"@markrcmp":https://github.com/markrcmp||
 |Slider control|||
