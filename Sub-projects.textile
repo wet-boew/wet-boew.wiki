@@ -9,7 +9,7 @@ h2. Core framework
 h2. Plugins and widgets
 
 |_.Sub project|_.Lead(s)|_.Description|
-|Accessible footnotes|||
+|Accessible footnotes|"@EricDunsworth":https://github.com/EricDunsworth||
 |Calendar interface|"@berubs":https://github.com/berubs||
 |Charts and graphs support|"@duboisp":https://github.com/duboisp||
 |Geomap|"@aleciaf":https://github.com/aleciaf||
