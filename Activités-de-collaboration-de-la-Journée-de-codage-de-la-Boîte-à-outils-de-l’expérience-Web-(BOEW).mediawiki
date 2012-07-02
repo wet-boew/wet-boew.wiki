@@ -167,16 +167,16 @@ Voici une liste des activités de collaboration actuelles de la [http://wet-code
 '''Références&#160;:'''
 * [http://www.neoinsight.com/insights-articles/firstclick-tests-spot-3-problems.html#menu-process Processus de création rapide d’un mégamenu]
 
-== Essai de facilité d'emploi sur les appareils mobiles ==
+== Essai de facilité d'emploi avec appareils mobiles ==
 
 '''Responsable&#160;:''' Thomas Gohard (GitHub&#160;: [https://github.com/thomasgohard @thomasgohard], Twitter&#160;: [http://twitter.com/#!/ThomasGohard @thomasgohard] - Industrie Canada (Ottawa / Ontario)
 
-'''Description&#160;:''' Veuillez faire l'essai de facilité d'emploi sur les appareils mobiles&#160;? Nous aurons une laboratoire d'essai de facilité d'emploi sur les appareils mobiles. Amener vos appareils mobiles et essayer des projets et demande aux participants de la Journée codage d'essayer vos conceptions. Veuillez observer&#160;? Lire le guide de l'observateur, observer un test et prendre des notes. Les enregistrements et les notes seront mises à la disposition aux propriétaires des essais.
+'''Description&#160;:''' Vous voulez effectuer des essais de facilité d'emploi avec des appareils mobiles&#160;? Nous aurons un laboratoire pour essai de facilité d'emploi avec appareil mobile mis à votre disposition. Amenez vos appareils mobiles et vos plans d'essais et demandez aux participants de la Journée de codage de se porter volontaires pour essayer vos conceptions. Vous voulez observer&#160;? Lisez le guide de l'observateur, observez un essai et prennez des notes. Les enregistrements et les notes seront mis à la disposition des propriétaires des essais.
 
 '''Espaces de travail&#160;:'''
 * À déterminer
 
 '''Références&#160;:'''
-* [http://sensible.com/downloads-rsme.html Rocket Surgery Made Easy sample usability testing artefacts]
-* [http://www.howto.gov/web-content/usability/first-fridays First Fridays Product Testing Program]
+* [http://sensible.com/downloads-rsme.html Modèles de matériaux pour essais de facilité d'emploi fournis par Rocket Surgery Made Easy (disponible en anglais uniquement)]
+* [http://www.howto.gov/web-content/usability/first-fridays First Fridays Product Testing Program (disponible en anglais uniquement)]
 * Plus à venir.
