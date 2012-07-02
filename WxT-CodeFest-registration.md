@@ -21,3 +21,4 @@ A major goal of the WxT CodeFest is to enable and encourage collaboration on var
 13. **Mike Gifford** (GitHub: [@mgifford](https://github.com/mgifford), Twitter: [@mgifford](http://twitter.com/#!/mgifford) - [OpenConcept Consulting Inc.](http://openconcept.ca) (Ottawa, Ontario)
 14. **Ross Thompson** (GitHub [@thriuin](https://github.com/thriuin), Twitter: [@rossthompson07](http://twitter.com/#!/rossthompson07)) - Statistics Canada (Ottawa, Ontario)
 15. **Martha McLean** Twitter: [@mjmclean] (http://twitter.com/#!/mjmclean) - Foreign Affairs and International Trade Canada (Ottawa, Ontario)
+16. **Steve Hume** (GitHub [@steve-h](https://github.com/steve-h), Twitter: [@stevehume](http://twitter.com/#!/stevehume)) - Steve Hume, consultant (Ottawa, Ontario)
