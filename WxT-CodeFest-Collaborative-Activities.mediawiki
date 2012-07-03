@@ -54,15 +54,17 @@ To be determined.
 '''Description:''' Review and enhance the optimal content examples.  Add new examples, review and correct existing ones.  Anything to make web publishers life easier through examples.
 
 '''Workspaces:'''
-* [https://github.com/wet-boew/wet-boew/wiki/Optimal-Content-Examples GitHub wiki page]
-* Twitter hashtag: [http://twitter.com/#!/search/%23WxTOptContent #WxTOptContent]
-* [http://www.twiddla.com/869748 Twiddla white board] 
+* Whiteboard (Primary Workspace): [http://www.twiddla.com/869748 Twiddla] 
+* Live Video Stream: [http://www.ustream.tv/channel/wxt-codefest-optimal-content-examples UStream Channel]
+* Skype: @jeffdavidgordon
+* Twitter Hashtag: [http://twitter.com/#!/search/%23WxTOptContent #WxTOptContent]
 '''References:'''
-* [http://wet-boew.github.com/wet-boew/demos/opt-cont/index-eng.html Optimal content examples]
+* Issues Page: [https://github.com/wet-boew/wet-boew/wiki/Optimal-Content-Examples GitHub wiki page]
+* Demos: [http://wet-boew.github.com/wet-boew/demos/opt-cont/index-eng.html Optimal content examples]
 
 '''Information for the Dry Run'''
-* Wednesday, July 4, 2012: 1:15pm-3:00pm 
-* More details to follow!
+* Wednesday, July 4, 2012: 1:15pm-3:00pm ET
+* When 1:15pm rolls around, please visit the Twiddla whitespace whiteboard above.  We will also attempt a live video stream via UStream.
 
 == HTML Data for WET ==
 
