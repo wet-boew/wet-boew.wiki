@@ -36,7 +36,7 @@ http://www.w3.org/TR/2012/NOTE-WCAG20-TECHS-20120103/H65
  
 Question:  I thought that headings had to be sequential in content (proper nesting).  However, I've been told this may not be the case. http://www.w3.org/TR/2012/NOTE-WCAG20-TECHS-20120103/H42.  Im sure they at least have to be hierarchical in the content. 
  
-- Maybe mention that page titles should reflect the <h1>?
+- Maybe mention that page titles should reflect the < h1 > ?
  
 Under "Links" section
  
