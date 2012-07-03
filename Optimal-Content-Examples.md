@@ -8,9 +8,9 @@ Demos: http://wet-boew.github.com/wet-boew/demos/opt-cont/index-eng.html
 
 In particular the forms page need some work: 
 
-The radio buttons don’t seem to be grouped together like they should. See the following for how they should be presented: http://jquerymobile.com/demos/1.1.0/docs/forms/radiobuttons/. Most likely the < br / > are causing the problem so you should use CSS (e.g., display: block) to achieve the same effect without messing up jQuery Mobile (see Feedback form for how we did it with checkboxes).
-I noticed that the how form errors are handled is not consistent with Form validation. Could you please align you example and guidance with Form validation?
-Some of the fields such as phone number and postal code don’t render well in mobile. Do they need to be split up? The postal code looks terrible in mobile view and really should just be one field (same for phone number). We should ensure good results in both desktop and mobile view without any significant changes to the markup.
+* The radio buttons don’t seem to be grouped together like they should. See the following for how they should be presented: http://jquerymobile.com/demos/1.1.0/docs/forms/radiobuttons/. Most likely the < br / > are causing the problem so you should use CSS (e.g., display: block) to achieve the same effect without messing up jQuery Mobile (see Feedback form for how we did it with checkboxes).
+* I noticed that the how form errors are handled is not consistent with Form validation. Could you please align you example and guidance with Form validation?
+* Some of the fields such as phone number and postal code don’t render well in mobile. Do they need to be split up? The postal code looks terrible in mobile view and really should just be one field (same for phone number). We should ensure good results in both desktop and mobile view without any significant changes to the markup.
 
 (from Paul Jackson)
 
