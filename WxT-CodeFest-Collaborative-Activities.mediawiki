@@ -49,7 +49,7 @@ To be determined.
 
 == Optimal Content Examples ==
 
-'''Lead:''' Jeff Gordon (GitHub: [https://github.com/jeffdavidgordon @jeffdavidgordon], Twitter: [http://twitter.com/#!/jeffdavidgordon @jeffdavidgordon]) - Royal Canadian Mounted Police (Ottawa / Ontario)
+'''Lead:''' Jeff Gordon (GitHub: [https://github.com/jeffdavidgordon @jeffdavidgordon], Twitter: [http://twitter.com/#!/jeffdavidgordon @jeffdavidgordon], Skype: @jeffdavidgordon) - Royal Canadian Mounted Police (Ottawa / Ontario)
 
 '''Description:''' Review and enhance the optimal content examples.  Add new examples, review and correct existing ones.  Anything to make web publishers life easier through examples.
 
