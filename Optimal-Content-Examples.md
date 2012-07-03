@@ -1,6 +1,7 @@
 The focus of this project is to provide optimal examples for various types of Web content to help Web developers to make their Web content accessible, usable and interoperable.
 
 Demos: http://wet-boew.github.com/wet-boew/demos/opt-cont/index-eng.html
+WxT CodeFest Page: https://github.com/wet-boew/wet-boew/wiki/WxT-CodeFest-Collaborative-Activities#wiki-Optimal_Content_Examples
 
 ## Issues
 
