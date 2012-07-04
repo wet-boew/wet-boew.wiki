@@ -138,9 +138,19 @@ To be determined.
 * jQuery Data Table Function
 * Complex Table Parsed Data
 
+'''Bring Your Complex Table'''
+
+You would need:
+* Have it in HTML format without any "scope", "id", "headers" attribute
+* To know the relationship between each tabular data and the associate header
+I would help you:
+* To transform it in a comprehensible format
+* To set the HTML table structural element (thead, tbody, tfoot, colgroup, col)
+* If you '''realy need''' to simplify it !
+
 '''Workspaces:'''
 * [https://github.com/duboisp/wet-boew GitHub repository/branch]
-* Twitter hashtag: [http://twitter.com/#!/search/%23WxT #WxT]
+* Twitter hashtag: [http://twitter.com/#!/search/%23WxTDataTable #WxTDataTable]
 * [http://www.twiddla.com/869749 Twiddla white board] 
 
 '''References:'''
