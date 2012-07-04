@@ -18,6 +18,7 @@ The following are the tools that the collaborative activity leads recommend afte
 ** '''Supported devices:''' Desktops, laptops and tablets (can be difficult to use on smartphones due to the small screens, should keep work to upper left quadrant if smartphones are involved)
 ** '''Average bandwidth usage:''' Send: '''2 kb/s''', Receive: '''4 kb/s'''
 * [http://beelabs.ca/Chatr/wxg Chatr]
+** '''Important''' DO NOT click on links in the chat window.  It will change the page for everyone.
 ** '''Description:''' Simple text chat client.
 ** '''Supported devices:''' Desktops, laptops, tablets and smartphones
 ** '''Average bandwidth usage:''' Send: '''&lt; 1 kb/s''', Receive: '''&lt; 1 kb/s'''
