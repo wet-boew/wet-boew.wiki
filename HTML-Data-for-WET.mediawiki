@@ -15,9 +15,10 @@ The goals of this session are to:
 * 1. build requirements for HTML data into WET templates in order to facilitate the mandatory implementation
 * 2. discuss the transition from Dublin Core metadata to HTML metadata
 
-== Activity ==
+== Activity 1 ==
 === Card Sorting === 
 Web page types (standard types from Standard on Web Usability)
+
 Contact Us, Media pages, Proactive Disclosure, Search Results, ...
 * what metadata elements do you have on your Web pages?
 * what attributes do the metadata elements require?
