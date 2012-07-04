@@ -31,5 +31,5 @@ The following are the tools that the collaborative activity leads recommend afte
 
 === Wikis ===
 * [https://github.com/wet-boew/wet-boew/wiki GitHub wiki]
-** '''Description:''' Basic cloud-based wiki build into the GitHub website. Supports numerous wiki syntaxes including MediaWiki, Textile, and Markdown.
+** '''Description:''' Basic cloud-based wiki built into the GitHub website. Supports numerous wiki syntaxes including MediaWiki, Textile, and Markdown.
 ** '''Supported devices:''' Desktops, laptops, tablets and smartphones
