@@ -57,3 +57,6 @@ Depreciated HTML5
 Since it seems the new WET template is done in HTML5, it might be a good idea to mention depreciated elements... like name (outside forms and stuff).
 
 (from Maddy Daigle)
+
+### Test
+* test123
