@@ -29,6 +29,8 @@ The following are the tools that the collaborative activity leads recommend afte
 * [http://www.skype.com/ Skype] '''Warning:''' Heavy bandwidth usage. Use sparingly and use a wired connection or your own wireless connection where possible (to avoid slowing down the wi-fi connection).
 ** '''Description:''' Communicate by voice, video, and instant messaging over the Internet.
 ** '''Average bandwidth usage:''' Send: '''24 kb/s''', Receive: '''295 kb/s'''
+* [http://openetherpad.org Etherpad]
+** '''Description:''' [http://en.wikipedia.org/wiki/Paint_chat Etherpad] variant allowing authors to simultaneously edit a text document, and see all of the participants' edits in real-time, with the ability to display each author's text in their own color. There is also a chat box in the sidebar to allow meta communication.
 
 === Wikis ===
 * [https://github.com/wet-boew/wet-boew/wiki GitHub wiki]
