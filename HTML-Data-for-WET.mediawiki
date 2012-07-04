@@ -2,9 +2,9 @@
 Explore how best to implement [http://www.w3.org/TR/html-data-guide/ HTML data] (e.g., [http://www.w3.org/TR/microdata/ Microdata], [http://www.w3.org/TR/rdfa-core/ RDFa Core 1.1 - W3C], [http://www.w3.org/TR/rdfa-lite/ RDFa Lite 1.1 - W3C], etc.) in WET, including applying HTML data to the core template as well as different page types (e.g., news releases, contact us pages, proactive disclosure pages). '''Twitter hashtag:''' [http://twitter.com/#!/search/%23WxtHTMLdata #WxtHTMLdata]
 
 === What it this? ===
-Web metadata has been mandatory in the GC since 1996. The Standard on Metadata mandates the use of Dublin Core metadata, and the Standard on Web Interoperability mandates the use of HTML data. 
+The Web has evolved in such a way that metadata is now being applied to component pieces on Web pages and Web applications, rather than metadata applied to entire Web pages.
 
-The Web has evolved in such a way that metadata is now being applied to component pieces on Web pages and Web applications, rather than metadata applied to entire Web pages. 
+Web metadata has been mandatory in the GC since 1996. The Standard on Metadata mandates the use of Dublin Core metadata, and the Standard on Web Interoperability mandates the use of HTML data. 
 
 === Why is this important? ===
 One of the ways this component metadata is used by search engines such as Google to provide refined search results.
@@ -13,7 +13,10 @@ WET templates are being created for different aspects and components of GC websi
 
 The goals of this session are to:
 * 1. build requirements for HTML data into WET templates in order to facilitate the mandatory implementation
-* 2. discuss the transition from Dublin Core metadata to HTML metadata
+* 2. encourage community members to discuss the transition from Dublin Core metadata to HTML metadata
+
+The result of this activity is:
+* 1. push metadata element attributes into the core WET templates.
 
 == Activity 1 ==
 === Card Sorting === 
@@ -22,6 +25,15 @@ Web page types (standard types from Standard on Web Usability)
 Contact Us, Media pages, Proactive Disclosure, Search Results, ...
 * what metadata elements do you have on your Web pages?
 * what attributes do the metadata elements require?
+
+== Activity 2 ==
+=== Test of schema.org extraction tools ===
+
+== Activity 3 ==
+=== Optimize the use of metadata in the <head> section ===
+
+== Instructions to participate ==
+
 
 == Question 1: What syntax should we use? ==
 
