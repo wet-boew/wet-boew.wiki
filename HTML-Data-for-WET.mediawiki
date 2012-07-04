@@ -4,6 +4,8 @@ Explore how best to implement [http://www.w3.org/TR/html-data-guide/ HTML data] 
 === What it this? ===
 The Web has evolved in such a way that metadata is now being applied to component pieces on Web pages and Web applications, rather than metadata applied to entire Web pages.
 
+(HTML5 presentation)
+
 Web metadata has been mandatory in the GC since 1996. The Standard on Metadata mandates the use of Dublin Core metadata, and the Standard on Web Interoperability mandates the use of HTML data. 
 
 === Why is this important? ===
@@ -35,16 +37,22 @@ Contact Us, Media pages, Proactive Disclosure, Search Results, ...
 
 == Activity 3 ==
 === Optimize the use of metadata in the <head> section ===
-Discuss the optimization of metadata applied in <head>
+
+Discuss the optimization of metadata applied in <head> and <body> sections.
 
 == Instructions to participate ==
+
 Local
+* GitHub wiki
+*
 
 Remote participants
+* Twidla URL
 
 CodeFest best practices
+* URL
 
-== Question 1: What syntax should we use? ==
+== Discussion Question 1: What syntax should we use? ==
 
 {|
 ! Syntax
