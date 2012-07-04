@@ -61,11 +61,7 @@ To be determined.
 '''References:'''
 * Issues Page: [https://github.com/wet-boew/wet-boew/wiki/Optimal-Content-Examples GitHub wiki page]
 * Demos: [http://wet-boew.github.com/wet-boew/demos/opt-cont/index-eng.html Optimal content examples]
-
-'''Information for the Dry Run'''
-* Wednesday, July 4, 2012: '''NOW until 2:45pm'''
-* When 1:15pm rolls around, please visit the Twiddla whitespace whiteboard above.  We will also attempt a live video stream via UStream.
-'''NOW ONLINE!!!'''
+* Live Whiteboard in Person for people to write things they'd like to code (e.g. Bibliography)
 
 == HTML Data for WET ==
 
