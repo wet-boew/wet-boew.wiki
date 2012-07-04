@@ -144,6 +144,8 @@ I would help you:
 * To transform it in a comprehensible format
 * To set the HTML table structural element (thead, tbody, tfoot, colgroup, col)
 * If you '''realy need''' to simplify it !
+Check one example 
+* [http://duboisp.github.com/wet-boew/demos/table-parser/Table-CaseStudies.html Case Studies #1] (''Please note there are currently no zebra for the row group summary'')
 
 '''Workspaces:'''
 * [https://github.com/duboisp/wet-boew GitHub repository/branch]
