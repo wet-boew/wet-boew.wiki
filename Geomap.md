@@ -21,7 +21,7 @@ This feature adds a Web map to your page through a simple wrapper for OpenLayers
 ## Working examples
 ## Relevant links
 * Download this feature
-* Geomap - Feature guide
+* [Geomap - Feature guide](https://github.com/wet-boew/wet-boew/wiki/Geomap---Feature-guide)
 * How to report any issues or contribute to the project
 * Discussion forums
 
