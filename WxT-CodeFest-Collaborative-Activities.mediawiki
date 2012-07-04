@@ -58,10 +58,10 @@ To be determined.
 * Live Video Stream: [http://www.ustream.tv/channel/wxt-codefest-optimal-content-examples UStream Channel]
 * Skype: @jeffdavidgordon
 * Twitter Hashtag: [http://twitter.com/#!/search/%23WxTOptContent #WxTOptContent]
+* Live Whiteboard in Person for people to write things they'd like to code (e.g. Bibliography)
 '''References:'''
 * Issues Page: [https://github.com/wet-boew/wet-boew/wiki/Optimal-Content-Examples GitHub wiki page]
 * Demos: [http://wet-boew.github.com/wet-boew/demos/opt-cont/index-eng.html Optimal content examples]
-* Live Whiteboard in Person for people to write things they'd like to code (e.g. Bibliography)
 
 == HTML Data for WET ==
 
