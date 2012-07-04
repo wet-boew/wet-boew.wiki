@@ -31,7 +31,7 @@ Contact Us, Media pages, Proactive Disclosure, Search Results, ...
 === Test of HTML data tools ===
 (URL) jquery extraction tool
 (URL) Live microdata extraction tool
-(URL) Structured Data Linter - 
+(URL) Structured-data.org - 
 
 == Activity 3 ==
 === Optimize the use of metadata in the <head> section ===
