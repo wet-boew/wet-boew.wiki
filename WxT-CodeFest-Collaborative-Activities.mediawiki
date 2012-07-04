@@ -63,8 +63,9 @@ To be determined.
 * Demos: [http://wet-boew.github.com/wet-boew/demos/opt-cont/index-eng.html Optimal content examples]
 
 '''Information for the Dry Run'''
-* Wednesday, July 4, 2012: 1:15pm-3:00pm ET
+* Wednesday, July 4, 2012: '''NOW until 2:45pm'''
 * When 1:15pm rolls around, please visit the Twiddla whitespace whiteboard above.  We will also attempt a live video stream via UStream.
+'''NOW ONLINE!!!'''
 
 == HTML Data for WET ==
 
