@@ -11,4 +11,4 @@ A major goal of the WxT CodeFest is to enable and encourage collaboration on var
 1. **Adam Soltys** (GitHub: [asoltys](https://github.com/asoltys), Twitter: [adamsoltys](http://twitter.com/#!/adamsoltys)) - Public Works and Government Services Canada (Vancouver, British Columbia)
 4. **Nadia Méhu-Jules** (GitHub: [mehujulesn](https://github.com/mehujulesn)) - Aborginal Affairs and Nothern Development Canada (Québec, Québec)
 5. **Ina Teletin** (GitHub: [inateletin](https://github.com/inateletin)) - Canada Revenue Agency (Ottawa, Ontario)
-6. **Solange Sari** (GitHub: [ssari](https://github.com/ssari)) - Policy Horizons Canada (Ottawa, Ontario)
+6. **Solange Sari** (GitHub: [ssari](https://github.com/ssari), Twitter:[solange_sari](https://twitter.com/#!/solange_sari)) - Policy Horizons Canada (Ottawa, Ontario)
