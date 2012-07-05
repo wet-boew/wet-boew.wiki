@@ -15,7 +15,7 @@ Les outils suivants sont recommandés par les responsables des activités collab
 === Clavardoirs ===
 * [http://www.twiddla.com Twiddla]
 ** '''Description :''' A browser based [http://en.wikipedia.org/wiki/Paint_chat clavardage graphique] avec soutien vocal (requiert Java) qui est axé sur la tenue de réunions Web. Offre des clavardoirs qui ne nécessitent pas d'inscription et qui permettent aux participants de dessiner ensemble sur des documents, des pages Web ou des images, en temps réel, pendant qu'ils clavardent.
-** '''Important''' DO NOT click on links in the chat window unless you want it to change the page for everyone. Open those links in a new tab or window instead.
+** '''Important :''' Ne cliquer pas sur des liens dans la fenêtre de conversation à moins que vous voulez le changer la page pour tout le monde. Ouvrir ces liens dans une nouvelle onglet ou fenêtre. 
 ** '''Appareils compatibles :''' ordinateurs de bureau, ordinateurs portatifs et tablettes (peut être difficile à utiliser avec un téléphone intelligent en raison de l'écran de petite taille; dans ce cas, le dessin devrait être limité au quadrant supérieur gauche).
 ** '''Utilisation moyenne de la bande passante&#160;:''' envoi&#160;: '''2 kb/s''', réception&#160;: '''4 kb/s'''
 * [http://beelabs.ca/wxg/ Chatr]
