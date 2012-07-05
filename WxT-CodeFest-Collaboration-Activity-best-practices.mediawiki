@@ -2,7 +2,7 @@ The following are the recommended best practices for leading a collaborative act
 
 == Best practices ==
 
-* Set up a chat room for your activity to enable open questions and dialog with remote participants. Someone should be dedicated to monitoring the chat room at all times during the activity. Please see the [https://github.com/wet-boew/wet-boew/wiki/WxT-CodeFest-Collaboration-Activity-best-practices/_edit#wiki-Chat_rooms chat room recommendations].
+* Set up a chat room for your activity to enable open questions and dialog with remote participants. Someone should be dedicated to monitoring the chat room at all times during the activity. Please see the [https://github.com/wet-boew/wet-boew/wiki/WxT-CodeFest-Collaboration-Activity-best-practices/#wiki-Chat_rooms chat room recommendations].
 * Make sure to a hash tag for your activity and someone tweeting regular updates during your activity. Recommended format for the hash tag is #WxTxxxxxxx.
 * Videographers should be arranged for presentations so it can be streamed live and shared afterwards.
 * For high bandwidth tools (e.g., streamed video or audio), use a wired connection or your own wireless connection (e.g., tethering) to minimize load on the room's wi-fi.
