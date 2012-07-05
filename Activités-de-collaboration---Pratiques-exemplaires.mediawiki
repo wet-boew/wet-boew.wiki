@@ -1,38 +1,38 @@
-The following are the recommended best practices for leading a collaborative activity at WxT CodeFest. These best practices were suggested by the leads of the various collaborative activities. Please feel free to add more best practices.
+Voici les pratiques exemplaires qui sont recommandées pour mener une activité de collaboration lors de la Journée de codage de la Boîte à outils de l'expérience Web (BOEW). Ces pratiques ont été proposées par les responsables des diverses activités de collaboration. N'hésitez pas à en ajouter d'autres.
 
-== Best practices ==
+== Pratiques exemplaires ==
 
-* Set up a chat room for your activity to enable open questions and dialog with remote participants. Someone should be dedicated to monitoring the chat room at all times during the activity. Please see the [https://github.com/wet-boew/wet-boew/wiki/WxT-CodeFest-Collaboration-Activity-best-practices/_edit#wiki-Chat_rooms chat room recommendations].
-* Make sure to a hash tag for your activity and someone tweeting regular updates during your activity. Recommended format for the hash tag is #WxTxxxxxxx.
-* Videographers should be arranged for presentations so it can be streamed live and shared afterwards.
-* For high bandwidth tools (e.g., streamed video or audio), use a wired connection or your own wireless connection (e.g., tethering) to minimize load on the room's wi-fi.
-* Any pamphlets or handouts you provide at the event should also be available online for remote participants.
-* Prepare to give a 2 to 3 minute wrap on your activity on the end of the day.
+* Mettez en place un clavardoir pour votre activité, afin que les participants à distance puissent poser des questions ouvertes et dialoguer. Prévoyez la présence d'une personne chargée d'assurer la surveillance du clavardoir en tout temps durant l'activité. Veuillez aussi vous reporter aux [https://github.com/wet-boew/wet-boew/wiki/Activit%C3%A9s-de-collaboration---Pratiques-exemplaires/#wiki-Clavardoirs recommandations concernant les clavardoirs].
+* Assurez-vous d'avoir un mot-clic pour votre activité et prévoyez la présence d'une personne chargée de gazouiller régulièrement des mises à jour durant votre activité. Le format recommandé pour le mot-clic est #WxTxxxxxxx.
+* Prenez des dispositions afin d'assurer la présence d'un vidéographe pour le visionnement en continu des présentations et le partage de celles-ci par la suite.
+* Pour les outils à large bande passante (p. ex., flux vidéo ou audio en continu), utilisez une connexion filaire ou votre propre connexion sans fil (p. ex., partage de connexion) afin de limiter la charge sur le réseau sans fil de la salle.
+* Tout dépliant ou toute feuille de renseignement que vous distribuez lors de l'activité devrait être accessible en ligne pour les participants à distance.
+* Préparez une récapitulation de 2 à 3 minutes de votre activité, en vue de la présenter à la fin de la journée.
 
-== Recommended tools ==
-The following are the tools that the collaborative activity leads recommend after testing and experimentation during CodeFest dry runs.
+== Outils recommandés ==
+Les outils suivants sont recommandés par les responsables des activités collaboratives, qui les ont mis à l'essai et testés durant les répétitions pour la Journée de codage de la BOEW&#160;: 
 
-=== Chat rooms ===
+=== Clavardoirs ===
 * [http://www.twiddla.com Twiddla]
-** '''Description:''' A browser based [http://en.wikipedia.org/wiki/Paint_chat paint chat] tool with voice support (requires Java) and a focus towards hosting web meetings. Provides registration-free chat rooms that allow its participants to draw together over documents, Web pages, or images in real-time while they chat.
+** '''Description :''' A browser based [http://en.wikipedia.org/wiki/Paint_chat clavardage graphique] avec soutien vocal (requiert Java) qui est axé sur la tenue de réunions Web. Offre des clavardoirs qui ne nécessitent pas d'inscription et qui permettent aux participants de dessiner ensemble sur des documents, des pages Web ou des images, en temps réel, pendant qu'ils clavardent.
 ** '''Important''' DO NOT click on links in the chat window unless you want it to change the page for everyone. Open those links in a new tab or window instead.
-** '''Supported devices:''' Desktops, laptops and tablets (can be difficult to use on smartphones due to the small screens, should keep work to upper left quadrant if smartphones are involved)
-** '''Average bandwidth usage:''' Send: '''2 kb/s''', Receive: '''4 kb/s'''
+** '''Appareils compatibles :''' ordinateurs de bureau, ordinateurs portatifs et tablettes (peut être difficile à utiliser avec un téléphone intelligent en raison de l'écran de petite taille; dans ce cas, le dessin devrait être limité au quadrant supérieur gauche).
+** '''Utilisation moyenne de la bande passante&#160;:''' envoi&#160;: '''2 kb/s''', réception&#160;: '''4 kb/s'''
 * [http://beelabs.ca/wxg/ Chatr]
-** '''Description:''' Simple text chat client.
-** '''Supported devices:''' Desktops, laptops, tablets and smartphones
-** '''Average bandwidth usage:''' Send: '''&lt; 1 kb/s''', Receive: '''&lt; 1 kb/s'''
+** '''Description :''' simple application cliente de clavardage texte.
+** '''Appareils compatibles :''' ordinateurs de bureau, ordinateurs portatifs, tablettes et téléphones intelligents.
+** '''Utilisation moyenne de la bande passante&#160;:''' envoi&#160;: '''&lt; 1 kb/s''', réception&#160;: '''&lt; 1 kb/s'''
 * [http://piratepad.net PiratePad]
-** '''Description:''' [http://en.wikipedia.org/wiki/Paint_chat Etherpad] variant allowing authors to simultaneously edit a text document, and see all of the participants' edits in real-time, with the ability to display each author's text in their own color. There is also a chat box in the sidebar to allow meta communication.
-** '''Supported devices:''' Desktops, laptops, tablets and smartphones
-** '''Average bandwidth usage:''' Send: '''4 kb/s''', Receive: '''4 kb/s'''
-* [http://www.skype.com/ Skype] '''Warning:''' Heavy bandwidth usage. Use sparingly and use a wired connection or your own wireless connection where possible (to avoid slowing down the wi-fi connection).
-** '''Description:''' Communicate by voice, video, and instant messaging over the Internet.
-** '''Average bandwidth usage:''' Send: '''24 kb/s''', Receive: '''295 kb/s'''
+** '''Description :''' variante [http://fr.wikipedia.org/wiki/EtherPad Etherpad] permettant à des auteurs de modifier un document texte simultanément et de voir en temps réel les modifications apportées par tous les participants. Offre également la capacité d'afficher le texte de chaque auteur dans une couleur distincte. La barre latérale comprend également une boîte de clavardage pour une métacommunication.
+** '''Appareils compatibles :''' ordinateurs de bureau, ordinateurs portatifs, tablettes et téléphones intelligents.
+** '''Utilisation moyenne de la bande passante&#160;:''' envoi&#160;: '''4 kb/s''', réception&#160;: '''4 kb/s'''
+* [http://www.skype.com/ Skype] '''Avertissement :''' grande utilisation de la bande passante. Utilisez cette application avec parcimonie, avec une connexion filaire ou, lorsque cela est possible, avec votre propre connexion sans fil (afin d'éviter de ralentir la connexion Wi-Fi).
+** '''Description :''' permet de communiquer par la voix, par vidéo et par messagerie instantanée au moyen d'Internet.
+** '''Utilisation moyenne de la bande passante&#160;:''' envoi&#160;: '''24 kb/s''', réception&#160;: '''295 kb/s'''
 * [http://openetherpad.org Open Etherpad]
-** '''Description:''' [http://en.wikipedia.org/wiki/Paint_chat Etherpad] variant allowing authors to simultaneously edit a text document, and see all of the participants' edits in real-time, with the ability to display each author's text in their own color. There is also a chat box in the sidebar to allow meta communication.
+** '''Description :''' [http://en.wikipedia.org/wiki/Paint_chat Etherpad] variant allowing authors to simultaneously edit a text document, and see all of the participants' edits in real-time, with the ability to display each author's text in their own color. There is also a chat box in the sidebar to allow meta communication.
 
 === Wikis ===
 * [https://github.com/wet-boew/wet-boew/wiki GitHub wiki]
-** '''Description:''' Basic cloud-based wiki built into the GitHub website. Supports numerous wiki syntaxes including MediaWiki, Textile, and Markdown.
-** '''Supported devices:''' Desktops, laptops, tablets and smartphones
+** '''Description :''' wiki infonuagique de base intégré au site Web GitHub. Compatible avec de nombreuses syntaxes wiki, dont MediaWiki, Textile et Markdown.
+** '''Appareils compatibles :''' ordinateurs de bureau, ordinateurs portatifs, tablettes et téléphones intelligents.
