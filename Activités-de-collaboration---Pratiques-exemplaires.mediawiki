@@ -15,9 +15,10 @@ The following are the tools that the collaborative activity leads recommend afte
 === Chat rooms ===
 * [http://www.twiddla.com Twiddla]
 ** '''Description:''' A browser based [http://en.wikipedia.org/wiki/Paint_chat paint chat] tool with voice support (requires Java) and a focus towards hosting web meetings. Provides registration-free chat rooms that allow its participants to draw together over documents, Web pages, or images in real-time while they chat.
+** '''Important''' DO NOT click on links in the chat window unless you want it to change the page for everyone. Open those links in a new tab or window instead.
 ** '''Supported devices:''' Desktops, laptops and tablets (can be difficult to use on smartphones due to the small screens, should keep work to upper left quadrant if smartphones are involved)
 ** '''Average bandwidth usage:''' Send: '''2 kb/s''', Receive: '''4 kb/s'''
-* [http://beelabs.ca/Chatr/wxg Chatr]
+* [http://beelabs.ca/wxg/ Chatr]
 ** '''Description:''' Simple text chat client.
 ** '''Supported devices:''' Desktops, laptops, tablets and smartphones
 ** '''Average bandwidth usage:''' Send: '''&lt; 1 kb/s''', Receive: '''&lt; 1 kb/s'''
@@ -28,8 +29,10 @@ The following are the tools that the collaborative activity leads recommend afte
 * [http://www.skype.com/ Skype] '''Warning:''' Heavy bandwidth usage. Use sparingly and use a wired connection or your own wireless connection where possible (to avoid slowing down the wi-fi connection).
 ** '''Description:''' Communicate by voice, video, and instant messaging over the Internet.
 ** '''Average bandwidth usage:''' Send: '''24 kb/s''', Receive: '''295 kb/s'''
+* [http://openetherpad.org Open Etherpad]
+** '''Description:''' [http://en.wikipedia.org/wiki/Paint_chat Etherpad] variant allowing authors to simultaneously edit a text document, and see all of the participants' edits in real-time, with the ability to display each author's text in their own color. There is also a chat box in the sidebar to allow meta communication.
 
 === Wikis ===
 * [https://github.com/wet-boew/wet-boew/wiki GitHub wiki]
-** '''Description:''' Basic cloud-based wiki build into the GitHub website. Supports numerous wiki syntaxes including MediaWiki, Textile, and Markdown.
+** '''Description:''' Basic cloud-based wiki built into the GitHub website. Supports numerous wiki syntaxes including MediaWiki, Textile, and Markdown.
 ** '''Supported devices:''' Desktops, laptops, tablets and smartphones
