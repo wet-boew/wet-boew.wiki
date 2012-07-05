@@ -11,4 +11,4 @@ h2[fr]. Wiki du projet de la BOEW
 
 [fr]* "Calendrier d'essai des sous-projets (v3.0)":https://github.com/wet-boew/wet-boew/wiki/Calendrier-d%27essai-des-sous-projets-%28v3.0%29
 * "Journée de codage de la BOEW":https://github.com/wet-boew/wet-boew/wiki/Journ%C3%A9e-de-codage-de-la-BOEW
-* "Conditions régissant l'utilisation":https://github.com/wet-boew/wet-boew/wiki/Conditions-r%C3%A9gissant-l%27utilisation
+* "Conditions régissant l'utilisation":http://www.sct.gc.ca/ws-nw/wet-boew/conditions
