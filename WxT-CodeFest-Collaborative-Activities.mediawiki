@@ -74,7 +74,7 @@ To be determined.
 
 == HTML Data for WET ==
 
-'''Lead:''' Marie-Claude Côté (GitHub: [https://github.com/jmccote @mccote], Twitter: [http://twitter.com/#!/mccote @mccote]) - Treasury Board of Canada Secretariat (Ottawa / Ontario)
+'''Lead:''' Marie-Claude Côté (GitHub: [https://github.com/jmccote @mccote], Twitter: [http://twitter.com/#!/mccote @mccote]) & Kristina Aston (GitHub: [https://github.com/krisaston @krisaston], Twitter: [http://twitter.com/#!/krisaston @krisaston]) - Treasury Board of Canada Secretariat (Ottawa / Ontario)
 
 '''Description:''' Explore how best to implement [http://www.w3.org/TR/html-data-guide/ HTML data] (e.g., [http://www.w3.org/TR/microdata/ Microdata], [http://www.w3.org/TR/rdfa-core/ RDFa Core 1.1], [http://www.w3.org/TR/rdfa-lite/ RDFa Lite 1.1], etc.) in WET, including applying HTML data to the core template as well as different page types (e.g., news releases, contact us pages, proactive disclosure pages).
 
