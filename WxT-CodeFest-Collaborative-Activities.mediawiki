@@ -47,18 +47,27 @@ To be determined.
 * Twitter hashtag: [http://twitter.com/#!/search/%23WxTNewIdeas #WxTNewIdeas]
 
 
-== Optimal Content Examples ==
+== Optimal Content Examples / GC Style Guide ==
+'''(This will be a Remote Friendly Activity)'''
 
 '''Lead:''' Jeff Gordon (GitHub: [https://github.com/jeffdavidgordon @jeffdavidgordon], Twitter: [http://twitter.com/#!/jeffdavidgordon @jeffdavidgordon], Skype: @jeffdavidgordon) - Royal Canadian Mounted Police (Ottawa / Ontario)
 
-'''Description:''' Review and enhance the optimal content examples.  Add new examples, review and correct existing ones.  Anything to make web publishers life easier through examples.
+'''Description:''' Review and enhance the optimal content examples and GC Style Guide.  Add new examples, review and correct existing ones.  Anything to make web publishers life easier through examples and best practices.
+
+'''For Remote Users:'''
+* Install Skype and signup for a user name.
+* Add @jeffdavidgordon as a contact (indicate in the request it's for CodeFest) and you'll be joined in via a Skype conference call.
+
+'''Twitter Examples Challenge'''
+* Tweet ideas for examples you'd like to see with hashtag #WxTOptContent (e.g. Bibliography example)
 
 '''Workspaces:'''
 * Whiteboard (Primary Workspace): [http://www.twiddla.com/869748 Twiddla] 
-* Live Video Stream: [http://www.ustream.tv/channel/wxt-codefest-optimal-content-examples UStream Channel]
 * Skype: @jeffdavidgordon
-* Twitter Hashtag: [http://twitter.com/#!/search/%23WxTOptContent #WxTOptContent]
-* Live Whiteboard in Person for people to write things they'd like to code (e.g. Bibliography)
+
+'''Alternate Webcam (if bandwidth available)
+* Live Video Stream: [http://www.ustream.tv/channel/wxt-codefest-optimal-content-examples UStream Channel]
+
 '''References:'''
 * Issues Page: [https://github.com/wet-boew/wet-boew/wiki/Optimal-Content-Examples GitHub wiki page]
 * Demos: [http://wet-boew.github.com/wet-boew/demos/opt-cont/index-eng.html Optimal content examples]
