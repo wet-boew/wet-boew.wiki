@@ -27,6 +27,8 @@ Volunteers are needed to ensure [http://wet-codefest-boew.eventbrite.com/ WxT Co
 # '''Simon Piche''' (GitHub: [https://github.com/piches @piches], Twitter: [https://twitter.com/#!/piche_simon @piche_simon]) -  Transport Canada (Ottawa / Ontario)
 # '''Rebecca Blake''' (GitHub: [https://github.com/piches @rebeccablake], Twitter: [https://twitter.com/#!/rebecca_blake @rebecca_blake]) -  Take down
 # '''Gordon Guest''' (GitHub: [https://github.com/sonofxavier @sonofxavier], Twitter: tba -  Take down
+# '''Sage Cram''' (GitHub: [https://github.com/sagecram @sagecram], Twitter: [http://twitter.com/#!/sagecram @sagecram]) - Service Canada (Ottawa, Ontario)
+
 == Registration (11:45 - 6:00) ==
 ===Activities===
 # Greet and register attendees
@@ -74,6 +76,8 @@ Volunteers are needed to ensure [http://wet-codefest-boew.eventbrite.com/ WxT Co
 # '''Simon Piche''' (GitHub: [https://github.com/piches @piches], Twitter: [https://twitter.com/#!/piche_simon @piche_simon]) -  Transport Canada (Ottawa / Ontario)
 # '''Rebecca Blake''' (GitHub: [https://github.com/piches @rebeccablake], Twitter: [https://twitter.com/#!/rebecca_blake @rebecca_blake]) -  4 pm - 6 pm
 # '''Michel Gendron''' (GitHub: [https://github.com/Michel-Gendron @Michel-Gendron], Twitter: [https://twitter.com/#!/MichelGendron5 @MichelGendron5]) -  Statistics Canada
+# '''Sage Cram''' (GitHub: [https://github.com/sagecram @sagecram], Twitter: [http://twitter.com/#!/sagecram @sagecram]) - Service Canada (Ottawa, Ontario)
+
 
 ==Videographers / Photographers (12:00 - 6:00)==
 ===Activities===
