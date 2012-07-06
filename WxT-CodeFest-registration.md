@@ -23,3 +23,4 @@ A major goal of the WxT CodeFest is to enable and encourage collaboration on var
 15. **Martha McLean** Twitter: [@mjmclean] (http://twitter.com/#!/mjmclean) - Foreign Affairs and International Trade Canada (Ottawa, Ontario)
 16. **Steve Hume** (GitHub [@steve-h](https://github.com/steve-h), Twitter: [@stevehume](http://twitter.com/#!/stevehume)) - Steve Hume, consultant (Ottawa, Ontario)
 17. **Calvin Rodo** (GitHub: [@CalvinRodo](https://github.com/CalvinRodo), Twitter: [@CalvinR](http://twitter.com/#!/calvinr)) - Human Resources and Skills Development Canada (Ottawa, Ontario)
+18. **Yuri Natchetoi** (GitHub: [@Natchetoi](https://github.com/Natchetoi), Twitter: [@YuriNatchetoi](http://twitter.com/#!/yurinatchetoi)) - Bank of Canada (Ottawa, Ontario)
