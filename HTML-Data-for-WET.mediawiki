@@ -4,9 +4,7 @@ Explore how best to implement [http://www.w3.org/TR/html-data-guide/ HTML data] 
 === What it this? ===
 The Web has evolved in such a way that metadata is now being applied to component pieces on Web pages and Web applications, rather than metadata applied to entire Web pages.
 
-(HTML5 presentation)
-
-Web metadata has been mandatory in the GC since 1996. The Standard on Metadata mandates the use of Dublin Core metadata, and the Standard on Web Interoperability mandates the use of HTML data. 
+Web metadata has been mandatory in the GC since 1996. The Standard on Metadata mandates the use of Dublin Core metadata, and the Standard on Web Interoperability mandates the use of HTML data.
 
 === Why is this important? ===
 One of the ways this component metadata is used by search engines to provide refined search results.
@@ -14,97 +12,46 @@ One of the ways this component metadata is used by search engines to provide ref
 WET templates are being created for different aspects and components of GC websites, such as proactive disclosure pages. GC websites also have procurement and contract pages, RFP pages, search results, contact us pages, and other types of pages on which component metadata could be leveraged.
 
 The goals of this session are to:
-* 1. build requirements for HTML data into WET templates in order to facilitate the mandatory implementation
-* 2. develop WET templates with common metadata and attributes (fields & for each field, data type & format) for various types of pages, e.g. Proactive Disclosure, Contact Us, Search Results, etc.
-* 3. explore HTML data-related projects for the Web Interoperability WG
+# build requirements for HTML data into WET templates in order to facilitate the mandatory implementation
+# develop WET templates with common metadata and attributes (fields & for each field, data type & format) for various types of pages, e.g. Proactive Disclosure, Contact Us, Search Results.
+# explore HTML data-related projects for the Web Interoperability WG
 
-The result of this activity is to:
-* 1. deliver a Proactive Disclosure template with common metadata and attributes (fields & for each field, data type & format)
-(Link to Googledocs)
+The results of this activity is to:
+# deliver a Proactive Disclosure template with common metadata and attributes (fields & for each field, data type & format)
+# develop projects the forthcoming Web Interoperability WG will take on
 
-== Activity 1 ==
-Branching the core WET template to develop a common Proactive Disclosure template with HTML data (microdata) metadata elements and attributes.
+=== Activity ===
+This is a two-part activity with a mix of brainstorm talk and tech:
 
-== Instructions to participate ==
+* 1. Brainstorming on HTML data-related projects that the Web Interoperability WG will take on.
 
-Local
-* GitHub wiki
-*
+Project ideas to date:
+* Investigate and test HTML data extraction tools
+* Optimize the use of metadata in the head & body section of pages
+* What HTML data syntax should the GC use? Why? Pros & Cons.
+:[http://www.w3.org/TR/microdata/ HTML Microdata - W3C]
+:[http://www.w3.org/TR/rdfa-core/ RDFa Core 1.1 - W3C]
+:[http://www.w3.org/TR/rdfa-lite/ RDFa Lite 1.1 - W3C]
+* What HTML data schemas should the GC use? Why? For what pages? Pros & Cons.
+:[http://www.schema.org Schema.org]
+* What HTML data should be applied to other page types (e.g., news pages, contact us)
+:Using the Web Usability standard Web Page Types, developing HTML data and attributes for the GC Standard Page types
+* ... other ideas... 
 
-Remote participants
-* Twidla URL
+* 2. Develop a common Proactive Disclosure template with HTML data (microdata) metadata elements and attributes.
+Some work has already been done on this:
+[https://docs.google.com/document/d/1m8W4TGObkPlBrn0pyDdvpZmjvQrrA2Eu5KfoRjGG9TU/edit DRAFT Proactive Disclosure Common Schema]
 
-CodeFest best practices
-* URL
+== Logistics ==
+Participate! This collaborative activity is a mix of talk and technical, so conceptual thinkers, developers and everyone in-between is welcome to help work on developing HTML data in the GC.
 
-== Discussion Question 1: What syntax should we use? ==
+Local collaborators:
+* [https://github.com/wet-boew/wet-boew/wiki/WxT-CodeFest-Collaborative-Activities#wiki-HTML_Data_for_WET WET GitHub wiki]
+* [https://docs.google.com/document/d/1m8W4TGObkPlBrn0pyDdvpZmjvQrrA2Eu5KfoRjGG9TU/edit DRAFT Proactive Disclosure Common Schema] Google Docs
 
-{|
-! Syntax
-! Pros
-! Cons
-|-
-| [http://www.w3.org/TR/microdata/ HTML Microdata - W3C]
-|
-|
-|-
-| [http://www.w3.org/TR/rdfa-core/ RDFa Core 1.1 - W3C]
-|
-|
-|-
-| [http://www.w3.org/TR/rdfa-lite/ RDFa Lite 1.1 - W3C]
-|
-|
-|}
-
-== Question 2: What schema should we use? ==
-
-{|
-! Schema
-! Pros
-! Cons
-|-
-| [http://www.schema.org Schema.org]
-|
-|
-|-
-| 
-|
-|
-|}
-
-== Question 3: What HTML data should we apply to the core WET template? ==
-
-{|
-! Part of the template
-! Schema properties
-! Example
-|-
-| 
-|
-|
-|-
-| 
-|
-|
-|}
-
-== Question 4: What HTML data should we apply to other page types (e.g., news pages, contact us, proactive disclosure)? ==
-
-=== Page type 1 ===
-{|
-! Part of the page
-! Schema properties
-! Example
-|-
-| 
-|
-|
-|-
-| 
-|
-|
-|}
+Remote collaborators:
+* [http://www.twidla.com/xxxx Twidla workspace]
+* [https://docs.google.com/document/d/1m8W4TGObkPlBrn0pyDdvpZmjvQrrA2Eu5KfoRjGG9TU/edit DRAFT Proactive Disclosure Common Schema] Google Docs
 
 == References ==
 * [http://www.w3.org/TR/html-data-guide/ HTML data guide - W3C]
