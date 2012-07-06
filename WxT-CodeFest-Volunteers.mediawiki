@@ -52,7 +52,6 @@ Volunteers are needed to ensure [http://wet-codefest-boew.eventbrite.com/ WxT Co
 ====Laptop/Desktop====
 # '''Paul Jackson''' (GitHub: [https://github.com/pjackson28 @pjackson28], Twitter: [http://twitter.com/#!/pjackson28 @pjackson28]) - Treasury Board Secretariat (Ottawa, Ontario)
 # '''Laurent Goderre''' (GitHub: [https://github.com/LaurentGoderre @LaurentGoderre], Twitter: [http://twitter.com/#!/LaurentGoderre @LaurentGoderre]) - Treasury Board Secretariat (Ottawa, Ontario)
-# '''Roch Lambert''' (GitHub: [https://github.com/rlambert27 @rlambert27], Twitter: [http://twitter.com/#!/rlambert27 @rlambert27]) - Human Resources and Skills Development Canada (Gatineau, Quebec) 
 
 ====Git/GitHub====
 # '''Paul Jackson''' (GitHub: [https://github.com/pjackson28 @pjackson28], Twitter: [http://twitter.com/#!/pjackson28 @pjackson28]) - Treasury Board Secretariat (Ottawa, Ontario)
