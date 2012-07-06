@@ -15,30 +15,15 @@ WET templates are being created for different aspects and components of GC websi
 
 The goals of this session are to:
 * 1. build requirements for HTML data into WET templates in order to facilitate the mandatory implementation
-* 2. encourage community members to discuss the transition from Dublin Core metadata to HTML data
+* 2. develop WET templates with common metadata and attributes (fields & for each field, data type & format) for various types of pages, e.g. Proactive Disclosure, Contact Us, Search Results, etc.
+* 3. explore HTML data-related projects for the Web Interoperability WG
 
 The result of this activity is to:
-* 1. push metadata element attributes into the core WET templates.
+* 1. deliver a Proactive Disclosure template with common metadata and attributes (fields & for each field, data type & format)
+(Link to Googledocs)
 
 == Activity 1 ==
-=== Card Sorting === 
-Web page types (standard types from Standard on Web Usability)
-
-Contact Us, Media pages, Proactive Disclosure, Search Results, ...
-* what metadata elements do you have on your Web pages?
-* what attributes do the metadata elements require?
-* Adding the attributes into the core WET template
-
-== Activity 2 ==
-=== Test of HTML data tools ===
-(URL) jquery extraction tool
-(URL) Live microdata extraction tool
-(URL) Structured-data.org - 
-
-== Activity 3 ==
-=== Optimize the use of metadata in the <head> section ===
-
-Discuss the optimization of metadata applied in <head> and <body> sections.
+Branching the core WET template to develop a common Proactive Disclosure template with HTML data (microdata) metadata elements and attributes.
 
 == Instructions to participate ==
 
