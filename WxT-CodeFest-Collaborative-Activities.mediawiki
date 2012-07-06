@@ -65,7 +65,7 @@ To be determined.
 * Whiteboard (Primary Workspace): [http://www.twiddla.com/869748 Twiddla] 
 * Skype: @jeffdavidgordon
 
-'''Alternate Webcam (if bandwidth available)
+'''Alternate Webcam (if bandwidth available)'''
 * Live Video Stream: [http://www.ustream.tv/channel/wxt-codefest-optimal-content-examples UStream Channel]
 
 '''References:'''
