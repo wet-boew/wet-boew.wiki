@@ -15,10 +15,11 @@ h2. Display enhancement features
 |Charts and graphs support|Use the new table parser|10%|WET v3.0|Development in progress for the new table parser|
 |/2.Custom typography|Returning to active status|/2.TBD|/2.WET v3.1|/2.|
 |Will use WebFonts|
-|/2.CSS Grid System|*DONE:* Move entirely to media queries (no JS)|/2.20%|/2.April 30, 2012|/2.In testing|
+|/3.CSS Grid System|*DONE:* Move entirely to media queries (no JS)|/3.20%|/3.April 30, 2012|/2.In testing|
 |*DONE:* Include mobile viewports|
+|Integrate BootStrap|
 |/2.Lightbox effect|*DONE:* Returning to active status|/2.n/a|/2.WET v3.0|/2.|
-|*DONE:* Will use FancyBox|
+|Will use ColorBox|
 |/2.Mathematical/scientific formula display|*DONE:* Returning to active status|/2.95%|/2.WET v3.0|/2.Performance issues need to be addressed.|
 |*DONE:* Will use MathJax, relying on MathJax CDN|
 |Progress bar|Use HTML5 progress element with a 3rd party progress bar polyfill|80%|WET v3.0||
@@ -37,7 +38,7 @@ h2. Form interface features
 |Project will be sunset|
 |/2.Deselectable radio buttons|*DONE:* Being merged into the core (need to investigate appropriate HTML5 attributes)|/2.100%|/2.June 28, 2012|/2.Loaded globally through settings.js.|
 |*DONE:* Project will be sunset|
-|Form enhancement|PPDF (Progresive Form Field Disclosure) first release|TBD|WET v3.0|On hold|
+|Form enhancement|PPDF (Progressive Form Field Disclosure) first release|TBD|WET v3.0|On hold|
 |Form validation|*DONE:* Add mobile support|10%|June 25, 2012|In testing|
 |Slider control|Will use HTML5 input type=”range” with slider polyfill|80%|WET v3.0||
 
@@ -76,7 +77,7 @@ h2. Navigation enhancement
 |Floating toolbar|No changes necessary|0%|WET v3.0||
 |/2.Menu bar|*DONE:* Adding mobile support.|/2.50%|/2.May 11, 2012|/2.In testing. HTML5 elements not implemented yet (may not be needed).|
 |*DONE:* Support for Horizontal sub-menu dropped|
-|Open new window/tab|Project will be discontinued|100%|WET v3.0||
+|Open new window/tab|*DONE:* Project will be discontinued|100%|WET v3.0||
 |Slide out tab widget|No changes necessary|0%|WET v3.0||
 |/2.Tabbed interface|*DONE:* Adding mobile support.|/2.0%|/2.May 11, 2012|/2.In testing. Coda slider and Panorama not merged in yet.|
 |Merging in Coda slider and Panorama|
