@@ -210,12 +210,12 @@ Check the examples
 
 '''Lead:''' Mario Bonito (GitHub: [https://github.com/masterbee @masterbee], Twitter: [https://twitter.com/activerecursion @activerecursion] - Transport Canada (Ottawa / Ontario)
 
-'''Description:''' This workshop will attempt to create a variant of the calendar plugin from ground up. Participants will be working hands-on to discover and explore the new capabilities and intricacies of W.E.T 3.0 plugin development environment. 
+'''Description:''' This workshop will attempt to create a variant of the calendar plugin from ground up. Participants will be working hands-on discovering and exploring the new capabilities and intricacies of W.E.T 3.0 plugin development environment. 
 
 '''Things you will get:''' 
 * A historic view of the evolution of the PE Object from W.E.T 1.0 till now.
 * A better understanding of the differences between W.E.T v2.3 and v3.0 (JavaScript framework only)
-* Hands on experiences the mechanics of a W.E.T 3.0 plugin development process (PDP) 
+* Experience with the mechanics of a W.E.T 3.0 plugin development process (PDP) 
 * Exposure to various level of jQuery development from basic to advanced
 * A great opportunity to network with other W.E.T JavaScript enthusiasts
 
