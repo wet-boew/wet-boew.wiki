@@ -1,5 +1,6 @@
 == Description ===
-Explore how best to implement [http://www.w3.org/TR/html-data-guide/ HTML data] (e.g., [http://www.w3.org/TR/microdata/ Microdata], [http://www.w3.org/TR/rdfa-core/ RDFa Core 1.1 - W3C], [http://www.w3.org/TR/rdfa-lite/ RDFa Lite 1.1 - W3C], etc.) in WET, including applying HTML data to the core template as well as different page types (e.g., news releases, contact us pages, proactive disclosure pages). '''Twitter hashtag:''' [http://twitter.com/#!/search/%23WxtHTMLdata #WxtHTMLdata]
+Explore how best to implement [http://www.w3.org/TR/html-data-guide/ HTML data] (e.g., [http://www.w3.org/TR/microdata/ Microdata], [http://www.w3.org/TR/rdfa-core/ RDFa Core 1.1 - W3C], [http://www.w3.org/TR/rdfa-lite/ RDFa Lite 1.1 - W3C], etc.) in WET, including applying HTML data to the core template as well as different page types (e.g., news releases, contact us pages, proactive disclosure pages).<br>
+'''Twitter hashtag:''' [http://twitter.com/#!/search/%23WxtHTMLdata #WxtHTMLdata]
 
 === What it this? ===
 The Web has evolved in such a way that metadata is now being applied to component pieces on Web pages and Web applications, rather than metadata applied to entire Web pages.
@@ -21,10 +22,10 @@ The results of this activity is to:
 # develop projects the forthcoming Web Interoperability WG will take on
 
 === Activity ===
-This is a two-part activity with a mix of brainstorm talk and tech:
+This is a two-part activity with a mix of brainstorm talk and tech:<br>
 
-* 1. Brainstorming on HTML data-related projects that the Web Interoperability WG will take on.
 
+1. Brainstorming on HTML data-related projects that the Web Interoperability WG will take on.
 Project ideas to date:
 * Investigate and test HTML data extraction tools
 * Optimize the use of metadata in the head & body section of pages
@@ -36,9 +37,9 @@ Project ideas to date:
 :[http://www.schema.org Schema.org]
 * What HTML data should be applied to other page types (e.g., news pages, contact us)
 :Using the Web Usability standard Web Page Types, developing HTML data and attributes for the GC Standard Page types
-* ... other ideas... 
+* ... other ideas ... 
 
-* 2. Develop a common Proactive Disclosure template with HTML data (microdata) metadata elements and attributes.
+2. Develop a common Proactive Disclosure template with HTML data (microdata) metadata elements and attributes.
 Some work has already been done on this:
 [https://docs.google.com/document/d/1m8W4TGObkPlBrn0pyDdvpZmjvQrrA2Eu5KfoRjGG9TU/edit DRAFT Proactive Disclosure Common Schema]
 
@@ -55,7 +56,7 @@ Local collaborators:
 * [https://docs.google.com/document/d/1m8W4TGObkPlBrn0pyDdvpZmjvQrrA2Eu5KfoRjGG9TU/edit DRAFT Proactive Disclosure Common Schema] Google Docs
 
 Remote collaborators:
-* [http://www.twiddla.com/xxxx Twiddla workspace]  Note: Room number to be specified before session gets started.
+* [http://www.twiddla.com/xxxx Twiddla workspace] -- Note: Room number to be specified before session gets started.
 * [https://docs.google.com/document/d/1m8W4TGObkPlBrn0pyDdvpZmjvQrrA2Eu5KfoRjGG9TU/edit DRAFT Proactive Disclosure Common Schema] Google Docs
 
 == References ==
