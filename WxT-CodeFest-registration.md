@@ -25,3 +25,4 @@ A major goal of the WxT CodeFest is to enable and encourage collaboration on var
 17. **Calvin Rodo** (GitHub: [@CalvinRodo](https://github.com/CalvinRodo), Twitter: [@CalvinR](http://twitter.com/#!/calvinr)) - Human Resources and Skills Development Canada (Ottawa, Ontario)
 18. **Yuri Natchetoi** (GitHub: [@Natchetoi](https://github.com/Natchetoi), Twitter: [@YuriNatchetoi](http://twitter.com/#!/yurinatchetoi)) - Bank of Canada (Ottawa, Ontario)
 19. **Thomas Craig** (GitHub: [@thomascraig](https://github.com/thomascraig), Twitter: [@thomascraig](http://twitter.com/#!/thomascraig)) - Veterans Affairs Canada (Charlottetown, PE)
+20. **David Berman** (GitHub: [@davidberman](https://github.com/davidberman), Twitter: [@davidberman](http://twitter.com/#!/davidberman)) - [David Berman Communications](http://www.davidberman.com) (Ottawa, ON)
