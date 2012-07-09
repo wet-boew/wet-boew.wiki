@@ -104,11 +104,11 @@ To be determined.
 
 '''Lead:''' William Hearn (GitHub: [https://github.com/sylus @sylus], Twitter: [http://twitter.com/#!/william_hearn @william_hearn] - Statistics Canada (Ottawa / Ontario)
 
-'''Description:''' Evaluate and improve various UX aspects from the Drupal Distribution. 
+'''Description:''' Evaluate and improve various Features and UX aspects from the Drupal Distribution. This activity will start with a presentation highlighting what Drupal is and its various aspects. Then there will be a live demo on the current state of the Distribution which will highlight some of the various improvements that have been integrated. Next will be a Workshop which will discuss how to build an app in Drupal from start to finish. Finally work will switch gears to fixing problems that still persist in the issue queue. In addition it should be noted that help will be provided throughout the day on how to work with and develop with Drupal. Visit our website for this event at: [https://codefest.openplus.ca Drupal Session Website].
 
 '''Workspaces:'''
+* [https://codefest.openplus.ca Drupal Session Website]
 * [https://github.com/wet-boew/wet-boew-drupal/tree GitHub repository/branch]
-* TBD
 
 '''References:'''
 * [http://www.drupal.org Drupal.org]
@@ -119,11 +119,10 @@ To be determined.
 
 '''Lead:''' William Hearn (GitHub: [https://github.com/sylus @sylus], Twitter: [http://twitter.com/#!/william_hearn @william_hearn] - Statistics Canada (Ottawa / Ontario)
 
-'''Description:''' Evaluate how best SASS + Compass can be utilized in WET with a focus on the Grid System. 
+'''Description:''' Evaluate how best SASS + Compass can be utilized in WET with a focus on the Grid System. While I admit to only being moderately proficient in this area it is my hope that I could get some more collaborators and possibly experienced designers to help out. I would love after this activity to have a solid battle plan for how a new grid system might work without the need for the many presentation classes that are currently employed. For people that are new to SASS I can provide a quick overview and explain what SASS is and why when combined with COMPASS it can help save you time and make your css far more reusable and organized. This event will be held next to the Drupal session as I am also participating in that activity as a lead. ^_^
 
 '''Workspaces:'''
 * [https://github.com/wet-boew/wet-boew/tree GitHub repository/branch]
-* TBD
 
 '''References:'''
 * [http://sass-lang.com/ SASS]
@@ -223,4 +222,3 @@ Check the examples
 
 '''Workspaces:'''
 * [https://github.com/masterbee/wet-boew/tree/calendar-plugin GitHub repository/branch]
-
