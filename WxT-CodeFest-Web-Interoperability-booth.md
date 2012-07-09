@@ -1,3 +1,7 @@
+_Lien vers la page en français: [Kiosque de l'interopérabilité Web] (https://github.com/wet-boew/wet-boew/wiki/Kiosque-de-l%27interop%C3%A9rabilit%C3%A9-Web)_
+
+***
+
 The Government of Canada is committed to ensuring the re-use and portability of GC information and data across websites, and mobile devices.
 
 ### Web Interoperability in the GC
