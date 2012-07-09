@@ -5,4 +5,5 @@
 * [WxT CodeFest registration](https://github.com/wet-boew/wet-boew/wiki/WxT-CodeFest-registration)
 * [WxT CodeFest remote participant registration](https://github.com/wet-boew/wet-boew/wiki/WxT-CodeFest-remote-participant-registration)
 * [WxT CodeFest Volunteers](https://github.com/wet-boew/wet-boew/wiki/WxT-CodeFest-Volunteers)
+* [WxT CodeFest Web Interoperability booth]((https://github.com/wet-boew/wet-boew/wiki/WxT-CodeFest-Web-Interoperability-booth)
 * [How to prepare your computer or mobile device for WxT CodeFest](https://github.com/wet-boew/wet-boew/wiki/How-to-prepare-your-computer-or-mobile-device-for-WxT-CodeFest)
