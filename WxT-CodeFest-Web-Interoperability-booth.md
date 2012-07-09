@@ -1,5 +1,4 @@
 _Lien vers la page en français: [Kiosque de l'interopérabilité Web] (https://github.com/wet-boew/wet-boew/wiki/Kiosque-de-l%27interop%C3%A9rabilit%C3%A9-Web)_
-
 ***
 
 The Government of Canada is committed to ensuring the re-use and portability of GC information and data across websites, and mobile devices.
@@ -25,17 +24,17 @@ There are several shared GC policies linking Web interoperability and metadata:
 * Standard on Web Interoperability
 * [Standard on Geospatial Data](http://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=16553)
 * [Web Experience Toolkit] (http://www.tbs-sct.gc.ca/ws-nw/wa-aw/wet-boew/index-eng.asp)
-* [Information Management Protocols (IMP)](http://www.gcpedia.gc.ca/wiki/Information_Management_Protocols) Note: internal GC site
+* [Information Management Protocols (IMP)](http://www.gcpedia.gc.ca/wiki/Information_Management_Protocols) Note: Internal GC site
 
 ### Collaborate!
 
 * Web Interoperability Working Group
 
-As part of the implementation of the _Standard on Web Interoperability_, a new Web Interoperability Working Group will be created in the summer 2012. Sign up on GCPEDIA!
+As part of the implementation of the _Standard on Web Interoperability_, a new Web Interoperability Working Group will be created in the summer 2012. Contact the [Web Standards Office](http://www.tbs-sct.gc.ca/ws-nw/wc-cw/cwso-cbnw/index-eng.asp) to express your interest!
 
 * Metadata Working Group
 
-The Metadata Working Group develops GC metadata across domains (Web, search, data, e-learning) and develops metadata element sets, application profiles, and implementation guides. The Metadata WG contributes to search, interoperability and information architecture domains. More information on GCPEDIA!
+The Metadata Working Group develops GC metadata across domains (Web, search, data, e-learning) and develops metadata element sets, application profiles, and implementation guides. The Metadata WG contributes to search, interoperability and information architecture domains. For more information, contact the [Information Management Division](mailto:im-gi@tbs-sct.gc.ca) or visit the Working Group's pages on GCPEDIA: [http://www.gcpedia.gc.ca/wiki/Metadata_Working_Group_-_EIA](http://www.gcpedia.gc.ca/wiki/Metadata_Working_Group_-_EIA)  Note: Internal GC site
 
 * [TBS Web Standards Office] (http://www.tbs-sct.gc.ca/ws-nw/index-eng.asp)
 
