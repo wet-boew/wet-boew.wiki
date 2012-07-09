@@ -1,0 +1,74 @@
+''Link to the English page: [https://github.com/wet-boew/wet-boew/wiki/HTML-Data-for-WET HTML Data for Wet]''
+<hr>
+
+== Description ===
+Venez explorer les meilleurs façons de mettre en œuvre dans le BOEW les [http://www.w3.org/TR/html-data-guide/ données HTML] (par exemple : [http://www.w3.org/TR/microdata/ Microdonnées], [http://www.w3.org/TR/rdfa-core/ RDFa Core 1.1 du W3C], [http://www.w3.org/TR/rdfa-lite/ RDFa Lite 1.1 du W3C], etc.). Ceci inclut l’utilisation des données HTML autant dans les gabarits principaux que sur différents types de page Web (par exemple : communiqués de presses, pages Contactez-nous, pages de divulgation proactive). <br>
+'''Mot-clé Twitter :''' [http://twitter.com/#!/search/%23WxtHTMLdata #WxtHTMLdata]
+
+=== Mais qu’est-ce que c’est ? ===
+Le Web a évolué de façon telle que les métadonnées peuvent maintenant décrire des composantes de pages et d’applications Web plutôt que de simplement décrire une page complète. Le niveau de granularité des descriptions s’en trouve ainsi plus détaillé. 
+
+Les métadonnées pour le Web sont obligatoires au GC depuis 1996. La Norme sur les métadonnées requiert l’utilisation de l’ensemble de métadonnées Dublin Core; de son côté, la Norme sur l’interopérabilité du Web requiert l’utilisation des microdonnées. 
+
+=== Mais pourquoi est-ce important? ===
+Les moteurs de recherche utilisent de plus en plus les données HTML pour fournir des résultats de recherche plus précis.
+
+Les gabarits de la BOEW sont créés pour différents aspects et composantes des sites Web du GC, comme par exemple les pages de divulgation proactives. D’autres pages communes à la grandeur du GC incluent les pages sur les approvisionnements et les contrats, les pages sur les demandes de propositions (DP), les pages Contactez-nous, et autres types de pages pour lesquelles les données HTML pour être exploitées. 
+
+Les buts de cette séance sont :
+# déterminer les exigences en matière de données HTML pour les gabarits de la BOEW, dans le but de faciliter leur mise en œuvre obligatoire 
+# développer des gabarits de la BOEW contenant des métadonnées et attributs communs (champs & pour chaque champ, le type de données et son format) pour différents types de pages Web, comme par exemple les pages de divulgation proactive, les pages Contactez-nous, les pages de résultats de recherche, etc. 
+# explorer les projets ayant trait aux données HTML pour en informer le futur Groupe de travail sur l’interopérabilité Web
+
+Les résultats attendus de cette activité sont :
+# un gabarit pour les pages de divulgation proactive contenant des métadonnées et attributs communs (champs & pour chaque champ, le type de données et son format)  
+# une liste de projets pour considération par le futur Groupe de travail sur l’interopérabilité du Web. 
+
+=== Mais quelles sont les activités de cette séance?===
+Cette séance comporte une activité en deux parties; un mélange de discussions de type remue-méninge et de la technologie :<br>
+
+1. Remue-méninge au sujet d’une liste de projets pour considération par le futur Groupe de travail sur l’interopérabilité.
+Les idées de projets suivantes ont été soulevées :
+* Investiguer et tester les outils d’extraction de données HTML
+* Optimiser l’utilisation des métadonnées dans les sections d’en-tête (''head'') et le corps (''body'') des pages Web 
+* Choisir la syntaxe des données HTML que le GC devrait utiliser; documenter les justifications, les avantages et les désavantages
+:[http://www.w3.org/TR/microdata/ HTML Microdata - W3C] – Note : en anglais seulement
+:[http://www.w3.org/TR/rdfa-core/ RDFa Core 1.1 - W3C] – Note : en anglais seulement
+:[http://www.w3.org/TR/rdfa-lite/ RDFa Lite 1.1 - W3C] – Note : en anglais seulement
+* Choisir les schémas d’encodage de données HTML que le GC devrait utiliser; documenter les justifications, pour quel type de pages, les avantages et les désavantages
+:[http://www.schema.org Schema.org] – Note : en anglais seulement
+* Déterminer les données HTML qui devraient être appliquées à d’autres types de pages (exemples : communiqués de presses, pages Contactez-nous) 
+: Utiliser les types de pages de la ‘‘Norme sur la facilité d'emploi des sites Web’’pour le développement des données HTML et des attributs pour les types de pages normalisés du GC 
+* ... autres idées ... 
+
+2. Développer un gabarit commun pour les pages de divulgation proactive contenant des métadonnées et des attributs pour les données HTML (microdonnées).
+Du travail préliminaire a été réalisée à cet effet :
+[https://docs.google.com/document/d/1m8W4TGObkPlBrn0pyDdvpZmjvQrrA2Eu5KfoRjGG9TU/edit DRAFT Proactive Disclosure Common Schema] – Note : en anglais seulement
+
+Les ministères et organismes du GC ont mis en œuvre de façons variées les pages de divulgation proactive. Le premier point de discussion fera l’objet d’une revue d’exemples ministériels et d’une discussion de la façon dont ces pages pourraient être simplifiées et rendues plus cohérentes. Exemples :
+* [http://www.ic.gc.ca/eic/site/ic1.nsf/fra/07012.html Industrie Canada - Transparence]
+* [http://www4.agr.gc.ca/AAFC-AAC/display-afficher.do?id=1180373969750&lang=fra Agriculture and Agroalimentaire Canada – Divulgation proactive]
+* [http://www.tbs-sct.gc.ca/tbs-sct/common/trans-fra.asp Secrétariat du Conseil du Trésor du Canada - Transparence]
+
+== Mais parlez-moi de la logistique! ==
+Participez! Il s’agit d’une séance de collaboration qui mêle les discussions et les solutions techniques qui plaira autant aux penseurs conceptuels qu’aux développeurs, et tous les autres entre ces deux extrêmes du spectre. Tous sont bienvenus d’aider à développer les données HTML au GC 
+
+Pour les collaborateurs locaux :
+* [https://github.com/wet-boew/wet-boew/wiki/Activit%C3%A9s-de-collaboration-de-la-Journ%C3%A9e-de-codage-de-la-Bo%C3%AEte-%C3%A0-outils-de-l%E2%80%99exp%C3%A9rience-Web-%28BOEW%29] 
+* [https://docs.google.com/document/d/1m8W4TGObkPlBrn0pyDdvpZmjvQrrA2Eu5KfoRjGG9TU/edit DRAFT Proactive Disclosure Common Schema] Google Docs – Note : en anglais seulement
+
+Pour les collaborateurs à distance :
+* [http://www.twiddla.com/xxxx Twiddla workspace] -- Note: le numéro de la salle Twiddla sera annoncé avant la début de la séance
+* [https://docs.google.com/document/d/1m8W4TGObkPlBrn0pyDdvpZmjvQrrA2Eu5KfoRjGG9TU/edit DRAFT Proactive Disclosure Common Schema] Google Docs – Note : en anglais seulement
+
+
+== Mais donnez-moi plus de références! ==
+* [http://www.w3.org/TR/html-data-guide/ HTML data guide - W3C] – Note : en anglais seulement
+* [http://www.schema.org Schema.org] – Note : en anglais seulement
+* [http://www.w3.org/TR/microdata/ HTML Microdata - W3C] – Note : en anglais seulement
+* [http://www.w3.org/TR/rdfa-core/ RDFa Core 1.1 - W3C] – Note : en anglais seulement
+* [http://www.w3.org/TR/rdfa-lite/ RDFa Lite 1.1 - W3C] – Note : en anglais seulement
+* [http://support.google.com/webmasters/bin/answer.py?hl=en&answer=99170 Rich snippets - Google] – Note : en anglais seulement
+
+
+
