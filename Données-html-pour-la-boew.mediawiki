@@ -1,4 +1,5 @@
-''Link to the English page: [https://github.com/wet-boew/wet-boew/wiki/HTML-Data-for-WET HTML Data for Wet]''
+* ''Link to the English page: [https://github.com/wet-boew/wet-boew/wiki/HTML-Data-for-WET HTML Data for Wet]''<br>
+* Retour vers la page wiki des [https://github.com/wet-boew/wet-boew/wiki/Activit%C3%A9s-de-collaboration-de-la-Journ%C3%A9e-de-codage-de-la-Bo%C3%AEte-%C3%A0-outils-de-l%E2%80%99exp%C3%A9rience-Web-%28BOEW%29 Activités de collaboration de la Journée de codage de la Boîte à outils de l'expérience Web (BOEW)]
 <hr>
 
 == Description ===
