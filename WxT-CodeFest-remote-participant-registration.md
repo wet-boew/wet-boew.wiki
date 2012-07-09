@@ -14,3 +14,4 @@ A major goal of the WxT CodeFest is to enable and encourage collaboration on var
 6. **Solange Sari** (GitHub: [ssari](https://github.com/ssari), Twitter:[solange_sari](https://twitter.com/#!/solange_sari)) - Policy Horizons Canada (Ottawa, Ontario)
 7. **Yuri Natchetoi** (GitHub: [natchetoi](https://github.com/natchetoi), Twitter:[YuriNatchetoi](https://twitter.com/#!/YuriNatchetoi)) - Bank of Canada (Ottawa, Ontario)
 8. **Nikolas Tatianenko** (GitHub: [nikolas-tatianenko](https://github.com/nikolas-tatianenko),Twitter:[Nikolayzer](https://twitter.com/nikolayzer)) - Bank of Canada (Ottawa,Ontario)
+9. **Eimhin Rooney** (GitHub: [eimhin-rooney](https://github.com/eimhin-rooney)) - Royal Canadian Mounted Police (Ottawa, Ontario)
