@@ -70,7 +70,7 @@ Voici une liste des activités de collaboration actuelles de la [http://wet-code
 '''Description&#160;:''' Découvrir la meilleure façon de mettre en œuvre les [http://www.w3.org/TR/html-data-guide/ données HTML] (p. ex., [http://www.w3.org/TR/microdata/ Microdata], [http://www.w3.org/TR/rdfa-core/ RDFa Core 1.1], [http://www.w3.org/TR/rdfa-lite/ RDFa Lite 1.1], etc.) dans la BOEW, y compris l’application des données HTML au modèle de base ainsi qu’à différents types de pages (p. ex., communiqués de presse, pages Contactez-nous et pages de divulgation proactive).
 
 '''Espaces de travail&#160;:'''
-* [[https://github.com/wet-boew/wet-boew/wiki/Données HTML pour la BOEW | Page wiki de l'activité Données HTML pour la BOEW]]
+* [https://github.com/wet-boew/wet-boew/wiki/Données-HTML-pour-la-BOEW Données HTML pour la BOEW]
 * Mot-clé Twitter&#160;: [http://twitter.com/#!/search/%23WxtHTMLdata #WxTHTMLdata]
 
 '''Références&#160;:'''
