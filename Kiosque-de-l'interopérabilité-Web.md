@@ -1,0 +1,3 @@
+Link to the English page: [Web Interoperability booth] (https://github.com/wet-boew/wet-boew/wiki/WxT-CodeFest-Web-Interoperability-booth)
+
+En cours de traduction...
