@@ -3,9 +3,9 @@ The Government of Canada is committed to ensuring the re-use and portability of 
 ### Web Interoperability in the GC
 Web interoperability ensures different types of devices, platforms, networks and applications work together to find, retrieve, exchange, and re-use Web content in a useful and meaningful way.
 
-* [http://www.open.gc.ca/index-eng.asp](Canada's Action Plan on Open Government)
+* [Canada's Action Plan on Open Government](http://www.open.gc.ca/index-eng.asp)
 * Search and retrieval across information domains
-* [http://www.tbs-sct.gc.ca/ws-nw/wa-aw/wet-boew/index-eng.asp](GC information on mobile devices)
+* [GC information on mobile devices](http://www.tbs-sct.gc.ca/ws-nw/wa-aw/wet-boew/index-eng.asp)
 * IM & Recordkeeping
 * New GC _Standard on Web Interoperability_
 
