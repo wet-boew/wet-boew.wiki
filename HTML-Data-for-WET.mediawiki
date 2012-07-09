@@ -42,6 +42,11 @@ Project ideas to date:
 Some work has already been done on this:
 [https://docs.google.com/document/d/1m8W4TGObkPlBrn0pyDdvpZmjvQrrA2Eu5KfoRjGG9TU/edit DRAFT Proactive Disclosure Common Schema]
 
+Departments have implemented Proactive Disclosure pages differently. First discussion point is to review departmental pages and discuss how they can be streamlined and made more consistent. Examples:
+* [http://www.ic.gc.ca/eic/site/ic1.nsf/eng/07012.html Industry Canada - Transparency]
+* [http://www4.agr.gc.ca/AAFC-AAC/display-afficher.do?id=1180373969750&lang=eng Agriculture and Agri-Food Canada - Proactive Disclosure]
+* [http://www.tbs-sct.gc.ca/tbs-sct/common/trans-eng.asp Treasury Board of Canada Secretariat - Transparency]
+
 == Logistics ==
 Participate! This collaborative activity is a mix of talk and technical, so conceptual thinkers, developers and everyone in-between is welcome to help work on developing HTML data in the GC.
 
