@@ -15,13 +15,13 @@ The draft _Standard on Web Interoperability_ takes effect July 1, 2012. Departme
 * Standardized metadata
 
 There are several shared GC policies linking Web interoperability and metadata:
-* Directive on Recordkeeping
-* Standard on Metadata
-* Standard on Web Usability
+* [Directive on Recordkeeping](http://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=16552)
+* [Standard on Metadata](http://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=18909)
+* [Standard on Web Usability](http://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=24227)
 * Standard on Web Interoperability
-* Standard on Geospatial Data
-* Web Experience Toolkit
-* Information Management Protocols (IMP)
+* [Standard on Geospatial Data](http://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=16553)
+* [Web Experience Toolkit] (http://www.tbs-sct.gc.ca/ws-nw/wa-aw/wet-boew/index-eng.asp)
+* [Information Management Protocols (IMP)](http://www.gcpedia.gc.ca/wiki/Information_Management_Protocols) Note: internal GC site
 
 ### Collaborate!
 
@@ -33,7 +33,7 @@ As part of the implementation of the _Standard on Web Interoperability_, a new W
 
 The Metadata Working Group develops GC metadata across domains (Web, search, data, e-learning) and develops metadata element sets, application profiles, and implementation guides. The Metadata WG contributes to search, interoperability and information architecture domains. More information on GCPEDIA!
 
-* TBS Web Standards Office
+* [TBS Web Standards Office] (http://www.tbs-sct.gc.ca/ws-nw/index-eng.asp)
 
-* TBS Information Management Division
+* [TBS Information Management Division] (http://www.tbs-sct.gc.ca/im-gi/index-eng.asp)
 
