@@ -84,4 +84,7 @@ Volunteers are needed to ensure [http://wet-codefest-boew.eventbrite.com/ WxT Co
 * Take pictures / video of the event (including video of the collaborative activities)
 
 ===Volunteers===
+
 # '''Samuel Lalonde-Boisvert''' (GitHub: [https://github.com/samboisvert @samboisvert], Twitter: [http://twitter.com/#!/samboisvert @samboisvert]) - Canadian Radio-television and Telecommunications Commission (Gatineau / Québec) [Photographer]
+# '''Robin Galipeau''' (GitHub: [https://github.com/openplus @robingalipeau], Twitter: [http://twitter.com/#!/robingalipeau @robingalipeau]) - OpenPlus.ca
+# '''Robert Turnbull''' (GitHub: [https://github.com/openplus @ottawadeveloper], Twitter: [http://twitter.com/#!/ottawadeveloper @ottawadeveloper]) - University of Ottawa
