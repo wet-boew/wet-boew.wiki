@@ -228,3 +228,17 @@ Check the examples
 
 '''Workspaces:'''
 * [https://github.com/masterbee/wet-boew/tree/calendar-plugin GitHub repository/branch]
+
+== Introduction to the Web Experience Toolkit ==
+
+'''Lead:''' Paul Jackson (GitHub: [https://github.com/pjackson28 @pjackson28], Twitter: [http://twitter.com/#!/pjackson28 @pjackson28] - Industry Canada (Ottawa / Ontario)
+
+'''Description:''' Introduction to the Web Experience Toolkit. Ask your questions to the WET project lead.
+
+'''Workspaces:'''
+* [http://www.twiddla.com/884074 Twiddla chat] 
+
+'''References:'''
+* [http://sensible.com/downloads-rsme.html Rocket Surgery Made Easy sample usability testing artefacts]
+* [http://www.howto.gov/web-content/usability/first-fridays First Fridays Product Testing Program]
+* More to come.
