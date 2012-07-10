@@ -60,7 +60,7 @@ Local collaborators:
 * [https://docs.google.com/document/d/1m8W4TGObkPlBrn0pyDdvpZmjvQrrA2Eu5KfoRjGG9TU/edit DRAFT Proactive Disclosure Common Schema] Google Docs
 
 Remote collaborators:
-* [http://www.twiddla.com/xxxx Twiddla workspace] -- Note: Room number to be specified before session gets started.
+* [http://www.twiddla.com/884038 Twiddla workspace]
 * [https://docs.google.com/document/d/1m8W4TGObkPlBrn0pyDdvpZmjvQrrA2Eu5KfoRjGG9TU/edit DRAFT Proactive Disclosure Common Schema] Google Docs
 
 == References ==
