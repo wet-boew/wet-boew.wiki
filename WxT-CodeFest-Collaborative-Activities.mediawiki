@@ -56,13 +56,13 @@ Here are the current [http://wet-codefest-boew.eventbrite.com/?ref=enivtefor&inv
 '''Description:''' Review and enhance the optimal content examples and GC Style Guide.  Add new examples, review and correct existing ones.  Anything to make web publishers life easier through examples and best practices.
 
 '''Workspaces:'''
-* Whiteboard (Primary Workspace): [http://www.twiddla.com/869748 Twiddla] 
-* GitHub Issues: Provide your feedback in the form of an issue on this fork: https://github.com/jeffdavidgordon/wet-boew
-* Twitter: Tweet ideas for examples you'd like to see with hashtag #WxTOptContent (e.g. Bibliography example) to @jeffdavidgordon
+* '''Whiteboard:''' (Primary Workspace): [http://www.twiddla.com/869748 Twiddla] 
+* '''GitHub:''' Provide your feedback in the form of an issue on this fork: https://github.com/jeffdavidgordon/wet-boew
+* '''Twitter:''' Tweet ideas for examples you'd like to see with hashtag #WxTOptContent (e.g. Bibliography example) to @jeffdavidgordon
 * '''For remote users:'''
-** Skype: @jeffdavidgordon (see instructions below)
+** '''Skype''': @jeffdavidgordon (see instructions below)
 *** Install Skype and add @jeffdavidgordon as a contact (indicate in the request it's for CodeFest) and you'll be joined in via a Skype conference call.
-** Live Video Stream for Opening Events: [http://www.ustream.tv/channel/wxt-codefest-optimal-content-examples UStream Channel] (should be live from 12:45pm-1:30pm ET)
+** '''Live Video Stream (Unofficial) for Opening Events:''' [http://www.ustream.tv/channel/wxt-codefest-optimal-content-examples UStream Channel] (should be live from 12:45pm-1:30pm ET, but no guarantees this will work)
 
 '''References:'''
 * Static Demos: [http://wet-boew.github.com/wet-boew/demos/opt-cont/index-eng.html Optimal content examples]
