@@ -62,7 +62,7 @@ Here are the current [http://wet-codefest-boew.eventbrite.com/?ref=enivtefor&inv
 * '''Twitter:''' Tweet ideas for examples and styles you'd like to see with hashtag #WxTOptContent (e.g. Bibliography example).  We'll be watching for you!
 * '''For remote users:'''
 ** '''Skype:''' @jeffdavidgordon (install Skype, add @jeffdavidgordon as a contact, indicate it's for CodeFest, and you'll be joined in via a Skype conference call)
-** '''Live Video Stream (Unofficial) for Opening Events:''' [http://www.ustream.tv/channel/wxt-codefest-optimal-content-examples UStream Channel] (should be live from 12:45pm-1:30pm ET, but no guarantees this will work)
+** '''Live Video Stream (Unofficial) for Opening Events:''' [https://t.co/B3EKCXSY Live Stream Up Now!]
 
 '''References:'''
 * [http://wet-boew.github.com/wet-boew/demos/opt-cont/index-eng.html Optimal Content Examples Working Examples]
