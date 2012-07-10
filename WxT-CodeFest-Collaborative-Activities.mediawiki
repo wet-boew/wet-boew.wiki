@@ -105,6 +105,7 @@ Here are the current [http://wet-codefest-boew.eventbrite.com/?ref=enivtefor&inv
 '''Workspaces:'''
 * [https://codefest.openplus.ca Drupal Session Website]
 * [https://github.com/wet-boew/wet-boew-drupal/tree GitHub repository/branch]
+* Twitter hashtag: [http://twitter.com/#!/search/WxT-Drupal #WxT-Drupal]
 
 '''References:'''
 * [http://www.drupal.org Drupal.org]
@@ -119,6 +120,7 @@ Here are the current [http://wet-codefest-boew.eventbrite.com/?ref=enivtefor&inv
 
 '''Workspaces:'''
 * [https://github.com/wet-boew/wet-boew/tree GitHub repository/branch]
+* Twitter hashtag: [http://twitter.com/#!/search/#WxT-Sass #WxT-Sass]
 
 '''References:'''
 * [http://sass-lang.com/ SASS]
