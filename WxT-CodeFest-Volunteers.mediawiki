@@ -29,6 +29,7 @@ Volunteers are needed to ensure [http://wet-codefest-boew.eventbrite.com/ WxT Co
 # '''Gordon Guest''' (GitHub: [https://github.com/sonofxavier @sonofxavier], Twitter: tba -  Take down
 # '''Sage Cram''' (GitHub: [https://github.com/sagecram @sagecram], Twitter: [http://twitter.com/#!/sagecram @sagecram]) - Service Canada (Ottawa, Ontario)
 # '''François Blais''' (GitHub: , Twitter: ) -  Transport Canada (Ottawa / Ontario)
+# '''Kristina Aston''' (GitHub: [https://github.com/krisaston @krisaston], Twitter: ) -  TTreasury Board Secretariat (Ottawa, Ontario)
 
 == Registration (11:45 - 6:00) ==
 ===Activities===
