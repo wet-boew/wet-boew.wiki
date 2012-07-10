@@ -27,3 +27,4 @@ A major goal of the WxT CodeFest is to enable and encourage collaboration on var
 19. **Thomas Craig** (GitHub: [@thomascraig](https://github.com/thomascraig), Twitter: [@thomascraig](http://twitter.com/#!/thomascraig)) - Veterans Affairs Canada (Charlottetown, PE)
 20. **David Berman** (GitHub: [@davidberman](https://github.com/davidberman), Twitter: [@davidberman](http://twitter.com/#!/davidberman)) - [David Berman Communications](http://www.davidberman.com) (Ottawa, ON)
 21. **Eric Leclerc** (GitHub: [@eleclerc](https://github.com/eleclerc), Twitter: [@danceric](http://twitter.com/#!/danceric)) - Canadian Transportation Agency (Gatineau, Québec)
+22. **Robin Galipeau** (GitHub: [@openplus](https://github.com/openplus), Twitter: [@openplussoft](http://twitter.com/#!/openplussoft) - [OpenPlus.ca Enterprise Open Source](http://openplus.ca) (Ottawa, Ontario)
