@@ -17,3 +17,4 @@ A major goal of the WxT CodeFest is to enable and encourage collaboration on var
 9. **Eimhin Rooney** (GitHub: [eimhin-rooney](https://github.com/eimhin-rooney)) - Royal Canadian Mounted Police (Ottawa, Ontario)
 10. **Nelson Therrien** (GitHub: [Nelmedia](https://github.com/Nelmedia)) - Eliquo (Montreal, Quebec)
 11. **Margaret Fudali** (GitHub: [mfuda](https://github.com/mfuda) - National Research Council Canada (Ottawa, Ontario)
+12. **Matt Tongue** (GitHub: [phaetality](https://github.com/phaetality) - National Research Council Canada (Ottawa, Ontario)
