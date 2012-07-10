@@ -8,16 +8,16 @@ La Journée de codage de la Boîte à outils de l’expérience Web (BOEW) sera 
 |Inscription, réseautage et installation des appareils
 |-
 |13&#160;h - 13&#160;h&#160;05
-|Mot de bienvenue à la Journée de codage (Eliquo et Adobe)
+|Mot de bienvenue à la Journée de codage (Eliquo et Adobe) - Vidéo&#160;: http://my.adobeconnect.com/ngibson
 |-
 |13&#160;h&#160;05 - 13&#160;h&#160;20
-|Journée de codage – À quoi doit-on s’attendre? (Mary Beth Baker et Paul Jackson)
+|Journée de codage – À quoi doit-on s’attendre? (Mary Beth Baker et Paul Jackson) - Vidéo&#160;: http://my.adobeconnect.com/ngibson
 |-
 |13&#160;h&#160;20 - 17&#160;h&#160;20
 |[https://github.com/wet-boew/wet-boew/wiki/Activit%C3%A9s-de-collaboration-de-la-Journ%C3%A9e-de-codage-de-la-Bo%C3%AEte-%C3%A0-outils-de-l%E2%80%99exp%C3%A9rience-Web-(BOEW) Activités de collaboration de la Journée de codage] (conception, codage, essais et mise en réseau)
 |-
 |17&#160;h&#160;20 - 17&#160;h&#160;50
-|Résumé des activités de collaboration (compte rendu de trois minutes de chaque responsable d’une activité de collaboration)
+|Résumé des activités de collaboration (compte rendu de trois minutes de chaque responsable d’une activité de collaboration) - Vidéo&#160;: http://my.adobeconnect.com/ngibson
 |-
 |17&#160;h&#160;50 - 18&#160;h
 |Récapitulation de la Journée de codage
