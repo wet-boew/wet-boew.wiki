@@ -58,7 +58,7 @@ Here are the current [http://wet-codefest-boew.eventbrite.com/?ref=enivtefor&inv
 '''Workspaces:'''
 * '''Whiteboard:''' (Primary Workspace): [http://www.twiddla.com/869748 Twiddla] 
 * '''GitHub:''' Provide your feedback in the form of an issue on this fork: https://github.com/jeffdavidgordon/wet-boew
-* '''Twitter:''' Tweet ideas for examples you'd like to see with hashtag #WxTOptContent (e.g. Bibliography example) to @jeffdavidgordon
+* '''Twitter:''' Tweet ideas for examples and styles you'd like to see with hashtag #WxTOptContent (e.g. Bibliography example).  We'll be watching for you!
 * '''For remote users:'''
 ** '''Skype:''' @jeffdavidgordon (install Skype, add @jeffdavidgordon as a contact, indicate it's for CodeFest, and you'll be joined in via a Skype conference call)
 ** '''Live Video Stream (Unofficial) for Opening Events:''' [http://www.ustream.tv/channel/wxt-codefest-optimal-content-examples UStream Channel] (should be live from 12:45pm-1:30pm ET, but no guarantees this will work)
