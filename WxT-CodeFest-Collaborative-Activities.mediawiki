@@ -29,6 +29,7 @@ Here are the current [http://wet-codefest-boew.eventbrite.com/?ref=enivtefor&inv
 '''Workspaces:'''
 * Twitter: Follow [http://twitter.com/#!/dboudreau @dboudreau] for easy connection
 * Twitter hashtag: [http://twitter.com/#!/search/%23WxTrbam #WxTrbam]
+* Skype handles: "denisboudreau" and "davidberman.com"
 * GoogleDoc: [https://docs.google.com/spreadsheet/ccc?key=0AqqCxXYVRUdkdFhwWl91SVFIdlBVU2Qxak8xemlRX2c#gid=0 UX-rbam v0.1]
 
 '''References:'''
