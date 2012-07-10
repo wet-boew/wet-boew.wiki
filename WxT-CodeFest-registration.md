@@ -28,3 +28,4 @@ A major goal of the WxT CodeFest is to enable and encourage collaboration on var
 20. **David Berman** (GitHub: [@davidberman](https://github.com/davidberman), Twitter: [@davidberman](http://twitter.com/#!/davidberman)) - [David Berman Communications](http://www.davidberman.com) (Ottawa, ON)
 21. **Eric Leclerc** (GitHub: [@eleclerc](https://github.com/eleclerc), Twitter: [@danceric](http://twitter.com/#!/danceric)) - Canadian Transportation Agency (Gatineau, Québec)
 22. **Robin Galipeau** (GitHub: [@openplus](https://github.com/openplus), Twitter: [@openplussoft](http://twitter.com/#!/openplussoft) - [OpenPlus.ca Enterprise Open Source](http://openplus.ca) (Ottawa, Ontario)
+23. **Natasha Zabchuk** (GitHub: [@naptash](https://github.com/naptash), Twitter: [@naptash](http://twitter.com/naptash) - Department of National Defence, [Chief Review Services](http://www.crs-csex.forces.gc.ca/index-eng.aspx) (Ottawa, Ontario)
