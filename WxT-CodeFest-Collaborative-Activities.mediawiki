@@ -217,5 +217,10 @@ Check the examples
 
 '''Special Contest:''' Holding a W.E.T t-shirt contest for participants! 
 
+'''Conference call details:''' 
+Toll-Free Dial-in for regions: 1-877-413-4782
+Direct access for NCR: 613-960-7511
+Conference ID for all: 2993574
+
 '''Workspaces:'''
 * [https://github.com/masterbee/wet-boew/tree/calendar-plugin GitHub repository/branch]
