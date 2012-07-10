@@ -27,7 +27,7 @@ Here are the current [http://wet-codefest-boew.eventbrite.com/?ref=enivtefor&inv
 '''Description:''' Working on the Role-Based Accessibility Matrix (test and improve upon the work already being done for it).
 
 '''Workspaces:'''
-To be determined.
+* Twitter hashtag: [http://twitter.com/#!/search/%23WxTxxxxx #WxTrbam]
 
 '''References:'''
 * [http://wet-boew.github.com/wet-boew/demos/arb-rra/arb-rra-eng.html Accessibility responsibility breakdown - English]
