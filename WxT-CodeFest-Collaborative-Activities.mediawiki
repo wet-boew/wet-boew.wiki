@@ -56,7 +56,7 @@ Here are the current [http://wet-codefest-boew.eventbrite.com/?ref=enivtefor&inv
 '''Description:''' Review and enhance the optimal content examples and GC Style Guide.  Add new examples, review and correct existing ones.  Anything to make web publishers life easier through examples and best practices.
 
 '''Workspaces:'''
-* '''Whiteboard:''' (Primary Workspace): [http://www.twiddla.com/869748 Twiddla] 
+* '''Whiteboard:''' (Primary Workspace): [http://www.twiddla.com/wxtoptcontent Twiddla] 
 * '''GitHub:''' Provide your feedback in the form of an issue on this fork: https://github.com/jeffdavidgordon/wet-boew
 * '''Twitter:''' Tweet ideas for examples and styles you'd like to see with hashtag #WxTOptContent (e.g. Bibliography example).  We'll be watching for you!
 * '''For remote users:'''
