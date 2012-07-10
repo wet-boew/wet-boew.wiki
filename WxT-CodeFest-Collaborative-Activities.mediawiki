@@ -64,7 +64,8 @@ Here are the current [http://wet-codefest-boew.eventbrite.com/?ref=enivtefor&inv
 ** '''Live Video Stream (Unofficial) for Opening Events:''' [http://www.ustream.tv/channel/wxt-codefest-optimal-content-examples UStream Channel] (should be live from 12:45pm-1:30pm ET, but no guarantees this will work)
 
 '''References:'''
-* Static Demos: [http://wet-boew.github.com/wet-boew/demos/opt-cont/index-eng.html Optimal content examples]
+* [http://wet-boew.github.com/wet-boew/demos/opt-cont/index-eng.html Optimal Content Examples Working Examples]
+* [http://wet.pre.pub.rcmp-grc.gc.ca/theme-rcmp-grc-pub-gcwu-fegc/style-guide-main.htm GC Style Guide Working Examples]
 * Additional issues page (to be moved over to GitHub issues): [https://github.com/wet-boew/wet-boew/wiki/Optimal-Content-Examples GitHub wiki page]
 
 == HTML Data for WET ==
