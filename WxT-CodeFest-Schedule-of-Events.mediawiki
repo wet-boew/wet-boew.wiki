@@ -8,16 +8,16 @@ The WxT Codefest will be a day full of unknowns, but here are a few things to ex
 |Registration, networking and setting up devices
 |-
 |1:00 - 1:05pm
-|Welcome to CodeFest (Eliquo and Adobe)
+|Welcome to CodeFest (Eliquo and Adobe) - Video streaming: http://my.adobeconnect.com/ngibson
 |-
 |1:05 - 1:20pm
-|CodeFest 101 - What to expect (Mary Beth Baker and Paul Jackson)
+|CodeFest 101 - What to expect (Mary Beth Baker and Paul Jackson) - Video streaming: http://my.adobeconnect.com/ngibson
 |-
 |1:20 - 5:20pm
 |[https://github.com/wet-boew/wet-boew/wiki/WxT-CodeFest-Collaborative-Activities CodeFest Collaborative Activities] (including design, coding, testing and networking)
 |-
 |5:20 - 5:50pm
-|Collaborative activity summaries (3 minute update by each collaborative activity lead)
+|Collaborative activity summaries (3 minute update by each collaborative activity lead) - Video streaming: http://my.adobeconnect.com/ngibson
 |-
 |5:50 - 6:00pm
 |CodeFest wrap-up
