@@ -29,7 +29,7 @@ Here are the current [http://wet-codefest-boew.eventbrite.com/?ref=enivtefor&inv
 '''Workspaces:'''
 * Twitter: Follow [http://twitter.com/#!/dboudreau @dboudreau] for easy connection
 * Twitter hashtag: [http://twitter.com/#!/search/%23WxTrbam #WxTrbam]
-* GoogleDoc: [http://is.gd/maOhYu UX-rbam v0.1]
+* GoogleDoc: [https://docs.google.com/spreadsheet/ccc?key=0AqqCxXYVRUdkdFhwWl91SVFIdlBVU2Qxak8xemlRX2c#gid=0 UX-rbam v0.1]
 
 '''References:'''
 * [http://wet-boew.github.com/wet-boew/demos/arb-rra/arb-rra-eng.html Accessibility responsibility breakdown - English]
