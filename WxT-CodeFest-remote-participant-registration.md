@@ -18,3 +18,5 @@ A major goal of the WxT CodeFest is to enable and encourage collaboration on var
 10. **Nelson Therrien** (GitHub: [nelmedia](https://github.com/nelmedia)) - Eliquo (Montreal, Quebec)
 11. **Margaret Fudali** (GitHub: [mfuda](https://github.com/mfuda) - National Research Council Canada (Ottawa, Ontario)
 12. **Matt Tongue** (GitHub: [phaetality](https://github.com/phaetality) - National Research Council Canada (Ottawa, Ontario)
+
+NOTE: I'm not used to GitHub, but from what I understand, the Live broadcast will start at 13h on this channel: http://www.ustream.tv/channel/wxt-codefest-optimal-content-examples (12h-13h being for the setup, so it looks like there won't be brodcast during that period...) Feel free to edit/comment that section...
