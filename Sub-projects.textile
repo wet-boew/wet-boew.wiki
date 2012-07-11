@@ -65,7 +65,7 @@ h2. Variants
 
 h2. Other
 
-|_.Sub project|_.Lead(s)|_.Repository|_.Description|
+|_.Sub project|_.Lead(s)|_.Description|
 |Accessibility responsibility breakdown|"@dboudreau":https://github.com/dboudreau||
 |GC Style Guide|"@cfarquharson":https://github.com/cfarquharson||
 |Language selector|"@jeffdavidgordon":https://github.com/jeffdavidgordon||
