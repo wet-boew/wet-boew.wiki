@@ -44,7 +44,7 @@ h2. HTML5 polyfills
 |Auto-complete for text input fields (input list + datalist)|"@ericpoirier":https://github.com/ericpoirier||
 |Custom typography|||
 |Expandable/collapsible content (details/summary)|"@canasa":https://github.com/canasa||
-|Geo-targeting|||
+|Geo-targeting|"@cranepr":https://github.com/cranepr||
 |Progress bar|"@markrcmp":https://github.com/markrcmp||
 |Slider control|||
 
