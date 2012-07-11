@@ -64,6 +64,7 @@ h2. Variants
 |WordPress variant|"@Joberrr":https://github.com/joberrr|"wet-boew-wordpress":https://github.com/wet-boew/wet-boew-wordpress||
 
 h2. Other
+
 |_.Sub project|_.Lead(s)|_.Repository|_.Description|
 |Accessibility responsibility breakdown|"@dboudreau":https://github.com/dboudreau||
 |GC Style Guide|"@cfarquharson":https://github.com/cfarquharson||
