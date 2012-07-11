@@ -14,7 +14,7 @@ h2. Plugins and widgets
 |Charts and graphs support|"@duboisp":https://github.com/duboisp||
 |Chechbox list enhancement|||
 |Coda slider||Merging into tabbed interface|
-|Customizable interfaceharts and graphs support|||
+|Customizable interface|||
 |Dialog box enhancement|||
 |Feedback form|"@pjackson28":https://github.com/pjackson28||
 |Filterable content|"@cfarquharson":https://github.com/cfarquharson||
