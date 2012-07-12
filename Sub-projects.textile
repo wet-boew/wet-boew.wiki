@@ -46,7 +46,7 @@ h2. HTML5 polyfills
 |Expandable/collapsible content (details/summary)|"@canasa":https://github.com/canasa||
 |Geo-targeting|"@cranepr":https://github.com/cranepr||
 |Progress bar|"@markrcmp":https://github.com/markrcmp||
-|Slider control|||
+|Slider control|"@sbed":https://github.com/sbed||
 
 h2. Themes
 
