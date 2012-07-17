@@ -66,7 +66,7 @@ In order to add new functionality, such as a JQuery plugin, you will want to dev
 
 ### JQuery Plugins
 
-To add a new plugin go to src/js/workers and add your code.  Make sure to follow the coding conventions used in the other js files so your code will properly compile during the build process.  You can view a sample template on the root called pluginTemplate.js.
+To add a new plugin go to **src/js/workers** and add your code in a separate .js file.  Make sure to follow the coding conventions used in the other .js plugins so your code will properly compile during the build process.  You can view a sample template on the root called **pluginTemplate.js**.
 
 You will need to always follow these conventions when creating a JQuery plugin:
 
@@ -77,11 +77,11 @@ var _pe = window.pe || {
 fn: {}	};
 `
 
-* Specify your plug-in name in `_pe.fn.pluginName`.  This will be the name of your file.  The class name you will use to call the plugin is always preceded by wet-boew-:
+* Specify your plug-in name in `_pe.fn.pluginName`.  This will be the name of your file.  Also the class name you will use to call the plugin is always **wet-boew-_pluginname_**:
 
 * Run the plugin using `_exec: function (elm) { }`.
 
-* Finally, end the plugin with 	
+* Finally, end the plugin with the following.
 
   `window.pe = _pe;`
 
@@ -93,3 +93,9 @@ The following is optional:
 
 * Specify any dependencies.  These are libraries located in src/js/dependencies.
 * Include a mobile function if your plugin should run in mobile mode.
+
+Why did I do this?
+
+The purpose of coding the plugin like this is to append your code to pe-ap-min.js.  
+
+... more to come on that when I find my notes. :)
