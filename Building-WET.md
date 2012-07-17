@@ -70,11 +70,11 @@ To add a new plugin go to src/js/workers and add your code.  Make sure to follow
 You will want to follow these convenstions when creating a JQuery plugin:
 
 Always begin your code with
-
+`
 (function ($) {	
 var _pe = window.pe || {		
 fn: {}	};
-
+`
 Specify your plug-in name.  This will be the name of your file.  The class name you will use to call the plugin is always preceded by wet-boew-:
 
 _pe.fn.pluginName
