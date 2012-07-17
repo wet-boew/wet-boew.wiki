@@ -67,12 +67,16 @@ In order to add new functionality, such as a JQuery plugin, you will want to dev
 ### JQuery Plugins
 
 To add a new plugin go to src/js/workers and add your code.  Make sure to follow the coding conventions used in the other js files so your code will properly compile during the build process.  You can view a sample template on the root called pluginTemplate.js.
-You will want to follow these convenstions when creating a JQuery plugin:
+
+You will need to always follow these conventions when creating a JQuery plugin:
 
 Always begin your code with
+
 `
 (function ($) {	
-var _pe = window.pe || {		
+
+var _pe = window.pe || {
+		
 fn: {}	};
 `
 
