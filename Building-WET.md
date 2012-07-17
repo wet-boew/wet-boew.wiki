@@ -8,7 +8,7 @@ The following documentation will provide new users and contributors to the WET t
 **Build** - This directory contains the resulting files/directories created using the WET 3.0 build process. This folder includes most of the files that the web project will need. (Such as the css and javascript files)
 * **Grids:** CSS and images for Grid add-on
 * **Js:** Includes Javascript files used in your webpage.
-* **Lib:** Contains jar files used as part of the build process.  These shouldn’t be uploaded to your server with your final website.  Keep them where they are just in case you decide to build your project again.
+* ````**Lib:** Contains jar files used as part of the build process.  These shouldn’t be uploaded to your server with your final website.  Keep them where they are just in case you decide to build your project again.
 * There may be other folders with theme specific files depending on what's been added to the build.
 
 **Demo** - Sample web pages using various build components located in the build folder.  You can name this folder whatever you want.  This folder will have your html pages.  This folder may also contain other components which are not part of the build process.
@@ -62,4 +62,15 @@ Open up eclipse and create a new web project.  Import your project into Eclipse.
 
 ##Adding new Functionality
 
-In order to add new functionality, such as a JQuery plugin, you may want to add it to the src folder to build with an ant script.  To add a new plugin go to src/js/workers and add your code.  Make sure to follow the coding conventions used in the other js files so your code will properly compile during the build process.
+In order to add new functionality, such as a JQuery plugin, you will want to develop within the appropriate src folder to build with an ant script.
+
+### JQuery Plugins
+
+To add a new plugin go to src/js/workers and add your code.  Make sure to follow the coding conventions used in the other js files so your code will properly compile during the build process.  You can view a sample template on the root called pluginTemplate.js.
+You will want to follow these convenstions when creating a JQuery plugin:
+
+Always begin your code with
+
+(function ($) {	
+var _pe = window.pe || {		
+fn: {}	};
