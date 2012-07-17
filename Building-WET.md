@@ -8,7 +8,7 @@ The following documentation will provide new users and contributors to the WET t
 **Build** - This directory contains the resulting files/directories created using the WET 3.0 build process. This folder includes most of the files that the web project will need. (Such as the css and javascript files)
 * **Grids:** CSS and images for Grid add-on
 * **Js:** Includes Javascript files used in your webpage.
-* ````**Lib:** Contains jar files used as part of the build process.  These shouldn’t be uploaded to your server with your final website.  Keep them where they are just in case you decide to build your project again.
+* **Lib:** Contains jar files used as part of the build process.  These shouldn’t be uploaded to your server with your final website.  Keep them where they are just in case you decide to build your project again.
 * There may be other folders with theme specific files depending on what's been added to the build.
 
 **Demo** - Sample web pages using various build components located in the build folder.  You can name this folder whatever you want.  This folder will have your html pages.  This folder may also contain other components which are not part of the build process.
@@ -83,11 +83,11 @@ fn: {}	};
 
 * Finally, end the plugin with 	
 
-`window.pe = _pe;`
+  `window.pe = _pe;`
 
-`return _pe;`
+  `return _pe;`
 
-`}(jQuery));`
+  `}(jQuery));`
 
 The following is optional:
 
