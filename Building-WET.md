@@ -74,3 +74,11 @@ Always begin your code with
 (function ($) {	
 var _pe = window.pe || {		
 fn: {}	};
+
+Specify your plug-in name.  This will be the name of your file.  The class name you will use to call the plugin is always preceded by wet-boew-:
+
+_pe.fn.pluginName
+
+Specify any dependencies.  These are libraries located in src/js/dependencies.
+
+Then, run the plugin using _exec: function (elm).
