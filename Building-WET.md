@@ -81,8 +81,12 @@ fn: {}	};
 
 * Run the plugin using `_exec: function (elm) { }`.
 
-* Finally, end the plugin with 	`window.pe = _pe;`
+* Finally, end the plugin with 	
+
+`window.pe = _pe;`
+
 `return _pe;`
+
 `}(jQuery));`
 
 The following is optional:
