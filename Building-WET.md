@@ -72,9 +72,8 @@ In order to add new functionality, such as a JQuery plugin, you will want to dev
 
 ####Use existing plugin####
 
-Plugins are now created using a class-based system. In order to use a plugin, just call the plugin using a class named **wet-boew-_pluginname_**.  For example, to use the zebra plugin, your table tag will be written like this: `
+Plugins are now created using a class-based system. In order to use a plugin, just call the plugin using a class named **wet-boew-_pluginname_**.  For example, to use the zebra plugin, your table tag must include a class with the name "wet-boew-zebra": `
 <table class="wet-boew-zebra">`
-
 
 ####Creating plugins####
 
