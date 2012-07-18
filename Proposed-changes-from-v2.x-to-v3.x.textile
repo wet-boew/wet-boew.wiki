@@ -58,7 +58,7 @@ h2. Interface enhancement
 |/2.Coda slider|Merging into Tabbed interface|/2.100%|/2.WET v3.0|/2.|
 |Project will be discontinued|
 |Dialog box enhancement|Use HTML5 dialog element with dialog polyfill|TBD|WET v3.0||
-|Expandable/collapsible content|*DONE:* Will use HTML5 details + summary with an expand/hide polyfill|80%|WET v3.0||
+|Expandable/collapsible content|*DONE:* Will use HTML5 details + summary with an expand/hide polyfill|80%|WET v3.0|In testing|
 |Filterable content|No changes necessary|n/a|WET v3.1||
 |/4.Geomap|Update to latest version of OpenLayers|/4.TBD|/4.WET v3.0|/4.|
 |Reduce dependency on YUI|
