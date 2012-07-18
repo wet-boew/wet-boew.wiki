@@ -70,7 +70,15 @@ In order to add new functionality, such as a JQuery plugin, you will want to dev
 
 ### JQuery Plugins
 
-To add a new plugin go to **src/js/workers** and add your code in a separate .js file.  Make sure to follow the coding conventions used in the other .js plugins so your code will properly compile during the build process.  You can view a sample template on the root called **pluginTemplate.js**.
+####Use existing plugin####
+
+Plugins are now created using a class-based system. In order to use a plugin, just call the plugin using a class named **wet-boew-_pluginname_**.  For example, to use the zebra plugin, your table tag will be written like this: `
+<table class="wet-boew-zebra">`
+
+
+####Creating plugins####
+
+To create a new plugin navigate to **src/js/workers** and add your code in a separate .js file.  Make sure to follow the coding conventions used in the other .js plugins so your code will properly compile during the build process.  You can view a sample template on the root called **pluginTemplate.js**.
 
 You will need to always follow these conventions when creating a JQuery plugin:
 
