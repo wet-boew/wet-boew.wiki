@@ -1,13 +1,12 @@
-[link to heading 1](#wiki-heading1)
+[Overview](#overview)
+[Folder Structure](#folderstruc)
 
-# Overview
+# <a name="overview"/> Overview
 
 WET 3.0 allows developers to process the final build folder using ant scripts which compress, move, concatenate and modify code.  This final build folder can be used by publishers to style and provide functionality to their websites.
 The following documentation will provide new users and contributors to the WET template with the resources needed to create a website with WET.
 
-# Folder structure
-
-# <a name="heading1"/> Heading 1
+# <a name="folderstruc"/> Folder structure
 
 **Build** - This directory contains the resulting files/directories created using the WET 3.0 build process. This folder includes most of the files that the web project will need. (Such as the css and javascript files)
 * **Grids:** CSS and images for Grid add-on.
