@@ -4,7 +4,11 @@
 
 * [Overview](#overview)
 
- * [Folder Structure](#folderstruc)
+* [Folder Structure](#folderstruc)
+
+ * [About](#about)
+
+ * [Software Requirements](#softrequire)
 
 * [Building the WET template](#buildwet)
 
@@ -36,7 +40,7 @@ The following documentation will provide new users and contributors to the WET t
 
 # <a name="buildwet"/> Building the WET template
 
-## About
+## <a name="about"/> About
 
 The build process allow developers to add new functionality (such as javascript plugins) to an initial source folder and process these files as necessary.  Publishers and developers are also free to add new functionality without using the build process.  However, there are many benefits to adding code to the src folder and building it:
 
@@ -47,11 +51,12 @@ The build process allow developers to add new functionality (such as javascript 
 
 The files used in the build are located in the src folder.  A series of ant and jruby scripts are used to process these files and folders into a build folder.  In order to build the project, the build.xml file in the root is run.  This script runs a series of other ant scripts in sub folders which modify the contents of the src folder.
 
-## Software Requirements
+
+## <a name="softrequire"/> Software Requirements
 
 **GIT HUB** - User name and password required.  Also, in order to contribute to the project, you will need to download GIT.
 
-##Running Ant script on the command line
+## <a name="antcommand"/> Running Ant script on the command line
 
 ### Software Requirements
 
