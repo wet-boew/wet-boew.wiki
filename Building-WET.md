@@ -1,7 +1,3 @@
-***
-
-# Menu
-
 * [Overview](#overview)
 
 * [Folder Structure](#folderstruc)
