@@ -4,6 +4,9 @@
 
 [Folder Structure](#folderstruc)
 
+[Building the WET template](#buildwet)
+
+[Adding New Functionality](#newfunk)
 
 ***
 
@@ -29,7 +32,7 @@ The following documentation will provide new users and contributors to the WET t
 * **Grids:** SASS and images for Grid add-on.  Will be built into CSS.
 * **Js:** 
 
-# Building the WET template
+# <a name="buildwet"/> Building the WET template
 
 ## About
 
@@ -74,18 +77,18 @@ Open up eclipse and create a new web project.  Import your project into Eclipse.
 
 [[https://github.com/MaddyDaigle/Wiki_Images/raw/master/eclipsefun.JPG|right|frame|alt=Ant script being run from Eclipse.]]
 
-##Adding new Functionality
+# <a name="newfunc"/> Adding new Functionality
 
 In order to add new functionality, such as a JQuery plugin, you will want to develop within the appropriate src folder to build with an ant script.
 
-### JQuery Plugins
+## JQuery Plugins
 
-####Use existing plugin####
+###Use existing plugin###
 
 Plugins are now created using a class-based system. In order to use a plugin, just call the plugin using a class named **wet-boew-_pluginname_**.  For example, to use the zebra plugin, your table tag must include a class with the name "wet-boew-zebra": `
 <table class="wet-boew-zebra">`
 
-####Creating plugins####
+###Creating plugins###
 
 To create a new plugin navigate to **src/js/workers** and add your code in a separate .js file.  Make sure to follow the coding conventions used in the other .js plugins so your code will properly compile during the build process.  You can view a sample template on the root called **pluginTemplate.js**.
 
