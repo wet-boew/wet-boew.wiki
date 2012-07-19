@@ -1,4 +1,5 @@
-#Menu
+
+# Menu
 
 [Overview](#overview)
 
@@ -6,7 +7,7 @@
 
 [Building the WET template](#buildwet)
 
-[Adding New Functionality](#newfunk)
+[Adding New Functionality](#newfunc)
 
 ***
 
