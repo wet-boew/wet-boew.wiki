@@ -89,7 +89,7 @@ Open up eclipse and create a new web project.  Import your project into Eclipse.
 
 In order to add new functionality, such as a JQuery plugin, you will want to develop within the appropriate src folder to build with an ant script.
 
-# <a name="jqueryplug"/> JQuery Plugins
+## <a name="jqueryplug"/> JQuery Plugins
 
 ###Use existing plugin###
 
@@ -125,3 +125,7 @@ The following is optional:
 
 * Specify any dependencies.  These are libraries located in src/js/dependencies.
 * Include a mobile function if your plugin should run in mobile mode.
+
+## <a name="sass"/> Adding SASS/SCSS
+
+Sass is a language that is just normal CSS plus some extra features, like variables, nested rules, math, mixins, etc.  You can view information about SASS here: http://sass-lang.com/
