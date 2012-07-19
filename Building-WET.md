@@ -4,7 +4,7 @@
 
 * [Overview](#overview)
 
-* * [Folder Structure](#folderstruc)
+ * [Folder Structure](#folderstruc)
 
 * [Building the WET template](#buildwet)
 
