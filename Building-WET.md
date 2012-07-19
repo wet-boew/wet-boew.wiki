@@ -1,4 +1,5 @@
-# Menu
+
+# Navigation Menu
 
 [Overview](#overview)
 
