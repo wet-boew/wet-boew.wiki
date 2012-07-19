@@ -16,6 +16,8 @@
 
  * [JQuery Plugins](#jqueryplug)
 
+ * [Adding SASS/SSCS](#sass)
+
 ***
 
 
