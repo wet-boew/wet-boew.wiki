@@ -1,15 +1,16 @@
-
 ***
 
 # Menu
 
-[Overview](#overview)
+* [Overview](#overview)
 
-[Folder Structure](#folderstruc)
+** Test
 
-[Building the WET template](#buildwet)
+* [Folder Structure](#folderstruc)
 
-[Adding New Functionality](#newfunc)
+* [Building the WET template](#buildwet)
+
+* [Adding New Functionality](#newfunc)
 
 ***
 
