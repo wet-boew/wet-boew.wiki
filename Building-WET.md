@@ -6,11 +6,15 @@
 
 * [Folder Structure](#folderstruc)
 
+* [Building the WET template](#buildwet)
+
  * [About](#about)
 
  * [Software Requirements](#softrequire)
 
-* [Building the WET template](#buildwet)
+ * [Running Ant script on the command line](#antcommand)
+
+ * [Running Ant script using Eclipse](#anteclipse)
 
 * [Adding New Functionality](#newfunc)
 
@@ -72,7 +76,7 @@ In order to run Ant from within any directory on the command line, you need to s
 
 Run build.xml from the root by navigating to your wet-boew folder and typing “ant” in the command line.  This will run a series of different ant scripts depending upon what you want included in your final build folder.   Notice that there are a series of paths in the root build.xml which point to different build.xml files in other nested folders.  These build.xml files are located under each sub-folder in the src folder.
 
-##Running Ant script using Eclipse
+## <a name="anteclipse"/> Running Ant script using Eclipse
 
 If you’d prefer using a GUI to run your scripts and view your files, download the “Eclipse IDE for Java EE Developers” as it will have everything you need to run your project. 
 
