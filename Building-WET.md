@@ -38,7 +38,7 @@ The following documentation will provide new users and contributors to the WET t
 **Src** - This folder includes the initial files and source code for the WE 3.0 project. The src folder is a structured tree of files with ant scripts and ruby code used to build the project.   Although this folder is used to create the final build folder, it is not used in your website.
 * **base:** Some base SASS files to display your website under certain conditions.
 * **Grids:** SASS and images for Grid add-on.  Will be built into CSS.
-* **Js:** 
+* **Js:** Contains JQuery files and plugins
 
 # <a name="buildwet"/> Building the WET template
 
@@ -52,7 +52,6 @@ The build process allow developers to add new functionality (such as javascript 
 * Easy Code conversion (ex:  SASS to CSS)
 
 The files used in the build are located in the src folder.  A series of ant and jruby scripts are used to process these files and folders into a build folder.  In order to build the project, the build.xml file in the root is run.  This script runs a series of other ant scripts in sub folders which modify the contents of the src folder.
-
 
 ## <a name="softrequire"/> Software Requirements
 
@@ -126,9 +125,3 @@ The following is optional:
 
 * Specify any dependencies.  These are libraries located in src/js/dependencies.
 * Include a mobile function if your plugin should run in mobile mode.
-
-Why did I do this?
-
-The purpose of coding the plugin like this is to append your code to pe-ap-min.js.  
-
-... more to come on that when I find my notes. :)
