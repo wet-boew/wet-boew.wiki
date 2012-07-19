@@ -94,7 +94,7 @@ h2. Personalisation
 h2. Utility
 
 |_.Project|_.Proposed changes|_.Reduction in maintenance (estimate)|_.Target date|_.Status|
-|Language selector project|*DONE:* Migrate to v3.0 framework|0%|WET v3.0||
+|Language selector project|*DONE:* Migrate to v3.0 framework|0%|WET v3.0|In testing|
 |Optimal content examples|Will add more examples|0%|WET v3.0||
 |Optimal content development tools|Automated tool for complex table validity|n/a|WET v3.0|On hold until the release of the table parser|
 |Session timeout|No changes necessary|0%|WET v3.0||
