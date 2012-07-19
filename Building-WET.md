@@ -1,5 +1,3 @@
-
-***
 # Menu
 
 [Overview](#overview)
