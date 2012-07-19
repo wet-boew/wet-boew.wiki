@@ -18,6 +18,8 @@
 
 * [Adding New Functionality](#newfunc)
 
+ * [JQuery Plugins](#jqueryplug)
+
 ***
 
 
@@ -92,7 +94,7 @@ Open up eclipse and create a new web project.  Import your project into Eclipse.
 
 In order to add new functionality, such as a JQuery plugin, you will want to develop within the appropriate src folder to build with an ant script.
 
-## JQuery Plugins
+# <a name="jqueryplug"/> JQuery Plugins
 
 ###Use existing plugin###
 
