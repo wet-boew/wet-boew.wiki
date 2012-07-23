@@ -93,7 +93,7 @@ You can see the progress of the build below your code view in the Console window
 
 # <a name="newfunc"/> Adding new Functionality
 
-In order to add new functionality, such as a JQuery plugin, you will want to develop within the appropriate src folder to build with an ant script.
+In order to add new functionality, such as a JQuery plugin, you will want to develop within the appropriate src folder and build the finished code with an ant script.
 
 ## <a name="jqueryplug"/> JQuery Plugins
 
@@ -104,7 +104,7 @@ Plugins are now created using a class-based system. In order to use a plugin, ju
 
 ###Creating plugins###
 
-To create a new plugin navigate to **src/js/workers** and add your code in a separate .js file.  Make sure to follow the coding conventions used in the other .js plugins so your code will properly compile during the build process.  You can view a sample template on the root called **pluginTemplate.js**.
+To create a new plugin navigate to **src/js/workers** and add your code in a separate .js file.  Make sure to follow the coding conventions used in the other .js plugins so your code will properly compile during the build process.  You can view a sample template on the root called **pluginTemplate.js**.  Fortunately, there is already an ant script which will build our plugin.  All you have to do is worry about the plugin file.
 
 You will need to always follow these conventions when creating a JQuery plugin:
 
@@ -131,6 +131,8 @@ The following is optional:
 
 * Specify any dependencies.  These are libraries located in src/js/dependencies.
 * Include a mobile function if your plugin should run in mobile mode.
+
+When the plugin is finished, and the project has been built, your plugin will be added to the build folder.  It will reside in \build\js\pe-ap-min.js.  Notice that all plugins in the workers folder have been added to this one file.  However, the code has been minified and variables names have been changed for optimization.
 
 ## <a name="sass"/> Adding SASS/SCSS
 
