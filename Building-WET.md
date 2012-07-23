@@ -73,21 +73,23 @@ http://www.oracle.com/technetwork/java/javase/downloads/index.html
 
 In order to run Ant from within any directory on the command line, you need to set up your environment variables. You can find these under My Computer > Properties > Advanced > Environment Variables. ANT_HOME should point to the directory where ant is located and JAVA_HOME should point to the location of your Java directory.  Append %ANT_HOME %/bin and %JAVA_HOME%/bin to your PATH variable.  You can test if ant and java are running properly by typing `ant –version` and `java –version` into the command line.  If you get a version number as the output then it has been installed correctly. 
 
-[[https://github.com/MaddyDaigle/Wiki_Images/raw/master/antfun.JPG|right|frame|alt=ANT_Home environment variable being set.]]
+[[https://github.com/MaddyDaigle/Wiki_Images/raw/master/antfun.JPG|right|frame|alt=The window where the ANT_Home environment variable is being set.]]
 
 Run build.xml from the root by navigating to your wet-boew folder and typing `ant` in the command line.  This will run a series of different ant scripts depending upon what you want included in your final build folder.   Notice that there are a series of paths in the root build.xml which point to different build.xml files in other nested folders.  These build.xml files are located under each sub-folder in the src folder.
 
 ## <a name="anteclipse"/> Running Ant script using Eclipse
 
-If you’d prefer using a GUI to run your scripts and view your files, download the “Eclipse IDE for Java EE Developers” as it will have everything you need to run your project. 
+If you’d prefer to use an IDE to run your scripts and view your files, download the “Eclipse IDE for Java EE Developers” as it will have everything you need to run your project. 
 
 ###Software Requirements
 
 **Eclipse (Eclipse IDE for Java EE Developers)** - http://www.eclipse.org/downloads/ 
 
-Open up eclipse and create a new web project.  Import your project into Eclipse.  You should see all the directories and files the wet project on the left hand side.  Run the build.xml file by right clicking on it and selecting Run As -> Ant Build.
+Open up eclipse and create a new general project. Right click on your project folder in the project explorer window and select "Import". Select General > File System and navigate to the WET folder.  Once imported, you should see all the directories and files the wet project on the left hand side.  Run the build.xml file by right clicking on it and selecting Run As -> Ant Build.
 
 [[https://github.com/MaddyDaigle/Wiki_Images/raw/master/eclipsefun.JPG|right|frame|alt=Ant script being run from Eclipse.]]
+
+You can see the progress of the build below your code view in the Console window.  If you cannot see it, select Window > Show View > Console.  This view allows you to debug errors in the build.
 
 # <a name="newfunc"/> Adding new Functionality
 
