@@ -138,6 +138,6 @@ When the plugin is finished, and the project has been built, your plugin will be
 
 Sass is a language that is just normal CSS plus some extra features, like variables, nested rules, math, mixins, etc.  You can view information about SASS here: http://sass-lang.com/
 
-When creating new SASS code, make sure to add it in the appropriate directory inside the src folder in the root.  Where you will add your files depends on what you want to do.  If you'd like to add CSS for your JQuery plugins, you will add your files to src/js/sass.
+When creating new SASS code, make sure to add it in the appropriate directory inside the src folder in the root.  Where you will add your files depends on what you want to do.  For example, if you would like to add CSS for your JQuery plugins, you will add your files to src/js/sass.
 
 Part of the build process involves converting your SASS into CSS usable in your web project.
