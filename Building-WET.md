@@ -168,7 +168,24 @@ Forking is esentially making another repository under your user name which is a 
  * This will create a copy of the reposititory on the git website. It is YOUR repository. 
  * Notice how the repository your forked was called "originalcreator"/"Repository name"? Your repository is called "yourusername"/"repositoryname" 
  * Clone the project on your local machine to work on the project 
+
 `$ git clone git@github.com:yourusername/projectname.git`
+
+## Configure Remotes
+
+A remote is a repository stored on another computer, in this case on GitHub’s server. 
+
+When we clone a project, a default remote called "origin" is created which points to YOUR fork on GitHub (not the original repository). 
+
+It is important to point back to the original repository by adding a new remote. (This remote is usually named "upstream", but you can call it whatever you want.) 
+
+`$ git remote add upstream git://github.com/originalcreator/Repository name`
+
+`$ git fetch upstream`
+
+###Remove a remote
+
+`$ git remote rm remotename`
 
 ##Useful Links
 
