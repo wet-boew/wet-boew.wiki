@@ -185,7 +185,7 @@ It is important to point back to the original repository by adding a new remote.
 
 ###Remove a remote
 
-`$ git remote rm remotename`
+`$ git remote rm upstream`
 
 ##Useful Links
 
