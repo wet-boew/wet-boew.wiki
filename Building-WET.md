@@ -169,13 +169,13 @@ Download Git here: http://git-scm.com/downloads.
 
 ## <a name="forkwet"/> Fork WET
 
-Forking is esentially making another repository under your user name which is a copy of an existing repository.  If you do not have read + write privaleges, this is the first step to contributing to WET.
+Forking is essentially making another repository under your user name which is a copy of an existing repository.  If you do not have read + write privileges, this is the first step to contributing to WET.
 
- * Fork an existing repository by going to the repository page on git hub. In this case, you will want to be here: https://github.com/wet-boew/wet-boew.
+ * Fork an existing repository by going to the repository page on git hub. In this case, you will want to navigate to: https://github.com/wet-boew/wet-boew.
  * Click on the "Fork" button on the top right. 
- * This will create a copy of the reposititory on the git website. It is YOUR repository. 
- * Notice how the repository your forked was called "originalcreator"/"Repository name"? Your repository is called "yourusername"/"repositoryname" 
- * Clone the project on your local machine to work on the project 
+ * This will create a copy of the repository on the git website. This repository is under your user name and does not modify the original wet-boew repository if changes are made to it.
+ * Notice how the repository your forked was called wet-boew/wet-boew? Your repository is called "yourusername"/wet-boew. 
+ * Clone the project on your local machine to work on the project.  This will copy all the files folders to your local machine.
 
 `$ git clone git@github.com:yourusername/projectname.git`
 
@@ -185,9 +185,9 @@ A remote is a repository stored on another computer, in this case on GitHub’s 
 
 When we clone a project, a default remote called "origin" is created which points to YOUR fork on GitHub (not the original repository). 
 
-It is important to point back to the original repository by adding a new remote. (This remote is usually named "upstream", but you can call it whatever you want.) 
+It is important to point back to the original repository by adding a new remote. (This remote is usually named "upstream", but you can call it whatever you want.) This will allow you to fetch the changes made to the original repository and add them to your fork.
 
-`$ git remote add upstream git://github.com/originalcreator/Repository name`
+`$ git remote add upstream git://github.com/wet-boew/wet-boew.git`
 
 `$ git fetch upstream`
 
