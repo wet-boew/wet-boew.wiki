@@ -206,3 +206,11 @@ A commit is essentially a snapshot of all the files in your project at a particu
 `$ git commit -m " Whatever message you want to add "`
 
 **Note:** Use “$ git add .” to add everything. 
+
+Contribute to Orginal Fork
+    
+If you are hoping to contribute back to the original fork, you can send the original author a pull request.
+
+ * Navigate to your fork of the original repository on GitHub
+ * Make sure that it is updated with all the content you'd like to add to the original repository. 
+ * Click on the **Pull Request** button on the top right of the page and send your request. 
