@@ -26,6 +26,10 @@
 
  * [Configure Remotes](#configremote)
 
+ * [Commit](#commit)
+
+ * [Contribute to Original Repository](#contorig)
+
 ***
 
 
@@ -195,7 +199,7 @@ It is important to point back to the original repository by adding a new remote.
 
 `$ git remote rm upstream`
 
-##Commit
+## <a name="commit"/> Commit
 
 A commit is essentially a snapshot of all the files in your project at a particular point in time. It is done locally, where you have stored your files, not on your GitHib repository. 
 
@@ -205,7 +209,7 @@ A commit is essentially a snapshot of all the files in your project at a particu
 
 **Note:** Use “$ git add .” to add everything. 
 
-##Contribute to Original Repository
+## <a name="contorig"/> Contribute to Original Repository
     
 If you are hoping to contribute back to the original forked repository (wet-boew/wet-boew), you can send the original author a pull request.
 
