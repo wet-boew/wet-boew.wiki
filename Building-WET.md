@@ -153,13 +153,25 @@ The following is optional:
 
 When the plugin is finished, and the project has been built, your plugin will be added to the build folder.  It will reside in \build\js\pe-ap-min.js.  Notice that all plugins in the workers folder have been added to this one file.  However, the code has been minified and variables names have been changed for optimization.
 
+**Note: ** You can test your plugin without building the entire project by simply including it in the base of your html page.  Once you see that it works, start the build process.
+
 ## <a name="sass"/> Adding SASS/SCSS
 
-Sass is a language that is just normal CSS plus some extra features, like variables, nested rules, math, mixins, etc.  You can view information about SASS here: http://sass-lang.com/
+### SASS Overview
+
+Sass is a language that is just normal CSS plus some extra features, like variables, nested rules, math, mixins, etc.  SASS needs to be converted into CSS when used on the web. Part of the build process involves converting your SASS into CSS usable in your web project.
+
+You can view information about SASS here: http://sass-lang.com/  
+
+### Compass Overview
+
+Compass is a helper library for SASS which is also used in WET. It includes libraries of shared mixins, a package manager to add additional extension libraries, and an executable that can easily convert SASS files into CSS.
+
+To learn more about Compass, visit: http://compass-style.org
+
+### Developing with SASS
 
 When creating new SASS code, make sure to add it in the appropriate directory inside the src folder in the root.  Where you will add your files depends on what you want to do.  For example, if you would like to add CSS for your JQuery plugins, you will add your files to src/js/sass.
-
-Part of the build process involves converting your SASS into CSS usable in your web project.
 
 ## <a name="themedev"/> Theme Development
 
