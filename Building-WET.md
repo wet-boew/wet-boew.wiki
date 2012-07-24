@@ -195,9 +195,7 @@ It is important to point back to the original repository by adding a new remote.
 
 `$ git remote rm upstream`
 
-##Updating Projects
-
-###Commit
+##Commit
 
 A commit is essentially a snapshot of all the files in your project at a particular point in time. It is done locally, where you have stored your files, not on your GitHib repository. 
 
@@ -207,10 +205,12 @@ A commit is essentially a snapshot of all the files in your project at a particu
 
 **Note:** Use “$ git add .” to add everything. 
 
-Contribute to Orginal Fork
+##Contribute to Original Repository
     
-If you are hoping to contribute back to the original fork, you can send the original author a pull request.
+If you are hoping to contribute back to the original forked repository (wet-boew/wet-boew), you can send the original author a pull request.
 
- * Navigate to your fork of the original repository on GitHub
+ * Navigate to your fork of the original repository on GitHub ("your user name"/wet-boew)
  * Make sure that it is updated with all the content you'd like to add to the original repository. 
  * Click on the **Pull Request** button on the top right of the page and send your request. 
+
+If your request is accepted, your changes will be merged with the WET repository on Git Hub.
