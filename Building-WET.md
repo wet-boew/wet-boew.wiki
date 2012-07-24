@@ -18,6 +18,14 @@
 
  * [Adding SASS/SSCS](#sass)
 
+* [Contributing in Git](#contributegit)
+
+ * [Getting Started](#gitstart)
+
+ * [Fork WET](#forkwet)
+
+ * [Configure Remotes](#configremote)
+
 ***
 
 
@@ -146,7 +154,7 @@ Part of the build process involves converting your SASS into CSS usable in your 
 
 In order to contribute to the WET project, you will have to use Git to commit your changes.  The following is a short explanation on using Git for this purpose.
 
-##Getting Started
+## <a name="gitstart"/> Getting Started
 
 Create a user name and password at www.github.com.
 
@@ -159,7 +167,7 @@ Download Git here: http://git-scm.com/downloads.
 
 `$ git config --global user.email johndoe@example.com`
 
-## Fork WET
+## <a name="forkwet"/> Fork WET
 
 Forking is esentially making another repository under your user name which is a copy of an existing repository.  If you do not have read + write privaleges, this is the first step to contributing to WET.
 
@@ -171,7 +179,7 @@ Forking is esentially making another repository under your user name which is a 
 
 `$ git clone git@github.com:yourusername/projectname.git`
 
-## Configure Remotes
+## <a name="configremote"/> Configure Remotes
 
 A remote is a repository stored on another computer, in this case on GitHub’s server. 
 
