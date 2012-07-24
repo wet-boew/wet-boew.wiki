@@ -148,7 +148,9 @@ In order to contribute to the WET project, you will have to use Git to commit yo
 
 ##Getting Started
 
-Create a user name and password at www.github.com 
+Create a user name and password at www.github.com.
+
+Download Git here: http://git-scm.com/downloads.
 
  * Open GIT Bash 
  * Set your username and email address: 
@@ -163,6 +165,8 @@ Create a user name and password at www.github.com
 The following are a series of useful links related to Git.
 
 **GIT Guide:** Here 
+
 **Setup GIT :** Here 
+
 **TortoiseGit:** Here 
  
