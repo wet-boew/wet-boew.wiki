@@ -163,6 +163,13 @@ Download Git here: http://git-scm.com/downloads.
 
 Forking is esentially making another repository under your user name which is a copy of an existing repository.  If you do not have read + write privaleges, this is the first step to contributing to WET.
 
+ * Fork an existing repository by going to the repository page on git hub. In this case, you will want to be here: https://github.com/wet-boew/wet-boew.
+ * Click on the "Fork" button on the top right. 
+ * This will create a copy of the reposititory on the git website. It is YOUR repository. 
+ * Notice how the repository your forked was called "originalcreator"/"Repository name"? Your repository is called "yourusername"/"repositoryname" 
+ * Clone the project on your local machine to work on the project 
+`$ git clone git@github.com:yourusername/projectname.git`
+
 ##Useful Links
 
 The following are a series of useful links related to Git.
