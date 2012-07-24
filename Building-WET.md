@@ -38,6 +38,13 @@
 WET 3.0 allows developers to process code into a final build folder using ant scripts which compress, move, concatenate and modify code.  This final build folder can be used by publishers to style and provide functionality to their websites.
 The following documentation will provide new users and contributors to the WET template with the resources needed to create a website with WET.
 
+## Why WET 3.0?
+
+ * Focuses on mobile development
+ * Simpler calling system for plugins
+ * CSS Standardization and optimization
+ * More CMS friendly 
+
 # <a name="folderstruc"/> Folder structure
 
 **Build** - This directory contains the resulting files/directories created using the WET 3.0 build process. This folder includes most of the code files that a web project using WET will need. (Such as the css and javascript files).  The original contents of build reside in the src folder.
@@ -153,6 +160,12 @@ Sass is a language that is just normal CSS plus some extra features, like variab
 When creating new SASS code, make sure to add it in the appropriate directory inside the src folder in the root.  Where you will add your files depends on what you want to do.  For example, if you would like to add CSS for your JQuery plugins, you will add your files to src/js/sass.
 
 Part of the build process involves converting your SASS into CSS usable in your web project.
+
+## <a name="themedev"/> Theme Development
+
+In order to create a new theme, you will have to add a folder named after your theme to src.  This folder contains any theme specific components you want to build.
+
+Your new theme should generally follow the theme-gcwu-fegc folder structure which includes folders called images, jquery.mobile, js and sass.  In order to remain consistent, and to modify less of the build script, use these naming conventions.
 
 # <a name="contributegit"/> Contributing in Git
 
