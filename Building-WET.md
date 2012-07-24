@@ -159,6 +159,9 @@ Download Git here: http://git-scm.com/downloads.
 
 `$ git config --global user.email johndoe@example.com`
 
+## Fork WET
+
+Forking is esentially making another repository under your user name which is a copy of an existing repository.  If you do not have read + write privaleges, this is the first step to contributing to WET.
 
 ##Useful Links
 
