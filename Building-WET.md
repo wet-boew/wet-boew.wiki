@@ -194,3 +194,15 @@ It is important to point back to the original repository by adding a new remote.
 ###Remove a remote
 
 `$ git remote rm upstream`
+
+##Updating Projects
+
+###Commit
+
+A commit is essentially a snapshot of all the files in your project at a particular point in time. It is done locally, where you have stored your files, not on your GitHib repository. 
+
+`$ git add fileorfolder`
+
+`$ git commit -m " Whatever message you want to add "`
+
+**Note:** Use “$ git add .” to add everything. 
