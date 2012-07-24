@@ -186,14 +186,3 @@ It is important to point back to the original repository by adding a new remote.
 ###Remove a remote
 
 `$ git remote rm upstream`
-
-##Useful Links
-
-The following are a series of useful links related to Git.
-
-**GIT Guide:** Here 
-
-**Setup GIT :** Here 
-
-**TortoiseGit:** Here 
- 
