@@ -78,7 +78,7 @@ The files used in the build are located in the src folder.  A series of ant and 
 
 ## <a name="how"/> How does it work?
 
-The build.xml file on the root is the main ant build file for the project. There are a series of build.xml files 
+The build.xml file on the root is the main ant build file for the project. There are a series of build.xml files in subdirectories which run depending upon what's included in your main build.xml.
 
 ## <a name="softrequire"/> Software Requirements
 
