@@ -141,3 +141,28 @@ Sass is a language that is just normal CSS plus some extra features, like variab
 When creating new SASS code, make sure to add it in the appropriate directory inside the src folder in the root.  Where you will add your files depends on what you want to do.  For example, if you would like to add CSS for your JQuery plugins, you will add your files to src/js/sass.
 
 Part of the build process involves converting your SASS into CSS usable in your web project.
+
+# <a name="contributegit"/> Contributing in Git
+
+In order to contribute to the WET project, you will have to use Git to commit your changes.  The following is a short explanation on using Git for this purpose.
+
+##Getting Started
+
+Create a user name and password at www.github.com 
+
+ * Open GIT Bash 
+ * Set your username and email address: 
+
+`$ git config --global user.name "John Doe"`
+
+`$ git config --global user.email johndoe@example.com`
+
+
+##Useful Links
+
+The following are a series of useful links related to Git.
+
+**GIT Guide:** Here 
+**Setup GIT :** Here 
+**TortoiseGit:** Here 
+ 
