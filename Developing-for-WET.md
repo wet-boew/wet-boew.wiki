@@ -1,0 +1,187 @@
+# <a name="buildwet"/> Building the WET template
+
+## <a name="about"/> About
+
+The build process allow developers to add new functionality (such as JQuery plugins) to an initial source folder and process these files as necessary.  Publishers and developers are also free to add new functionality without using the build process.  However, there are many benefits to adding code to the src folder and building it:
+
+* Cleaner code
+* Minimized code
+* Less files
+* Easy Code conversion (ex:  SASS to CSS)
+* Consistency
+
+The files used in the build are located in the src folder.  A series of ant and jruby scripts are used to process these files and folders into a build folder.  In order to build the project, the build.xml file in the root is run.  This script runs a series of other ant scripts in sub folders which modify the contents of the src folder into a build folder.
+
+## <a name="how"/> How does it work?
+
+The build.xml file on the root is the main ant build file for the project. There are a series of build.xml files in subdirectories which run depending upon what's included in your main build.xml.
+
+[[https://github.com/MaddyDaigle/Wiki_Images/raw/master/wet_files.JPG|right|frame|alt=This image illustrates the folder structure and the location of the build files.]]
+
+## <a name="softrequire"/> Software Requirements
+
+**GIT HUB** - An account with GitHub is required.  Also, in order to contribute to the project, you will need to download a Git client.  There are a variety of different options, however, Git Bash is used in this tutorial.
+
+## <a name="antcommand"/> Running Ant script on the command line
+
+### Software Requirements
+
+**ANT** - Version 1.8.x
+http://ant.apache.org/bindownload.cgi 
+
+**Java SE** - Version 6+
+http://www.oracle.com/technetwork/java/javase/downloads/index.html 
+
+In order to run Ant from within any directory on the command line, you need to set up your environment variables. You can find these under My Computer > Properties > Advanced > Environment Variables. ANT_HOME should point to the directory where ant is located and JAVA_HOME should point to the location of your Java directory.  Append %ANT_HOME %/bin and %JAVA_HOME%/bin to your PATH variable.  You can test if ant and java are running properly by typing `ant –version` and `java –version` into the command line.  If you get a version number as the output then it has been installed correctly. 
+
+[[https://github.com/MaddyDaigle/Wiki_Images/raw/master/antfun.JPG|right|frame|alt=The window where the ANT_Home environment variable is being set.]]
+
+Run build.xml from the root by navigating to your wet-boew folder and typing `ant` in the command line.  This will run a series of different ant scripts depending upon what you want included in your final build folder.   Notice that there are a series of paths in the root build.xml which point to different build.xml files in other nested folders.  These build.xml files are located under each sub-folder in the src folder.
+
+## <a name="anteclipse"/> Running Ant script using Eclipse
+
+If you’d prefer to use an IDE to run your scripts and view your files, download the “Eclipse IDE for Java EE Developers” as it will have everything you need to run your project. 
+
+###Software Requirements
+
+**Eclipse (Eclipse IDE for Java EE Developers)** - http://www.eclipse.org/downloads/ 
+
+Open up eclipse and create a new general project. Right click on your project folder in the project explorer window and select "Import". Select General > File System and navigate to the WET folder.  Once imported, you should see all the directories and files the wet project on the left hand side.  Run the build.xml file by right clicking on it and selecting Run As -> Ant Build.
+
+[[https://github.com/MaddyDaigle/Wiki_Images/raw/master/eclipsefun.JPG|right|frame|alt=Ant script being run from Eclipse.]]
+
+You can see the progress of the build below your code view in the Console window.  If you cannot see it, select Window > Show View > Console.  This view allows you to debug errors in the build.
+
+# <a name="newfunc"/> Adding new Functionality
+
+In order to add new functionality, such as a JQuery plugin, you will want to develop within the appropriate src folder and build the finished code with an ant script.
+
+## <a name="jqueryplug"/> JQuery Plugins
+
+###Use existing plugin###
+
+Plugins are now created using a class-based system. In order to use a plugin, just call the plugin using a class named **wet-boew-_pluginname_**.  For example, to use the zebra plugin, your table tag must include a class with the name "wet-boew-zebra": `
+<table class="wet-boew-zebra">`
+
+###Creating plugins###
+
+To create a new plugin navigate to **src/js/workers** and add your code in a separate .js file.  Make sure to follow the coding conventions used in the other .js plugins so your code will properly compile during the build process.  You can view a sample template on the root called **pluginTemplate.js**.  Fortunately, there is already an ant script which will build our plugin.  All you have to do is worry about the plugin file.
+
+You will need to always follow these conventions when creating a JQuery plugin:
+
+* Begin your code with
+`
+(function ($) {	
+var _pe = window.pe || {		
+fn: {}	};
+`
+
+* Specify your plug-in name in `_pe.fn.pluginName`.  This will be the name of your file.  Also the class name you will use to call the plugin is always **wet-boew-_pluginname_**:
+
+* Run the plugin using `_exec: function (elm) { }`.
+
+* Finally, end the plugin with the following.
+
+  `window.pe = _pe;`
+
+  `return _pe;`
+
+  `}(jQuery));`
+
+The following is optional:
+
+* Specify any dependencies.  These are libraries located in src/js/dependencies.
+* Include a mobile function if your plugin should run in mobile mode.
+
+When the plugin is finished, and the project has been built, your plugin will be added to the build folder.  It will reside in \build\js\pe-ap-min.js.  Notice that all plugins in the workers folder have been added to this one file.  However, the code has been minified and variables names have been changed for optimization.
+
+**Note: ** You can test your plugin without building the entire project by simply including it in the base of your html page.  Once you see that it works, start the build process.
+
+## <a name="sass"/> Adding SASS/SCSS
+
+### SASS Overview
+
+Sass is a language that is just normal CSS plus some extra features, like variables, nested rules, math, mixins, etc.  SASS needs to be converted into CSS when used on the web. Part of the build process involves converting your SASS into CSS usable in your web project.
+
+You can view information about SASS here: http://sass-lang.com/  
+
+### Compass Overview
+
+Compass is a helper library for SASS which is also used in WET. It includes libraries of shared mixins, a package manager to add additional extension libraries, and an executable that can easily convert SASS files into CSS.
+
+To learn more about Compass, visit: http://compass-style.org
+
+### Developing with SASS
+
+When creating new SASS code, make sure to add it in the appropriate directory inside the src folder in the root.  Where you will add your files depends on what you want to do.  For example, if you would like to add CSS for your JQuery plugins, you will add your files to src/js/sass.
+
+## <a name="themedev"/> Theme Development
+
+In order to create a new theme, you will have to add a folder named after your theme to src.  This folder contains any theme specific components you want to build.
+
+Your new theme should generally follow the theme-gcwu-fegc folder structure which includes folders called images, jquery.mobile, js and sass.  In order to remain consistent, and to modify less of the build script, use these naming conventions.
+
+# <a name="contributegit"/> Contributing in Git
+
+In order to contribute to the WET project, you will have to use Git to commit your changes.  The following is a short explanation on using Git for this purpose.
+
+## <a name="gitstart"/> Getting Started
+
+Create a user name and password at www.github.com.
+
+Download Git here: http://git-scm.com/downloads.
+
+ * Open GIT Bash 
+ * Set your username and email address: 
+
+`$ git config --global user.name "John Doe"`
+
+`$ git config --global user.email johndoe@example.com`
+
+## <a name="forkwet"/> Fork WET
+
+Forking is essentially making another repository under your user name which is a copy of an existing repository.  If you do not have read + write privileges, this is the first step to contributing to WET.
+
+ * Fork an existing repository by going to the repository page on git hub. In this case, you will want to navigate to: https://github.com/wet-boew/wet-boew.
+ * Click on the "Fork" button on the top right. 
+ * This will create a copy of the repository on the git website. This repository is under your user name and does not modify the original wet-boew repository if changes are made to it.
+ * Notice how the repository your forked was called wet-boew/wet-boew? Your repository is called "yourusername"/wet-boew. 
+ * Clone the project on your local machine to work on the project.  This will copy all the files folders to your local machine.
+
+`$ git clone git@github.com:yourusername/projectname.git`
+
+## <a name="configremote"/> Configure Remotes
+
+A remote is a repository stored on another computer, in this case on GitHub’s server. 
+
+When we clone a project, a default remote called "origin" is created which points to YOUR fork on GitHub (not the original repository). 
+
+It is important to point back to the original repository by adding a new remote. (This remote is usually named "upstream", but you can call it whatever you want.) This will allow you to fetch the changes made to the original repository and add them to your fork.
+
+`$ git remote add upstream git://github.com/wet-boew/wet-boew.git`
+
+`$ git fetch upstream`
+
+###Remove a remote
+
+`$ git remote rm upstream`
+
+## <a name="commit"/> Commit
+
+A commit is essentially a snapshot of all the files in your project at a particular point in time. It is done locally, where you have stored your files, not on your GitHib repository. 
+
+`$ git add fileorfolder`
+
+`$ git commit -m " Whatever message you want to add "`
+
+**Note:** Use “$ git add .” to add everything. 
+
+## <a name="contorig"/> Contribute to Original Repository
+    
+If you are hoping to contribute back to the original forked repository (wet-boew/wet-boew), you can send the original author a pull request.
+
+ * Navigate to your fork of the original repository on GitHub ("your user name"/wet-boew)
+ * Make sure that it is updated with all the content you'd like to add to the original repository. 
+ * Click on the **Pull Request** button on the top right of the page and send your request. 
+
+If your request is accepted, your changes will be merged with the WET repository on Git Hub.
