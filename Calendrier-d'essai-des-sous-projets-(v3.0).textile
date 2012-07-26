@@ -13,20 +13,20 @@ p[fr]. Dates de début pour les examens des sous-projets de la BOEW v3.0 par des
 [fr]. |4 juin, 2012|Gadget de partage|
 [fr]. |/2.25 juin, 2012|Feuille de réponse|
 [fr]. |Validation de formulaire|
-[fr]. |June 26, 2012|Thème d'intranet GC|
-[fr]. |July 3, 2012|Variante pour Drupal|
-[fr]. |/25.BOEW v3.0|Affichage des formules mathématiques ou scientifiques|
+[fr]. |26 juin, 2012|Thème d'intranet GC|
+[fr]. |18 juillet, 2012|Contenu en arborescence affichable/masquable|
+[fr]. |19 juillet, 2012|Sélecteur de langue|
+[fr]. |/2.26 juillet, 2012|Effet Lightbox|
+[fr]. |Gadget d'onglet coulissant|
+[fr]. |/23.BOEW v3.0|Affichage des formules mathématiques ou scientifiques|
 [fr]. |Amélioration des boîtes de dialogue|
 [fr]. |Barre d'outils flottée|
 [fr]. |Barre de progression|
 [fr]. |Commande de barre coulissante|
-[fr]. |Contenu en arborescence affichable/masquable|
 [fr]. |Coulisse coda|
-[fr]. |Effet Lightbox|
 [fr]. |Évaluer cette page|
 [fr]. |Exemples optimaux de contenu|
 [fr]. |Expiration de la session|
-[fr]. |Gadget d'onglet coulissant|
 [fr]. |Géocarte|
 [fr]. |Géociblage|
 [fr]. |Interface du calendrier|
@@ -34,9 +34,9 @@ p[fr]. Dates de début pour les examens des sous-projets de la BOEW v3.0 par des
 [fr]. |Notes en bas de page accessibles|
 [fr]. |Panorama|
 [fr]. |Remplissage automatique des champs de saisie|
-[fr]. |Sélecteur de langue|
 [fr]. |Soutien des graphiques|
 [fr]. |Suivi des modifications|
 [fr]. |Variante pour .NET|
+[fr]. |Variante pour Drupal|
 [fr]. |Varante pour PHP|
 [fr]. |Variante pour SSI|
