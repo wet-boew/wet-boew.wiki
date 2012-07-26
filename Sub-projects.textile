@@ -51,6 +51,7 @@ h2. HTML5 polyfills
 h2. Themes
 
 |_.Sub project|_.Lead(s)|_.Description|
+|CLF 2.0 theme|"@maddydaigle":https://github.com/maddydaigle||
 |GC Web Usability theme|"@pjackson28":https://github.com/pjackson28||
 |GC Web Usability Intranet theme|"@cfarquharson":https://github.com/cfarquharson||
 
@@ -72,3 +73,5 @@ h2. Other
 |Optimal content examples|"@jeffdavidgordon":https://github.com/jeffdavidgordon||
 |Optimal content development tools|"@duboisp":https://github.com/duboisp||
 |Web Accessibility Assessment Methodology|||
+|Web Monitoring and Management|"@irwink":https://github.com/irwink||
+|WET feature detection|||
