@@ -6,7 +6,7 @@ h2. WET Project Wiki
 * "Brainstorming new WxT components":https://github.com/wet-boew/wet-boew/wiki/WxT-Brainstorming-Session---new-components
 * "WxT CodeFest":https://github.com/wet-boew/wet-boew/wiki/WxT-CodeFest
 * "Terms and conditions":http://www.tbs.gc.ca/ws-nw/wet-boew/terms
-* "WET documentation":https://github.com/wet-boew/wet-boew/wiki/Building-WET
+* "Getting Started with WET":https://github.com/wet-boew/wet-boew/wiki/Building-WET
 
 h2[fr]. Wiki du projet de la BOEW
 
