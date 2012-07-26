@@ -18,7 +18,7 @@ h2. Display enhancement features
 |/3.CSS Grid System|*DONE:* Move entirely to media queries (no JS)|/3.20%|/3.April 30, 2012|/3.In testing|
 |*DONE:* Include mobile viewports|
 |Integrate BootStrap|
-|/2.Lightbox effect|*DONE:* Returning to active status|/2.n/a|/2.WET v3.0|/2. In testing|
+|/2.Lightbox effect|*DONE:* Returning to active status|/2.n/a|/2.July 26, 2012|/2. In testing|
 |*DONE:* Will use ColorBox|
 |/2.Mathematical/scientific formula display|*DONE:* Returning to active status|/2.95%|/2.WET v3.0|/2.Performance issues need to be addressed.|
 |*DONE:* Will use MathJax, relying on MathJax CDN|
