@@ -80,6 +80,8 @@ The files used in the build are located in the src folder.  A series of ant and 
 
 The build.xml file on the root is the main ant build file for the project. There are a series of build.xml files in subdirectories which run depending upon what's included in your main build.xml.
 
+[[https://github.com/MaddyDaigle/Wiki_Images/raw/master/wet_files.JPG|right|frame|alt=This image illustrates the folder structure and the location of the build files.]]
+
 ## <a name="softrequire"/> Software Requirements
 
 **GIT HUB** - An account with GitHub is required.  Also, in order to contribute to the project, you will need to download a Git client.  There are a variety of different options, however, Git Bash is used in this tutorial.
