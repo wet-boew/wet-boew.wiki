@@ -73,5 +73,5 @@ h2. Other
 |Optimal content examples|"@jeffdavidgordon":https://github.com/jeffdavidgordon||
 |Optimal content development tools|"@duboisp":https://github.com/duboisp||
 |Web Accessibility Assessment Methodology|||
-|Web Monitoring and Management|"@irwink":https://github.com/irwink|Repository: https://github.com/wet-boew/wet-boew-wpss|
+|Web Monitoring and Management|"@irwink":https://github.com/irwink|"wet-boew-wpss Repository":https://github.com/wet-boew/wet-boew-wpss|
 |WET feature detection|||
