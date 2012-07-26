@@ -14,20 +14,21 @@ p. Starting dates for core working group testing of the WET v3.0 sub-projects.
 |/2.June 25, 2012|Feedback form|
 |Form validation|
 |June 26, 2012|GC intranet theme|
-|July 3, 2012|Drupal variant|
-|/25.WET v3.0|.NET variant|
+|July 18, 2012|Expandable/collapsible content|
+|July 19, 2012|Language selector|
+|/2.July 26, 2012|Lightbox|
+|Slide out tab widget|
+|/23.WET v3.0|.NET variant|
 |Accessible footnotes|
 |Auto-complete for text input fields|
 |Calendar interface|
 |Charts and graphs support|
 |Coda slider (merged into Tabbed interface)|
 |Dialog box enhancement|
-|Expandable/collapsible content|
+|Drupal variant|
 |Floating toolbar|
 |Geo-targeting|
 |Geomap|
-|Language selector|
-|Lightbox effect|
 |Mathematical/scientific formula display|
 |Multimedia player|
 |Optimal content examples|
@@ -36,7 +37,6 @@ p. Starting dates for core working group testing of the WET v3.0 sub-projects.
 |Progress bar|
 |Rate this page|
 |Session timeout|
-|Slide out tab widget|
 |Slider control|
 |SSI variant|
 |Tracked changes|
