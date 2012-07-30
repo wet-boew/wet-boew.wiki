@@ -187,6 +187,10 @@ In order to create a new theme, you will have to add a folder named after your t
 
 Your new theme should generally follow the theme-gcwu-fegc folder structure which includes folders called images, jquery.mobile, js and sass.  In order to remain consistent, and to modify less of the build script, use these naming conventions.
 
+There are a few different thinks to add in the build scripts:
+
+ * build.xml in the root needs to have some additional code for your new theme.
+
 # <a name="contributegit"/> Contributing in Git
 
 In order to contribute to the WET project, you will have to use Git to commit your changes.  The following is a short explanation on using Git for this purpose.
@@ -251,3 +255,7 @@ If you are hoping to contribute back to the original forked repository (wet-boew
  * Click on the **Pull Request** button on the top right of the page and send your request. 
 
 If your request is accepted, your changes will be merged with the WET repository on Git Hub.
+
+# <a name="implement"/> Implementing WET
+
+This section is for people who are using WET for their websites.  The following is a short overview of the components that need to be included in order to have a working web page using the GC web usability template.
