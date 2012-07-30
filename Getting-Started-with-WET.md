@@ -280,8 +280,8 @@ This section is for people who are using WET for their websites.  The following 
 **Building a website (example):**
 
 1. Remove all of the files and folders from the "demos" folder except for:
-* index-eng.html
-* index-fra.html
-* theme-gcwu-fegc
-* includes
+ * index-eng.html
+ * index-fra.html
+ * theme-gcwu-fegc
+ * includes
 2. Rename the "demos" folder whatever you want.
