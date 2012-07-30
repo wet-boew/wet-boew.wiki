@@ -274,8 +274,10 @@ If your request is accepted, your changes will be merged with the WET repository
 
 This section is for people who are using WET for their websites.  The following is a short overview of the components that need to be included in order to have a working web page using the GC web usability template.
 
- * The build folder includes the different components used to create a WET page.  Files in this folder should not be changed; as they has been compiled specifically though a build process. 
- * The demos folder includes the html files for the website.  It does not have to be named "demos", however, if any files are moved, the paths will have to be changed.  Currently, this folder includes a series of sample files showing WET functionality.  You won't need any of this for your website.
+The following are the only two folders you need to take from the WET project:
+
+ * The **build folder** includes the different components used to create a WET page.  Files in this folder should not be changed; as they has been compiled specifically though a build process. 
+ * The **demos folder** includes the html files for the website.  It does not have to be named "demos", however, if any files are moved, the paths will have to be changed.  Currently, this folder includes a series of sample files showing WET functionality.  You won't need any of this for your website.
 
 **Building a website (example):**
 
@@ -285,3 +287,5 @@ This section is for people who are using WET for their websites.  The following 
  * theme-gcwu-fegc
  * includes
 2. Rename the "demos" folder whatever you want.
+3. Open theme-gcwu-fegc and remove all files except cont-secnav1-eng.html and cont-secnav1-fra.html. (**Note:**  You will have a lot more files here as you develop your website; but only two will be used in this example).
+4. Open cont-secnav1-eng.html using any web editor.  Notice where the style sheets and jQuery files are being called.  They are all located in the build folder.
