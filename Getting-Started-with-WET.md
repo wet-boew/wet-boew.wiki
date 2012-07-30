@@ -88,11 +88,11 @@ The build process allow developers to add new functionality (such as JQuery plug
 
 ## <a name="how"/> How does it work?
 
-WET 3.0 components are compiled through a build process, which is run using a variety of ant scripts. In order to build the project, the ant script in the root folder is run.  This runs a series of other ant scripts in the src folder, which modifies its contents into a new build folder.
+WET 3.0 components are compiled through a build process, which is run using a variety of ant scripts. In order to build the project, the ant script in the root folder is run.  
 
-The build.xml file on the root is the main ant build file for the project.  In addition, each folder under the src folder has a build.xml file. The main purpose of the ant script at the root is to run other ant scripts and clean up existing files.
+The build.xml file on the root is the main ant build file for the project.  In addition, each folder under the src folder has its own build.xml file. The main purpose of the ant script at the root is to run the other ant scripts in the project and clean up existing files.
 
-If there is a SASS component in a folder with a build script, there will also be a compile.rb script.  This file is responsible for compiling SASS into CSS.
+These additional build files in the src folder do a variety of different things depending upon what is included in the associate folder.  For example, if there is a SASS component in a folder with a build script, there will also be a compile.rb script which is run through the ant script.  This file is responsible for compiling SASS into CSS.
 
 [[https://github.com/MaddyDaigle/Wiki_Images/raw/master/wet_files.JPG|right|frame|alt=This image illustrates the folder structure and the location of the build files.]]
 
