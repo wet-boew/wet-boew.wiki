@@ -40,10 +40,20 @@ The following documentation will provide new users and contributors to the WET t
 
 ## Why WET 3.0?
 
+WET is a toolkit which includes reusable components that can be used by web professionals to build websites.  It also complies with the new standards on Web Accessibility and Web usability.
+
  * Focuses on mobile development
  * Simpler calling system for plugins
  * CSS Standardization and optimization
- * More CMS friendly 
+ * More CMS friendly
+ * Provides reusable components
+ * Respects accessibility (WCAG 2.0 AA and WAI-ARIA), usability, and interoperability.
+ * Reduces costs by consolidating Web tools and solutions.
+ * Open source software that is free to use
+ * Uses advanced technologies:
+  * HTML5, CSS3, jQuery (JavaScript framework);
+  * Ever-growing list of open source plugins and widgets.
+ * Supports a wide range of layouts and designs 
 
 # <a name="folderstruc"/> Folder structure
 
