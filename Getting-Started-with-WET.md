@@ -199,10 +199,10 @@ Your new theme should generally follow the theme-gcwu-fegc folder structure whic
 
 There are a few different things to add/modify when building a new theme.
 
- * build.xml in the root needs to have some additional code to call the build.xml file for your new theme.
+1) build.xml in the root needs to have some additional code to call the build.xml file for your new theme.
   * Simply copy + paste the code from the root build.xml under "---Building GCWU Theme---" into that same file.  
   * Change the comment to reflect the name of your new theme.
-  * Add your new theme folder name to the directory path: `dir="${src.dir}/_"Your new theme"_"`
+  * Add your new theme folder name to the directory path: `dir="${src.dir}/"Your new theme""`
   * Add code to clean up your new theme folder under `<target name="clean-css">` `and <target name="clean">`.  Just copy paste the code used for another theme and change the path to point to your new theme folder.
 
 # <a name="contributegit"/> Contributing in Git
