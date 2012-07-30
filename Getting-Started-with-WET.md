@@ -169,13 +169,13 @@ The following is optional:
 
 When the plugin is finished, and the project has been built, your plugin will be added to the build folder.  It will reside in \build\js\pe-ap-min.js.  Notice that all plugins in the workers folder have been added to this one file.  However, the code has been minified and variables names have been changed for optimization.
 
-**Note: ** You can test your plugin without building the entire project by simply including it in the base of your html page.  Once you see that it works, start the build process.
+**Note: ** You can test your plugin without building the entire project. Simply include the path at the bottom of your html page where the rest of the javascript files are added.  Once you see that it works, start the build process.
 
 ## <a name="sass"/> Adding SASS/SCSS
 
 ### SASS Overview
 
-Sass is a language that is just normal CSS plus some extra features, like variables, nested rules, math, mixins, etc.  SASS needs to be converted into CSS when used on the web. Part of the build process involves converting your SASS into CSS usable in your web project.
+SASS is a language that is just normal CSS plus some extra features, like variables, nested rules, math, mixins, etc.  SASS needs to be converted into CSS when used on the web. Part of the build process involves converting your SASS into CSS usable in your web project.
 
 You can view information about SASS here: http://sass-lang.com/  
 
@@ -193,13 +193,17 @@ In order to test your code, you may want to compile it from SASS to CSS prior to
 
 ## <a name="themedev"/> Theme Development
 
-In order to create a new theme, you will have to add a folder named after your theme to src.  This folder contains any theme specific components you want to build.
+In order to create a new theme, you will have to add a folder named after your theme to src.  This folder will contain any theme specific components you want to build into your website.
 
 Your new theme should generally follow the theme-gcwu-fegc folder structure which includes folders called images, jquery.mobile, js and sass.  In order to remain consistent, and to modify less of the build script, use these naming conventions.
 
-There are a few different thinks to add in the build scripts:
+There are a few different things to add/modify when building a new theme.
 
- * build.xml in the root needs to have some additional code for your new theme.
+ * build.xml in the root needs to have some additional code to call the build.xml file for your new theme.
+  * Simply copy + paste the code from the root build.xml under "---Building GCWU Theme---" into that same file.  
+  * Change the comment to reflect the name of your new theme.
+  * Add your new theme folder name to the directory path: `dir="${src.dir}/_"Your new theme"_"`
+  * Add code to clean up your new theme folder under `<target name="clean-css">` `and <target name="clean">`.  Just copy paste the code used for another theme and change the path to point to your new theme folder.
 
 # <a name="contributegit"/> Contributing in Git
 
