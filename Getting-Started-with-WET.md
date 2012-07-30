@@ -2,7 +2,7 @@
 
 * [Folder Structure](#folderstruc)
 
-* [Building the WET template](#buildwet)
+* [Building WET](#buildwet)
 
  * [About](#about)
 
@@ -74,7 +74,7 @@ WET is a toolkit which includes reusable components that can be used by web prof
 * **Js:** Contains various JQuery files and plugins, in addition to styling for these components.
 * **theme-gcwu-fegc:** This is where theme specific code is developed.  The GC web usability theme is made up of both CSS and JQuery.
 
-# <a name="buildwet"/> Building the WET template
+# <a name="buildwet"/> Building WET
 
 ## <a name="about"/> About
 
