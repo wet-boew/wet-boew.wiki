@@ -288,4 +288,5 @@ The following are the only two folders you need to take from the WET project:
  * includes
 2. Rename the "demos" folder whatever you want.
 3. Open theme-gcwu-fegc and remove all files except cont-secnav1-eng.html and cont-secnav1-fra.html. (**Note:**  You will have a lot more files here as you develop your website; but only two will be used in this example).
-4. Open cont-secnav1-eng.html using any web editor.  Notice where the style sheets and jQuery files are being called.  They are all located in the build folder.
+4. Open cont-secnav1-eng.html using any web editor.  Notice where the style sheets and jQuery files are being called.  The .js files are now all included at the bottom of the page.  All of these components are located in the build folder.  These should not be changed, however, you can add your own style sheets as well.
+5. Edit the metadata, page title, and content area.
