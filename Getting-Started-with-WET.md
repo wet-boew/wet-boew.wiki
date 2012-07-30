@@ -273,3 +273,6 @@ If your request is accepted, your changes will be merged with the WET repository
 # <a name="implement"/> Implementing WET
 
 This section is for people who are using WET for their websites.  The following is a short overview of the components that need to be included in order to have a working web page using the GC web usability template.
+
+ * The build folder includes the different components used to create a WET page.  Files in this folder should not be changed; as they has been compiled specifically though a build process. 
+ * The demos folder includes the html files for the website.  It does not have to be named "demos", however, if any files are moved, the paths will have to be changed.
