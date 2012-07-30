@@ -35,12 +35,14 @@
 
 # <a name="overview"/> Overview
 
-WET 3.0 allows developers to process code into a final build folder using ant scripts which compress, move, concatenate and modify code.  This final build folder can be used by publishers to style and provide functionality to their websites.
-The following documentation will provide new users and contributors to the WET template with the resources needed to create a website with WET.
+WET 3.0 allows developers to process their code into a final build folder using ant scripts which compress, move, concatenate and modify code.  This final build folder can be used by publishers to style and provide functionality to their websites.
+The following documentation will provide new users and contributors to the WET template with the resources needed to create a website using WET.
 
 ## Why WET 3.0?
 
 WET is a toolkit which includes reusable components that can be used by web professionals to build websites.  It also complies with the new standards on Web Accessibility and Web usability.
+
+**Benefits:**
 
  * Focuses on mobile development
  * Simpler calling system for plugins
@@ -64,12 +66,12 @@ WET is a toolkit which includes reusable components that can be used by web prof
 * **theme-gcwu-fegc:** Currently the only theme supported in WET 3.0.  If you have any theme specific files, this is where they will be built.
 * There may be other folders with theme specific files depending on what's been added to the build.
 
-**Demo** - Sample web pages using various build components located in the build folder.  You can name this folder whatever you want.  This folder will include your html pages.  It may also contain other components which are not part of the build process.
+**Demo** - Sample web pages using the various build components located in the build folder.  You can re-name this folder whatever you want.  This folder will include your html pages.  It may also contain other components which are not part of the build process, such as the html files for the collapsible menus.
 
-**Src** - This folder includes the initial files and source code for the WET 3.0 project. The src folder is a structured tree of files with ant scripts and ruby code used to build the project.   Although this folder is used to create the final build folder, it is not used in your website.
-* **base:** Some base SASS files to format your website under certain conditions. (different browsers, mobile, etc)
-* **Grids:** SASS files and images for Grid add-on. The SASS is converted to CSS during the build process.
-* **Js:** Contains various JQuery files and plugins.
+**Src** - This folder includes the initial files and source code for the WET 3.0 project. The src folder is a structured tree of files with ant scripts and ruby code used to build the project.   Although this folder is used by developers to create the final build folder, it is not used in the final website.
+* **base:** Some base SASS files to format your website under certain conditions. (different browsers, mobile, etc)  These files are used for all pages, regardless of theme.
+* **Grids:** SASS files and images for Grid add-on. This add-on provides users with a series of css styles to use. The SASS is converted to CSS during the build process.  View how to apply this plugin here: http://wet-boew.github.com/wet-boew/demos/grids/grid-utilities-eng.html
+* **Js:** Contains various JQuery files and plugins, in addition to styling for these components.
 * **theme-gcwu-fegc:** This is where theme specific code is developed.  The GC web usability theme is made up of both CSS and JQuery.
 
 # <a name="buildwet"/> Building the WET template
@@ -83,8 +85,6 @@ The build process allow developers to add new functionality (such as JQuery plug
 * Less files
 * Easy Code conversion (ex:  SASS to CSS)
 * Consistency
-
-
 
 ## <a name="how"/> How does it work?
 
