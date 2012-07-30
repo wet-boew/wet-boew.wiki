@@ -6,8 +6,6 @@
 
  * [About](#about)
 
- * [Software Requirements](#softrequire)
-
  * [Running Ant script on the command line](#antcommand)
 
  * [Running Ant script using Eclipse](#anteclipse)
@@ -19,6 +17,8 @@
  * [Adding SASS/SSCS](#sass)
 
 * [Contributing in Git](#contributegit)
+
+ * [Software Requirements](#softgit)
 
  * [Getting Started](#gitstart)
 
@@ -88,18 +88,13 @@ The build process allow developers to add new functionality (such as JQuery plug
 
 ## <a name="how"/> How does it work?
 
+WET 3.0 components are compiled through a build process, which is run using a variety of ant scripts. In order to build the project, the ant script in the root folder is run.  This runs a series of other ant scripts in the src folder, which modifies its contents into a new build folder.
 
-WET 3.0 is compiled using a build process, which is run using a variety of ant scripts. In order to build the project, the ant script in the root folder is run.  This runs a series of other ant scripts in the src folder, which modifies its contents into a new build folder.
-
-The build.xml file on the root is the main ant build file for the project.  In addition, each folder under the src folder has a build.xml file. 
+The build.xml file on the root is the main ant build file for the project.  In addition, each folder under the src folder has a build.xml file. The main purpose of the ant script at the root is to run other ant scripts and clean up existing files.
 
 If there is a SASS component in a folder with a build script, there will also be a compile.rb script.  This file is responsible for compiling SASS into CSS.
 
 [[https://github.com/MaddyDaigle/Wiki_Images/raw/master/wet_files.JPG|right|frame|alt=This image illustrates the folder structure and the location of the build files.]]
-
-## <a name="softrequire"/> Software Requirements
-
-**GIT HUB** - An account with GitHub is required.  Also, in order to contribute to the project, you will need to download a Git client.  There are a variety of different options, however, Git Bash is used in this tutorial.
 
 ## <a name="antcommand"/> Running Ant script on the command line
 
@@ -209,6 +204,10 @@ There are a few different thinks to add in the build scripts:
 # <a name="contributegit"/> Contributing in Git
 
 In order to contribute to the WET project, you will have to use Git to commit your changes.  The following is a short explanation on using Git for this purpose.
+
+## <a name="softgit"/> Software Requirements
+
+**GIT HUB** - An account with GitHub is required.  Also, in order to contribute to the project, you will need to download a Git client.  There are a variety of different options, however, Git Bash is used in this tutorial.
 
 ## <a name="gitstart"/> Getting Started
 
