@@ -132,12 +132,10 @@ In order to add new functionality, such as a JQuery plugin, you will want to dev
 
 ## <a name="jqueryplug"/> JQuery Plugins
 
-###Use existing plugin###
-
-Plugins are now created using a class-based system. In order to use a plugin, just call the plugin using a class named **wet-boew-_pluginname_**.  For example, to use the zebra plugin, your table tag must include a class with the name "wet-boew-zebra": `
-<table class="wet-boew-zebra">`
 
 ###Creating plugins###
+
+**Note:**  Take a look at the [Using jQuery plugins](#usejquery) section if you need to know how a jQuery plugin is called in a webpage.
 
 To create a new plugin navigate to **src/js/workers** and add your code in a separate .js file.  Make sure to follow the coding conventions used in the other .js plugins so your code will properly compile during the build process.  You can view a sample template on the root called **pluginTemplate.js**.  Fortunately, there is already an ant script which will build our plugin.  All you have to do is worry about the plugin file.
 
@@ -294,7 +292,7 @@ This section is for people who are using WET for their websites.  The following 
 The following are the only two folders you need to take from the WET project:
 
  * The **build folder** includes the different components used to create a WET page.  Files in this folder should not be changed; as they has been compiled specifically though a build process. 
- * The **demos folder** includes the html files for the website.  It does not have to be named "demos", however, if any files are moved, the paths will have to be changed.  Currently, this folder includes a series of sample files showing WET functionality.  You won't need any of this for your website.
+ * The **demos folder** includes the html files for the website.  It does not have to be named "demos".  Currently, this folder includes a series of sample files showing WET functionality.  You won't need any of this for your website.
 
 **Building a website (example):**
 
@@ -306,4 +304,13 @@ The following are the only two folders you need to take from the WET project:
 2. Rename the "demos" folder whatever you want.
 3. Open theme-gcwu-fegc and remove all files except cont-secnav1-eng.html and cont-secnav1-fra.html. (**Note:**  You will have a lot more files here as you develop your website; but only two will be used in this example).
 4. Open cont-secnav1-eng.html using any web editor.  Notice where the style sheets and jQuery files are being called.  The .js files are now all included at the bottom of the page.  All of these components are located in the build folder.  These should not be changed, however, you can add your own style sheets as well.
+ * Note:  The paths to the style sheets and JQuery will have to be changed depending upon where it's located in the folder structure.  Keep this in mind as you develop.
 5. Edit the metadata, page title, and content area.
+6. Edit the menu bar located under `<nav role="navigation">`. Change the link text and adding hyperlinks for the seven list items that represent the horizontal menu bar at the top of the page. You can add an remove list items as necessary, however, there is a limit to how much space the top menu bar has. 
+7. The extended bar that displays when the mouse hovers over the horizontal menu bar is included in the code here: `<ul class="mb-menu" data-ajax-replace="../includes/menu-eng.inc">`.  You can edit the menu-eng.inc file to include whatever links you like.
+
+**You now have a working web page!**
+
+### <a name="usejquery"/> Using jQuery plugins
+
+Plugins are now created using a class-based system. In order to use a plugin, just call the plugin using a class named **wet-boew-_pluginname_**.  For example, to use the zebra plugin, your table tag must include a class with the name "wet-boew-zebra": `<table class="wet-boew-zebra">`
