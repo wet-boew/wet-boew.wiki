@@ -309,8 +309,8 @@ The following are the only two folders you need to take from the WET project:
 6. Edit the menu bar located under `<nav role="navigation">`. Change the link text and adding hyperlinks for the seven list items that represent the horizontal menu bar at the top of the page. You can add an remove list items as necessary, however, there is a limit to how much space the top menu bar has. 
 7. The extended bar that displays when the mouse hovers over the horizontal menu bar is included in the code here: `<ul class="mb-menu" data-ajax-replace="../includes/menu-eng.inc">`.  You can edit the menu-eng.inc file to include whatever links you like.
 
-**You now have a working web page!**
+**You now have a working WET web page!**
 
 ### <a name="usejquery"/> Using jQuery plugins
 
-Plugins are now created using a class-based system. In order to use a plugin, just call the plugin using a class named **wet-boew-_pluginname_**.  For example, to use the zebra plugin, your table tag must include a class with the name "wet-boew-zebra": `<table class="wet-boew-zebra">`
+Plugins are now created using a class-based system. In order to use a plugin in your html, just call the plugin using a class named **wet-boew-_pluginname_**.  For example, to use the zebra plugin, your table tag must include a class with the name "wet-boew-zebra": `<table class="wet-boew-zebra">`.  Plugins have a series of different classes that can be used to style and change the functionality.
