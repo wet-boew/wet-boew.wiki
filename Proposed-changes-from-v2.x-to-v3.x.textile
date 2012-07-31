@@ -66,7 +66,7 @@ h2. Interface enhancement
 |Reduce dependency on YUI|
 |Need to push fixes to OpenLayers rather than maintaining in plugin|
 |Deal with keyboard navigation (e.g., what about data points)|
-|/2.Multimedia player|*DONE:* Will use HTM5 video + source + track + menu with Flash fallback|/2.70%|/2.WET v3.0|/2.|
+|/2.Multimedia player|*DONE:* Will use HTM5 video + source + track + menu with Flash fallback|/2.70%|/2.July 30, 2012|/2.|
 |*DONE:* Removing Silverlight support|
 |/2.Panorama|Merging into Tabbed interface|/2.100%|/2.WET v3.0|/2.|
 |Project will be discontinued|
@@ -109,7 +109,7 @@ h2. Web management
 |/2.Accessibility responsibility breakdown|*DONE:* Migrate to WET v3.0|/2.0%|/2.WET v3.0|/2.|
 |Updating with new content|
 |GC style guide|No changes necessary|0%|WET v3.0||
-|Web accessibility assessment methodology|*DONE:* Migrate to WET v3.0|0%|WET v3.0|Done|
+|Web accessibility assessment methodology|*DONE:* Migrate to WET v3.0|0%|July 30, 2012|In testing|
 |Web monitoring and management|*DONE:* Add WPSS to it's own repository.|0%|WET v3.0|Added to /wet-boew/wet-boew-wpss|
 
 h2. WET themes
