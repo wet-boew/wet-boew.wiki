@@ -18,6 +18,7 @@ p[fr]. Dates de début pour les examens des sous-projets de la BOEW v3.0 par des
 [fr]. |19 juillet, 2012|Sélecteur de langue|
 [fr]. |/2.26 juillet, 2012|Effet Lightbox|
 [fr]. |Gadget d'onglet coulissant|
+[fr]. |30 juillet, 2012|Méthodologie d’évaluation sur l’accessibilité des sites Web|
 [fr]. |/22.BOEW v3.0|Affichage des formules mathématiques ou scientifiques|
 [fr]. |Amélioration des boîtes de dialogue|
 [fr]. |Barre d'outils flottée|
