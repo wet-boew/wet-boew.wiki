@@ -18,6 +18,7 @@ p. Starting dates for core working group testing of the WET v3.0 sub-projects.
 |July 19, 2012|Language selector|
 |/2.July 26, 2012|Lightbox|
 |Slide out tab widget|
+|July 30, 2012|Web Accessibility Assessment Methodology|
 |/22.WET v3.0|.NET variant|
 |Accessible footnotes|
 |Auto-complete for text input fields|
