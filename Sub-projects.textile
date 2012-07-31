@@ -65,6 +65,13 @@ h2. Variants
 |SSI variant|"@jeffdavidgordon":https://github.com/jeffdavidgordon|"wet-boew-ssi":https://github.com/wet-boew/wet-boew-wordpress||
 |WordPress variant|"@Joberrr":https://github.com/joberrr|"wet-boew-wordpress":https://github.com/wet-boew/wet-boew-wordpress||
 
+h2. Documentation
+
+|_.Activity|_.Lead(s)|_.Description|
+|Developing for WET v3.0|"@maddydaigle":https://github.com/maddydaigle||
+|Developing with SASS/SCSS|"@sylus":https://github.com/sylus||
+|How to use/implement WET v3.0|"@jeresiv":https://github.com/jeresiv||
+
 h2. Other
 
 |_.Sub project|_.Lead(s)|_.Description|
