@@ -27,7 +27,8 @@ h2. Display enhancement features
 |*DONE:* Adding HTML5 mark element on all highlighted words|
 |Investigate how to navigate between highlighted words|
 |Tracked changes|Merge with search term highlighting (continues to use ins and del elements, and leverages navigation feature)|100%|WET v3.0||
-|Zebra striping|Adding table column highlighting|0%|May 11, 2012|In testing. Table column highlighting not implemented yet.|
+|/2.Zebra striping|Adding table column highlighting|/2.0%|/2.May 11, 2012|/2.In testing. Table column highlighting not implemented yet.|
+|*DONE:* Migrate to WET v3.0|
 
 h2. Form interface features
 
@@ -53,28 +54,30 @@ h2. Information sharing
 h2. Interface enhancement
 
 |_.Project|_.Proposed changes|_.Reduction in maintenance (estimate)|_.Target date|_.Status|
-|Calendar interface - Date picker|Using HTML5 input type=”date/datetime/month/week/time/datetime-local” with a datepicker polyfill as well as providing a GUI calendar mechanism|TBD|WET v3.0||
-|Calendar interface - Events calendar|No changes necessary|0%|WET v3.0||
+|/2.Calendar interface - Date picker|Using HTML5 input type=”date/datetime/month/week/time/datetime-local” with a datepicker polyfill as well as providing a GUI calendar mechanism|/2.25%|/2.WET v3.0|/2.|
+|*DONE:* Migrate to WET v3.0|
+|Calendar interface - Events calendar|*DONE:* Migrate to WET v3.0|0%|WET v3.0||
 |/2.Coda slider|Merging into Tabbed interface|/2.100%|/2.WET v3.0|/2.|
 |Project will be discontinued|
 |Dialog box enhancement|Use HTML5 dialog element with dialog polyfill|TBD|WET v3.0||
 |Expandable/collapsible content|*DONE:* Will use HTML5 details + summary with an expand/hide polyfill|80%|WET v3.0|In testing|
-|Filterable content|No changes necessary|n/a|WET v3.1||
+|Filterable content|Migrate to WET v3.0|n/a|WET v3.1||
 |/4.Geomap|Update to latest version of OpenLayers|/4.TBD|/4.WET v3.0|/4.|
 |Reduce dependency on YUI|
 |Need to push fixes to OpenLayers rather than maintaining in plugin|
 |Deal with keyboard navigation (e.g., what about data points)|
-|/2.Multimedia player|Will use HTM5 video + source + track + menu with Flash fallback|/2.70%|/2.WET v3.0|/2.|
+|/2.Multimedia player|*DONE:* Will use HTM5 video + source + track + menu with Flash fallback|/2.70%|/2.WET v3.0|/2.|
 |*DONE:* Removing Silverlight support|
 |/2.Panorama|Merging into Tabbed interface|/2.100%|/2.WET v3.0|/2.|
 |Project will be discontinued|
-|Table enhancement|TBD|TBD|WET v3.0||
+|Table enhancement|Filterable, sortable and searchable tables|n/a|WET v3.0||
 
 h2. Navigation enhancement
 
 |_.Project|_.Proposed changes|_.Reduction in maintenance (estimate)|_.Target date|_.Status|
-|Accessible footnotes |Adding smart return links (returns to point of origin in multiple reference footnotes)|0%|WET v3.0||
-|Floating toolbar|No changes necessary|0%|WET v3.0||
+|/2.Accessible footnotes |Adding smart return links (returns to point of origin in multiple reference footnotes)|/2.0%|/2.WET v3.0|/2.|
+|Migrate to WET v3.0|
+|Floating toolbar|Migrate to WET v3.0|0%|WET v3.0||
 |/2.Menu bar|*DONE:* Adding mobile support.|/2.50%|/2.May 11, 2012|/2.In testing. HTML5 elements not implemented yet (may not be needed).|
 |*DONE:* Support for Horizontal sub-menu dropped|
 |Open new window/tab|*DONE:* Project will be discontinued|100%|WET v3.0||
@@ -97,8 +100,8 @@ h2. Utility
 |Language selector project|*DONE:* Migrate to v3.0 framework|0%|WET v3.0|In testing|
 |Optimal content examples|Will add more examples|0%|WET v3.0||
 |Optimal content development tools|Automated tool for complex table validity|n/a|WET v3.0|On hold until the release of the table parser|
-|Session timeout|No changes necessary|0%|WET v3.0||
-|WET feature detection|No changes necessary|0%|WET v3.1||
+|Session timeout|Migrate to WET v3.0|0%|WET v3.0||
+|WET feature detection|Migrate to WET v3.0|0%|WET v3.1||
 
 h2. Web management
 
@@ -106,7 +109,7 @@ h2. Web management
 |/2.Accessibility responsibility breakdown|/2.0%|*DONE:* Migrate to WET v3.0|/2.WET v3.0|/2.|
 |Updating with new content|
 |GC style guide|No changes necessary|0%|WET v3.0||
-|Web accessibility assessment methodology|*DONE:* Migrated to WET v3.0|0%|WET v3.0|Done|
+|Web accessibility assessment methodology|*DONE:* Migrate to WET v3.0|0%|WET v3.0|Done|
 |Web monitoring and management|*DONE:* Add WPSS to it's own repository.|0%|WET v3.0|Added to /wet-boew/wet-boew-wpss|
 
 h2. WET themes
@@ -120,12 +123,12 @@ h2. Framework variants
 
 |_.Project|_.Proposed changes|_.Reduction in maintenance (estimate)|_.Target date|_.Status|
 |.NET variant|Adding mobile-specific layout and design|0%|WET v3.0||
-|Drupal variant|*DONE:* Migrate to new framework.|0%|July 3, 2012||
+|Drupal variant|*DONE:* Migrate to WET v3.0|0%|July 3, 2012||
 |/2.Mobile device variant|*DONE:* Merging into the core (due to mobile-first approach)|/2.100%|/2.May 11, 2012|/2.In testing|
-|*DONE:* Project will be discontinued|
-|PHP variant|No changes necessary|0%|WET v3.0||
-|SSI variant|No changes necessary|0%|WET v3.0||
-|WordPress variant|No changes necessary|0%|WET v3.0||
+|*DONE:* Project will be discontinued (since no longer separate project)|
+|PHP variant|*DONE:* Migrate to WET v3.0|0%|WET v3.0||
+|SSI variant|*DONE:* Migrate to WET v3.0|0%|WET v3.0||
+|WordPress variant|Migrate to WET v3.0|0%|WET v3.0||
 
 h2. To be decided
 
