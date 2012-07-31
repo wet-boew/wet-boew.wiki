@@ -12,7 +12,7 @@ h2. Plugins and widgets
 |Accessible footnotes|"@EricDunsworth":https://github.com/EricDunsworth||
 |Calendar interface|"@berubs":https://github.com/berubs||
 |Charts and graphs support|"@duboisp":https://github.com/duboisp||
-|Chechbox list enhancement|||
+|Checkbox list enhancement|||
 |Coda slider||Merging into tabbed interface|
 |Customizable interface|||
 |Dialog box enhancement|||
@@ -27,6 +27,7 @@ h2. Plugins and widgets
 |Menu bar|"@pjackson28":https://github.com/pjackson28||
 |Multimedia player|"@laurentgoderre":https://github.com/laurentgoderre||
 |Panorama||Merging into tabbed interface|
+|Prettify (source code)|"@pjackson28":https://github.com/pjackson28||
 |Rate this page|||
 |Session timeout|"@rlambert27":https://github.com/rlambert27||
 |Share widget|"@pjackson28":https://github.com/pjackson28||
@@ -72,6 +73,6 @@ h2. Other
 |Language selector|"@jeffdavidgordon":https://github.com/jeffdavidgordon||
 |Optimal content examples|"@jeffdavidgordon":https://github.com/jeffdavidgordon||
 |Optimal content development tools|"@duboisp":https://github.com/duboisp||
-|Web Accessibility Assessment Methodology|||
+|Web Accessibility Assessment Methodology|"@pjackson28":https://github.com/pjackson28||
 |Web Monitoring and Management|"@irwink":https://github.com/irwink|"wet-boew-wpss repository":https://github.com/wet-boew/wet-boew-wpss|
-|WET feature detection|||
+|WET feature detection|"@andrewnordlund":https://github.com/andrewnordlund ||
