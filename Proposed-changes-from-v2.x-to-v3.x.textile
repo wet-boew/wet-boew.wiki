@@ -103,7 +103,8 @@ h2. Utility
 h2. Web management
 
 |_.Project|_.Proposed changes|_.Reduction in maintenance (estimate)|_.Target date|_.Status|
-|Accessibility responsibility breakdown|0%|Updating with new content|WET v3.0||
+|/2.Accessibility responsibility breakdown|/2.0%|*DONE:* Migrate to WET v3.0|/2.WET v3.0|/2.|
+|Updating with new content|
 |GC style guide|No changes necessary|0%|WET v3.0||
 |Web accessibility assessment methodology|*DONE:* Migrated to WET v3.0|0%|WET v3.0|Done|
 |Web monitoring and management|*DONE:* Add WPSS to it's own repository.|0%|WET v3.0|Added to /wet-boew/wet-boew-wpss|
