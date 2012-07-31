@@ -289,12 +289,14 @@ If your request is accepted, your changes will be merged with the WET repository
 
 This section is for people who are using WET for their websites.  The following is a short overview of the components that need to be included in order to have a working web page using the GC web usability template.
 
+## What you need
+
 The following are the only two folders you need to take from the WET project:
 
  * The **build folder** includes the different components used to create a WET page.  Files in this folder should not be changed; as they has been compiled specifically though a build process. 
  * The **demos folder** includes the html files for the website.  It does not have to be named "demos".  Currently, this folder includes a series of sample files showing WET functionality.  You won't need any of this for your website.
 
-**Building a website (example):**
+## Building a website (example)
 
 1. Remove all of the files and folders from the "demos" folder except for:
  * index-eng.html
@@ -311,6 +313,6 @@ The following are the only two folders you need to take from the WET project:
 
 **You now have a working WET web page!**
 
-### <a name="usejquery"/> Using jQuery plugins
+## <a name="usejquery"/> Using jQuery plugins
 
 Plugins are now created using a class-based system. In order to use a plugin in your html, just call the plugin using a class named **wet-boew-_pluginname_**.  For example, to use the zebra plugin, your table tag must include a class with the name "wet-boew-zebra": `<table class="wet-boew-zebra">`.  Plugins have a series of different classes that can be used to style and change the functionality.  View the sample pages in the demos folder to see how different plugins and functionality can be applied in your website.
