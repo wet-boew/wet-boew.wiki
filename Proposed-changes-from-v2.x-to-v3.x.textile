@@ -106,7 +106,7 @@ h2. Utility
 h2. Web management
 
 |_.Project|_.Proposed changes|_.Reduction in maintenance (estimate)|_.Target date|_.Status|
-|/2.Accessibility responsibility breakdown|/2.0%|*DONE:* Migrate to WET v3.0|/2.WET v3.0|/2.|
+|/2.Accessibility responsibility breakdown|*DONE:* Migrate to WET v3.0|/2.0%|/2.WET v3.0|/2.|
 |Updating with new content|
 |GC style guide|No changes necessary|0%|WET v3.0||
 |Web accessibility assessment methodology|*DONE:* Migrate to WET v3.0|0%|WET v3.0|Done|
