@@ -1,4 +1,3 @@
-
 **Project Lead**: Pierre Dubois (GitHub: [@duboisp] (https://github.com/duboisp), Twitter: [@duboi5p](http://twitter.com/#!/duboi5p )) - Industry Canada - Canadian Intellectual Property Office
 
 ## Charts and Graph
@@ -6,7 +5,9 @@
 Working example
 
 * [Simple Chart](http://duboisp.github.com/wet-boew/demos/charts/simple-eng.html)
+* [Simple Chart customized](http://duboisp.github.com/wet-boew/demos/charts/simpleCustomized-eng.html)
 * [Complex Charting](http://duboisp.github.com/wet-boew/demos/charts/complex-eng.html)
+
 
 
 ## Complex Data Table
