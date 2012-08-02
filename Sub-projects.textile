@@ -3,7 +3,7 @@ h2. Core framework
 |_.Sub project|_.Lead(s)|_.Description|
 |CSS Grid System|"@cfarquharson":https://github.com/cfarquharson, "@markrcmp":https://github.com/markrcmp ||
 |jQuery integration|"@laurentgoderre":https://github.com/laurentgoderre, "@masterbee":https://github.com/masterbee||
-|Sass integration|"@sylus":https://github.com/sylus||
+|Sass integration|"@sylus":https://github.com/sylus, "@devonmitton":https://github.com/devonmitton||
 |Table Parser|"@duboisp":https://github.com/duboisp|Data Table utility with custom JQuery selector|
 
 h2. Plugins and widgets
