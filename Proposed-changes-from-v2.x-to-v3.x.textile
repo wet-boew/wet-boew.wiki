@@ -12,7 +12,8 @@ h2. Display enhancement features
 |_.Project|_.Proposed changes|_.Reduction in maintenance (estimate)|_.Target date|_.Status|
 |/2.Archived Web Page template|Change to CSS-only solution for top red bar (e.g., position:fixed)|/2.90%|/2.May 24, 2012|/2.In testing. Proposed change to CSS-only solution under review.|
 |*DONE:* Wording and approach to be updated based upon UXWG testing|
-|Charts and graphs support|Use the new table parser|10%|WET v3.0|Development in progress for the new table parser|
+|/2.Charts and graphs support|*DONE:* Use the new table parser|/2.10%|/2.August 3, 2012|/2.Pending testing|
+|*DONE:* Migrate to WET v3.0|
 |/2.Custom typography|Returning to active status|/2.TBD|/2.WET v3.1|/2.|
 |Will use WebFonts|
 |/3.CSS Grid System|*DONE:* Move entirely to media queries (no JS)|/3.20%|/3.April 30, 2012|/3.In testing|
