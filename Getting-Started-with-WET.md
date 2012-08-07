@@ -195,8 +195,6 @@ There are a series of different SASS files that are used in the website:
  * **src/grids/sass:** This folder includes SCSS used for the grid system.
  * **src/js/sass:** JQuery plugin specific SCSS files.  The SCSS files should be seperated into a different file for each plugin.
 
-# <a name="contributegit"/> Contributing in Git
-
 ## <a name="themedev"/> Theme Development
 
 In order to create a new theme, you will have to add a folder named after your theme to src.  This folder will contain any theme specific components you want to build into your website.
