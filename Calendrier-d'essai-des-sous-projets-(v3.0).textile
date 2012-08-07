@@ -21,7 +21,8 @@ p[fr]. Dates de début pour les examens des sous-projets de la BOEW v3.0 par des
 [fr]. |/2.30 juillet, 2012|Méthodologie d’évaluation sur l’accessibilité des sites Web|
 [fr]. |Prettify (code source)|
 [fr]. |3 août, 2012|Soutien des graphiques|
-[fr]. |/21.BOEW v3.0|Affichage des formules mathématiques ou scientifiques|
+[fr]. |7 août, 2012|Interface du calendrier|
+[fr]. |/20.BOEW v3.0|Affichage des formules mathématiques ou scientifiques|
 [fr]. |Amélioration des boîtes de dialogue|
 [fr]. |Barre d'outils flottée|
 [fr]. |Barre de progression|
@@ -32,7 +33,6 @@ p[fr]. Dates de début pour les examens des sous-projets de la BOEW v3.0 par des
 [fr]. |Expiration de la session|
 [fr]. |Géocarte|
 [fr]. |Géociblage|
-[fr]. |Interface du calendrier|
 [fr]. |Lecteur multimédia|
 [fr]. |Notes en bas de page accessibles|
 [fr]. |Panorama|
