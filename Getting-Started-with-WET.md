@@ -191,9 +191,13 @@ In order to test your code, you may want to compile it from SASS to CSS prior to
 
 There are a series of different SASS files that are used in the website:
 
- * **src/base/sass:** The SASS in this folder includes the basic css that is used in any WET site.  It is not template dependant; as all templates include these SASS files. ## <a name="themedev"/> Theme Development
+ * **src/base/sass:** The SASS in this folder includes the basic css that is used in any WET site.  It is not template dependant; as all templates include these SASS files. 
  * **src/grids/sass:** This folder includes SCSS used for the grid system.
  * **src/js/sass:** JQuery plugin specific SCSS files.  The SCSS files should be seperated into a different file for each plugin.
+
+# <a name="contributegit"/> Contributing in Git
+
+## <a name="themedev"/> Theme Development
 
 In order to create a new theme, you will have to add a folder named after your theme to src.  This folder will contain any theme specific components you want to build into your website.
 
