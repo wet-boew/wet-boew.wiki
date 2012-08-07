@@ -173,7 +173,7 @@ When the plugin is finished, and the project has been built, your plugin will be
 
 ### SASS Overview
 
-SASS is a language that is just normal CSS plus some extra features, like variables, nested rules, math, mixins, etc.  SASS needs to be converted into CSS when used on the web. Part of the build process involves converting your SASS into CSS usable in your web project.
+SASS is a language that is just normal CSS plus some extra features, like variables, nested rules, math, mixins, etc.  SASS needs to be converted into CSS when used on the web. Part of the build process involves converting your SASS into CSS usable in your web project.  In WET, there are different SASS files depending upon how your website is being viewed.  (ex: base-print.scss is for print view while base-ie7.scss includes internet explorer 7 specific styling.)
 
 You can view information about SASS here: http://sass-lang.com/  
 
@@ -189,7 +189,11 @@ When creating new SASS code, make sure to add it in the appropriate directory in
 
 In order to test your code, you may want to compile it from SASS to CSS prior to building.  A great tool to do this is Scout, which does not require that you have a working knowledge of Ruby and the command line: http://mhs.github.com/scout-app/
 
-## <a name="themedev"/> Theme Development
+There are a series of different SASS files that are used in the website:
+
+ * **src/base/sass:** The SASS in this folder includes the basic css that is used in any WET site.  It is not template dependant; as all templates include these SASS files. ## <a name="themedev"/> Theme Development
+ * **src/grids/sass:** This folder includes SCSS used for the grid system.
+ * **src/js/sass:** JQuery plugin specific SCSS files.  The SCSS files should be seperated into a different file for each plugin.
 
 In order to create a new theme, you will have to add a folder named after your theme to src.  This folder will contain any theme specific components you want to build into your website.
 
@@ -207,6 +211,12 @@ There are a few different things to add/modify when building a new theme.
  * **build.properties:** Change the build.dir path so that it points to where your theme folder will be located in the build.
  * **build.xml:** 
   * Change <project name="...."> to your theme name.
+
+At this point, your theme folder should have the following files and folders in it:
+ * **folders:** images, jquery,mobile, js, sass 
+ * **files:** build.properties, build.xml, build.tasks.xml, compile.rb
+
+3) Edit your SASS and JQuery files for your theme.  Use the file names used in existing themes.
 
 # <a name="contributegit"/> Contributing in Git
 
