@@ -1,10 +1,14 @@
 * [Overview](#overview)
 
+ * [Why WET?](#whywet)
+
 * [Folder Structure](#folderstruc)
 
 * [Building WET](#buildwet)
 
  * [About](#about)
+
+ * [How does it work?](#how)
 
  * [Running Ant script on the command line](#antcommand)
 
@@ -15,6 +19,8 @@
  * [JQuery Plugins](#jqueryplug)
 
  * [Adding SASS/SSCS](#sass)
+
+ * [Theme Developement](#themedev)
 
 * [Contributing in Git](#contributegit)
 
@@ -30,6 +36,14 @@
 
  * [Contribute to Original Repository](#contorig)
 
+* [Implementing WET](#implementwet)
+
+ * [What you need](#youneed)
+
+ * [Building a Website (example)](#wetexample)
+
+ * [Using JQuery Plugins](#usejquery)
+
 ***
 
 
@@ -38,7 +52,7 @@
 WET 3.0 allows developers to process their code into a final build folder using ant scripts which compress, move, concatenate and modify code.  This final build folder can be used by publishers to style and provide functionality to their websites.
 The following documentation will provide new users and contributors to the WET template with the resources needed to create a website using WET.
 
-## Why WET 3.0?
+## <a name="whywet"/> Why WET 3.0?
 
 WET is a toolkit which includes reusable components that can be used by web professionals to build websites.  It also complies with the new standards on Web Accessibility and Web usability.
 
@@ -297,18 +311,18 @@ If you are hoping to contribute back to the original forked repository (wet-boew
 
 If your request is accepted, your changes will be merged with the WET repository on Git Hub.
 
-# <a name="implement"/> Implementing WET
+# <a name="implementwet"/> Implementing WET
 
 This section is for people who are using WET for their websites.  The following is a short overview of the components that need to be included in order to have a working web page using the GC web usability template.
 
-## What you need
+## <a name="youneed"/> What you need
 
 The following are the only two folders you need to take from the WET project:
 
  * The **build folder** includes the different components used to create a WET page.  Files in this folder should not be changed; as they has been compiled specifically though a build process. 
  * The **demos folder** includes the html files for the website.  It does not have to be named "demos".  Currently, this folder includes a series of sample files showing WET functionality.  You won't need any of this for your website.
 
-## Building a website (example)
+## <a name="wetexample"/> Creating a WET site (example)
 
 1. Remove all of the files and folders from the "demos" folder except for:
  * index-eng.html
