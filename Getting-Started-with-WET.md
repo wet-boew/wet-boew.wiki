@@ -2,7 +2,7 @@
 
  * [Why WET?](#whywet)
 
-* [Folder Structure](#folderstruc)
+ * [Folder Structure](#folderstruc)
 
 * [Building WET](#buildwet)
 
@@ -71,7 +71,7 @@ WET is a toolkit which includes reusable components that can be used by web prof
   * Ever-growing list of open source plugins and widgets.
  * Supports a wide range of layouts and designs 
 
-# <a name="folderstruc"/> Folder structure
+## <a name="folderstruc"/> Folder structure
 
 **Build** - This directory contains the resulting files/directories created using the WET 3.0 build process. This folder includes most of the code files that a web project using WET will need. (Such as the css and javascript files).  The original contents of build reside in the src folder.
 * **Grids:** Includes CSS and images for Grid add-on. CSS files were originally coded in SASS, and then converted to CSS during the build process.
