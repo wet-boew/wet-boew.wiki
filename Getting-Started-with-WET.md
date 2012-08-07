@@ -106,7 +106,7 @@ http://ant.apache.org/bindownload.cgi
 **Java SE** - Version 6+
 http://www.oracle.com/technetwork/java/javase/downloads/index.html 
 
-In order to run Ant from within any directory on the command line, you need to set up your environment variables. You can find these under My Computer > Properties > Advanced > Environment Variables. ANT_HOME should point to the directory where ant is located and JAVA_HOME should point to the location of your Java directory.  Append %ANT_HOME %/bin and %JAVA_HOME%/bin to your PATH variable.  You can test if ant and java are running properly by typing `ant –version` and `java –version` into the command line.  If you get a version number as the output then it has been installed correctly. 
+In order to run Ant from within any directory on the command line, you need to set up your environment variables. You can find these under My Computer > Properties > Advanced > Environment Variables. ANT_HOME should point to the directory where ant is located and JAVA_HOME should point to the location of your Java directory.  Append %ANT_HOME %/bin and %JAVA_HOME%/bin to your PATH variable.  You can test if ant and java are running properly by typing `ant -version` and `java -version` into the command line.  If you get a version number as the output then it has been installed correctly. 
 
 [[https://github.com/MaddyDaigle/Wiki_Images/raw/master/antfun.JPG|right|frame|alt=The window where the ANT_Home environment variable is being set.]]
 
@@ -114,7 +114,7 @@ Run build.xml from the root by navigating to your wet-boew folder and typing `an
 
 ## <a name="anteclipse"/> Running Ant script using Eclipse
 
-If you’d prefer to use an IDE to run your scripts and view your files, download the “Eclipse IDE for Java EE Developers” as it will have everything you need to run your project. 
+If you’d prefer to use an IDE to run your scripts and view your files, download the "Eclipse IDE for Java EE Developers" as it will have everything you need to run your project. 
 
 ###Software Requirements
 
@@ -131,7 +131,6 @@ You can see the progress of the build below your code view in the Console window
 In order to add new functionality, such as a JQuery plugin, you will want to develop within the appropriate src folder and build the finished code with an ant script.
 
 ## <a name="jqueryplug"/> JQuery Plugins
-
 
 ###Creating plugins###
 
@@ -286,7 +285,7 @@ Then commit your changes and add a message.
 
 `$ git commit -m " Whatever message you want to add "`
 
-**Note:** Use “$ git add .” to add everything. 
+**Note:** Use `$ git add .` to add everything. 
 
 ## <a name="contorig"/> Contribute to Original Repository
     
