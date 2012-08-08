@@ -394,8 +394,13 @@ Plugins are now created using a class-based system. In order to use a plugin in 
 
 ### Useful Plugin Class Names
 
-{background:#ddd}. |_. Plugin Name |_. Main class |_. Additional classes |
-|<. test |=. test |<. test |
+{|
+! Plugin Name ! Main class ! Additional classes
+|-
+|test
+|test 
+|test
+|}
 
 * **Mathematical/scientific formula display:** class="wet-boew-mathlib"
 
