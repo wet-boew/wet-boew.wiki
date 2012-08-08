@@ -72,6 +72,13 @@ WET is a toolkit which includes reusable components that can be used by web prof
   * Ever-growing list of open source plugins and widgets.
  * Supports a wide range of layouts and designs 
 
+## <a name="maincomponents"/> Main Components
+
+* WET Core Framework - The WET Core Framework includes a functionality used in all WET pages. This includes JQuery plugins and CSS, javascript for processing mobile views and external libraries.
+* Base CSS - Every WET site uses a series of base CSS classes which are not theme dependant.
+* CSS Grid System
+* Themes
+
 ## <a name="folderstruc"/> Folder structure
 
 The following is an overview of the different directories you will see in the WET project.
