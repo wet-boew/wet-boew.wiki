@@ -152,7 +152,11 @@ In order to add new functionality, such as a JQuery plugin, you will want to dev
 
 ###Changes to JQuery Integration###
 
-WET 3.0 JQuery integration is different from previous versions.  To start, JQuery is called at the end of the body of an HTML page instead of in the header.  The reason for this is to allow asynchronous loading of JQuery code.  In addition, a class-based system is used to call plugins, eliminating the param tag in the header.
+WET 3.0 JQuery integration is different from previous versions.  There are a few major changes to how JQuery is intergrated into WET that developers should be aware of.
+
+1. JQuery is called at the end of the body of an HTML page instead of in the header.  The reason for this is to allow asynchronous loading of JQuery code.
+2. The new PE object does not employ the progress method call in the head anymore. Everything is handled by the PE file at the bottom of the page.
+3. Plugins are called using a class-based system, eliminating the param tag in the header.
 
 ###Creating plugins###
 
