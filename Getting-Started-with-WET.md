@@ -49,12 +49,13 @@
 
 # <a name="overview"/> Overview
 
-WET 3.0 allows developers to process their code into a final build folder using ant scripts which compress, move, concatenate and modify code.  This final build folder can be used by publishers to style and provide functionality to their websites.
+WET is a toolkit which is used for building websites.  WET 3.0 is the newest version of this open source toolkit, which has been in development since 2009. Unlike previous versions, WET 3.0 allows developers to process their code into a final build folder using ant scripts which compress, move, concatenate and modify code.  This final build folder can be used by publishers to style and provide functionality to their websites.
+
 The following documentation will provide new users and contributors to the WET template with the resources needed to create a website using WET.
 
 ## <a name="whywet"/> Why WET 3.0?
 
-WET is a toolkit which includes reusable components that can be used by web professionals to build websites.  It also complies with the new standards on Web Accessibility and Web usability.
+WET is a toolkit which includes reusable components that can be used by web professionals to build websites.  It also complies with the new standards on Web Accessibility and Web usability.  It is also an open source project which is free to use and contribute to.
 
 **Benefits:**
 
@@ -73,18 +74,20 @@ WET is a toolkit which includes reusable components that can be used by web prof
 
 ## <a name="folderstruc"/> Folder structure
 
-**Build** - This directory contains the resulting files/directories created using the WET 3.0 build process. This folder includes most of the code files that a web project using WET will need. (Such as the css and javascript files).  The original contents of build reside in the src folder.
+The following is an overview of the different directories you will see in the WET project.
+
+**Build** - This directory contains the resulting files/directories created using the WET 3.0 build process see [Building WET](#buildwet). This folder includes most of the code files that a web project using WET will need. (Such as the css and javascript files).  The original contents of build reside in the src folder.
 * **Grids:** Includes CSS and images for Grid add-on. CSS files were originally coded in SASS, and then converted to CSS during the build process.
-* **Js:** Includes Javascript files used in your webpage.
+* **Js:** Includes files for JQuery functionality and CSS to style them.
 * **Lib:** Contains jar files used as part of the build process.  These shouldn’t be uploaded to your server with your final website.  Keep them where they are just in case you decide to build your project again.
-* **theme-gcwu-fegc:** Currently the only theme supported in WET 3.0.  If you have any theme specific files, this is where they will be built.
+* **theme-gcwu-fegc:** The GC Web Usability theme is currently the only theme supported in WET 3.0.  If you have any files specific to this theme, this is where they will be built.
 * There may be other folders with theme specific files depending on what's been added to the build.
 
-**Demo** - Sample web pages using the various build components located in the build folder.  You can re-name this folder whatever you want.  This folder will include your html pages.  It may also contain other components which are not part of the build process, such as the html files for the collapsible menus.
+**Demo** - Sample web pages using the various build components located in the build folder.  You can re-name this folder whatever you want.  This folder will include your html pages.  It may also contain other components which are not part of the build process, such as the include files for the menus.
 
-**Src** - This folder includes the initial files and source code for the WET 3.0 project. The src folder is a structured tree of files with ant scripts and ruby code used to build the project.   Although this folder is used by developers to create the final build folder, it is not used in the final website.
+**Src** - This folder includes the initial files and source code for the WET 3.0 project. The src folder is a structured tree of files with ant scripts and ruby code used to build the project.   Although this folder is used by developers to create the final build folder, it is not used in the final website.  If you are not developing for WET and will only be using existing components, ignore this folder.
 * **base:** Some base SASS files to format your website under certain conditions. (different browsers, mobile, etc)  These files are used for all pages, regardless of theme.
-* **Grids:** SASS files and images for Grid add-on. This add-on provides users with a series of css styles to use. The SASS is converted to CSS during the build process.  View how to apply this plugin here: http://wet-boew.github.com/wet-boew/demos/grids/grid-utilities-eng.html
+* **Grids:** SASS files and images for Grid add-on. This add-on provides users with a series of css styles to use. The SASS is converted to CSS during the build process.  View different ways to use the grid system here: http://wet-boew.github.com/wet-boew/demos/grids/grid-utilities-eng.html
 * **Js:** Contains various JQuery files and plugins, in addition to styling for these components.
 * **theme-gcwu-fegc:** This is where theme specific code is developed.  The GC web usability theme is made up of both CSS and JQuery.
 
@@ -92,13 +95,14 @@ WET is a toolkit which includes reusable components that can be used by web prof
 
 ## <a name="about"/> About
 
-The build process allow developers to add new functionality (such as JQuery plugins) to an initial source folder and process these files as necessary.  Publishers and developers are also free to add new functionality without using the build process.  However, there are many benefits to adding code to the src folder and building it:
+The build process allow developers to add new functionality (such as JQuery plugins) to an initial source folder and process these files into a final build folder.  Publishers and developers are also free to add new functionality without using the build process.  However, there are many benefits to adding code to the src folder and building it:
 
 * Cleaner code
 * Minimized code
 * Less files
 * Easy Code conversion (ex:  SASS to CSS)
 * Consistency
+* Smaller file sizes
 
 ## <a name="how"/> How does it work?
 
@@ -120,11 +124,11 @@ http://ant.apache.org/bindownload.cgi
 **Java SE** - Version 6+
 http://www.oracle.com/technetwork/java/javase/downloads/index.html 
 
-In order to run Ant from within any directory on the command line, you need to set up your environment variables. You can find these under My Computer > Properties > Advanced > Environment Variables. ANT_HOME should point to the directory where ant is located and JAVA_HOME should point to the location of your Java directory.  Append %ANT_HOME %/bin and %JAVA_HOME%/bin to your PATH variable.  You can test if ant and java are running properly by typing `ant -version` and `java -version` into the command line.  If you get a version number as the output then it has been installed correctly. 
+In order to run Ant from within any directory on the command line, you need to set up your environment variables. They can be found under My Computer > Properties > Advanced > Environment Variables. ANT_HOME should point to the directory where ant is located and JAVA_HOME should point to the location of your Java directory.  Append %ANT_HOME %/bin and %JAVA_HOME%/bin to your PATH variable.  You can test if ant and java are running properly by typing `ant -version` and `java -version` into the command line.  If you get a version number as the output then it has been installed correctly. 
 
 [[https://github.com/MaddyDaigle/Wiki_Images/raw/master/antfun.JPG|right|frame|alt=The window where the ANT_Home environment variable is being set.]]
 
-Run build.xml from the root by navigating to your wet-boew folder and typing `ant` in the command line.  This will run a series of different ant scripts depending upon what you want included in your final build folder.   Notice that there are a series of paths in the root build.xml which point to different build.xml files in other nested folders.  These build.xml files are located under each sub-folder in the src folder.
+Run build.xml from the root by navigating to your wet-boew folder and typing `ant` in the command line.  This will run a series of different ant scripts depending upon what ant scripts are included in the main build.xml file.   Notice that there are a series of paths in the root build.xml which point to different build.xml files in other nested folders.  These build.xml files are located under each sub-folder in the src folder.
 
 ## <a name="anteclipse"/> Running Ant script using Eclipse
 
@@ -145,6 +149,10 @@ You can see the progress of the build below your code view in the Console window
 In order to add new functionality, such as a JQuery plugin, you will want to develop within the appropriate src folder and build the finished code with an ant script.
 
 ## <a name="jqueryplug"/> JQuery Plugins
+
+###Changes to JQuery Integration###
+
+WET 3.0 JQuery integration is different from previous versions.  To start, JQuery is called at the end of the body of an HTML page instead of in the header.  The reason for this is to allow asynchronous loading of JQuery code.  In addition, a class-based system is used to call plugins, eliminating the param tag in the header.
 
 ###Creating plugins###
 
