@@ -394,16 +394,10 @@ Plugins are now created using a class-based system. In order to use a plugin in 
 
 ### Useful Plugin Class Names
 
-{|
-|Orange
-|Apple
-|-
-|Bread
-|Pie
-|-
-|Butter
-|Ice cream 
-|}
+First Header | Second Header
+------------ | -------------
+Content Cell | Content Cell
+Content Cell | Content Cell
 
 * **Mathematical/scientific formula display:** class="wet-boew-mathlib"
 
