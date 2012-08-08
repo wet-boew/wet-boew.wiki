@@ -394,10 +394,10 @@ Plugins are now created using a class-based system. In order to use a plugin in 
 
 ### Useful Plugin Class Names
 
-First Header | Second Header
------------- | -------------
-Content Cell | Content Cell
-Content Cell | Content Cell
+Plugin Name | Main Class | Additional Classes
+------------ | ------------- | -------------
+Mathematical/scientific formula display | wet-boew-mathlib | I am testing
+Content Cell | Content Cell | Test
 
 * **Mathematical/scientific formula display:** class="wet-boew-mathlib"
 
