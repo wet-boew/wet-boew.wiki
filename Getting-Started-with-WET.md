@@ -76,7 +76,7 @@ WET is a toolkit which includes reusable components that can be used by web prof
 
 The following is an overview of the different directories you will see in the WET project.
 
-[[https://github.com/MaddyDaigle/Wiki_Images/raw/master/webbuild.JPG|right|frame|alt=The main components of the WET toolkit.]]
+[[https://github.com/MaddyDaigle/Wiki_Images/raw/master/webbuild.jpg|right|frame|alt=The main components of the WET toolkit.]]
 
 **Build** - This directory contains the resulting files/directories created using the WET 3.0 build process see [Building WET](#buildwet). This folder includes most of the code files that a web project using WET will need. (Such as the css and javascript files).  The original contents of build reside in the src folder.
 * **Grids:** Includes CSS and images for Grid add-on. CSS files were originally coded in SASS, and then converted to CSS during the build process.
