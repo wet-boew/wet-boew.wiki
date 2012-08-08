@@ -396,7 +396,7 @@ The following is a list of plugins with links to examples, and the class used to
 
 Plugin Name | Main Class |
 ------------ | ------------- |
-"Mathematical/scientific formula":http://wet-boew.github.com/wet-boew/demos/details/details-eng.html | wet-boew-mathlib
+"Sub projects":https://github.com/wet-boew/wet-boew/wiki/Sub-projects | wet-boew-mathlib
 Archived Notice | wet-boew-archived
 Multimedia Player | wet-boew-multimedia
 
