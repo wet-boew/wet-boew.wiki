@@ -193,7 +193,7 @@ To create a new plugin navigate to **src/js/workers** and add your code in a sep
 You will need to always follow these conventions when creating a JQuery plugin:
 
 * Begin your code with
-```
+```js
 (function ($) {	
    var _pe = window.pe || {		
       fn: {}	};
@@ -205,9 +205,9 @@ You will need to always follow these conventions when creating a JQuery plugin:
 
 * Finally, end the plugin with the following.
 
-```
-window.pe = _pe;
-return _pe;
+```js
+   window.pe = _pe;
+   return _pe;
 }(jQuery));
 ```
 
