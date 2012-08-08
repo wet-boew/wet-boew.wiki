@@ -395,25 +395,14 @@ Plugins are now created using a class-based system. In order to use a plugin in 
 ### Useful Plugin Class Names
 
 {|
-! Item
-! Amount
-! Cost
-|-
 |Orange
-|10
-|7.00
+|Apple
 |-
 |Bread
-|4
-|3.00
+|Pie
 |-
 |Butter
-|1
-|5.00
-|-
-!Total
-|
-|15.00
+|Ice cream 
 |}
 
 * **Mathematical/scientific formula display:** class="wet-boew-mathlib"
