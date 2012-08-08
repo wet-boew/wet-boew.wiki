@@ -204,7 +204,6 @@ You will need to always follow these conventions when creating a JQuery plugin:
 * Run the plugin using `_exec: function (elm) { }`.
 
 * Finally, end the plugin with the following.
-
 ```js
    window.pe = _pe;
    return _pe;
