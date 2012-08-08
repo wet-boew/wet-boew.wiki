@@ -10,6 +10,18 @@ Working example
 
 
 
+## Zebra striping
+* [Column Highlight Table](http://duboisp.github.com/wet-boew/demos/zebra/columnhightlight.html)
+* [Simple Table](http://duboisp.github.com/wet-boew/demos/zebra/simple.html)
+* [Invoice Table](http://duboisp.github.com/wet-boew/demos/zebra/invoice.html)
+* [Col and Row level with summary Table](http://duboisp.github.com/wet-boew/demos/zebra/collevel.html)
+* [Long Table](http://duboisp.github.com/wet-boew/demos/zebra/longtable.html)
+* [Row level Table](http://duboisp.github.com/wet-boew/demos/zebra/rowlevel.html)
+* [Row level with summary Table](http://duboisp.github.com/wet-boew/demos/zebra/rowlevelwithsummary.html)
+* [English working example - original](http://duboisp.github.com/wet-boew/demos/zebra/zebra-eng.html)
+* [French working example - original](http://duboisp.github.com/wet-boew/demos/zebra/zebra-fra.html)
+
+
 ## Complex Data Table
 * [About the Table Usability Concept](http://duboisp.github.com/wet-boew/demos/table-parser/About-the-Table-Usability-Concept.html)
 * [Witch Zebra You Like ?](http://duboisp.github.com/wet-boew/demos/table-parser/Witch_Zebra_You_Like.html)
