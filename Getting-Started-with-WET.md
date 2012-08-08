@@ -392,14 +392,4 @@ The following are the only two folders you need to take from the WET project:
 
 Plugins are now created using a class-based system. In order to use a plugin in your html, just call the plugin using a class named **wet-boew-_pluginname_**.  For example, to use the zebra plugin, your table tag must include a class with the name "wet-boew-zebra": `<table class="wet-boew-zebra">`.  Plugins have a series of different classes that can be used to style and change the functionality.  View the sample pages in the demos folder to see how different plugins and functionality can be applied in your website.
 
-The following is a list of plugins with links to examples, and the class used to call them.
-
-
-"Mathematical/scientific formula":http://wet-boew.github.com/wet-boew/demos/details/details-eng.html 
-
-wet-boew-mathlib
-Archived Notice wet-boew-archived
-Multimedia Player   wet-boew-multimedia
-
-* **Mathematical/scientific formula display:** class="wet-boew-mathlib"
-
+View http://wet-boew.github.com/wet-boew/demos/index-eng.html for a list of examples of plugins and how to use them.
