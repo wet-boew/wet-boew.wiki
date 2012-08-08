@@ -155,8 +155,10 @@ In order to add new functionality, such as a JQuery plugin, you will want to dev
 WET 3.0 JQuery integration is different from previous versions.  There are a few major changes to how JQuery is intergrated into WET that developers should be aware of.
 
 1. JQuery is called at the end of the body of an HTML page instead of in the header.  The reason for this is to allow asynchronous loading of JQuery code.
+2. The new PE object does not employ the progress method call in the head anymore. Everything is handled by the PE file at the bottom of the page.
+3. Plugins are called using a class-based system, eliminating the param tag in the header. (ex: `<table class="wet-boew-zebra">`)
 
-**Before**
+**WET 2.3**
 
 ```
 <script src="../js/lib/jquery.min.js"></script>
@@ -171,17 +173,17 @@ PE.progress(params);
 
 </head>
 ```
-**Now**
+
+**WET 3.0**
+
 ```
 <script src="../../build/theme-gcwu-fegc/js/theme-min.js"></script>
 <script src="../../build/js/settings.js"></script>
 <script src="../../build/js/pe-ap-min.js"></script>
+
 </body>
 </html>
 ```
-2. The new PE object does not employ the progress method call in the head anymore. Everything is handled by the PE file at the bottom of the page.
-3. Plugins are called using a class-based system, eliminating the param tag in the header.
-
 ###Creating plugins###
 
 **Note:**  Take a look at the [Using jQuery plugins](#usejquery) section if you need to know how a jQuery plugin is called in a webpage.
