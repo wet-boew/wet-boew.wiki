@@ -212,8 +212,8 @@ You will need to always follow these conventions when creating a JQuery plugin:
 
 The following is optional:
 
-* Specify any dependencies.  These are libraries located in src/js/dependencies.
-* Include a mobile function if your plugin should run in mobile mode.
+* Specify any dependencies.  These are external libraries located in src/js/dependencies. (**ex:** `depends: (pe.mobile ? [] : ['metadata', 'easytabs', 'equalheights']),`)
+* Include a mobile function if your plugin should run in mobile mode. (**ex:** `mobile: function (elm) {`)
 
 When the plugin is finished, and the project has been built, your plugin will be added to the build folder.  It will reside in \build\js\pe-ap-min.js.  Notice that all plugins in the workers folder have been added to this one file.  However, the code has been minified and variables names have been changed for optimization.
 
