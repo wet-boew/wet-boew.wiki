@@ -192,18 +192,18 @@ To create a new plugin navigate to **src/js/workers** and add your code in a sep
 
 You will need to always follow these conventions when creating a JQuery plugin:
 
-* Begin your code with
+1. Begin your code with
 ```js
 (function ($) {	
    var _pe = window.pe || {		
       fn: {}	};
 ```
 
-* Specify your plug-in name in `_pe.fn.pluginName`.  This will be the name of your file.  Also the class name you will use to call the plugin is always **wet-boew-_pluginname_**:
+2. Specify your plug-in name in `_pe.fn.pluginName`.  This will be the name of your file.  Also the class name you will use to call the plugin is always **wet-boew-_pluginname_**:
 
-* Run the plugin using `_exec: function (elm) { }`.
+3. Run the plugin using `_exec: function (elm) { }`.
 
-* Finally, end the plugin with the following.
+4. Finally, end the plugin with the following.
 ```js
    window.pe = _pe;
    return _pe;
