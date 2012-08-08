@@ -256,18 +256,26 @@ In order to create a new theme, you will have to add a folder named after your t
 
 Your new theme should generally follow the theme-gcwu-fegc folder structure which includes folders called images, jquery.mobile, js and sass.  In order to remain consistent, and to modify less of the build script, use these naming conventions.
 
-There are a few different things to add/modify when building a new theme. **Note:** "new-theme" is used below to represent what a new theme folder would be called.
+There are a few different things to add/modify when building a new theme. **Note:** "new-theme" is used below to represent a new theme folder name.
 
 1) The **build.xml in the root** needs to have some additional code to call the build.xml file for your new theme.
   * Simply copy + paste the code from the root build.xml under "---Building GCWU Theme---" into that same file.  
   * Change the comment to reflect the name of your new theme.
-  * Add your new theme folder name to the directory path: `dir="${src.dir}/new-theme`
+  * Add your new theme folder name to the directory path: `<ant dir="${src.dir}/new-theme" antfile="build.xml" target="build" inheritAll="false"/>`
   * Add code to clean up your new theme folder under `<target name="clean-css">` `and <target name="clean">`.  Just copy paste the code used for another theme and change the path to point to your new theme folder.
+```
+<target name="clean-css">
+   <ant dir="${src.dir}/base" target="clean-css" antfile="build.xml" inheritAll="false"/>
+   ...
+<target name="clean">
+   <ant dir="${src.dir}/base" target="clean" antfile="build.xml" inheritAll="false"/>
+   ...
+```
 
 2) The **build.xml in your theme folder** needs to be created, as well as other build-related files. The easiest way to do this is to copy paste the following from an existing theme, and just edit the files as needed.
  * **build.properties:** Change the build.dir path so that it points to where your theme folder will be located in the build.
  * **build.xml:** 
-  * Change <project name="...."> to your theme name.
+  * Change `<project name="new-theme" default="default" basedir=".">` to your new theme name.
 
 At this point, your theme folder should have the following files and folders in it:
  * **folders:** images, jquery,mobile, js, sass 
