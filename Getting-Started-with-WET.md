@@ -158,6 +158,7 @@ WET 3.0 JQuery integration is different from previous versions.  There are a few
 
 **Before**
 
+```
 <script src="../js/lib/jquery.min.js"></script>
 <script src="../js/pe-ap.js" id="progressive"></script>
 <script>
@@ -169,15 +170,15 @@ PE.progress(params);
 </script>
 
 </head>
-
+```
 **Now**
-
+```
 <script src="../../build/theme-gcwu-fegc/js/theme-min.js"></script>
 <script src="../../build/js/settings.js"></script>
 <script src="../../build/js/pe-ap-min.js"></script>
 </body>
 </html>
-
+```
 2. The new PE object does not employ the progress method call in the head anymore. Everything is handled by the PE file at the bottom of the page.
 3. Plugins are called using a class-based system, eliminating the param tag in the header.
 
