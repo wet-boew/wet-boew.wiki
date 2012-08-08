@@ -195,8 +195,8 @@ You will need to always follow these conventions when creating a JQuery plugin:
 * Begin your code with
 ```
 (function ($) {	
-var _pe = window.pe || {		
-fn: {}	};
+   var _pe = window.pe || {		
+      fn: {}	};
 ```
 
 * Specify your plug-in name in `_pe.fn.pluginName`.  This will be the name of your file.  Also the class name you will use to call the plugin is always **wet-boew-_pluginname_**:
