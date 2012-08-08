@@ -29,7 +29,7 @@ h2. Display enhancement features
 |*DONE:* Adding HTML5 mark element on all highlighted words|
 |Investigate how to navigate between highlighted words|
 |Tracked changes|Merge with search term highlighting (continues to use ins and del elements, and leverages navigation feature)|100%|WET v3.0||
-|/2.Zebra striping|Adding table column highlighting|/2.0%|/2.May 11, 2012|/2.In testing. Table column highlighting not implemented yet.|
+|/2.Zebra striping|*DONE:* Adding table column highlighting|/2.0%|/2.May 11, 2012|/2.In testing|
 |*DONE:* Migrate to WET v3.0|
 
 h2. Form interface features
