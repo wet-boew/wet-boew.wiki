@@ -225,7 +225,7 @@ When the plugin is finished, and the project has been built, your plugin will be
 
 ### SASS Overview
 
-SASS is a language that is just normal CSS plus some extra features, like variables, nested rules, math, mixins, etc.  SASS needs to be converted into CSS when used on the web. Part of the build process involves converting your SASS into CSS usable in your web project.  In WET, there are different SASS files depending upon how your website is being viewed.  (ex: base-print.scss is for print view while base-ie7.scss includes internet explorer 7 specific styling.)
+SASS is a language that is just normal CSS plus some extra features, like variables, nested rules, math, mixins, etc.  SASS needs to be converted into CSS when used on the web, so part of the build process involves converting your SASS into CSS usable in your web project.  In WET, there are different SASS files which style the website depending upon how it is being viewed.  (ex: base-print.scss is for print view while base-ie7.scss includes internet explorer 7 specific styling.)
 
 You can view information about SASS here: http://sass-lang.com/  
 
@@ -237,9 +237,9 @@ To learn more about Compass, visit: http://compass-style.org
 
 ### Developing with SASS
 
-When creating new SASS code, make sure to add it in the appropriate directory inside the src folder in the root.  Where you will add your files depends on what you want to do.  For example, if you would like to add CSS for your JQuery plugins, you will add your files to src/js/sass.
+When creating new SASS code, make sure to add it in the appropriate directory inside the src folder in the root.  Where to add the SASS depends on what you want to do.  For example, if you would like to add CSS for your JQuery plugins, you will add your files to src/js/sass.
 
-In order to test your code, you may want to compile it from SASS to CSS prior to building.  A great tool to do this is Scout, which does not require that you have a working knowledge of Ruby and the command line: http://mhs.github.com/scout-app/
+In order to test your code, you may want to compile it from SASS to CSS prior to building since the build process takes some time.  A great tool to do this is Scout, which does not require that you have a working knowledge of Ruby and the command line: http://mhs.github.com/scout-app/
 
 There are a series of different SASS files that are used in the website:
 
@@ -250,16 +250,18 @@ There are a series of different SASS files that are used in the website:
 
 ## <a name="themedev"/> Theme Development
 
+Currently there is only one available theme for WET, the GC web usability theme.  The following will detail the steps for creating a new theme in WET.
+
 In order to create a new theme, you will have to add a folder named after your theme to src.  This folder will contain any theme specific components you want to build into your website.
 
 Your new theme should generally follow the theme-gcwu-fegc folder structure which includes folders called images, jquery.mobile, js and sass.  In order to remain consistent, and to modify less of the build script, use these naming conventions.
 
-There are a few different things to add/modify when building a new theme.
+There are a few different things to add/modify when building a new theme. **Note:** "new-theme" is used below to represent what a new theme folder would be called.
 
 1) The **build.xml in the root** needs to have some additional code to call the build.xml file for your new theme.
   * Simply copy + paste the code from the root build.xml under "---Building GCWU Theme---" into that same file.  
   * Change the comment to reflect the name of your new theme.
-  * Add your new theme folder name to the directory path: `dir="${src.dir}/"Your new theme""`
+  * Add your new theme folder name to the directory path: `dir="${src.dir}/new-theme`
   * Add code to clean up your new theme folder under `<target name="clean-css">` `and <target name="clean">`.  Just copy paste the code used for another theme and change the path to point to your new theme folder.
 
 2) The **build.xml in your theme folder** needs to be created, as well as other build-related files. The easiest way to do this is to copy paste the following from an existing theme, and just edit the files as needed.
