@@ -413,13 +413,13 @@ WET 3.0 uses IE conditional statements which change the classes in the html tag 
 
 _WET 2.3_
 
-```
+```html
 <html lang="en">
 ```
 
 _WET 3.0_
 
-```
+```html
 <!--[if IE 7]> <html lang="en" class="no-js ie7"> <![endif]-->
 <!--[if IE 8]> <html lang="en" class="no-js ie8"> <![endif]-->
 <!--[if gt IE 8]><!-->
