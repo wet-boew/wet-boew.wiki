@@ -446,44 +446,33 @@ JQuery is loaded differently in WET 3.  See   * [Changes to JQuery Integration](
 Most of the class names are different in this version of WET.  The following is a list of the most common changes:
 
  * "cn" is often changed to either wb or gcwu.  "wb" stands for the Web Usability theme, and will change based on what theme is currently being used.  Once the CLF2 theme is available, if it is being used, these class names will be prefaced with "cn" again. "gcwu" stands for government of Canada and will always remain this way, regardless of theme.
-
 _WET 2.3_
-
 ```
 <ul id="cn-tphp">
 <li id="cn-sh-link-1"><a href="#cn-cont">Skip to main content</a></li>
 <li id="cn-sh-link-2"><a href="#cn-nav">Skip to side navigation</a></li>
 ```
 and
-
 ```
 <div id="cn-bcrumb"><h2>Breadcrumb trail</h2>
 ```
-
-
 _WET 3.0_
-
 ```
 <ul id="wb-tphp">
 <li id="wb-skip1"><a href="#wb-cont">Skip to main content</a></li>
 <li id="wb-skip2"><a href="#wb-nav">Skip to footer</a></li>
 ```
 and
-
 ```
 <div id="gcwu-bc"><h2>Breadcrumb trail</h2>
 ```
 
  * Longer class names have been shortened.
-
 _WET 2.3_
-
 ```
 <body><div id="cn-body-inner-1col">
 ```
-
 _WET 3.0_
-
 ```
 <body><div id="wb-body">
 ```
