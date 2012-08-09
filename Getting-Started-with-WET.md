@@ -513,3 +513,7 @@ _WET 3.0_
 <body>
 <div id="wb-body">
 ```
+
+### Mobile Support
+
+Although there isn't any code to change in the HTML for mobile support (what I've mentioned above will take care of that), be aware of WET's new support for mobile.  Since WET 3 switches to mobile view based on page size, this is easy to test on a desktop.  Open up any browser aside from IE and resize your page horizontally so that it's smaller than the content area.  The page should change to mobile view.
