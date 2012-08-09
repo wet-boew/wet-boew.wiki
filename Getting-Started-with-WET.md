@@ -159,7 +159,7 @@ In order to add new functionality, such as a JQuery plugin, you will want to dev
 
 ## <a name="jqueryplug"/> JQuery Plugins
 
-###Changes to JQuery Integration###
+### <a name="jquerychange"/> Changes to JQuery Integration
 
 WET 3.0 JQuery integration is different from previous versions.  There are a few major changes to how JQuery is intergrated into WET that developers should be aware of.
 
@@ -400,3 +400,76 @@ The following are the only two folders you need to take from the WET project:
 Plugins are now created using a class-based system. In order to use a plugin in your html, just call the plugin using a class named **wet-boew-_pluginname_**.  For example, to use the zebra plugin, your table tag must include a class with the name "wet-boew-zebra": `<table class="wet-boew-zebra">`.  Plugins have a series of different classes that can be used to style and change the functionality.  View the sample pages in the demos folder to see how different plugins and functionality can be applied in your website.
 
 View http://wet-boew.github.com/wet-boew/demos/index-eng.html for a list of examples of plugins and how to use them.
+
+## <a name="wet2to3"/> Migrating Pages from WET 2.3 to WET 3
+
+### Differences
+
+There are a a variety of differences in the HTML for a page using WET 2.3 and a WET 3 page.
+
+#### HTML Tag
+
+WET 3.0 uses IE conditional statements which change the classes in the html tag based on what browser is viewing the page.
+
+**WET 2.3**
+
+```
+<html lang="en">
+```
+
+**WET 3.0**
+
+```
+<!--[if IE 7]> <html lang="en" class="no-js ie7"> <![endif]-->
+<!--[if IE 8]> <html lang="en" class="no-js ie8"> <![endif]-->
+<!--[if gt IE 8]><!-->
+<html lang="en" class="no-js">
+<!--<![endif]-->
+```
+
+#### Viewport Metadata
+
+WET 3.0 has an extra metadata for the viewport.
+
+**WET 3.0**
+
+```
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+```
+
+#### JQuery Loading
+
+JQuery is loaded differently in WET 3.  See   * [Changes to JQuery Integration](#jquerychange) for more information.
+
+#### Class Names
+
+Most of the class names are different in this version of WET.  The following is a list of the most common changes:
+
+* "cn" is often changed to either wb or gcwu.  "wb" stands for the Web Usability theme, and will change based on what theme is currently being used.  Once the CLF2 theme is available, if it is being used, these class names will be prefaced with "cn" again. "gcwu" stands for government of Canada and will always remain this way, regardless of theme.
+
+**WET 2.3**
+
+```
+<ul id="cn-tphp">
+<li id="cn-sh-link-1"><a href="#cn-cont">Skip to main content</a></li>
+<li id="cn-sh-link-2"><a href="#cn-nav">Skip to side navigation</a></li>
+```
+and
+
+```
+<div id="cn-bcrumb"><h2>Breadcrumb trail</h2>
+```
+
+
+**WET 3.0**
+
+```
+<ul id="wb-tphp">
+<li id="wb-skip1"><a href="#wb-cont">Skip to main content</a></li>
+<li id="wb-skip2"><a href="#wb-nav">Skip to footer</a></li>
+```
+and
+
+```
+<div id="gcwu-bc"><h2>Breadcrumb trail</h2>
+```
