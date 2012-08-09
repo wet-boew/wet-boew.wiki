@@ -433,7 +433,7 @@ WET 3.0 has an extra metadata for the viewport.
 
 _WET 3.0_
 
-```
+```html
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 ```
 
