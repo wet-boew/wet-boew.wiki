@@ -470,9 +470,11 @@ and
  * Longer class names have been shortened.
 _WET 2.3_
 ```
-<body><div id="cn-body-inner-1col">
+<body>
+<div id="cn-body-inner-1col">
 ```
 _WET 3.0_
 ```
-<body><div id="wb-body">
+<body>
+<div id="wb-body">
 ```
