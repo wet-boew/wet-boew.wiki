@@ -44,6 +44,8 @@
 
  * [Using JQuery Plugins](#usejquery)
 
+ * [Migrating Pages from WET 2.3 to WET 3](#wet2to3)
+
 ***
 
 
@@ -403,11 +405,9 @@ View http://wet-boew.github.com/wet-boew/demos/index-eng.html for a list of exam
 
 ## <a name="wet2to3"/> Migrating Pages from WET 2.3 to WET 3
 
-### Differences
+There are a a variety of differences in the HTML for a page using WET 2.3 and a WET 3 page.  When migrating a page from version 2.3 to 3, be aware of these changes and implement them in your code.
 
-There are a a variety of differences in the HTML for a page using WET 2.3 and a WET 3 page.
-
-#### HTML Tag
+### HTML Tag
 
 WET 3.0 uses IE conditional statements which change the classes in the html tag based on what browser is viewing the page.
 
@@ -427,7 +427,7 @@ _WET 3.0_
 <!--<![endif]-->
 ```
 
-#### Viewport Metadata
+### Viewport Metadata
 
 WET 3.0 has an extra metadata for the viewport.
 
@@ -437,11 +437,11 @@ _WET 3.0_
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 ```
 
-#### JQuery Loading
+### JQuery Loading
 
 JQuery is loaded differently in WET 3.  See   * [Changes to JQuery Integration](#jquerychange) for more information.
 
-#### Stylesheet Loading
+### Stylesheet Loading
 
 Stylesheets are still loaded using conditional statements, however, in the newer version of WET, there are only two statements.  Stylesheets are now loaded based on whether the browser is less than or equal to IE 8, or greater than IE 8 (which also includes browsers that are not IE).
 
@@ -476,7 +476,7 @@ _WET 3.0_
 <!--<![endif]-->
 ```
 
-#### Class Names
+### Class Names
 
 Most of the class names are different in this version of WET.  The following is a list of the most common changes:
 
