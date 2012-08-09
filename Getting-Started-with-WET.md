@@ -447,7 +447,7 @@ Stylesheets are still loaded using conditional statements, however, in the newer
 
 _WET 2.3_
 
-```
+```html
 <link href="../css/base.css" rel="stylesheet" />
 <!--[if IE 6]><![endif]-->
 <!--[if IE 8]><link href="../css/base-ie8.css" rel="stylesheet" /><![endif]-->
@@ -457,11 +457,12 @@ _WET 2.3_
 <link href="css/theme-clf2-nsi2.css" rel="stylesheet" />
 <!--[if IE 7]><link href="css/theme-clf2-nsi2-ie7.css" rel="stylesheet" /><![endif]-->
 <!--[if lte IE 6]><link href="css/theme-clf2-nsi2-ie6.css" rel="stylesheet" /><![endif]-->
-<!-- CSSEnd -->```
+<!-- CSSEnd -->
+```
 
 _WET 3.0_
 
-```
+```html
 <!--[if lte IE 8]>
 <script src="../../build/js/polyfills/html5shiv-min.js"></script>
 <link rel="stylesheet" href="../../build/grids/css/util-ie-min.css" />
@@ -473,11 +474,7 @@ _WET 3.0_
 <link rel="stylesheet" href="../../build/js/css/pe-ap-min.css" />
 <link rel="stylesheet" href="../../build/theme-gcwu-fegc/css/theme-min.css" />
 <!--<![endif]-->
-
-<!-- CustomScriptsCSSStart -->
-<!-- CustomScriptsCSSEnd -->
 ```
-
 
 #### Class Names
 
