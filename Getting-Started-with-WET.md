@@ -411,13 +411,13 @@ There are a a variety of differences in the HTML for a page using WET 2.3 and a 
 
 WET 3.0 uses IE conditional statements which change the classes in the html tag based on what browser is viewing the page.
 
-**WET 2.3**
+_WET 2.3_
 
 ```
 <html lang="en">
 ```
 
-**WET 3.0**
+_WET 3.0_
 
 ```
 <!--[if IE 7]> <html lang="en" class="no-js ie7"> <![endif]-->
@@ -431,7 +431,7 @@ WET 3.0 uses IE conditional statements which change the classes in the html tag 
 
 WET 3.0 has an extra metadata for the viewport.
 
-**WET 3.0**
+_WET 3.0_
 
 ```
 <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -447,7 +447,7 @@ Most of the class names are different in this version of WET.  The following is 
 
 * "cn" is often changed to either wb or gcwu.  "wb" stands for the Web Usability theme, and will change based on what theme is currently being used.  Once the CLF2 theme is available, if it is being used, these class names will be prefaced with "cn" again. "gcwu" stands for government of Canada and will always remain this way, regardless of theme.
 
-**WET 2.3**
+_WET 2.3_
 
 ```
 <ul id="cn-tphp">
@@ -461,7 +461,7 @@ and
 ```
 
 
-**WET 3.0**
+_WET 3.0_
 
 ```
 <ul id="wb-tphp">
