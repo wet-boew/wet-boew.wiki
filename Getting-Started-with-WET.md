@@ -310,11 +310,11 @@ In order to contribute to the WET project, you will have to use Git to commit yo
 
 **GIT HUB** - An account with GitHub is required.  Also, in order to contribute to the project, you will need to download a Git client.  There are a variety of different options, however, Git Bash is used in this tutorial.
 
+Download: http://git-scm.com/downloads.
+
 ## <a name="gitstart"/> Getting Started
 
 Create a user name and password at www.github.com.
-
-Download Git here: http://git-scm.com/downloads.
 
  * Open GIT Bash 
  * Set your username and email address: 
