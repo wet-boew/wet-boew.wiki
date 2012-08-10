@@ -22,6 +22,7 @@ p. Starting dates for core working group testing of the WET v3.0 sub-projects.
 |Prettify (source code)|
 |August 3, 2012|Charts and graphs support|
 |August 7, 2012|Calendar interface|
+|August 10, 2012|WordPress variant|
 |/20.WET v3.0|.NET variant|
 |Accessible footnotes|
 |Auto-complete for text input fields|
