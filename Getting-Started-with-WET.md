@@ -300,6 +300,8 @@ At this point, your theme folder should have the following files and folders in 
 
 3) Edit your SASS and jQuery files for your theme.  Use the file names used in existing themes.
 
+**Note:** Remove mobile support deleting the theme.js file under the js folder in your new theme.
+
 # <a name="contributegit"/> Contributing in Git
 
 In order to contribute to the WET project, you will have to use Git to commit your changes.  The following is a short explanation on using Git for this purpose.
