@@ -130,7 +130,7 @@ h2. Framework variants
 |*DONE:* Project will be discontinued (since no longer separate project)|
 |PHP variant|*DONE:* Migrate to WET v3.0|0%|WET v3.0||
 |SSI variant|*DONE:* Migrate to WET v3.0|0%|WET v3.0||
-|WordPress variant|Migrate to WET v3.0|0%|WET v3.0||
+|WordPress variant|*DONE:* Migrate to WET v3.0|0%|WET v3.0|In testing|
 
 h2. To be decided
 
