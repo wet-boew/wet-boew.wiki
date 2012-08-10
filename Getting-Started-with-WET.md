@@ -51,13 +51,13 @@
 
 # <a name="overview"/> Overview
 
-WET is a toolkit which is used for building websites.  WET 3.0 is the newest version of this open source toolkit, which has been in development since 2009. Unlike previous versions, WET 3.0 allows developers to process their code into a final build folder using ant scripts which compress, move, concatenate and modify code.  This final build folder can be used by publishers to style and provide functionality to their websites.
+WET is an open source toolkit which is used for building websites.  Unlike previous versions, WET 3.0 allows developers to process their code into a final build folder using ant scripts which compress, move, concatenate and modify code.  This final build folder can be used by publishers to style and provide functionality to their websites.
 
 The following documentation will provide new users and contributors to the WET template with the resources needed to create a website using WET.
 
 ## <a name="whywet"/> Why WET 3.0?
 
-WET is a toolkit which includes reusable components that can be used by web professionals to build websites.  It also complies with the new standards on Web Accessibility and Web usability.  It is also an open source project which is free to use and contribute to.
+WET is a toolkit which includes reusable components that can be used by web professionals to build websites.  It also complies with the new standards on Web Accessibility and Web usability.  It is also an open source project which is free to use and contribute to through Git Hub.
 
 **Benefits:**
 
@@ -78,20 +78,20 @@ WET is a toolkit which includes reusable components that can be used by web prof
 
 * WET Core Framework - The WET Core Framework includes a functionality used in all WET pages. This includes jQuery plugins and CSS, javascript for processing mobile views and external libraries.
 * Base CSS - Every WET site uses a series of base CSS classes which are not theme dependant.
-* CSS Grid System
-* Themes
+* CSS Grid System - The gris system is CSS to style the content of the page using grids. It also includes additional CSS styles for the content area of government of canada websites.
+* Themes - Themes are composed of theme-specific stylesheets, images and jQuery.
 
 ## <a name="folderstruc"/> Folder structure
 
-The following is an overview of the different directories you will see in the WET project.
+The following is an overview of the different directories you will see in the WET project and what their purpose is.
 
 [[https://github.com/MaddyDaigle/Wiki_Images/raw/master/webbuild.jpg|right|frame|alt=The main components of the WET toolkit.]]
 
-**Build** - This directory contains the resulting files/directories created using the WET 3.0 build process see [Building WET](#buildwet). This folder includes most of the code files that a web project using WET will need. (Such as the css and javascript files).  The original contents of build reside in the src folder.
+**Build** - This directory contains the resulting files/directories created using the WET 3.0 build process see [Building WET](#buildwet). This folder includes most of the code files that a web project using WET will need. (Such as the CSS and jQuery files).  The original contents of build reside in the src folder.
 * **Grids:** Includes CSS and images for Grid add-on. CSS files were originally coded in SASS, and then converted to CSS during the build process.
 * **Js:** Includes files for JQuery functionality and CSS to style them.
-* **Lib:** Contains jar files used as part of the build process.  These shouldn’t be uploaded to your server with your final website.  Keep them where they are just in case you decide to build your project again.
-* **theme-gcwu-fegc:** The GC Web Usability theme is currently the only theme supported in WET 3.0.  If you have any files specific to this theme, this is where they will be built.
+* **Lib:** Contains jar files used as part of the build process. 
+* **theme-gcwu-fegc:** The GC Web Usability theme is currently the only theme supported in WET 3.0.  Any files specific to this theme will be built here.
 * There may be other folders with theme specific files depending on what's been added to the build.
 
 **Demo** - Sample web pages using the various build components located in the build folder.  You can re-name this folder whatever you want.  This folder will include your html pages.  It may also contain other components which are not part of the build process, such as the include files for the menus.
@@ -117,11 +117,11 @@ The build process allow developers to add new functionality (such as jQuery plug
 
 ## <a name="how"/> How does it work?
 
-WET 3.0 components are compiled through a build process, which is run using a variety of ant scripts. In order to build the project, the ant script in the root folder is run.  
+WET 3.0 components are compiled through a build process, which is run using a variety of ant scripts. The build.xml file on the root is the main ant build file for the project.  In addition, each folder under the src folder has its own build.xml file. The main purpose of the ant script at the root is to run the other ant scripts in the project and clean up existing files.
 
-The build.xml file on the root is the main ant build file for the project.  In addition, each folder under the src folder has its own build.xml file. The main purpose of the ant script at the root is to run the other ant scripts in the project and clean up existing files.
+These additional ant build files in the src folder do a variety of different things depending upon what is included in the folder associated with the build.xml file.  For example, if there is a SASS component in a folder with a build script, there will also be a compile.rb script which is run through the ant script.  This file is responsible for compiling SASS into CSS.
 
-These additional build files in the src folder do a variety of different things depending upon what is included in the associate folder.  For example, if there is a SASS component in a folder with a build script, there will also be a compile.rb script which is run through the ant script.  This file is responsible for compiling SASS into CSS.
+These build files shouldn't have to be changed unless new functionality is added or new directories are included in src folder.  For example, new themes need their own ant scripts as they are seperate entities with many different components.  However, changes to the build are not needed when adding a new jQuery plugin or modifying existing functionality.
 
 [[https://github.com/MaddyDaigle/Wiki_Images/raw/master/wet_files.JPG|right|frame|alt=This image illustrates the folder structure and the location of the build files.]]
 
@@ -130,16 +130,18 @@ These additional build files in the src folder do a variety of different things 
 ### Software Requirements
 
 **ANT** - Version 1.8.x
-http://ant.apache.org/bindownload.cgi 
+
+Download: http://ant.apache.org/bindownload.cgi 
 
 **Java SE** - Version 6+
-http://www.oracle.com/technetwork/java/javase/downloads/index.html 
 
-In order to run Ant from within any directory on the command line, you need to set up your environment variables. They can be found under My Computer > Properties > Advanced > Environment Variables. ANT_HOME should point to the directory where ant is located and JAVA_HOME should point to the location of your Java directory.  Append %ANT_HOME %/bin and %JAVA_HOME%/bin to your PATH variable.  You can test if ant and java are running properly by typing `ant -version` and `java -version` into the command line.  If you get a version number as the output then it has been installed correctly. 
+Download: http://www.oracle.com/technetwork/java/javase/downloads/index.html 
+
+In order to run Ant from within any directory on the command line, you need to set up your environment variables. They can be found under My Computer > Properties > Advanced > Environment Variables. Create two new system variables and call them ANT_HOME and JAVA_HOME. ANT_HOME should point to the directory where ant is located and JAVA_HOME should point to the location of your Java directory.  Append %ANT_HOME %/bin and %JAVA_HOME%/bin to the end of the existing PATH variable.  You can test if ant and java are running properly by typing `ant -version` and `java -version` into the command line.  If you get a version number as the output then it has been installed correctly. 
 
 [[https://github.com/MaddyDaigle/Wiki_Images/raw/master/antfun.JPG|right|frame|alt=The window where the ANT_Home environment variable is being set.]]
 
-Run build.xml from the root by navigating to your wet-boew folder and typing `ant` in the command line.  This will run a series of different ant scripts depending upon what ant scripts are included in the main build.xml file.   Notice that there are a series of paths in the root build.xml which point to different build.xml files in other nested folders.  These build.xml files are located under each sub-folder in the src folder.
+Run build.xml from the root by navigating to your wet-boew folder and typing `ant` in the command line.  This will run a series of different ant scripts depending upon what is included in the main build.xml file.   Notice that there are a series of paths in the root build.xml which point to different build.xml files in other nested folders.  These build.xml files are located under each sub-folder in the src folder.
 
 ## <a name="anteclipse"/> Running Ant script using Eclipse
 
@@ -147,9 +149,11 @@ If you’d prefer to use an IDE to run your scripts and view your files, downloa
 
 ###Software Requirements
 
-**Eclipse (Eclipse IDE for Java EE Developers)** - http://www.eclipse.org/downloads/ 
+**Eclipse** - Eclipse IDE for Java EE Developers 
 
-Open up eclipse and create a new general project. Right click on your project folder in the project explorer window and select "Import". Select General > File System and navigate to the WET folder.  Once imported, you should see all the directories and files the wet project on the left hand side.  Run the build.xml file by right clicking on it and selecting Run As -> Ant Build.
+Download: http://www.eclipse.org/downloads/ 
+
+Open up eclipse and create a new general project. Right click on your project folder in the project explorer window and select "Import". Select General > File System and navigate to the WET folder.  Once imported, you should see all the directories and files the wet project on the left hand side.  Run the build.xml file by right clicking on it and selecting Run As > Ant Build.
 
 [[https://github.com/MaddyDaigle/Wiki_Images/raw/master/eclipsefun.JPG|right|frame|alt=Ant script being run from Eclipse.]]
 
@@ -199,7 +203,7 @@ PE.progress(params);
 
 **Note:**  Take a look at the [Using jQuery plugins](#usejquery) section if you need to know how a jQuery plugin is called in a webpage.
 
-To create a new plugin navigate to **src/js/workers** and add your code in a separate .js file.  Make sure to follow the coding conventions used in the other .js plugins so your code will properly compile during the build process.  You can view a sample template on the root called **pluginTemplate.js**.  Fortunately, there is already an ant script which will build our plugin.  All you have to do is worry about the plugin file.
+To create a new plugin navigate to **src/js/workers** and add your code in a separate .js file.  Make sure to follow the coding conventions used in the other jQuery plugins so your code will properly compile during the build process.  You can view a sample template on the root called **pluginTemplate.js**.  Fortunately, there is already an ant script which will build our plugin.  All you have to do is worry about the plugin file.
 
 You will need to always follow these conventions when creating a jQuery plugin:
 
