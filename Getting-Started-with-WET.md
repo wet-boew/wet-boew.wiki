@@ -78,8 +78,10 @@ WET is a toolkit which includes reusable components that can be used by web prof
 
 * WET Core Framework - The WET Core Framework includes a functionality used in all WET pages. This includes jQuery plugins and CSS, javascript for processing mobile views and external libraries.
 * Base CSS - Every WET site uses a series of base CSS classes which are not theme dependant.
-* CSS Grid System - The gris system is CSS to style the content of the page using grids. It also includes additional CSS styles for the content area of government of canada websites.
-* Themes - Themes are composed of theme-specific stylesheets, images and jQuery.
+* CSS Grid System - The grid system is CSS to style the content of the page using grids. It also includes additional CSS styles for the content area of government of canada websites.
+* Theming - Themes are composed of theme-specific stylesheets, images and jQuery.
+* Mobile support - WET allows pages to display differently on mobile devices.
+* i18n localization system - Language intergration file which translates key words based on the language specified in html lang attribute.
 
 ## <a name="folderstruc"/> Folder structure
 
@@ -169,7 +171,7 @@ In order to add new functionality, such as a JQuery plugin, you will want to dev
 
 WET 3.0 jQuery integration is different from previous versions.  There are a few major changes to how jQuery is intergrated into WET that developers should be aware of.
 
-1. jQuery is called at the end of the body of an HTML page instead of in the header.  The reason for this is to allow asynchronous loading of jQuery code.
+1. jQuery is called at the end of the body of an HTML page instead of in the header.  The reason for this is to allow asynchronous loading of PE object.  This means that the plugins are loaded at the same time as the DOM, not after.
 2. The new PE object does not employ the progress method call in the head anymore. Everything is handled by the PE file at the bottom of the page.
 3. Plugins are called using a class-based system, eliminating the param tag in the header. (ex: `<table class="wet-boew-zebra">`)
 
@@ -227,12 +229,14 @@ You will need to always follow these conventions when creating a jQuery plugin:
 
 The following is optional:
 
-* Specify any dependencies.  These are external libraries located in src/js/dependencies. (**ex:** `depends: (pe.mobile ? [] : ['metadata', 'easytabs', 'equalheights']),`)
+* Specify any dependencies.  These are a series of libraries located in src/js/dependencies. (**ex:** `depends: (pe.mobile ? [] : ['metadata', 'easytabs', 'equalheights']),`)
 * Include a mobile function if your plugin should run in mobile mode. (**ex:** `mobile: function (elm) {`)
 
 When the plugin is finished, and the project has been built, your plugin will be added to the build folder.  It will reside in \build\js\pe-ap-min.js.  Notice that all plugins in the workers folder have been added to this one file.  However, the code has been minified and variables names have been changed for optimization.
 
-**Note: ** You can test your plugin without building the entire project. Simply include the path at the bottom of your html page where the rest of the javascript files are added.  Once you see that it works, start the build process.
+**Note 1: ** You can test your plugin without building the entire project. Simply include the path at the bottom of your html page where the rest of the javascript files are added.  Once you see that it works, start the build process.
+
+**Note 2:** You can still create your own 3rd party plugin that does not depend on the PE object.  You can still creating a plugin and using `$(document).ready(function()` and not cause a conflict in the code.
 
 ## <a name="sass"/> Adding SASS/SCSS
 
