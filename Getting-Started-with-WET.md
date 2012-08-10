@@ -76,7 +76,7 @@ WET is a toolkit which includes reusable components that can be used by web prof
 
 ## <a name="maincomponents"/> Main Components
 
-* WET Core Framework - The WET Core Framework includes a functionality used in all WET pages. This includes JQuery plugins and CSS, javascript for processing mobile views and external libraries.
+* WET Core Framework - The WET Core Framework includes a functionality used in all WET pages. This includes jQuery plugins and CSS, javascript for processing mobile views and external libraries.
 * Base CSS - Every WET site uses a series of base CSS classes which are not theme dependant.
 * CSS Grid System
 * Themes
@@ -99,14 +99,14 @@ The following is an overview of the different directories you will see in the WE
 **Src** - This folder includes the initial files and source code for the WET 3.0 project. The src folder is a structured tree of files with ant scripts and ruby code used to build the project.   Although this folder is used by developers to create the final build folder, it is not used in the final website.  If you are not developing for WET and will only be using existing components, ignore this folder.
 * **base:** Some base SASS files to format your website under certain conditions. (different browsers, mobile, etc)  These files are used for all pages, regardless of theme.
 * **Grids:** SASS files and images for Grid add-on. This add-on provides users with a series of css styles to use. The SASS is converted to CSS during the build process.  View different ways to use the grid system here: http://wet-boew.github.com/wet-boew/demos/grids/grid-utilities-eng.html
-* **Js:** Contains various JQuery files and plugins, in addition to styling for these components.
-* **theme-gcwu-fegc:** This is where theme specific code is developed.  The GC web usability theme is made up of both CSS and JQuery.
+* **Js:** Contains various jQuery files and plugins, in addition to styling for these components.
+* **theme-gcwu-fegc:** This is where theme specific code is developed.  The GC web usability theme is made up of both CSS and jQuery.
 
 # <a name="buildwet"/> Building WET
 
 ## <a name="about"/> About
 
-The build process allow developers to add new functionality (such as JQuery plugins) to an initial source folder and process these files into a final build folder.  Publishers and developers are also free to add new functionality without using the build process.  However, there are many benefits to adding code to the src folder and building it:
+The build process allow developers to add new functionality (such as jQuery plugins) to an initial source folder and process these files into a final build folder.  Publishers and developers are also free to add new functionality without using the build process.  However, there are many benefits to adding code to the src folder and building it:
 
 * Cleaner code
 * Minimized code
@@ -159,13 +159,13 @@ You can see the progress of the build below your code view in the Console window
 
 In order to add new functionality, such as a JQuery plugin, you will want to develop within the appropriate src folder and build the finished code with an ant script.
 
-## <a name="jqueryplug"/> JQuery Plugins
+## <a name="jqueryplug"/> jQuery Plugins
 
-### <a name="jquerychange"/> Changes to JQuery Integration
+### <a name="jquerychange"/> Changes to jQuery Integration
 
-WET 3.0 JQuery integration is different from previous versions.  There are a few major changes to how JQuery is intergrated into WET that developers should be aware of.
+WET 3.0 jQuery integration is different from previous versions.  There are a few major changes to how jQuery is intergrated into WET that developers should be aware of.
 
-1. JQuery is called at the end of the body of an HTML page instead of in the header.  The reason for this is to allow asynchronous loading of JQuery code.
+1. jQuery is called at the end of the body of an HTML page instead of in the header.  The reason for this is to allow asynchronous loading of jQuery code.
 2. The new PE object does not employ the progress method call in the head anymore. Everything is handled by the PE file at the bottom of the page.
 3. Plugins are called using a class-based system, eliminating the param tag in the header. (ex: `<table class="wet-boew-zebra">`)
 
@@ -201,7 +201,7 @@ PE.progress(params);
 
 To create a new plugin navigate to **src/js/workers** and add your code in a separate .js file.  Make sure to follow the coding conventions used in the other .js plugins so your code will properly compile during the build process.  You can view a sample template on the root called **pluginTemplate.js**.  Fortunately, there is already an ant script which will build our plugin.  All you have to do is worry about the plugin file.
 
-You will need to always follow these conventions when creating a JQuery plugin:
+You will need to always follow these conventions when creating a jQuery plugin:
 
 1. Begin your code with
 ```js
@@ -246,7 +246,7 @@ To learn more about Compass, visit: http://compass-style.org
 
 ### Developing with SASS
 
-When creating new SASS code, make sure to add it in the appropriate directory inside the src folder in the root.  Where to add the SASS depends on what you want to do.  For example, if you would like to add CSS for your JQuery plugins, you will add your files to src/js/sass.
+When creating new SASS code, make sure to add it in the appropriate directory inside the src folder in the root.  Where to add the SASS depends on what you want to do.  For example, if you would like to add CSS for your jQuery plugins, you will add your files to src/js/sass.
 
 In order to test your code, you may want to compile it from SASS to CSS prior to building since the build process takes some time.  A great tool to do this is Scout, which does not require that you have a working knowledge of Ruby and the command line: http://mhs.github.com/scout-app/
 
@@ -254,7 +254,7 @@ There are a series of different SASS files that are used in the website:
 
  * **src/base/sass:** The SASS in this folder includes the basic css that is used in any WET site.  It is not template dependant; as all templates include these SASS files. 
  * **src/grids/sass:** This folder includes SASS used for the grid system.
- * **src/js/sass:** JQuery plugin specific SASS files.  The scss files should be seperated into a different file for each plugin.
+ * **src/js/sass:** jQuery plugin specific SASS files.  The scss files should be seperated into a different file for each plugin.
  * **src/theme-gcwu-fegc/sass:** This folder includes a series of different theme-specific SASS files. The SASS is initially broken up into different files based upon how your website can be viewed.  These files are located in the "includes" folder.
 
 ## <a name="themedev"/> Theme Development
@@ -290,7 +290,7 @@ At this point, your theme folder should have the following files and folders in 
  * **folders:** images, jquery,mobile, js, sass 
  * **files:** build.properties, build.xml, build.tasks.xml, compile.rb
 
-3) Edit your SASS and JQuery files for your theme.  Use the file names used in existing themes.
+3) Edit your SASS and jQuery files for your theme.  Use the file names used in existing themes.
 
 # <a name="contributegit"/> Contributing in Git
 
@@ -390,7 +390,7 @@ The following are the only two folders you need to take from the WET project:
 2. Rename the "demos" folder whatever you want.
 3. Open theme-gcwu-fegc and remove all files except cont-secnav1-eng.html and cont-secnav1-fra.html. (**Note:**  You will have a lot more files here as you develop your website; but only two will be used in this example).
 4. Open cont-secnav1-eng.html using any web editor.  Notice where the style sheets and jQuery files are being called.  The .js files are now all included at the bottom of the page.  All of these components are located in the build folder.  These should not be changed, however, you can add your own style sheets as well.
- * Note:  The paths to the style sheets and JQuery will have to be changed depending upon where it's located in the folder structure.  Keep this in mind as you develop.
+ * Note:  The paths to the style sheets and jQuery will have to be changed depending upon where it's located in the folder structure.  Keep this in mind as you develop.
 5. Edit the metadata, page title, and content area.
 6. Edit the menu bar located under `<nav role="navigation">`. Change the link text and adding hyperlinks for the seven list items that represent the horizontal menu bar at the top of the page. You can add an remove list items as necessary, however, there is a limit to how much space the top menu bar has. 
 7. The extended bar that displays when the mouse hovers over the horizontal menu bar is included in the code here: `<ul class="mb-menu" data-ajax-replace="../includes/menu-eng.inc">`.  You can edit the menu-eng.inc file to include whatever links you like.
