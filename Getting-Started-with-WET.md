@@ -76,7 +76,7 @@ WET is a toolkit which includes reusable components that can be used by web prof
 
 ## <a name="maincomponents"/> Main Components
 
-* WET Core Framework - The WET Core Framework includes a functionality used in all WET pages. This includes jQuery plugins and CSS, javascript for processing mobile views and external libraries.
+* WET Core Framework - The WET Core Framework includes functionality used in all WET pages. This includes jQuery plugins and CSS, javascript for processing mobile views and external libraries.
 * Base CSS - Every WET site uses a series of base CSS classes which are not theme dependant.
 * CSS Grid System - The grid system is CSS to style the content of the page using grids. It also includes additional CSS styles for the content area of government of canada websites.
 * Theming - Themes are composed of theme-specific stylesheets, images and jQuery.
