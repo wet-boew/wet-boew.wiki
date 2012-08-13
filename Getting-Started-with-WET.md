@@ -51,13 +51,13 @@
 
 # <a name="overview"/> Overview
 
-WET is an open source toolkit which is used for building websites.  Unlike previous versions, WET 3.0 allows developers to process their code into a final build folder using ant scripts which compress, move, concatenate and modify code.  This final build folder can be used by publishers to style and provide functionality to their websites.
+Web Experience Toolkit (WET) includes ready-made tools and solutions for building and maintaining innovative websites that are accessible, usable, and interoperable.  Unlike previous versions, WET 3.0 allows developers to process their code into a final build folder using ant scripts which compress, move, concatenate and modify code.  This final build folder can be used by publishers to style and provide functionality to their websites.
 
 The following documentation will provide new users and contributors to the WET template with the resources needed to create a website using WET.
 
 ## <a name="whywet"/> Why WET 3.0?
 
-WET is a toolkit which includes reusable components that can be used by web professionals to build websites.  It also complies with the new standards on Web Accessibility and Web usability.  It is also an open source project which is free to use and contribute to through Git Hub.
+WET is a toolkit which includes reusable components that can be used by web professionals to build websites.  WET complies with the CLF 2.0 standards and the new Standard on Web Accessibility; the toolkit will also ease compliance with other new Web Standards, namely Web Usability and Web Interoperability.  It is also an open source project which is free to use and contribute to through Git Hub.
 
 **Benefits:**
 
