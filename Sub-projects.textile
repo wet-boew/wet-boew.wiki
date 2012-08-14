@@ -23,7 +23,6 @@ h2. Plugins and widgets
 |Form validation|"@pjackson28":https://github.com/pjackson28||
 |"Geomap":https://github.com/wet-boew/wet-boew/wiki/Geomap|"@aleciaf":https://github.com/aleciaf||
 |Lightbox effect|"@ericpoirier":https://github.com/ericpoirier||
-|Mathematical/Scientific formula display|"@thomasgohard":https://github.com/thomasgohard||
 |Menu bar|"@pjackson28":https://github.com/pjackson28||
 |Multimedia player|"@laurentgoderre":https://github.com/laurentgoderre||
 |Panorama||Merging into tabbed interface|
@@ -47,6 +46,7 @@ h2. HTML5 polyfills
 |Custom typography|||
 |Expandable/collapsible content (details/summary)|"@canasa":https://github.com/canasa||
 |Geo-targeting|"@cranepr":https://github.com/cranepr||
+|Mathematical/Scientific formula display|"@thomasgohard":https://github.com/thomasgohard||
 |Progress bar|"@laurentgoderre":https://github.com/laurentgoderre||
 |Slider control|"@sbed":https://github.com/sbed||
 
