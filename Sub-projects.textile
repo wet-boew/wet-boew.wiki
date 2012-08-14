@@ -41,14 +41,14 @@ h2. Plugins and widgets
 h2. HTML5 polyfills
 
 |_.Sub project|_.Lead(s)|_.Description|
-|Auto-complete for text input fields (input list + datalist)|"@ericpoirier":https://github.com/ericpoirier||
-|Calendar interface (Date picker)|"@berubs":https://github.com/berubs||
+|Auto-complete for text input fields (input list + datalist polyfill)|"@ericpoirier":https://github.com/ericpoirier||
+|Calendar interface (Date picker, input type="date" polyfill)|"@berubs":https://github.com/berubs||
 |Custom typography|||
-|Expandable/collapsible content (details/summary)|"@canasa":https://github.com/canasa||
-|Geo-targeting|"@cranepr":https://github.com/cranepr||
-|Mathematical/Scientific formula display|"@thomasgohard":https://github.com/thomasgohard||
-|Progress bar|"@laurentgoderre":https://github.com/laurentgoderre||
-|Slider control|"@sbed":https://github.com/sbed||
+|Expandable/collapsible content (details/summary polyfill)|"@canasa":https://github.com/canasa||
+|Geo-targeting (Geolocation API polyfill)|"@cranepr":https://github.com/cranepr||
+|Mathematical/Scientific formula display (MathML polyfill)|"@thomasgohard":https://github.com/thomasgohard||
+|Progress bar (progress polyfill)|"@laurentgoderre":https://github.com/laurentgoderre||
+|Slider control (input type="range" polyfill)|"@sbed":https://github.com/sbed||
 
 h2. Themes
 
