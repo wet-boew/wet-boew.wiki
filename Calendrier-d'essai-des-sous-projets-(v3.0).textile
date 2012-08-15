@@ -23,7 +23,9 @@ p[fr]. Dates de début pour les examens des sous-projets de la BOEW v3.0 par des
 [fr]. |3 août, 2012|Soutien des graphiques|
 [fr]. |7 août, 2012|Interface du calendrier|
 [fr]. |10 août, 2012|Variant pour WordPress|
-[fr]. |/20.BOEW v3.0|Affichage des formules mathématiques ou scientifiques|
+[fr]. |15 août, 2012|Notes en bas de page accessibles|
+[fr]. |Notes en bas de page accessibles|
+[fr]. |/19.BOEW v3.0|Affichage des formules mathématiques ou scientifiques|
 [fr]. |Amélioration des boîtes de dialogue|
 [fr]. |Barre d'outils flottée|
 [fr]. |Barre de progression|
@@ -35,7 +37,6 @@ p[fr]. Dates de début pour les examens des sous-projets de la BOEW v3.0 par des
 [fr]. |Géocarte|
 [fr]. |Géociblage|
 [fr]. |Lecteur multimédia|
-[fr]. |Notes en bas de page accessibles|
 [fr]. |Panorama|
 [fr]. |Remplissage automatique des champs de saisie|
 [fr]. |Suivi des modifications|
