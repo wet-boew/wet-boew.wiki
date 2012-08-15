@@ -78,7 +78,6 @@ h2. Navigation enhancement
 
 |_.Project|_.Proposed changes|_.Reduction in maintenance (estimate)|_.Target date|_.Status|
 |/2.Accessible footnotes |*DONE:* Migrate to WET v3.0|/2.0%|/2.August 15, 2012|/2.In testing|
-|Migrate to WET v3.0|
 |*DONE:* Adding smart return links (returns to point of origin in multiple reference footnotes)|
 |Floating toolbar|Migrate to WET v3.0|0%|WET v3.0||
 |/2.Menu bar|*DONE:* Adding mobile support.|/2.50%|/2.May 11, 2012|/2.In testing. HTML5 elements not implemented yet (may not be needed).|
