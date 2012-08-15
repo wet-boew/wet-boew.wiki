@@ -71,7 +71,9 @@ Avant l’événement, vous devrez:
 5. **[15 h – 17 h]** Comment installer un module d’extension dans la BOEW – présentateur : Mario ([@masterbee](https://github.com/masterbee)) Transports Canada  
  * Dans le cadre de ce tutoriel pratique, les participants apprendront à créer et à ajouter de nouveaux modules d’extension simples dans la BOEW. Cela servira surtout à ceux qui désirent ajouter d’autres fonctions à la BOEW, pour tenir compte de besoins à l’interne ou pour l’ensemble du gouvernement.
 
-## Web Ex  
+## Participation à distance
+
+### Web Ex Détails
 **Sujet:** WET Discovery Day   
 **Date:** Friday, August 17, 2012   
 **Heure:** 12:00 pm, Eastern Daylight Time (New York, GMT-04:00)   
