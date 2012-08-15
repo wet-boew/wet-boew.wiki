@@ -7,10 +7,10 @@
 This event is an opportunity to start or further your development ability and knowledge of WET. During [CodeFest](https://github.com/wet-boew/wet-boew/wiki/WxT-CodeFest), the most common feedback we received was that many participants did not know how to start developing with WET, but wanted to. In response to this issue, we have created the WET Discovery Day. It will be a 1 day, 5 hour event, in which developers will learn about the tools necessary to contribute to the project themselves.
 
 ## Requirements
-As a pre-requisite, you will be required to:   
-1. Create an account on [Github](https://github.com/signup/free).
-1. Bring a laptop, which you can develop with ([recommended software](https://github.com/wet-boew/wet-boew/wiki/How-to-prepare-your-computer-or-mobile-device-for-WxT-CodeFest)) and is Wi-Fi capable.
-1. Have some understanding of Web development, knowledge of Javascript and JQuery in particular will be very helpful.
+As a pre-requisite, you will be required to:  
+1. Create an account on [Github](https://github.com/signup/free).  
+1. Bring a laptop, which you can develop with ([recommended software](https://github.com/wet-boew/wet-boew/wiki/How-to-prepare-your-computer-or-mobile-device-for-WxT-CodeFest)) and is Wi-Fi capable.  
+1. Have some understanding of Web development, knowledge of Javascript and JQuery in particular will be very helpful.  
 
 ## Agenda
 1. **[12:00pm – 12:15pm]** Welcome
