@@ -8,6 +8,7 @@ This event is an opportunity to start or further your development ability and kn
 
 ## Requirements
 As a pre-requisite, you will be required to:  
+
 1. Create an account on [Github](https://github.com/signup/free).  
 1. Bring a laptop, which you can develop with ([recommended software](https://github.com/wet-boew/wet-boew/wiki/How-to-prepare-your-computer-or-mobile-device-for-WxT-CodeFest)) and is Wi-Fi capable.  
 1. Have some understanding of Web development, knowledge of Javascript and JQuery in particular will be very helpful.  
