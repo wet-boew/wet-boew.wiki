@@ -51,6 +51,8 @@ Attendee access code: 576 504 4
 **Quoi:** Journée de découverte de la Boîte à outils de l’expérience Web (BOEW) – séance technique  
 **Quand:** Le vendredi 17 août 2012, de 12 h à 17 h HNE (UTC – 05 h 00)  
 **Où:** Conseil de recherche en sciences naturelles et en génie, 360, rue Albert  
+**Salle supplémentaire:** Citoyenneté et Immigration Canada, 365, av. Laurier
+Ouest, 1er étage, salle Guy Belise  
 
 ## Description  
 Cet événement est une occasion pour vous d’acquérir des compétences et des connaissances concernant la BOEW ou de perfectionner celles-ci. Pendant le CodeFest, la rétroaction la plus souvent reçue était que de nombreux participants ne savaient comment effectuer un développement à l’aide de la BOEW. Pour tenir compte de ce point, nous avons créé la Journée de découverte de la BOEW. Cet événement durera cinq heures au cours desquelles les réalisateurs apprendront comment utiliser les outils nécessaires pour contribuer au projet.
