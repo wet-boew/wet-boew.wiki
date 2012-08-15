@@ -74,6 +74,10 @@ Avant l’événement, vous devrez:
  * Dans le cadre de ce tutoriel pratique, les participants apprendront à créer et à ajouter de nouveaux modules d’extension simples dans la BOEW. Cela servira surtout à ceux qui désirent ajouter d’autres fonctions à la BOEW, pour tenir compte de besoins à l’interne ou pour l’ensemble du gouvernement.
 
 ## Participation à distance
+La participation à distance sera disponible grâce à Web Ex. On pourra voir les
+exposés en continu et les documents seront disponibles dans la section Ordre du
+jour avant le début de l’activité. Nous irons chercher les questions dans le salon
+de clavardage et la téléconférence.
 
 ### Web Ex Détails
 **Sujet:** WET Discovery Day   
