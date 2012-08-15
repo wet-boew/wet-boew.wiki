@@ -10,7 +10,7 @@ This event is an opportunity to start or further your development ability and kn
 As a pre-requisite, you will be required to:  
 
 1. Create an account on [Github](https://github.com/signup/free).  
-1. Bring a laptop, which you can develop with ([recommended software](https://github.com/wet-boew/wet-boew/wiki/How-to-prepare-your-computer-or-mobile-device-for-WxT-CodeFest)) and is Wi-Fi capable.  
+1. Bring a laptop, which you can develop with ([recommended software](https://github.com/wet-boew/wet-boew/wiki/How-to-prepare-your-computer-or-mobile-device-for-WxT-CodeFest#wiki-Laptopdesktop_computers)) and is Wi-Fi capable.  
 1. Have some understanding of Web development, knowledge of Javascript and JQuery in particular will be very helpful.  
 
 ## Agenda
@@ -44,4 +44,3 @@ Remote Participation will be provided via Web Ex. The presenters will be streame
 Call-in toll-free number: 1-877-413-4788 (Canada)  
 Call-in number: 1-613-960-7513 (Canada)  
 Attendee access code: 576 504 4  
-
