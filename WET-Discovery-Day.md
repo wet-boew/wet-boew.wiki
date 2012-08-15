@@ -50,7 +50,7 @@ Attendee access code: 576 504 4
 ## Journée de découverte de la Boîte à outils de l’expérience Web (BOEW)   
 **Quoi:** Journée de découverte de la Boîte à outils de l’expérience Web (BOEW) – séance technique  
 **Quand:** Le vendredi 17 août 2012, de 12 h à 17 h HNE (UTC – 05 h 00)  
-**Où:** Conseil de recherche en sciences naturelles et en génie, 360, rue Albert  
+**Où:** Conseil de recherche en sciences naturelles et en génie, 360, rue Albert, 2er étage, salle 2-450  
 **Salle supplémentaire:** Citoyenneté et Immigration Canada, 365, av. Laurier
 Ouest, 1er étage, salle Guy Belise  
 
