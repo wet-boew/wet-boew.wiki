@@ -111,12 +111,9 @@ The following is an overview of the different directories you will see in the WE
 
 The build process allow developers to add new functionality (such as jQuery plugins) to an initial source folder and process these files into a final build folder.  Publishers and developers are also free to add new functionality without using the build process.  However, there are many benefits to adding code to the src folder and building it:
 
-* Cleaner code
-* Minimized code
-* Less files
-* Easy Code conversion (ex:  SASS to CSS)
-* Consistency
-* Smaller file sizes
+ * Automate optimization tasks
+ * Fewer files, therefore less concurrent HTTP request that slow down mobile devices
+ * Smaller files for quicker download
 
 ## <a name="how"/> How does it work?
 
@@ -243,7 +240,7 @@ When the plugin is finished, and the project has been built, your plugin will be
 
 ### SASS Overview
 
-SASS is a language that is just normal CSS plus some extra features, like variables, nested rules, math, mixins, etc.  SASS needs to be converted into CSS when used on the web, so part of the build process involves converting your SASS into CSS usable in your web project.  In WET, there are different SASS files which style the website depending upon how it is being viewed.  (ex: base-print.scss is for print view while base-ie7.scss includes internet explorer 7 specific styling.)
+SASS is an extension to the CSS format that adds extra feature like variables, nested rules, math, mixins, etc.  SASS needs to be converted into CSS when used on the web, so part of the build process involves converting your SASS into CSS usable in your web project.  In WET, there are different SASS files which style the website depending upon how it is being viewed.  (ex: base-print.scss is for print view while base-ie7.scss includes internet explorer 7 specific styling.)
 
 You can view information about SASS here: http://sass-lang.com/  
 
@@ -491,7 +488,8 @@ _WET 3.0_
 
 Most of the class names are different in this version of WET.  The following is a list of the most common changes:
 
- * "cn" is often changed to either wb or gcwu.  "wb" stands for the Web Usability theme, and will change based on what theme is currently being used.  Once the CLF2 theme is available, if it is being used, these class names will be prefaced with "cn" again. "gcwu" stands for government of Canada and will always remain this way, regardless of theme.
+ * "cn" is often changed to either wb or gcwu.  "wb" stands for WET/BOEW, and should remain the same regardless of theme.  Gcwu is a prefix used to define sections from the GC Web Usability Theme. Themes should use prefixes to avoid conflict with non WET CSS.
+
 _WET 2.3_
 ```
 <ul id="cn-tphp">
