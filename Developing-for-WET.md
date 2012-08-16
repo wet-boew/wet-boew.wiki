@@ -1,3 +1,5 @@
+# Contents #
+
 * [Building WET](#buildwet)
 
  * [About](#about)
