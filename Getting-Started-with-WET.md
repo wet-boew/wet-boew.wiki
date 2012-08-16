@@ -5,6 +5,8 @@
 
 **[Getting Started with WET](#startwet)**
 
+ * [Overview](#over)
+
  * [Why WET?](#whywet)
 
  * [Folder Structure](#folderstruc)
@@ -14,6 +16,8 @@
 **[Implementing WET](https://github.com/wet-boew/wet-boew/wiki/Implementing-WET)**
 
 ***
+
+# <a name="over"/> Overview
 
 Web Experience Toolkit (WET) includes ready-made tools and solutions for building and maintaining innovative websites that are accessible, usable, and interoperable.  Unlike previous versions, WET allows developers to package and optimize their javascript, css and plugins. This final build folder can be used by publishers to style and provide functionality to their websites.
 
