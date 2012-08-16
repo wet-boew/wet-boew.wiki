@@ -7,13 +7,13 @@
 
  * [Building WET](#buildwet)
 
-  * [About](#about)
+   * [About](#about)
 
-  * [How does it work?](#how)
+   * [How does it work?](#how)
 
-  * [Running Ant script on the command line](#antcommand)
+   * [Running Ant script on the command line](#antcommand)
 
-  * [Running Ant script using Eclipse](#anteclipse)
+   * [Running Ant script using Eclipse](#anteclipse)
 
  * [Adding New Functionality](#newfunc)
 
