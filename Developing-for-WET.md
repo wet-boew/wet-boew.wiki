@@ -3,6 +3,8 @@
 
 ***
 
+**[WET Overview](https://github.com/wet-boew/wet-boew/wiki/Getting-Started-with-WET)**
+
 **[Developing for WET](#developwet)**
 
  * [Building WET](#buildwet)
@@ -36,8 +38,6 @@
   * [Commit](#commit)
 
   * [Contribute to Original Repository](#contorig)
-
-**[WET Overview](https://github.com/wet-boew/wet-boew/wiki/Getting-Started-with-WET)**
 
 **[Implementing WET](https://github.com/wet-boew/wet-boew/wiki/Implementing-WET)**
 
