@@ -1,3 +1,24 @@
+# Contents #
+
+# Contents #
+***
+
+**[Implementing WET](#impwet)**
+
+ * [What you need](#youneed)
+
+ * [Building a Website (example)](#wetexample)
+
+ * [Using JQuery Plugins](#usejquery)
+
+ * [Migrating Pages from WET 2.3 to WET 3](#wet2to3)
+
+**[WET Overview](https://github.com/wet-boew/wet-boew/wiki/Getting-Started-with-WET)**
+
+**[Developing for WET](https://github.com/wet-boew/wet-boew/wiki/Developing-for-WET)**
+
+***
+
 # <a name="implementwet"/> Implementing WET
 
 This section is for people who are using WET for their websites.  The following is a short overview of the components that need to be included in order to have a working web page using the GC web usability template.
