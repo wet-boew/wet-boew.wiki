@@ -1,34 +1,35 @@
 * [Building WET](#buildwet)
 
-  * [About](#about)
+ * [About](#about)
 
-  * [How does it work?](#how)
+ * [How does it work?](#how)
 
-  * [Running Ant script on the command line](#antcommand)
+ * [Running Ant script on the command line](#antcommand)
 
-  * [Running Ant script using Eclipse](#anteclipse)
+ * [Running Ant script using Eclipse](#anteclipse)
 
- * [Adding New Functionality](#newfunc)
+* [Adding New Functionality](#newfunc)
 
-  * [JQuery Plugins](#jqueryplug)
+ * [JQuery Plugins](#jqueryplug)
 
-  * [Adding SASS/SSCS](#sass)
+ * [Adding SASS/SSCS](#sass)
 
-  * [Theme Developement](#themedev)
+ * [Theme Developement](#themedev)
 
- * [Contributing in Git](#contributegit)
+* [Contributing in Git](#contributegit)
 
-  * [Software Requirements](#softgit)
+ * [Software Requirements](#softgit)
 
-  * [Getting Started](#gitstart)
+ * [Getting Started](#gitstart)
 
-  * [Fork WET](#forkwet)
+ * [Fork WET](#forkwet)
 
-  * [Configure Remotes](#configremote)
+ * [Configure Remotes](#configremote)
 
-  * [Commit](#commit)
+ * [Commit](#commit)
 
-  * [Contribute to Original Repository](#contorig)
+ * [Contribute to Original Repository](#contorig)
+
 # <a name="buildwet"/> Building WET
 
 ## <a name="about"/> About
