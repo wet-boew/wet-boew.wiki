@@ -3,17 +3,17 @@
 
 ***
 
-* **[Developing for WET](#developwet)**
+**[Developing for WET](#developwet)**
 
  * [Building WET](#buildwet)
 
-   * [About](#about)
+  * [About](#about)
 
-   * [How does it work?](#how)
+  * [How does it work?](#how)
 
-   * [Running Ant script on the command line](#antcommand)
+  * [Running Ant script on the command line](#antcommand)
 
-   * [Running Ant script using Eclipse](#anteclipse)
+  * [Running Ant script using Eclipse](#anteclipse)
 
  * [Adding New Functionality](#newfunc)
 
@@ -37,9 +37,9 @@
 
   * [Contribute to Original Repository](#contorig)
 
-* **[WET Overview](https://github.com/wet-boew/wet-boew/wiki/Getting-Started-with-WET)**
+**[WET Overview](https://github.com/wet-boew/wet-boew/wiki/Getting-Started-with-WET)**
 
-* **[Implementing WET](https://github.com/wet-boew/wet-boew/wiki/Implementing-WET)**
+**[Implementing WET](https://github.com/wet-boew/wet-boew/wiki/Implementing-WET)**
 
 ***
 
