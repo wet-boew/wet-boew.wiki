@@ -9,7 +9,7 @@
 
  * [Folder Structure](#folderstruc)
 
-**[Developing for WET](#https://github.com/wet-boew/wet-boew/wiki/Developing-for-WET)**
+**[Developing for WET](https://github.com/wet-boew/wet-boew/wiki/Developing-for-WET)**
 
 **[Implementing WET](https://github.com/wet-boew/wet-boew/wiki/Implementing-WET)**
 
