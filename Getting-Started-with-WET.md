@@ -4,37 +4,39 @@
 
  * [Folder Structure](#folderstruc)
 
-* [Building WET](#buildwet)
+* [Developing for WET](#developwet)
 
- * [About](#about)
+ * [Building WET](#buildwet)
 
- * [How does it work?](#how)
+  * [About](#about)
 
- * [Running Ant script on the command line](#antcommand)
+  * [How does it work?](#how)
 
- * [Running Ant script using Eclipse](#anteclipse)
+  * [Running Ant script on the command line](#antcommand)
 
-* [Adding New Functionality](#newfunc)
+  * [Running Ant script using Eclipse](#anteclipse)
 
- * [JQuery Plugins](#jqueryplug)
+ * [Adding New Functionality](#newfunc)
 
- * [Adding SASS/SSCS](#sass)
+  * [JQuery Plugins](#jqueryplug)
 
- * [Theme Developement](#themedev)
+  * [Adding SASS/SSCS](#sass)
 
-* [Contributing in Git](#contributegit)
+  * [Theme Developement](#themedev)
 
- * [Software Requirements](#softgit)
+ * [Contributing in Git](#contributegit)
 
- * [Getting Started](#gitstart)
+  * [Software Requirements](#softgit)
 
- * [Fork WET](#forkwet)
+  * [Getting Started](#gitstart)
 
- * [Configure Remotes](#configremote)
+  * [Fork WET](#forkwet)
 
- * [Commit](#commit)
+  * [Configure Remotes](#configremote)
 
- * [Contribute to Original Repository](#contorig)
+  * [Commit](#commit)
+
+  * [Contribute to Original Repository](#contorig)
 
 * [Implementing WET](#implementwet)
 
