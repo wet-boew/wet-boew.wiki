@@ -1,5 +1,34 @@
-# <a name="buildwet"/> Building WET
+* [Building WET](#buildwet)
 
+  * [About](#about)
+
+  * [How does it work?](#how)
+
+  * [Running Ant script on the command line](#antcommand)
+
+  * [Running Ant script using Eclipse](#anteclipse)
+
+ * [Adding New Functionality](#newfunc)
+
+  * [JQuery Plugins](#jqueryplug)
+
+  * [Adding SASS/SSCS](#sass)
+
+  * [Theme Developement](#themedev)
+
+ * [Contributing in Git](#contributegit)
+
+  * [Software Requirements](#softgit)
+
+  * [Getting Started](#gitstart)
+
+  * [Fork WET](#forkwet)
+
+  * [Configure Remotes](#configremote)
+
+  * [Commit](#commit)
+
+  * [Contribute to Original Repository](#contorig)
 # <a name="buildwet"/> Building WET
 
 ## <a name="about"/> About
