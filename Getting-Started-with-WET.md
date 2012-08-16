@@ -8,7 +8,7 @@
 
  * [Building WET](#buildwet)
 
-  ** [About](#about)
+  * [About](#about)
 
   * [How does it work?](#how)
 
