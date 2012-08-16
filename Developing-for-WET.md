@@ -1,14 +1,8 @@
 # Contents #
-
-Go to...
-
-[WET Overview](#wetover)  
-
-[Using WET](#usewet)
-
+***
 # Contents #
 
-* [Building WET](#buildwet)
+* **[Building WET](#buildwet)**
 
  * [About](#about)
 
@@ -39,6 +33,12 @@ Go to...
  * [Commit](#commit)
 
  * [Contribute to Original Repository](#contorig)
+
+* **[WET Overview](https://github.com/wet-boew/wet-boew/wiki/Getting-Started-with-WET)**
+
+* **[Implementing WET](https://github.com/wet-boew/wet-boew/wiki/Implementing-WET)**
+
+***
 
 # <a name="buildwet"/> Building WET
 
