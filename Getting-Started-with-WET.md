@@ -3,29 +3,15 @@
 # Contents #
 ***
 
-* [Overview](#overview)
+* **[Overview](#overview)**
 
  * [Why WET?](#whywet)
 
  * [Folder Structure](#folderstruc)
 
-* [Developing for WET](#developwet)
+* **[Developing for WET](#developwet)**
 
- * [Building WET](#buildwet)
-
- * [Adding New Functionality](#newfunc)
-
- * [Contributing in Git](#contributegit)
-
-* [Implementing WET](#implementwet)
-
- * [What you need](#youneed)
-
- * [Building a Website (example)](#wetexample)
-
- * [Using JQuery Plugins](#usejquery)
-
- * [Migrating Pages from WET 2.3 to WET 3](#wet2to3)
+* **[Implementing WET](https://github.com/wet-boew/wet-boew/wiki/Implementing-WET)**
 
 ***
 
