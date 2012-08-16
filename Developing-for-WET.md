@@ -1,6 +1,10 @@
 # Contents #
 
-[WET Overview](#wetover)  |  [Using WET](#usewet)
+Go to...
+
+[WET Overview](#wetover)  
+
+[Using WET](#usewet)
 
 # Contents #
 
