@@ -1,4 +1,4 @@
-# <a name="toc"/> Contents
+# Contents #
 
 Hello
 ***
