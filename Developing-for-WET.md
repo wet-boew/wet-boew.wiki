@@ -5,7 +5,7 @@
 
 * **[Developing for WET](#developwet)**
 
- * Building WET](#buildwet)
+ * [Building WET](#buildwet)
 
   * [About](#about)
 
