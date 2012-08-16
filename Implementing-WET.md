@@ -3,7 +3,7 @@
 # Contents #
 ***
 
-**[WET Overview](https://github.com/wet-boew/wet-boew/wiki/Getting-Started-with-WET)**
+**[Getting Started with WET](https://github.com/wet-boew/wet-boew/wiki/Getting-Started-with-WET)**
 
 **[Developing for WET](https://github.com/wet-boew/wet-boew/wiki/Developing-for-WET)**
 
