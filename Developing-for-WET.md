@@ -1,6 +1,7 @@
 # Contents #
-***
 # Contents #
+
+***
 
 * **[Building WET](#buildwet)**
 
