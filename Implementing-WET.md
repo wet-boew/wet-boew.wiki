@@ -3,6 +3,10 @@
 # Contents #
 ***
 
+**[WET Overview](https://github.com/wet-boew/wet-boew/wiki/Getting-Started-with-WET)**
+
+**[Developing for WET](https://github.com/wet-boew/wet-boew/wiki/Developing-for-WET)**
+
 **[Implementing WET](#impwet)**
 
  * [What you need](#youneed)
@@ -12,10 +16,6 @@
  * [Using JQuery Plugins](#usejquery)
 
  * [Migrating Pages from WET 2.3 to WET 3](#wet2to3)
-
-**[WET Overview](https://github.com/wet-boew/wet-boew/wiki/Getting-Started-with-WET)**
-
-**[Developing for WET](https://github.com/wet-boew/wet-boew/wiki/Developing-for-WET)**
 
 ***
 
