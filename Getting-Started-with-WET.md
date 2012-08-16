@@ -51,16 +51,17 @@
 
 # <a name="overview"/> Overview
 
-Web Experience Toolkit (WET) includes ready-made tools and solutions for building and maintaining innovative websites that are accessible, usable, and interoperable.  Unlike previous versions, WET 3.0 allows developers to process their code into a final build folder using ant scripts which compress, move, concatenate and modify code.  This final build folder can be used by publishers to style and provide functionality to their websites.
+Web Experience Toolkit (WET) includes ready-made tools and solutions for building and maintaining innovative websites that are accessible, usable, and interoperable.  Unlike previous versions, WET allows developers to package and optimize their javascript, css and plugins. This final build folder can be used by publishers to style and provide functionality to their websites.
 
 The following documentation will provide new users and contributors to the WET template with the resources needed to create a website using WET.
 
 ## <a name="whywet"/> Why WET 3.0?
 
-WET is a toolkit which includes reusable components that can be used by web professionals to build websites.  WET complies with the CLF 2.0 standards and the new Standard on Web Accessibility; the toolkit will also ease compliance with other new Web Standards, namely Web Usability and Web Interoperability.  It is also an open source project which is free to use and contribute to through Git Hub.
+WET is a toolkit which includes reusable components that can be used by web professionals to build websites.  WET complies with all the Web Standards, and helps sites that employ it achieve compliance. It is also an open source project which is free to use and contribute to through Git Hub.
 
 **Benefits:**
 
+ * All of the functionalities are accessible through HTML5, and do not require any javascript to implement.
  * Focuses on mobile development
  * Simpler calling system for plugins
  * CSS Standardization and optimization
@@ -92,7 +93,7 @@ The following is an overview of the different directories you will see in the WE
 **Build** - This directory contains the resulting files/directories created using the WET 3.0 build process see [Building WET](#buildwet). This folder includes most of the code files that a web project using WET will need. (Such as the CSS and jQuery files).  The original contents of build reside in the src folder.
 * **Grids:** Includes CSS and images for Grid add-on. CSS files were originally coded in SASS, and then converted to CSS during the build process.
 * **Js:** Includes files for JQuery functionality and CSS to style them.
-* **Lib:** Contains jar files used as part of the build process. 
+* **Lib:** Contains libraries used as part of the build process. This folder is not necessary for implementation; but is important for WET developement.
 * **theme-gcwu-fegc:** The GC Web Usability theme is currently the only theme supported in WET 3.0.  Any files specific to this theme will be built here.
 * There may be other folders with theme specific files depending on what's been added to the build.
 
