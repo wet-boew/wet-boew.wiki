@@ -24,8 +24,9 @@ p. Starting dates for core working group testing of the WET v3.0 sub-projects.
 |August 7, 2012|Calendar interface|
 |August 10, 2012|WordPress variant|
 |August 15, 2012|Accessible footnotes|
-|August 17, 2012|Slider control|
-|/18.WET v3.0|.NET variant|
+|/2.August 17, 2012|Progress bar|
+|Slider control|
+|/17.WET v3.0|.NET variant|
 |Auto-complete for text input fields|
 |Coda slider (merged into Tabbed interface)|
 |Dialog box enhancement|
@@ -38,7 +39,6 @@ p. Starting dates for core working group testing of the WET v3.0 sub-projects.
 |Optimal content examples|
 |Panorama (merged into Tabbed interface)|
 |PHP variant|
-|Progress bar|
 |Rate this page|
 |Session timeout|
 |SSI variant|
