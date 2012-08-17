@@ -331,9 +331,17 @@ Then commit your changes and add a message.
 
 ## <a name="contorig"/> Push to your fork
 
-To put your changes on your git hub repository, you have to push it to git hub.
+* Push to the content your repository on GitHub. Remember that origin is our remote. 
 
-`$ git push origin master`
+* “Master” is the branch name. You can create multiple branches, but the default is master. More on that later. 
+
+`$ git push -u origin master`
+
+If this doesn’t work, define your remote and try again: 
+
+`$ git remote add origin git@github.com:username/RepositoryName.git`
+
+**Note:** Remember that when forking, this will update your fork of the original repository on GitHub, NOT the original repository itself. See "Contribute to Orginal Fork". 
 
 ## <a name="contorig"/> Contribute to Original Repository
     
