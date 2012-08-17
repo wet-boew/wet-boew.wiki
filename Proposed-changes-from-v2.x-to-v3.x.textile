@@ -24,7 +24,7 @@ h2. Display enhancement features
 |/2.Mathematical/scientific formula display|*DONE:* Returning to active status|/2.95%|/2.WET v3.0|/2.Performance issues need to be addressed.|
 |*DONE:* Will use MathJax, relying on MathJax CDN|
 |Prettify (source code)|*DONE:* Use google-code-prettify for source code syntax highlighting.|0%|July 30, 2012|In testing|
-|Progress bar|*DONE:* Use HTML5 progress element with a 3rd party progress bar polyfill|80%|WET v3.0||
+|Progress bar|*DONE:* Use HTML5 progress element with a 3rd party progress bar polyfill|80%|August 17, 2012|In testing|
 |/3.Text highlighting|*DONE:* Cutting out search form and merging highlighting based on query string into the core|/3.75%|/3.May 24, 2012|/3.In testing|
 |*DONE:* Adding HTML5 mark element on all highlighted words|
 |Investigate how to navigate between highlighted words|
@@ -43,7 +43,7 @@ h2. Form interface features
 |*DONE:* Project will be sunset|
 |Form enhancement|PPDF (Progressive Form Field Disclosure) first release|TBD|WET v3.0|On hold|
 |Form validation|*DONE:* Add mobile support|10%|June 25, 2012|In testing|
-|Slider control|*DONE:* Will use HTML5 input type=”range” with slider polyfill|80%|WET v3.0||
+|Slider control|*DONE:* Will use HTML5 input type=”range” with slider polyfill|80%|August 17, 2012|In testing|
 
 h2. Information sharing
 
