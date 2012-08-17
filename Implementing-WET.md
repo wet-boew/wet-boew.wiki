@@ -171,6 +171,8 @@ Although there isn't any code to change in the HTML for mobile support (what I'v
 
 [[https://github.com/MaddyDaigle/Wiki_Images/raw/master/mobileview.JPG|right|frame|alt=Image of the mobile view for the GC Web Usability template.]]
 
+**Note:** A great tool for testing web pages for mobile is in the "test" folder included with WET.  It is also located here: http://wet-boew.github.com/wet-boew/test/responsive-emulator.html
+
 ### Browser Support
 
 WET 3.0 uses polyfills, which are essentially a way to automatically properly display pages using any broswer.  It provides functionality that isn't natively available in a web browser.  For example, polyfills will solve the issue of HTML5 tags that don't work natively on some browsers by loading javascript to mimic that functionality.  This means that when coding a page, you don't have to worry about certain tags not working on different browsers.
