@@ -19,6 +19,7 @@ As a pre-requisite, you will be required to:
  * Topics covered include forking, pushing, pulling, and submitting issues to WET on Github. This will benefit those who have not setup or used Github before.
 1. **[01:00pm – 02:30pm]** Introduction to the Web Experience Toolkit (WET) – Presenter: Madeleine ([@MaddyDaigle](https://github.com/MaddyDaigle)) RCMP
  * This will be an overview of the various components of WET, where they are located, how they work, and how to use them. This will be very useful to those who have yet to implement WET 3.0.
+ * Download the repository as a zip to follow along with the demo: https://github.com/MaddyDaigle/wet-discoveryday-example
 1. **[02:30pm – 03:00pm]** Break
 1. **[03:00pm – 05:00pm]** How to Start/Add a Plug-in to WET – Presenter: Mario ([@masterbee](https://github.com/masterbee)) Transport Canada
  * This will be a hands-on tutorial, in which we will create and add a new, simple, example plug-in to WET. This will be very helpful to those who wish to add additional functionality to WET, either to meet internal needs or to benefit all branches of the government.
