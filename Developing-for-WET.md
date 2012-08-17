@@ -51,6 +51,12 @@ The most important file to note in the root is the build.xml file.  This is what
 
 **build**
 
+This directory contains the resulting files/directories created using the WET 3.0 build process. This folder includes most of the code files that a web project using WET will need. (Such as the CSS and jQuery files). The original contents of build reside in the src folder.  This folder includes the components used to build a WET website.
+
+* Grids: Includes CSS and images for Grid system. CSS files were originally coded in SASS, and then converted to CSS during the build process.
+* Js: Includes files for JQuery functionality and CSS to style them.
+* Lib: Contains libraries used as part of the build process. This folder is not necessary for implementation; but is important for WET developement.
+* theme-gcwu-fegc: The GC Web Usability theme is currently the only theme supported in WET 3.0. Any files specific to this theme will be built here.
 
 **src***
 
