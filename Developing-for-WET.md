@@ -57,6 +57,7 @@ This directory contains the resulting files/directories created using the WET 3.
 * Js: Includes files for JQuery functionality and CSS to style them.
 * Lib: Contains libraries used as part of the build process. This folder is not necessary for implementation; but is important for WET developement.
 * theme-gcwu-fegc: The GC Web Usability theme is currently the only theme supported in WET 3.0. Any files specific to this theme will be built here.
+* Ruby build scripts: Responsible for SASS to CSS conversion during the build process.
 
 **src**
 
