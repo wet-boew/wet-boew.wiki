@@ -17,9 +17,9 @@ As a pre-requisite, you will be required to:
 1. **[12:00pm – 12:15pm]** Welcome
 1. **[12:15pm – 01:00pm]** Working with Github – Presenter: Jeremy ([@jeresiv](https://github.com/jeresiv)) TBS
  * Topics covered include forking, pushing, pulling, and submitting issues to WET on Github. This will benefit those who have not setup or used Github before.
- * **Materials:** 
-  *  [Git Client Commands](https://help.github.com/articles/fork-a-repo )
-  *  
+ * **Materials:**  
+    [Git Client Commands](https://help.github.com/articles/fork-a-repo)  
+    [Submit Issue Process](https://raw.github.com/jeresiv/wet-boew/feature-enhancedtables/misc/Submit%20Issue.jpg)
 1. **[01:00pm – 02:30pm]** Introduction to the Web Experience Toolkit (WET) – Presenter: Madeleine ([@MaddyDaigle](https://github.com/MaddyDaigle)) RCMP
  * This will be an overview of the various components of WET, where they are located, how they work, and how to use them. This will be very useful to those who have yet to implement WET 3.0.
  * Download the repository as a zip to follow along with the demo: https://github.com/MaddyDaigle/wet-discoveryday-example
