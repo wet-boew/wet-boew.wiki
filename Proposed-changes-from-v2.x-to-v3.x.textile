@@ -43,7 +43,7 @@ h2. Form interface features
 |*DONE:* Project will be sunset|
 |Form enhancement|PPDF (Progressive Form Field Disclosure) first release|TBD|WET v3.0|On hold|
 |Form validation|*DONE:* Add mobile support|10%|June 25, 2012|In testing|
-|Slider control|Will use HTML5 input type=”range” with slider polyfill|80%|WET v3.0||
+|Slider control|*DONE:* Will use HTML5 input type=”range” with slider polyfill|80%|WET v3.0||
 
 h2. Information sharing
 
