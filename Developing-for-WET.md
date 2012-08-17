@@ -329,6 +329,12 @@ Then commit your changes and add a message.
 
 **Note:** Use `$ git add .` to add everything. 
 
+## <a name="contorig"/> Push to your fork
+
+To put your changes on your git hub repository, you have to push it to git hub.
+
+`$ git push origin master`
+
 ## <a name="contorig"/> Contribute to Original Repository
     
 If you are hoping to contribute back to the original forked repository (wet-boew/wet-boew), you can send the original author a pull request.
