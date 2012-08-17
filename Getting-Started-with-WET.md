@@ -58,13 +58,13 @@ The following is an overview of the different directories you will see in the WE
 
 [[https://github.com/MaddyDaigle/Wiki_Images/raw/master/webbuild.jpg|right|frame|alt=The main components of the WET toolkit.]]
 
-**Build** - This directory contains the resulting files/directories created using the WET 3.0 build process see [Building WET](#buildwet). This folder includes most of the code files that a web project using WET will need. (Such as the CSS and jQuery files).  The original contents of build reside in the src folder.
-* **Grids:** Includes CSS and images for Grid add-on. CSS files were originally coded in SASS, and then converted to CSS during the build process.
+**Build** - This directory contains the folders required to use WET to develop a webpage.  This folder includes a variety of different components such as plugins, css and themes that can be used by web developers to build websites. 
+* **Grids:** Includes CSS and images included in the grid system. 
 * **Js:** Includes files for JQuery functionality and CSS to style them.
-* **Lib:** Contains libraries used as part of the build process. This folder is not necessary for implementation; but is important for WET developement.
+* **Lib:** Contains libraries used as part of the build process.
 * **theme-gcwu-fegc:** The GC Web Usability theme is currently the only theme supported in WET 3.0.  Any files specific to this theme will be built here.
 * There may be other folders with theme specific files depending on what's been added to the build.
 
-**Demo** - Sample web pages using the various build components located in the build folder.  You can re-name this folder whatever you want.  This folder will include your html pages.  It may also contain other components which are not part of the build process, such as the include files for the menus.
+**Demo** - Sample web pages using the various build components located in the build folder.  You can re-name this folder whatever you want.  This folder will include your html pages.  It may also contain other components which are not included in the build folder, such as the include files for the menus.
 
 **Src** - This folder includes the initial files and source code for the WET 3.0 project. This folder is for WET developement.
