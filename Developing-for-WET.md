@@ -57,7 +57,7 @@ The build process allow developers to add new functionality (such as jQuery plug
 
 WET 3.0 components are compiled through a build process, which is run using a variety of ant scripts. The build.xml file on the root is the main ant build file for the project.  In addition, each folder under the src folder has its own build.xml file. The main purpose of the ant script at the root is to run the other ant scripts in the project and clean up existing files.
 
-These additional ant build files in the src folder do a variety of different things depending upon what is included in the folder associated with the build.xml file.  For example, if there is a SASS component in a folder with a build script, there will also be a compile.rb script which is run through the ant script.  This file is responsible for compiling SASS into CSS.
+These additional ant build files in the src folder do a variety of different things depending upon what is included in the folder associated with the build.xml file.  For example, if there is a SASS component in a folder with a build script, a compile.rb script will be run (located in the build folder) to compile SASS code into CSS.
 
 These build files shouldn't have to be changed unless new functionality is added or new directories are included in src folder.  For example, new themes need their own ant scripts as they are seperate entities with many different components.  However, changes to the build are not needed when adding a new jQuery plugin or modifying existing functionality.
 
@@ -79,7 +79,7 @@ In order to run Ant from within any directory on the command line, you need to s
 
 [[https://github.com/MaddyDaigle/Wiki_Images/raw/master/antfun.JPG|right|frame|alt=The window where the ANT_Home environment variable is being set.]]
 
-Run build.xml from the root by navigating to your wet-boew folder and typing `ant` in the command line.  This will run a series of different ant scripts depending upon what is included in the main build.xml file.   Notice that there are a series of paths in the root build.xml which point to different build.xml files in other nested folders.  These build.xml files are located under each sub-folder in the src folder.
+Run build.xml from the root by navigating to your wet-boew folder and run: > build.cmd.  This will run a series of different ant scripts depending upon what is included in the main build.xml file.   Notice that there are a series of paths in the root build.xml which point to different build.xml files in other nested folders.  These build.xml files are located under each sub-folder in the src folder.
 
 ## <a name="anteclipse"/> Running Ant script using Eclipse
 
