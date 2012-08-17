@@ -67,8 +67,4 @@ The following is an overview of the different directories you will see in the WE
 
 **Demo** - Sample web pages using the various build components located in the build folder.  You can re-name this folder whatever you want.  This folder will include your html pages.  It may also contain other components which are not part of the build process, such as the include files for the menus.
 
-**Src** - This folder includes the initial files and source code for the WET 3.0 project. The src folder is a structured tree of files with ant scripts and ruby code used to build the project.   Although this folder is used by developers to create the final build folder, it is not used in the final website.  If you are not developing for WET and will only be using existing components, ignore this folder.
-* **base:** Some base SASS files to format your website under certain conditions. (different browsers, mobile, etc)  These files are used for all pages, regardless of theme.
-* **Grids:** SASS files and images for Grid add-on. This add-on provides users with a series of css styles to use. The SASS is converted to CSS during the build process.  View different ways to use the grid system here: http://wet-boew.github.com/wet-boew/demos/grids/grid-utilities-eng.html
-* **Js:** Contains various jQuery files and plugins, in addition to styling for these components.
-* **theme-gcwu-fegc:** This is where theme specific code is developed.  The GC web usability theme is made up of both CSS and jQuery.
+**Src** - This folder includes the initial files and source code for the WET 3.0 project. This folder is for WET developement.
