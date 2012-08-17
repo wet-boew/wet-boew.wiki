@@ -58,7 +58,7 @@ This directory contains the resulting files/directories created using the WET 3.
 * Lib: Contains libraries used as part of the build process. This folder is not necessary for implementation; but is important for WET developement.
 * theme-gcwu-fegc: The GC Web Usability theme is currently the only theme supported in WET 3.0. Any files specific to this theme will be built here.
 
-**src***
+**src**
 
 This folder includes the initial files and source code for the WET 3.0 project. The src folder is a structured tree of files with ant scripts used to build the project.   Although this folder is used by developers to create the final build folder, it is not used in the final website.  
 * **base:** Some base SASS files to format your website under certain conditions. (different browsers, mobile, etc)  These files are used for all pages, regardless of theme.
