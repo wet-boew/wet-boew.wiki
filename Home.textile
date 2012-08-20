@@ -4,10 +4,13 @@ h2. WET Project Wiki
 * "Proposed changes from v2.x to v3.x":https://github.com/wet-boew/wet-boew/wiki/Proposed-changes-from-v2.x-to-v3.x
 * "Sub project testing schedule (v3.0)":https://github.com/wet-boew/wet-boew/wiki/Sub-project-testing-schedule-(v3.0)
 * "Brainstorming new WxT components":https://github.com/wet-boew/wet-boew/wiki/WxT-Brainstorming-Session---new-components
-* "WET Discovery Day":https://github.com/wet-boew/wet-boew/wiki/WET-Discovery-Day
-* "WxT CodeFest":https://github.com/wet-boew/wet-boew/wiki/WxT-CodeFest
 * "Terms and conditions":http://www.tbs.gc.ca/ws-nw/wet-boew/terms
 * "Getting Started with WET":https://github.com/wet-boew/wet-boew/wiki/Getting-Started-with-WET
+
+h2. Events
+* "WET Discovery Day":https://github.com/wet-boew/wet-boew/wiki/WET-Discovery-Day
+* "WxT CodeFest":https://github.com/wet-boew/wet-boew/wiki/WxT-CodeFest
+
 
 h2[fr]. Wiki du projet de la BOEW
 
