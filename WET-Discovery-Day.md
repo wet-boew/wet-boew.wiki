@@ -27,27 +27,6 @@ As a pre-requisite, you will be required to:
 1. **[03:00pm – 05:00pm]** How to Start/Add a Plug-in to WET – Presenter: Mario ([@masterbee](https://github.com/masterbee)) Transport Canada
  * This will be a hands-on tutorial, in which we will create and add a new, simple, example plug-in to WET. This will be very helpful to those who wish to add additional functionality to WET, either to meet internal needs or to benefit all branches of the government.
 
-## Remote Participation
-Remote Participation will be provided via Web Ex. The presenters will be streamed and the presentations will be available in the Agenda section, before the event begins. Questions will be fielded from the chat and teleconference.
-
-### Web Ex Details
-**Topic:** WET Discovery Day  
-**Date:** Friday, August 17, 2012  
-**Time:** 12:00 pm, Eastern Daylight Time (New York, GMT-04:00)  
-**Meeting Number:** 732 431 071  
-**Meeting Password:** wdd  
-
-### Join the Online Meeting
-1. Go to [https://gts-ee.webex.com/gts-ee/j.php?ED=197002097&UID=1106022457&PW=NYTVmZGM0OWVl&RT=NCMxMQ%3D%3D ](https://gts-ee.webex.com/gts-ee/j.php?ED=197002097&UID=1106022457&PW=NYTVmZGM0OWVl&RT=NCMxMQ%3D%3D )
-2. If requested, enter your name and email address. 
-3. If a password is required, enter the meeting password: wdd 
-4. Click "Join". 
-5. Follow the instructions that appear on your screen. 
-
-### Join the Teleconference 
-Call-in toll-free number: 1-877-413-4788 (Canada)  
-Call-in number: 1-613-960-7513 (Canada)  
-Attendee access code: 576 504 4  
 
 ---
 
@@ -77,27 +56,3 @@ Avant l’événement, vous devrez:
 5. **[15 h – 17 h]** Comment installer un module d’extension dans la BOEW – présentateur : Mario ([@masterbee](https://github.com/masterbee)) Transports Canada  
  * Dans le cadre de ce tutoriel pratique, les participants apprendront à créer et à ajouter de nouveaux modules d’extension simples dans la BOEW. Cela servira surtout à ceux qui désirent ajouter d’autres fonctions à la BOEW, pour tenir compte de besoins à l’interne ou pour l’ensemble du gouvernement.
 
-## Participation à distance
-La participation à distance sera disponible grâce à Web Ex. On pourra voir les
-exposés en continu et les documents seront disponibles dans la section Ordre du
-jour avant le début de l’activité. Nous irons chercher les questions dans le salon
-de clavardage et la téléconférence.
-
-### Web Ex Détails
-**Sujet:** WET Discovery Day   
-**Date:** Friday, August 17, 2012   
-**Heure:** 12:00 pm, Eastern Daylight Time (New York, GMT-04:00)   
-**Numéro de la réunion:** 732 431 071   
-**Mot de passe de la réunion:** wdd   
-
-### Pour participer à la réunion en ligne 
-1. Allez sur le site https://gts-ee.webex.com/gts-ee/j.php?ED=197002097&UID=1106022457&PW=NYTVmZGM0OWVl&RT=NCMxMQ%3D%3D   
-2. Si demandé, entrez votre nom et votre adresse email.   
-3. Si un mot de passe est exigé, entrez le mot de passe de réunion : wdd   
-4. Cliquez sur "Participer".   
-5. Suivez les instructions à l'écran.   
-
-### Pour Participer uniquement à la téléconférence   
-Call-in toll-free number: 1-877-413-4788 (Canada)   
-Call-in number: 1-613-960-7513 (Canada)   
-Attendee access code: 576 504 4   
