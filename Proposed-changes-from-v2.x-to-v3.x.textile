@@ -68,7 +68,7 @@ h2. Interface enhancement
 |Reduce dependency on YUI|
 |Need to push fixes to OpenLayers rather than maintaining in plugin|
 |Deal with keyboard navigation (e.g., what about data points)|
-|/2.Multimedia player|*DONE:* Will use HTM5 video + source + track + menu with Flash fallback|/2.70%|/2.July 30, 2012|/2.|
+|/2.Multimedia player|*DONE:* Will use HTML5 video + source + track + menu with Flash fallback|/2.70%|/2.July 30, 2012|/2.In testing|
 |*DONE:* Removing Silverlight support|
 |/2.Panorama|Merging into Tabbed interface|/2.100%|/2.WET v3.0|/2.|
 |Project will be discontinued|
