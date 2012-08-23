@@ -295,6 +295,9 @@ Forking is copying an existing repository to another repository under your user 
  * Click on the "Fork" button on the top right. 
   * This will create a copy of the repository on the git website. This repository is under your user name and does not modify the original wet-boew repository if changes are made to it.
   * Notice how the repository your forked was called wet-boew/wet-boew? Your repository is called "yourusername"/wet-boew. 
+
+[[https://github.com/MaddyDaigle/Wiki_Images/raw/master/git_forkrepo.JPG|right|frame|alt=Your repository will mention where it is forked from.]]
+
  * Clone the project on your local machine to work on the project.  This will copy all the files folders to your local machine.
 
 `$ git clone git@github.com:yourusername/projectname.git`
