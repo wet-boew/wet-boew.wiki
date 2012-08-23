@@ -27,9 +27,11 @@ p[fr]. Dates de début pour les examens des sous-projets de la BOEW v3.0 par des
 [fr]. |/2.17 août, 2012|Barre de progression|
 [fr]. |Commande de barre coulissante|
 [fr]. |22 août, 2012|Lecteur multimédia|
-[fr]. |23 août, 2012|Exemples optimaux de contenu|
-[fr]. |24 août, 2012|Variante pour Drupal|
-[fr]. |/14.BOEW v3.0|Affichage des formules mathématiques ou scientifiques|
+[fr]. |/3.23 août, 2012|Exemples optimaux de contenu|
+[fr]. |Varante pour PHP|
+[fr]. |Variante pour SSI|
+[fr]. |24 août, 2012|Variant pour Drupal|
+[fr]. |/12.BOEW v3.0|Affichage des formules mathématiques ou scientifiques|
 [fr]. |Amélioration des boîtes de dialogue|
 [fr]. |Barre d'outils flottée|
 [fr]. |Coulisse coda|
@@ -40,6 +42,4 @@ p[fr]. Dates de début pour les examens des sous-projets de la BOEW v3.0 par des
 [fr]. |Panorama|
 [fr]. |Remplissage automatique des champs de saisie|
 [fr]. |Suivi des modifications|
-[fr]. |Variante pour .NET|
-[fr]. |Varante pour PHP|
-[fr]. |Variante pour SSI|
+[fr]. |Variant pour .NET|
