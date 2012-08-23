@@ -300,7 +300,7 @@ Forking is copying an existing repository to another repository under your user 
 
  * Clone the project on your local machine to work on the project.  This will copy all the files folders to your local machine.
 
-`$ git clone git@github.com:yourusername/projectname.git`
+`$ git clone https://github.com/"yourusername"/wet-boew.git`
 
 **Important:** Whenever you want to make changes to a repository located on your computer (in this case your wet-boew clone), navigate to it using:
 
@@ -318,11 +318,9 @@ It is important to point back to the original wet-boew repository by adding a ne
 
 [[https://github.com/MaddyDaigle/Wiki_Images/raw/master/git-remotes.JPG|right|frame|alt=A remote is a pointer to a repository on git hub.]]
 
-Get all of the changes to the wet repository and add them to your local machine using fetch and merge.  You will likely have to fix any merge conflicts.
+Get all of the changes to the wet repository and add them to your local machine using fetch and merge.  The pull command does just that;  it fetches the files and folders in the original wet-boew repository and attempts to merge it with the copy on your computer.  You may have to fix any merge conflicts if they appear.
 
-`$ git fetch upstream`
-
-"Add merge stuff"
+`$ git pull upstream`
 
 ###Remove a remote
 
