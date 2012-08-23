@@ -316,7 +316,7 @@ It is important to point back to the original wet-boew repository by adding a ne
 
 `$ git remote add upstream git://github.com/wet-boew/wet-boew.git`
 
-[[https://github.com/MaddyDaigle/Wiki_Images/raw/master/git-remote.JPG|right|frame|alt=A remote is a pointer to a repository on git hub.]]
+[[https://github.com/MaddyDaigle/Wiki_Images/raw/master/git-remotes.JPG|right|frame|alt=A remote is a pointer to a repository on git hub.]]
 
 Get all of the changes to the wet repository and add them to your local machine using fetch and merge.  You will likely have to fix any merge conflicts.
 
