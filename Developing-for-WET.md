@@ -274,6 +274,8 @@ Download: http://git-scm.com/downloads.
 
 ## <a name="gitstart"/> Getting Started
 
+[[https://github.com/MaddyDaigle/Wiki_Images/raw/master/git_explain.JPG|right|frame|alt=Commiting your work to the wet-boew repository.]]
+
 Create a user name and password at www.github.com.
 
  * Open GIT Bash 
