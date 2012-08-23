@@ -289,14 +289,14 @@ Create a user name and password at www.github.com.
 
 Forking is copying an existing repository to another repository under your user name.  If you do not have read + write privileges, this is the first step to contributing to WET.
 
-[[https://github.com/MaddyDaigle/Wiki_Images/raw/master/git_readonly.JPG|right|frame|alt=Notice that you only have privileges to read from the wet-boew repository, not write to it.]]
+[[https://github.com/MaddyDaigle/Wiki_Images/raw/master/git-readonly.JPG|right|frame|alt=Notice that you only have privileges to read from the wet-boew repository, not write to it.]]
 
  * Fork an existing repository by going to the repository page on git hub. In this case, you will want to navigate to: https://github.com/wet-boew/wet-boew.
  * Click on the "Fork" button on the top right. 
   * This will create a copy of the repository on the git website. This repository is under your user name and does not modify the original wet-boew repository if changes are made to it.
   * Notice how the repository your forked was called wet-boew/wet-boew? Your repository is called "yourusername"/wet-boew. 
 
-[[https://github.com/MaddyDaigle/Wiki_Images/raw/master/git_forkrepo.JPG|right|frame|alt=Your repository will mention where it is forked from.]]
+[[https://github.com/MaddyDaigle/Wiki_Images/raw/master/git-forkrepo.JPG|right|frame|alt=Your repository will mention where it is forked from.]]
 
  * Clone the project on your local machine to work on the project.  This will copy all the files folders to your local machine.
 
