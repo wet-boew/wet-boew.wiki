@@ -334,23 +334,19 @@ First "add" the files you want to capture in your commit.
 
 `$ git add fileorfolder`
 
+**Note:** Use `$ git add .` to add everything. 
+
 Then commit your changes and add a message.
 
 `$ git commit -m " Whatever message you want to add "`
 
-**Note:** Use `$ git add .` to add everything. 
-
 ## <a name="contorig"/> Push to your fork
 
-* Push to the content your repository on GitHub. Remember that origin is our remote. 
+* You must Push your changes from your local machine to your repository on GitHub's servers. Remember that "origin" is the remote that points to your forked repository on GitHub. 
 
 * “Master” is the branch name. You can create multiple branches, but the default is master. More on that later. 
 
 `$ git push -u origin master`
-
-If this doesn’t work, define your remote and try again: 
-
-`$ git remote add origin git@github.com:username/RepositoryName.git`
 
 **Note:** Remember that when forking, this will update your fork of the original repository on GitHub, NOT the original repository itself. See "Contribute to Orginal Fork". 
 
@@ -363,4 +359,3 @@ If you are hoping to contribute back to the original forked repository (wet-boew
  * Click on the **Pull Request** button on the top right of the page and send your request. 
 
 If your request is accepted, your changes will be merged with the WET repository on Git Hub.
-
