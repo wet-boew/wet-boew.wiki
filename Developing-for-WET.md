@@ -302,11 +302,15 @@ Forking is copying an existing repository to another repository under your user 
 
 `$ git clone git@github.com:yourusername/projectname.git`
 
+**Important:** Whenever you want to make changes to a repository located on your computer (in this case your wet-boew clone), navigate to it using:
+
+`$ cd "repository name"`
+
 ## <a name="configremote"/> Configure Remotes
 
 A remote is a repository stored on another computer, in this case on GitHub’s server. 
 
-When we clone a project, a default remote called "origin" is created which points to YOUR fork on GitHub (not the original repository). 
+When we clone a project, a default remote called "origin" is automatically created which points to YOUR fork on GitHub (not the original repository). 
 
 It is important to point back to the original wet-boew repository by adding a new remote. (This remote is usually named "upstream", but you can call it whatever you want.) This will allow you to fetch the changes made to the original repository and add them to your fork.
 
