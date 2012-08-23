@@ -287,7 +287,9 @@ Create a user name and password at www.github.com.
 
 ## <a name="forkwet"/> Fork WET
 
-Forking is essentially making another repository under your user name which is a copy of an existing repository.  If you do not have read + write privileges, this is the first step to contributing to WET.
+Forking is copying an existing repository to another repository under your user name.  If you do not have read + write privileges, this is the first step to contributing to WET.
+
+[[https://github.com/MaddyDaigle/Wiki_Images/raw/master/git_readonly.JPG|right|frame|alt=Notice that you only have privileges to "read" from the wet-boew repository, not write to it.]]
 
  * Fork an existing repository by going to the repository page on git hub. In this case, you will want to navigate to: https://github.com/wet-boew/wet-boew.
  * Click on the "Fork" button on the top right. 
