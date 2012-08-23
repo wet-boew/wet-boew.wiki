@@ -27,16 +27,16 @@ p. Starting dates for core working group testing of the WET v3.0 sub-projects.
 |/2.August 17, 2012|Progress bar|
 |Slider control|
 |August 22, 2012|Multimedia player|
-|/16.WET v3.0|.NET variant|
+|August 23, 2012|Optimal content examples|
+|August 24, 2012|Drupal variant|
+|/14.WET v3.0|.NET variant|
 |Auto-complete for text input fields|
 |Coda slider (merged into Tabbed interface)|
 |Dialog box enhancement|
-|Drupal variant|
 |Floating toolbar|
 |Geo-targeting|
 |Geomap|
 |Mathematical/scientific formula display|
-|Optimal content examples|
 |Panorama (merged into Tabbed interface)|
 |PHP variant|
 |Rate this page|
