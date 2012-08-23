@@ -99,8 +99,8 @@ h2. Personalisation
 h2. Utility
 
 |_.Project|_.Proposed changes|_.Reduction in maintenance (estimate)|_.Target date|_.Status|
-|Language selector project|*DONE:* Migrate to v3.0 framework|0%|WET v3.0|In testing|
-|Optimal content examples|Will add more examples|0%|WET v3.0||
+|Language selector project|*DONE:* Migrate to v3.0 framework|0%|July 19, 2012|In testing|
+|Optimal content examples|*DONE:* Will add more examples|0%|August 23, 2012||
 |Optimal content development tools|Automated tool for complex table validity|n/a|WET v3.0|On hold until the release of the table parser|
 |Session timeout|Migrate to WET v3.0|0%|WET v3.0||
 |WET feature detection|Migrate to WET v3.0|0%|WET v3.1||
@@ -125,7 +125,7 @@ h2. Framework variants
 
 |_.Project|_.Proposed changes|_.Reduction in maintenance (estimate)|_.Target date|_.Status|
 |.NET variant|Adding mobile-specific layout and design|0%|WET v3.0||
-|Drupal variant|*DONE:* Migrate to WET v3.0|0%|July 3, 2012||
+|Drupal variant|*DONE:* Migrate to WET v3.0|0%|August 24, 2012||
 |/2.Mobile device variant|*DONE:* Merging into the core (due to mobile-first approach)|/2.100%|/2.May 11, 2012|/2.In testing|
 |*DONE:* Project will be discontinued (since no longer separate project)|
 |PHP variant|*DONE:* Migrate to WET v3.0|0%|WET v3.0||
