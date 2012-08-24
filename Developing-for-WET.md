@@ -328,7 +328,7 @@ Get all of the changes to the wet repository and add them to your local machine 
 
 ## <a name="commit"/> Commit
 
-A commit is essentially a snapshot of all the files in your project at a particular point in time. It is done locally, where you have stored your files, not on your GitHib repository. 
+A commit is essentially a snapshot of all the files in your project at a particular point in time. It is done locally, where you have stored your files, **not** on your GitHib repository. This means that you won't see any changes online - until you perform a [push](#pushfork).
 
 First "add" the files you want to capture in your commit.
 
@@ -340,7 +340,7 @@ Then commit your changes and add a message.
 
 `$ git commit -m " Whatever message you want to add "`
 
-## <a name="contorig"/> Push to your fork
+## <a name="pushfork"/> Push to your fork
 
 * You must Push your changes from your local machine to your repository on GitHub's servers. Remember that "origin" is the remote that points to your forked repository on GitHub. 
 
