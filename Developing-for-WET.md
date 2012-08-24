@@ -355,6 +355,8 @@ Remember that this push will update your fork of the original repository on GitH
 In order to contribute back to the original repository (in this case wet-boew/wet-boew), you have to request that someone with read-write access to wet-boew/wet-boew take what you have in your fork and add it to their repository.  This means that they will be performing a **PULL** (fetch and merge) of your forked repository.
 In order to inform the wet-boew/wet-boew group to add your files from the fork, you can send the original author a pull request.  A pull request is simply a notice asking them to pull from your fork.
 
+[[https://github.com/MaddyDaigle/Wiki_Images/raw/master/git-pullrequest.JPG|right|frame|alt=The pull request process.]]
+
  * Navigate to your fork of the original repository on GitHub ("your user name"/wet-boew)
  * Make sure that it is updated with all the content you'd like to add to the original repository. 
  * Click on the **Pull Request** button on the top right of the page and send your request. 
