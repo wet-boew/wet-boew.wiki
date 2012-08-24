@@ -25,20 +25,6 @@
 
   * [Theme Developement](#themedev)
 
- * [Contributing in Git](#contributegit)
-
-  * [Software Requirements](#softgit)
-
-  * [Getting Started](#gitstart)
-
-  * [Fork WET](#forkwet)
-
-  * [Configure Remotes](#configremote)
-
-  * [Commit](#commit)
-
-  * [Contribute to Original Repository](#contorig)
-
 **[Using Git for WET](https://github.com/wet-boew/wet-boew/wiki/Using-Git-for-WET)**
 
 **[Implementing WET](https://github.com/wet-boew/wet-boew/wiki/Implementing-WET)**
