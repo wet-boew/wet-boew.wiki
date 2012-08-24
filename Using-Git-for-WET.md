@@ -4,19 +4,33 @@
 
 **[Using Git for WET](https://github.com/wet-boew/wet-boew/wiki/Using-Git-for-WET)**
 
+ * [Contributing in Git](#contributegit)
+
+ * [Software Requirements](#softgit)
+
+ * [Getting Started](#gitstart)
+
+ * [Fork WET](#forkwet)
+
+ * [Configure Remotes](#configremote)
+
+ * [Commit](#commit)
+
+ * [Contribute to Original Repository](#contorig)
+
 **[Implementing WET](https://github.com/wet-boew/wet-boew/wiki/Implementing-WET)**
 
 # <a name="contributegit"/> Contributing in Git
 
 In order to contribute to the WET project, you will have to use Git to commit your changes.  The following is a short explanation on using Git for this purpose.
 
-## <a name="softgit"/> Software Requirements
+# <a name="softgit"/> Software Requirements
 
 **GIT HUB** - An account with GitHub is required.  Also, in order to contribute to the project, you will need to download a Git client.  There are a variety of different options, however, Git Bash is used in this tutorial.
 
 Download: http://git-scm.com/downloads.
 
-## <a name="gitstart"/> Getting Started
+# <a name="gitstart"/> Getting Started
 
 [[https://github.com/MaddyDaigle/Wiki_Images/raw/master/git_explain.JPG|right|frame|alt=Commiting your work to the wet-boew repository.]]
 
@@ -29,7 +43,7 @@ Create a user name and password at www.github.com.
 
 `$ git config --global user.email johndoe@example.com`
 
-## <a name="forkwet"/> Fork WET
+# <a name="forkwet"/> Fork WET
 
 Forking is copying an existing repository to another repository under your user name.  If you do not have read + write privileges, this is the first step to contributing to WET.
 
@@ -50,7 +64,7 @@ Forking is copying an existing repository to another repository under your user 
 
 `$ cd "repository name"`
 
-## <a name="configremote"/> Configure Remotes
+# <a name="configremote"/> Configure Remotes
 
 A remote is a repository stored on another computer, in this case on GitHub’s server. 
 
@@ -70,7 +84,7 @@ Get all of the changes to the wet repository and add them to your local machine 
 
 `$ git remote rm upstream`
 
-## <a name="commit"/> Commit
+# <a name="commit"/> Commit
 
 A commit is essentially a snapshot of all the files in your project at a particular point in time. It is done locally, where you have stored your files, **not** on your GitHib repository. This means that you won't see any changes online - until you perform a [push](#pushfork).
 
@@ -84,7 +98,7 @@ Then commit your changes and add a message.
 
 `$ git commit -m " Whatever message you want to add "`
 
-## <a name="pushfork"/> Push to your fork
+# <a name="pushfork"/> Push to your fork
 
 * You must Push your changes from your local machine to your repository on GitHub's servers. Remember that "origin" is the remote that points to your forked repository on GitHub. 
 
@@ -94,7 +108,7 @@ Then commit your changes and add a message.
 
 Remember that this push will update your fork of the original repository on GitHub, **NOT** the original repository itself.  
 
-## <a name="contorig"/> Contribute to Original Repository
+# <a name="contorig"/> Contribute to Original Repository
 
 In order to contribute back to the original repository (in this case wet-boew/wet-boew), you have to request that someone with read-write access to wet-boew/wet-boew take what you have in your fork and add it to their repository.  This means that they will be performing a **PULL** (fetch and merge) of your forked repository.
 In order to inform the wet-boew/wet-boew group to add your files from the fork, you can send the original author a pull request.  A pull request is simply a notice asking them to pull from your fork.
