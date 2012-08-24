@@ -3,7 +3,7 @@ h2. Universal class and id names
 |_.v3.0|_.v2.3|
 |wb-body|cn-body-inner-1col|
 |wb-body-sec|cn-body-inner-2col|
-||wb-body-secr|cn-body-inner-2col-right|
+|wb-body-secr|cn-body-inner-2col-right|
 |wb-body-sec-sup|cn-body-inner-3col|
 |wb-skip|cn-skip-head|
 |wb-skip1|cn-sh-link-1|
