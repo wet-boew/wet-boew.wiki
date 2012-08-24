@@ -22,7 +22,9 @@
 
 # <a name="contributegit"/> Contributing in Git
 
-In order to contribute to the WET project, you will have to use Git to commit your changes.  The following is a short explanation on using Git for this purpose.
+In order to contribute to the WET project, you will have to use Git to commit your changes.  The following is a explanation on using Git for this purpose.  The image below is an illustration of the process you will take when contributing to wet-boew.
+
+[[https://github.com/MaddyDaigle/Wiki_Images/raw/master/git_explain.JPG|right|frame|alt=Commiting your work to the wet-boew repository.]]
 
 # <a name="softgit"/> Software Requirements
 
@@ -31,8 +33,6 @@ In order to contribute to the WET project, you will have to use Git to commit yo
 Download: http://git-scm.com/downloads.
 
 # <a name="gitstart"/> Getting Started
-
-[[https://github.com/MaddyDaigle/Wiki_Images/raw/master/git_explain.JPG|right|frame|alt=Commiting your work to the wet-boew repository.]]
 
 Create a user name and password at www.github.com.
 
