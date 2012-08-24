@@ -119,4 +119,6 @@ In order to inform the wet-boew/wet-boew group to add your files from the fork, 
  * Make sure that it is updated with all the content you'd like to add to the original repository. 
  * Click on the **Pull Request** button on the top right of the page and send your request. 
 
+[[https://github.com/MaddyDaigle/Wiki_Images/raw/master/git-pullrequestbutton.JPG|right|frame|alt=Select "pull request" when in your repository fork page.]]
+
 If your request is accepted, your changes will be merged with the WET repository on Git Hub.
