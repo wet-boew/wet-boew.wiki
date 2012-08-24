@@ -1,3 +1,11 @@
+**[Getting Started with WET](https://github.com/wet-boew/wet-boew/wiki/Getting-Started-with-WET)**
+
+**[Developing for WET](https://github.com/wet-boew/wet-boew/wiki/Developing-for-WET)**
+
+**[Using Git for WET](https://github.com/wet-boew/wet-boew/wiki/Using-Git-for-WET)**
+
+**[Implementing WET](https://github.com/wet-boew/wet-boew/wiki/Implementing-WET)**
+
 # <a name="contributegit"/> Contributing in Git
 
 In order to contribute to the WET project, you will have to use Git to commit your changes.  The following is a short explanation on using Git for this purpose.
