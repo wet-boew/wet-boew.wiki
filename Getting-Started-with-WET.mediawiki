@@ -1,11 +1,10 @@
 ==Overview==
-Web Experience Toolkit (WET) includes ready-made tools and solutions for building and maintaining innovative websites that are accessible, usable, and interoperable.  Unlike previous versions, WET allows developers to package and optimize their javascript, css and plugins. This final build folder can be used by publishers to style and provide functionality to their websites.
+Web Experience Toolkit (WET) includes ready-made tools and solutions for building and maintaining innovative websites that are accessible, usable, and interoperable.  Unlike previous versions, WET allows developers to package and optimize their javascript, css and plugins. This final build folder can be used by publishers to style and provide functionality to their websites.<br/>
 
 The following documentation will provide new users and contributors to the WET template with the resources needed to create a website using WET.
 
 ==Why WET 3.0?==
 WET is a toolkit which includes reusable components that can be used by web professionals to build websites.  WET complies with the [[http://www.tbs-sct.gc.ca/ws-nw/index-eng.asp Web Standards]] released by the Government of Canada, and helps sites that employ it achieve compliance. It is also an open source project which is free to use and contribute to through Git Hub.
-
 ===Benefits:===
 * All of the functionalities are accessible through HTML5, and do not require any javascript to implement.
 * Focuses on mobile development
@@ -32,7 +31,6 @@ WET is a toolkit which includes reusable components that can be used by web prof
 ==Directory Structure==
 The following is an overview of the different directories contained in the WET project and their purpose.
 
-
 [[https://github.com/MaddyDaigle/Wiki_Images/raw/master/webbuild.jpg]]
 
 '''build''' - This directory contains the everything required to implement WET on a website, including a variety of different components such as plugins, css and themes. 
@@ -51,11 +49,8 @@ The following is an overview of the different directories contained in the WET p
 '''test''' - This folder is used for testing purposes by the developers of WET.
 
 ==What Next?==
+Now that you know a little bit about the WET, see the following pages for information on how to use and contribute to WET:<br/>
 
-Now that you know a little bit about the WET, see the following pages for information on how to use and contribute to WET:
-
-'''[[Using Github for WET]]''' - This page contains information on how to used Github to work with WET.
-
-'''[[Implementing WET]]''' - This page contains the information necessary to implement WET on your website.
-
+'''[[Using Github for WET]]''' - This page contains information on how to used Github to work with WET.<br/>
+'''[[Implementing WET]]''' - This page contains the information necessary to implement WET on your website.<br/>
 '''[[Developing for WET]]''' - This page explains how WET works and has all the necessary information to contribute your own plugin or feature to WET.
