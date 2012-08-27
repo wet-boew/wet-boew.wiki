@@ -1,17 +1,17 @@
-### Table of Contents ###
-**[Getting Started with WET](#startwet)**
- * [Overview](#over)
- * [Why WET?](#whywet)
- * [Directory Structure](#directorystructure)
+###Table of Contents
+* [Overview](#overview)
 
-**[What Next?](#whatnext)**
- * [Developing for WET](https://github.com/wet-boew/wet-boew/wiki/Developing-for-WET)*
- *[Using Git for WET](https://github.com/wet-boew/wet-boew/wiki/Using-Git-for-WET)*
- *[Implementing WET](https://github.com/wet-boew/wet-boew/wiki/Implementing-WET)*
+* [Why WET?](#whywet)
 
-***
+* [Directory Structure](#directorystructure)
 
-## <a name="over"/> Overview
+* [What Next?](#whatnext)
+    + [Using Github for WET](https://github.com/wet-boew/wet-boew/wiki/Using-Github-for-WET)
+    + [Implementing WET](https://github.com/wet-boew/wet-boew/wiki/Implementing-WET)
+    + [Developing for WET](https://github.com/wet-boew/wet-boew/wiki/Developing-for-WET)
+
+---
+## <a name="overview"/> Overview
 
 Web Experience Toolkit (WET) includes ready-made tools and solutions for building and maintaining innovative websites that are accessible, usable, and interoperable.  Unlike previous versions, WET allows developers to package and optimize their javascript, css and plugins. This final build folder can be used by publishers to style and provide functionality to their websites.
 
@@ -66,3 +66,13 @@ The following is an overview of the different directories contained in the WET p
 **src** - This folder includes the initial files and source code for the WET 3.0 project and is used solely for WET development. The build folder is built from code contained in this folder.
 
 **test** - This folder is used for testing purposes by the developers of WET.
+
+## <a name="whatnext"/> What Next?
+
+Now that you know a little bit about the WET, see the following pages for information on how to use and contribute to WET:
+
+* **[Using Github for WET](https://github.com/wet-boew/wet-boew/wiki/Using-Github-for-WET)** - This page contains information on how to used Github to work with WET.
+
+* **[Implementing WET](https://github.com/wet-boew/wet-boew/wiki/Implementing-WET)** - This page contains the information necessary to implement WET on your website.
+
+* **[Developing for WET](https://github.com/wet-boew/wet-boew/wiki/Developing-for-WET)** - This page explains how WET works and has all the necessary information to contribute your own plugin or feature to WET.
