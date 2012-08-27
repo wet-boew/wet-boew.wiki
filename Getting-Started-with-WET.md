@@ -60,13 +60,17 @@ The following is an overview of the different directories you will see in the WE
 
 [[https://github.com/MaddyDaigle/Wiki_Images/raw/master/webbuild.jpg|right|frame|alt=The main components of the WET toolkit.]]
 
-**Build** - This directory contains the everything required to implement WET on a website, including a variety of different components such as plugins, css and themes. 
+**build** - This directory contains the everything required to implement WET on a website, including a variety of different components such as plugins, css and themes. 
 * **Grids:** Includes CSS and images included in the grid system. 
 * **Js:** Includes files for JQuery functionality, plugins and the CSS used to style them.
 * **Lib:** Contains libraries used as part of the build process. **Not required for implementation.**
 * **theme-gcwu-fegc:** This is the GC Web Usability theme, designed for all external facing government of Canada websites. 
 * **theme-gcwu-intranet:** This is the GC Web Usability Intranet theme, designed for all internal facing government of Canada websites.
 
-**Demo** - Sample web pages using the various build components located in the build folder.  You can re-name this folder whatever you want.  This folder will include your html pages.  It may also contain other components which are not included in the build folder, such as the include files for the menus.
+**demo** - This folder contains the working examples for all WET features, components and plug-ins.
 
-**Src** - This folder includes the initial files and source code for the WET 3.0 project. This folder is for WET developement.
+**docs** - This folder contains the website used WET documentation and can be accessed [here](http://wet-boew.github.com/wet-boew/demos/index-eng.html).
+
+**src** - This folder includes the initial files and source code for the WET 3.0 project and is used solely for WET development. The build folder is built from code contained in this folder.
+
+**test** - This folder is used for testing purposes by the developers of WET.
