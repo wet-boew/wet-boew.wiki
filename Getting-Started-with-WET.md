@@ -1,4 +1,5 @@
 # Contents #
+
 # Contents #
 
 ***
@@ -11,6 +12,7 @@
  * [Developing for WET](https://github.com/wet-boew/wet-boew/wiki/Developing-for-WET)*
  *[Using Git for WET](https://github.com/wet-boew/wet-boew/wiki/Using-Git-for-WET)*
  *[Implementing WET](https://github.com/wet-boew/wet-boew/wiki/Implementing-WET)*
+
 ***
 
 # <a name="over"/> Overview
