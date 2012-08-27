@@ -1,4 +1,4 @@
-## Table of Contents ##
+### Table of Contents ###
 **[Getting Started with WET](#startwet)**
  * [Overview](#over)
  * [Why WET?](#whywet)
