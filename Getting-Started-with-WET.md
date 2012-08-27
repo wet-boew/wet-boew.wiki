@@ -61,9 +61,9 @@ The following is an overview of the different directories you will see in the WE
 [[https://github.com/MaddyDaigle/Wiki_Images/raw/master/webbuild.jpg|right|frame|alt=The main components of the WET toolkit.]]
 
 **build** - This directory contains the everything required to implement WET on a website, including a variety of different components such as plugins, css and themes. 
-* **Grids:** Includes CSS and images included in the grid system. 
-* **Js:** Includes files for JQuery functionality, plugins and the CSS used to style them.
-* **Lib:** Contains libraries used as part of the build process. **Not required for implementation.**
+* **grids:** Includes CSS and images included in the grid system. 
+* **js:** Includes files for JQuery functionality, plugins and the CSS used to style them.
+* **lib:** Contains libraries used as part of the build process. **Not required for implementation.**
 * **theme-gcwu-fegc:** This is the GC Web Usability theme, designed for all external facing government of Canada websites. 
 * **theme-gcwu-intranet:** This is the GC Web Usability Intranet theme, designed for all internal facing government of Canada websites.
 
