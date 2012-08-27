@@ -4,20 +4,20 @@
  * [Why WET?](#whywet)
  * [Directory Structure](#directorystructure)
 
-**[What Next?](#whatnext) **
+**[What Next?](#whatnext)**
  * [Developing for WET](https://github.com/wet-boew/wet-boew/wiki/Developing-for-WET)*
  *[Using Git for WET](https://github.com/wet-boew/wet-boew/wiki/Using-Git-for-WET)*
  *[Implementing WET](https://github.com/wet-boew/wet-boew/wiki/Implementing-WET)*
 
 ***
 
-# <a name="over"/> Overview
+## <a name="over"/> Overview
 
 Web Experience Toolkit (WET) includes ready-made tools and solutions for building and maintaining innovative websites that are accessible, usable, and interoperable.  Unlike previous versions, WET allows developers to package and optimize their javascript, css and plugins. This final build folder can be used by publishers to style and provide functionality to their websites.
 
 The following documentation will provide new users and contributors to the WET template with the resources needed to create a website using WET.
 
-# <a name="whywet"/> Why WET 3.0?
+## <a name="whywet"/> Why WET 3.0?
 
 WET is a toolkit which includes reusable components that can be used by web professionals to build websites.  WET complies with the [Web Standards](http://www.tbs-sct.gc.ca/ws-nw/index-eng.asp) released by the Government of Canada, and helps sites that employ it achieve compliance. It is also an open source project which is free to use and contribute to through Git Hub.
 
@@ -37,7 +37,7 @@ WET is a toolkit which includes reusable components that can be used by web prof
   * Ever-growing list of open source plugins and widgets.
  * Supports a wide range of layouts and designs 
 
-# <a name="maincomponents"/> Main Components
+## <a name="maincomponents"/> Main Components
 
 * WET Core Framework - The WET Core Framework includes functionality used in all WET pages. This includes jQuery plugins and CSS, javascript for processing mobile views and external libraries.
 * Base CSS - Every WET site uses a series of base CSS classes which are not theme dependant.
@@ -46,7 +46,7 @@ WET is a toolkit which includes reusable components that can be used by web prof
 * Mobile support - WET allows pages to display differently on mobile devices.
 * i18n localization system - Language intergration file which translates key words based on the language specified in html lang attribute.
 
-# <a name="directorystructure"/> Directory Structure
+## <a name="directorystructure"/> Directory Structure
 
 The following is an overview of the different directories contained in the WET project and their purpose.
 
