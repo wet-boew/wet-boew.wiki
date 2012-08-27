@@ -9,7 +9,7 @@
 
  * [Why WET?](#whywet)
 
- * [Folder Structure](#folderstruc)
+ * [Directory Structure](#directorystructure)
 
 **[Developing for WET](https://github.com/wet-boew/wet-boew/wiki/Developing-for-WET)**
 
@@ -54,9 +54,9 @@ WET is a toolkit which includes reusable components that can be used by web prof
 * Mobile support - WET allows pages to display differently on mobile devices.
 * i18n localization system - Language intergration file which translates key words based on the language specified in html lang attribute.
 
-# <a name="folderstruc"/> Folder structure
+# <a name="directorystructure"/> Directory Structure
 
-The following is an overview of the different directories you will see in the WET project and what their purpose is.
+The following is an overview of the different directories contained in the WET project and their purpose.
 
 [[https://github.com/MaddyDaigle/Wiki_Images/raw/master/webbuild.jpg|right|frame|alt=The main components of the WET toolkit.]]
 
