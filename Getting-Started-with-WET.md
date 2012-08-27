@@ -1,7 +1,5 @@
 # Contents #
 
-# Contents #
-
 ***
 **[Getting Started with WET](#startwet)**
  * [Overview](#over)
