@@ -27,7 +27,7 @@ The following documentation will provide new users and contributors to the WET t
 
 # <a name="whywet"/> Why WET 3.0?
 
-WET is a toolkit which includes reusable components that can be used by web professionals to build websites.  WET complies with all the Web Standards, and helps sites that employ it achieve compliance. It is also an open source project which is free to use and contribute to through Git Hub.
+WET is a toolkit which includes reusable components that can be used by web professionals to build websites.  WET complies with the [Web Standards](http://www.tbs-sct.gc.ca/ws-nw/index-eng.asp) released by the Government of Canada, and helps sites that employ it achieve compliance. It is also an open source project which is free to use and contribute to through Git Hub.
 
 **Benefits:**
 
