@@ -64,8 +64,8 @@ The following is an overview of the different directories you will see in the WE
 * **Grids:** Includes CSS and images included in the grid system. 
 * **Js:** Includes files for JQuery functionality, plugins and the CSS used to style them.
 * **Lib:** Contains libraries used as part of the build process. **Not required for implementation.**
-* **theme-gcwu-fegc:** This is the GC Web Usability theme, designed for all external facing government of Canada websites. It is currently the only theme supported in WET 3.0.   
-* There may be other folders with theme specific files depending on what's been added to the build.
+* **theme-gcwu-fegc:** This is the GC Web Usability theme, designed for all external facing government of Canada websites. 
+* **theme-gcwu-intranet:** This is the GC Web Usability Intranet theme, designed for all internal facing government of Canada websites.
 
 **Demo** - Sample web pages using the various build components located in the build folder.  You can re-name this folder whatever you want.  This folder will include your html pages.  It may also contain other components which are not included in the build folder, such as the include files for the menus.
 
