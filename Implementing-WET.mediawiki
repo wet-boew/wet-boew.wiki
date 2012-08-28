@@ -128,6 +128,6 @@ Although there isn't any code to change in the HTML for mobile support (what I'v
 WET 3.0 uses polyfills, which are essentially a way to automatically properly display pages using any broswer.  It provides functionality that isn't natively available in a web browser.  For example, polyfills will solve the issue of HTML5 tags that don't work natively on some browsers by loading javascript to mimic that functionality.  This means that when coding a page, you don't have to worry about certain tags not working on different browsers.
 
 ==Related Pages==
-[Getting Started with WET](https://github.com/wet-boew/wet-boew/wiki/Getting-Started-with-WET)<br/>
-[Developing for WET](https://github.com/wet-boew/wet-boew/wiki/Developing-for-WET)<br/>
-[Using Git for WET](https://github.com/wet-boew/wet-boew/wiki/Using-Git-for-WET)<br/>
+[[Getting Started with WET | https://github.com/wet-boew/wet-boew/wiki/Getting-Started-with-WET]]<br/>
+[[Developing for WET | https://github.com/wet-boew/wet-boew/wiki/Developing-for-WET]]<br/>
+[[Using Git for WET | (https://github.com/wet-boew/wet-boew/wiki/Using-Git-for-WET]]<br/>
