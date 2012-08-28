@@ -130,4 +130,4 @@ WET 3.0 uses polyfills, which are essentially a way to automatically properly di
 ==Related Pages==
 [[Getting Started with WET | https://github.com/wet-boew/wet-boew/wiki/Getting-Started-with-WET]]<br/>
 [[Developing for WET | https://github.com/wet-boew/wet-boew/wiki/Developing-for-WET]]<br/>
-[[Using Github for WET | (https://github.com/wet-boew/wet-boew/wiki/Using-Github-for-WET]]<br/>
+[[Using Github for WET | https://github.com/wet-boew/wet-boew/wiki/Using-Github-for-WET]]<br/>
