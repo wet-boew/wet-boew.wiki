@@ -1,0 +1,36 @@
+{{uxwg}} 
+__notoc__
+
+== The Web Experience Toolkit and Design Patterns  ==
+
+*Members of various Working Groups [[Heuristics_Evaluation_of_Web_Experience_Tool_(WET)|review research and document features in WET]] for version 3. <br>
+
+== How are patterns being documented?  ==
+
+*When creating a new pattern, use the current [[Template:Design_Pattern|Design Pattern Template]]. (To do so, just create a new page, enter: <nowiki>{{subst:Design Pattern}}</nowiki> on the page, and save.)
+*Then Save you new page and the default template will be added to your new page.&nbsp; You can now edit and add your content to the new page. 
+
+*If there is a WET component for review, check the upcoming work page. 
+*For WET project, check the status of the project with the WET project lead. 
+*Review [[Designing for User Behavior Research Data|usability research]] done specifically on CLF-compliant websites, as well as known design patterns, heuristics, best practices and recommendations from credible sources 
+*Create wireframe and interaction design pattern documentation. 
+*Present work to Pattern Project team 
+*Revise as needed - Add caveats/show status on pattern page 
+*Finalize proposed pattern 
+*Go through testing process (TBD) 
+*Log issues/link pattern&nbsp;in ircan under the WET project
+
+== Available status icons  ==
+
+Use to indicate the pattern is under development <nowiki>{{In progress}}</nowiki>: {{In progress}} 
+
+Use when ready for review by the project team <nowiki>{{Under review}}</nowiki>: {{Under review}} 
+
+Use when review has been completed and when testing has been completed <nowiki>{{Protected}}</nowiki>: {{Protected}} 
+
+Use when ready for usability testing <nowiki>{{Ready for testing}}</nowiki>: {{Ready for testing}} 
+
+===See Also===
+[http://www.boxesandarrows.com/view/ui-pattern UI Pattern Documentation Review]
+
+[[FR:Pattern_design_process|FR:Pattern Design Process]]
