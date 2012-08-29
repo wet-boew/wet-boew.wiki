@@ -117,9 +117,9 @@ h2. Web management
 h2. WET themes
 
 |_.Project|_.Proposed changes|_.Reduction in maintenance (estimate)|_.Target date|_.Status|
-|CLF 2.0 theme|Create CLF 2.0 theme to smooth transition to the GC Web Usability theme|0%|WET v3.0||
 |GC Web Usability theme|*DONE:* Adding mobile-specific layout and design|0%|May 11, 2012|In testing|
 |GC Web Usability intranet theme|*DONE:* Adding mobile-specific layout and design|0%|June 26, 2012|In testing|
+|CLF 2.0 theme|*DONE:* Create CLF 2.0 theme to smooth transition to the GC Web Usability theme|0%|August 29, 2012|In testing|
 
 h2. Framework variants
 
