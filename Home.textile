@@ -6,6 +6,7 @@ h2. WET Project Wiki
 * "Sub project testing schedule (v3.0)":https://github.com/wet-boew/wet-boew/wiki/Sub-project-testing-schedule-(v3.0)
 * "Brainstorming new WxT components":https://github.com/wet-boew/wet-boew/wiki/WxT-Brainstorming-Session---new-components
 * "Terms and conditions":http://www.tbs.gc.ca/ws-nw/wet-boew/terms
+* "Creating Documentation":https://github.com/wet-boew/wet-boew/wiki/Creating-Documentation
 * "Getting Started with WET":https://github.com/wet-boew/wet-boew/wiki/Getting-Started-with-WET
 
 h2. Events
