@@ -30,8 +30,8 @@ p. Starting dates for core working group testing of the WET v3.0 sub-projects.
 |/3.August 23, 2012|Optimal content examples|
 |PHP variant|
 |SSI variant|
-|/2.August 27, 2012|Auto-complete for text input fields|
-|Drupal variant|
+|August 27, 2012|Auto-complete for text input fields|
+|August 29, 2012|Drupal variant|
 |/11.WET v3.0|.NET variant|
 |Coda slider (merged into Tabbed interface)|
 |Dialog box enhancement|
