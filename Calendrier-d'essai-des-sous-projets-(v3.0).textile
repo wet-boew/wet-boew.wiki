@@ -30,8 +30,8 @@ p[fr]. Dates de début pour les examens des sous-projets de la BOEW v3.0 par des
 [fr]. |/3.23 août, 2012|Exemples optimaux de contenu|
 [fr]. |Variant pour PHP|
 [fr]. |Variant pour SSI|
-[fr]. |/2.27 août, 2012|Remplissage automatique des champs de saisie|
-[fr]. |Variant pour Drupal|
+[fr]. |27 août, 2012|Remplissage automatique des champs de saisie|
+[fr]. |29 août, 2012|Variant pour Drupal|
 [fr]. |/11.BOEW v3.0|Affichage des formules mathématiques ou scientifiques|
 [fr]. |Amélioration des boîtes de dialogue|
 [fr]. |Barre d'outils flottée|
