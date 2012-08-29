@@ -35,7 +35,7 @@ h2. Display enhancement features
 h2. Form interface features
 
 |_.Project|_.Proposed changes|_.Reduction in maintenance (estimate)|_.Target date|_.Status|
-|/2.Auto-complete for text input fields|Will use HTML5 input list + datalist with an autocomplete polyfill|/2.90%|/2.August 27, 2012|/2.In testing|
+|/2.Auto-complete for text input fields|*DONE:* Will use HTML5 input list + datalist with an autocomplete polyfill|/2.90%|/2.August 27, 2012|/2.In testing|
 |Will investigate dynamic lookups|
 |/2.Checkbox list enhancement|Being merged into the core and CSS Grid System|/2.100%|/2.WET v3.0|/2.|
 |Project will be sunset|
