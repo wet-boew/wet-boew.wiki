@@ -1,0 +1,7 @@
+__NOTOC__
+The following are some guidelines for creating or adding documentation for WET.
+
+# Any and all descriptions, guides, or instructions for WET should be placed in this wiki.
+# Use the MediaWiki markup language, tags and formatting are available here: [[https://github.com/nricciar/wikicloth]]
+# Follow the documentation example template: [[https://github.com/wet-boew/wet-boew/wiki/Documentation-Example-Template]]
+# At least one working example should be provided for each WET feature, theme or component. Additional examples should be provided for each parameter or option.
