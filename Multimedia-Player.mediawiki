@@ -10,50 +10,25 @@ This feature creates a polyfill for browsers that do not support the video or au
 It allows all major functions of a media player to be controlled via keyboard in addition to the existing methods provided by the browser. The list of function include: play, pause, stop, mute, fast-forward, rewind, and closed captioning.
 
 ==Implementation==
-
-
 Video: MPEG4(H264+AAC), WebM(VP8)
 Audio: MP3, Ogg Vorbis 
 Captions: TTML, HTML5 Data
+To take advantage of the responsive-design, ensure that the video is placed in a container that leverages the grids functionality.
+The video should be enclosed by a div element with the class wet-boew-multimedia
 
-
+Inside the div you will used the video or audio tags and specify your preferences
+Then you will list the sources for your media
+Finally add the track element, kind=captions, data-type=text/html:Follow-up, application/ttml+xml:http://www.w3.org/TR/ttaf1-dfxp/, 
+can only contain one video or audio element.
 * how does a user implement this 
 * link to basic working example
 
-===Parameters/Options===
-* one line intro
-
-====First Parameter/Option====
-* description of parameter
-** range of excepted values
-** properties
-** when do we use this parameter
-** etc.
-* link to working example using parameter
-
-====Second Parameter====
-
-====... Parameter====
-
-==Development==
-* what do developers need to know?
-
-==FAQ==
-
 ==Known Issues==
 
+
 ==Future==
-* what are the plans for this?
-** proposed changes
-** whats under-development
-** etc...
+Add Volume Control, expand to fullscreen
 
 ==Version History==
-* description
-* link to project commit descriptions
+https://github.com/wet-boew/wet-boew/commits/master/src/js/workers/multimedia.js
 
-==Related Pages==
-* list of other pages inside wiki that are related to this article
-
-==References==
-* list of external links relevant to this article
