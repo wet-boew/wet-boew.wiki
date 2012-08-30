@@ -102,7 +102,7 @@ h2. Utility
 |Language selector project|*DONE:* Migrate to v3.0 framework|0%|July 19, 2012|In testing|
 |Optimal content examples|*DONE:* Will add more examples|0%|August 23, 2012|In testing|
 |Optimal content development tools|Automated tool for complex table validity|n/a|WET v3.0|On hold until the release of the table parser|
-|Session timeout|Migrate to WET v3.0|0%|WET v3.0||
+|Session timeout|*DONE:* Migrate to WET v3.0|0%|August 29, 2012|In testing|
 |WET feature detection|Migrate to WET v3.0|0%|WET v3.1||
 
 h2. Web management
