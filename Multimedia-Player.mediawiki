@@ -29,7 +29,7 @@
 
 ====... Parameter====
 
-==Development [Optional]==
+==Development==
 * what do developers need to know?
 
 ==FAQ==
@@ -43,5 +43,11 @@
 ** etc...
 
 ==Version History==
-* description [optional]
+* description
 * link to project commit descriptions
+
+==Related Pages==
+* list of other pages inside wiki that are related to this article
+
+==References==
+* list of external links relevant to this article
