@@ -34,13 +34,7 @@ p. Starting dates for core working group testing of the WET v3.0 sub-projects.
 |/3.August 29, 2012|CLF 2.0 theme|
 |Drupal variant|
 |Session timeout|
-|/10.WET v3.0|.NET variant|
-|Coda slider (merged into Tabbed interface)|
-|Dialog box enhancement|
+|/4.WET v3.0|.NET variant|Dialog box enhancement|
 |Floating toolbar|
 |Geo-targeting|
-|Geomap|
 |Mathematical/scientific formula display|
-|Panorama (merged into Tabbed interface)|
-|Rate this page|
-|Tracked changes|
