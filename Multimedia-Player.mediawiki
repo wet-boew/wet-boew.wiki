@@ -1,16 +1,22 @@
-* one line description/intro.
+This feature provides a multimedia player for embedding video and audio into web pages.
 
 ==Background==
-* multi-line/paragraph description.
+
 
 ===Purpose===
-* what is the purpose of this plug-in
+This feature creates a polyfill for browsers that do not support the video or audio tags, and adds additional functionality to meet WCAG 2.0 accessibility requirements.
 
 ===Rationale===
-* why does it work the way it does?
-* why is it necessary?
+It allows all major functions of a media player to be controlled via keyboard in addition to the existing methods provided by the browser. The list of function include: play, pause, stop, mute, fast-forward, rewind, and closed captioning.
 
 ==Implementation==
+
+
+Video: MPEG4(H264+AAC), WebM(VP8)
+Audio: MP3, Ogg Vorbis 
+Captions: TTML, HTML5 Data
+
+
 * how does a user implement this 
 * link to basic working example
 
