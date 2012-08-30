@@ -1,14 +1,29 @@
-* one line description/intro.
+_Documentation currently in progress...._
+
+* This feature dynamically generates charts and graphs from a data table.
 
 ==Background==
 * multi-line/paragraph description.
 
 ===Purpose===
-* what is the purpose of this plug-in
+This feature dynamically generates charts from table data. The table data used to generate the graphic need to have a structure as defined in the techniques for tables. The graphic generated can be easily customized by using the CSS Option set to the tables elements.
+
+* Easier to update and maintain than image-based charts and graphs
+* Supports line charts, area charts, bar graphs, stacked graph, pie charts and any combinaison of line charts, area charts, bar graphs and stacked graph
+* Visual appearance can be customized through CSS for the graph container (figure element) and the CSS Option Class can be used to customize the graphic itself
+* Progressive enhancement approach
+* Conforms to WCAG 2.0 AA
+* Uses WAI-ARIA to enhance accessibility
+* Supports Firefox, Opera, Safari, Chrome, and IE 7+
 
 ===Rationale===
 * why does it work the way it does?
 * why is it necessary?
+
+===Technique for tables===
+_Currently the full potential of the following techniques are not available for the charts and graph_
+
+*Please Note:* Only the technique about the layout cell, the row header structure and the column header structure is supported. Also in your table, only the first data row included in the first tbody section can be graphed.
 
 ==Implementation==
 * how does a user implement this 
