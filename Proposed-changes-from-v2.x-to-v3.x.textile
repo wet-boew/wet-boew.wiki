@@ -28,7 +28,7 @@ h2. Display enhancement features
 |/3.Text highlighting|*DONE:* Cutting out search form and merging highlighting based on query string into the core|/3.75%|/3.May 24, 2012|/3.In testing|
 |*DONE:* Adding HTML5 mark element on all highlighted words|
 |Investigate how to navigate between highlighted words|
-|Tracked changes|Merge with search term highlighting (continues to use ins and del elements, and leverages navigation feature)|100%|WET v3.0||
+|Tracked changes|Merge with search term highlighting (continues to use ins and del elements, and leverages navigation feature)|100%|WET v3.1||
 |/2.Zebra striping|*DONE:* Adding table column highlighting|/2.0%|/2.May 11, 2012|/2.In testing|
 |*DONE:* Migrate to WET v3.0|
 
@@ -37,11 +37,11 @@ h2. Form interface features
 |_.Project|_.Proposed changes|_.Reduction in maintenance (estimate)|_.Target date|_.Status|
 |/2.Auto-complete for text input fields|*DONE:* Will use HTML5 input list + datalist with an autocomplete polyfill|/2.90%|/2.August 27, 2012|/2.In testing|
 |Will investigate dynamic lookups|
-|/2.Checkbox list enhancement|Being merged into the core and CSS Grid System|/2.100%|/2.WET v3.0|/2.|
+|/2.Checkbox list enhancement|Being merged into the core and CSS Grid System|/2.100%|/2.WET v3.1|/2.|
 |Project will be sunset|
 |/2.Deselectable radio buttons|*DONE:* Being merged into the core (need to investigate appropriate HTML5 attributes)|/2.100%|/2.June 28, 2012|/2.In testing (as part of core framework). Loaded globally through settings.js.|
 |*DONE:* Project will be sunset|
-|Form enhancement|PPDF (Progressive Form Field Disclosure) first release|TBD|WET v3.0|On hold|
+|Form enhancement|PPDF (Progressive Form Field Disclosure) first release|TBD|WET v3.1|On hold|
 |Form validation|*DONE:* Add mobile support|10%|June 25, 2012|In testing|
 |Slider control|*DONE:* Will use HTML5 input type=”range” with slider polyfill|80%|August 17, 2012|In testing|
 
@@ -49,30 +49,30 @@ h2. Information sharing
 
 |_.Project|_.Proposed changes|_.Reduction in maintenance (estimate)|_.Target date|_.Status|
 |Feedback form |*DONE:* Add mobile support|n/a|June 25, 2012|In testing|
-|Rate this page project|Likely to return to active status|n/a|WET v3.0||
+|Rate this page project|Likely to return to active status|n/a|WET v3.1||
 |Share widget |*DONE:* Addressing outstanding issues|0%|June 4, 2012|In testing|
 |Web feeds widget |*DONE:* Enhance with Twitter support and EC weather support|0%|May 11, 2012|In testing|
 
 h2. Interface enhancement
 
 |_.Project|_.Proposed changes|_.Reduction in maintenance (estimate)|_.Target date|_.Status|
-|/2.Calendar interface - Date picker|*DONE:* Using HTML5 input type=”date/datetime/month/week/time/datetime-local” with a datepicker polyfill as well as providing a GUI calendar mechanism|/2.25%|/2.WET v3.0|/2.In testing|
+|/2.Calendar interface - Date picker|*DONE:* Using HTML5 input type=”date/datetime/month/week/time/datetime-local” with a datepicker polyfill as well as providing a GUI calendar mechanism|/2.25%|/2.August 7, 2012|/2.In testing|
 |*DONE:* Migrate to WET v3.0|
-|Calendar interface - Events calendar|*DONE:* Migrate to WET v3.0|0%|WET v3.0|In testing|
-|/2.Coda slider|Merging into Tabbed interface|/2.100%|/2.WET v3.0|/2.|
+|Calendar interface - Events calendar|*DONE:* Migrate to WET v3.0|0%|August 7, 2012|In testing|
+|/2.Coda slider|Merging into Tabbed interface|/2.100%|/2.WET v3.1|/2.|
 |Project will be discontinued|
 |Dialog box enhancement|Use HTML5 dialog element with dialog polyfill|TBD|WET v3.0||
 |Expandable/collapsible content|*DONE:* Will use HTML5 details + summary with an expand/hide polyfill|80%|WET v3.0|In testing|
-|Filterable content|Migrate to WET v3.0|n/a|WET v3.1||
-|/4.Geomap|Update to latest version of OpenLayers|/4.TBD|/4.WET v3.0|/4.|
+|Filterable content|Migrate to WET v3.x|n/a|WET v3.1||
+|/4.Geomap|Update to latest version of OpenLayers|/4.TBD|/4.WET v3.1|/4.|
 |Reduce dependency on YUI|
 |Need to push fixes to OpenLayers rather than maintaining in plugin|
 |Deal with keyboard navigation (e.g., what about data points)|
 |/2.Multimedia player|*DONE:* Will use HTML5 video + source + track + menu with Flash fallback|/2.70%|/2.July 30, 2012|/2.In testing|
 |*DONE:* Removing Silverlight support|
-|/2.Panorama|Merging into Tabbed interface|/2.100%|/2.WET v3.0|/2.|
+|/2.Panorama|Merging into Tabbed interface|/2.100%|/2.WET v3.1|/2.|
 |Project will be discontinued|
-|Table enhancement|Filterable, sortable and searchable tables|n/a|WET v3.0||
+|Table enhancement|Filterable, sortable and searchable tables|n/a|WET v3.1||
 
 h2. Navigation enhancement
 
@@ -82,8 +82,8 @@ h2. Navigation enhancement
 |Floating toolbar|Migrate to WET v3.0|0%|WET v3.0||
 |/2.Menu bar|*DONE:* Adding mobile support.|/2.50%|/2.May 11, 2012|/2.In testing. HTML5 elements not implemented yet (may not be needed).|
 |*DONE:* Support for Horizontal sub-menu dropped|
-|Open new window/tab|*DONE:* Project will be discontinued|100%|WET v3.0||
-|Slide out tab widget|*DONE:* Migrate to WET v3.0 framework|0%|WET v3.0|In testing|
+|Open new window/tab|*DONE:* Project will be discontinued|100%|n/a||
+|Slide out tab widget|*DONE:* Migrate to WET v3.0 framework|0%|July 26, 2012|In testing|
 |/2.Tabbed interface|*DONE:* Adding mobile support.|/2.0%|/2.May 11, 2012|/2.In testing. Coda slider and Panorama not merged in yet.|
 |Merging in Coda slider and Panorama|
 
@@ -124,13 +124,13 @@ h2. WET themes
 h2. Framework variants
 
 |_.Project|_.Proposed changes|_.Reduction in maintenance (estimate)|_.Target date|_.Status|
-|.NET variant|Adding mobile-specific layout and design|0%|WET v3.0||
+|.NET variant|Adding mobile-specific layout and design|0%|WET v3.1||
 |Drupal variant|*DONE:* Migrate to WET v3.0|0%|August 24, 2012|In testing|
 |/2.Mobile device variant|*DONE:* Merging into the core (due to mobile-first approach)|/2.100%|/2.May 11, 2012|/2.In testing|
 |*DONE:* Project will be discontinued (since no longer separate project)|
 |PHP variant|*DONE:* Migrate to WET v3.0|0%|2012-08-23|In testing|
 |SSI variant|*DONE:* Migrate to WET v3.0|0%|2012-08-23|In testing|
-|WordPress variant|*DONE:* Migrate to WET v3.0|0%|WET v3.0|In testing|
+|WordPress variant|*DONE:* Migrate to WET v3.0|0%|August 10, 2012|In testing|
 
 h2. To be decided
 
