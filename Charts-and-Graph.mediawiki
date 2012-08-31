@@ -41,14 +41,16 @@ You need to use the grouping table element thead and tbody. Only the first data 
 # Add the class "wet-boew-charts" in the table element.
 # Customize your charts by using the CSS Option Class (documented bellow)
 
-*Note:* See the Technique for tables and the Know Issues section.
+
+'''Note:''' See the Technique for tables and the Know Issues section.
 
 
 Working Example
+
 * [http://wet-boew.github.com/wet-boew/demos/charts/simple-eng.html Charts - English examples]
 * [http://wet-boew.github.com/wet-boew/demos/charts/simpleCustomized-eng.html - Charts - Customized - English examples]
 * [http://wet-boew.github.com/wet-boew/demos/charts/complex-eng.html - Complex charts - English examples]
-
+ 
 
 ===Parameters/Options===
 * one line intro
