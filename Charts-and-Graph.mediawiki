@@ -60,7 +60,7 @@ The options in the charts and graph need to be prefixed with a namespace. The na
 
 '''wb-charts'''  Default required namespace for any parameters and options defined here.
 
-====<table> element====
+====table element====
 
 
 * '''type''' ''default'': Enumeration  ("line", "area", "bar", "stacked", "pie"). This define the default type of chart. FYI "wb-charts-line" and "wb-charts-type-line" are equivalent.
@@ -73,13 +73,13 @@ The options in the charts and graph need to be prefixed with a namespace. The na
 * '''hide''': Boolean. This was replaced by the mechanism of using a details/summary element to provide access to the tabular data.
 
 
-====<tbody> element====
+====tbody element====
 
 '''Note''': Only the first tbody is used to create the graphic, all the subsequent are currently just ignored.
 
 * '''type''' ''default'': Enumeration  ("line", "area", "bar", "stacked", "pie"). This define the default type of chart. FYI "wb-charts-line" and "wb-charts-type-line" are equivalent. This will overwrite any value set for the table element
 
-====<td> element====
+====td element====
 
 '''Note''': Only available for the pie chart.
 
@@ -88,14 +88,14 @@ The options in the charts and graph need to be prefixed with a namespace. The na
 
 For an implementation example, please take a look at the pie chart in the complex charts working example.
 
-====<th> element (Defined in the header row group, thead)====
+====th element (Defined in the header row group, thead)====
 
 '''Note''': Only available for the Line, Area, Bar and Stacked Chart.
 
 * '''fill''': String. This allow you to set a custom background html color to this cell header once it's draw on the graphic. "wb-charts-fill-[Any HTML Color]" eg. "wb-charts-fill-red", "wb-charts-fill-orangered"
 * '''fillover''': String. This allow you to set a custom mouseover background html color to this cell header once it's draw on the graphic. "wb-charts-fillover-[Any HTML Color]" eg. "wb-charts-fillover-blue", "wb-charts-fillover-yellow"
 
-====<th> element (Defined in the first data row group, tbody)====
+====th element (Defined in the first data row group, tbody)====
 
 '''Note''': Only the type is available for a pie chart, all the other option is for an Line, Area, Bar and Stacked Chart.
 
