@@ -23,9 +23,9 @@ The media player supports several formats, listed below; however, we recommend a
 '''Captions:''' TTML, HTML5 Data
 
 ===Required Elements===
-# Each media must be placed in its own div using the "wet-boew-multimedia" class: <code><div class="wet-boew-multimedia>"
+# Each media must be placed in its own div using the "wet-boew-multimedia" class: <code><div class="wet-boew-multimedia>"</code>
 # Each container should contain one <code><video></code> or <code><audio></code> tag.
-# The <code><video></code> or <code><audio></code> tag should contain at least one <code><source></code> tag with a link to media source: <code><source src="http://31591.vws.magma.ca/sct-tbs/wet-boew/demo-eng.mp4" type="video/mp4"></code>
+# The <code><video></code> or <code><audio></code> tag should contain at least one <code><source></code> tag with a link to media source: <code><source src="http://31591.vws.magma.ca/sct-tbs/wet-boew/demo-eng.mp4" type="video/mp4"></code>.
 '''Note:''' You may list multiple sources for the video, the player should play the first source that works (is available, compatible... etc.).
 # Finally you must include the track tag, which provides captions for the media: <code><track kind="captions" data-type="text/html" src="mediaplayer-transcript_captions-eng.html"></track> 
 The media player excepts two formats for the captions specified by the <code>data-type</code> property. Those are: [[application/ttml+xml|http://www.w3.org/TR/ttaf1-dfxp/]] specified by the W3C and [[text/html | https://github.com/wet-boew/wet-boew/wiki/Multimedia-Player-Caption-Format]] developed for WET.
