@@ -48,12 +48,74 @@ You need to use the grouping table element thead and tbody. Only the first data 
 Working Example
 
 * [http://wet-boew.github.com/wet-boew/demos/charts/simple-eng.html Charts - English examples]
-* [http://wet-boew.github.com/wet-boew/demos/charts/simpleCustomized-eng.html - Charts - Customized - English examples]
-* [http://wet-boew.github.com/wet-boew/demos/charts/complex-eng.html - Complex charts - English examples]
+* [http://wet-boew.github.com/wet-boew/demos/charts/simpleCustomized-eng.html Charts - Customized - English examples]
+* [http://wet-boew.github.com/wet-boew/demos/charts/complex-eng.html Complex charts - English examples]
  
 
 ===Parameters/Options===
-* one line intro
+
+The options in the charts and graph need to be prefixed with a namespace. The namespace used and default options can be overwritten by using the javascript setting file.
+
+====Required Namespace====
+
+'''wb-charts'''  Default required namespace for any parameters and options defined here.
+
+====<table> element====
+
+
+* '''type''' ''default'': Enumeration  ("line", "area", "bar", "stacked", "pie"). This define the default type of chart. FYI "wb-charts-line" and "wb-charts-type-line" are equivalent.
+* '''width''': Number. This set the width of the graphic in pixel. eg. "wb-charts-width-300", "wb-charts-width-255".
+* '''height''': Number. This set the height of the graphic in pixel. eg. "wb-charts-height-500", "wb-charts-height-715".
+* '''graphclass''': String. This allow you to set custom class to the figure container element generated during the creation of the chart. By default the namespace ("wb-charts") is added to the figure element. With this you can set your own style. eg. Add the "bold" class to the graphic once generated "wb-charts-graphclass-bold". Once the charts is generated that will produce the action of adding the class "bold" to the figure element (<figure class="wb-charts bold">). This can be useful when you want to set specific style to the legend "ul" list, like by forcing 2 column rendering or completly hide the legend.
+
+
+'''Removed'''
+* '''hide''': Boolean. This was replaced by the mechanism of using a details/summary element to provide access to the tabular data.
+
+
+====<tbody> element====
+
+'''Note''': Only the first tbody is used to create the graphic, all the subsequent are currently just ignored.
+
+* '''type''' ''default'': Enumeration  ("line", "area", "bar", "stacked", "pie"). This define the default type of chart. FYI "wb-charts-line" and "wb-charts-type-line" are equivalent. This will overwrite any value set for the table element
+
+====<td> element====
+
+'''Note''': Only available for the pie chart.
+
+* '''color''': String. This allow you to set a custom html color to the pie quarter associated. "wb-charts-color-[Any HTML Color]" eg. "wb-charts-color-blue", "wb-charts-color-yellow"
+* '''overcolor''': String. This allow you to set a custom mouse hover html color to the pie quarter associated. "wb-charts-overcolor-[Any HTML Color]" eg. "wb-charts-overcolor-red", "wb-charts-overcolor-orangered"
+
+For an implementation example, please take a look at the pie chart in the complex charts working example.
+
+====<th> element (Defined in the header row group, thead)====
+
+'''Note''': Only available for the Line, Area, Bar and Stacked Chart.
+
+* '''fill''': String. This allow you to set a custom background html color to this cell header once it's draw on the graphic. "wb-charts-fill-[Any HTML Color]" eg. "wb-charts-fill-red", "wb-charts-fill-orangered"
+* '''fillover''': String. This allow you to set a custom mouseover background html color to this cell header once it's draw on the graphic. "wb-charts-fillover-[Any HTML Color]" eg. "wb-charts-fillover-blue", "wb-charts-fillover-yellow"
+
+====<th> element (Defined in the first data row group, tbody)====
+
+'''Note''': Only the type is available for a pie chart, all the other option is for an Line, Area, Bar and Stacked Chart.
+
+* '''type''' ''default'': Enumeration  ("line", "area", "bar", "stacked", "pie"). This define the default type of chart. FYI "wb-charts-line" and "wb-charts-type-line" are equivalent. This will overwrite any value set on row group (tbody) and table parent element.
+* '''color''': String. This allow you to set a custom html color for the bar, stacked, area or line. "wb-charts-color-[Any HTML Color]" eg. "wb-charts-color-blue", "wb-charts-color-yellow"
+* '''fillopacity''': Number (between 0 and 100). This allow you to set the opacity for an bar, stacked and area object. "wb-charts-fillopacity-[Any number between 0 and 100]" eg. "wb-charts-fillopacity-20", "wb-charts-fillopacity-50"
+* '''dasharray''': String value. This allow you to set a partern stroke. eg. "wb-charts-dasharray-dashspacedot". Please see the section on dasharrary for example
+
+
+===="dasharray" example====
+
+* '''wb-charts-dasharray-none''' draw a continuous line, ''this is the default''
+* '''wb-charts-dasharray-dash''' draw: "------------"
+* '''wb-charts-dasharray-dashdot''' draw: "-.-.-.-.-.-."
+* '''wb-charts-dasharray-dot''' draw: "............"
+* '''wb-charts-dasharray-dotspace''' draw: ". . . . . . . . . . . . "
+* '''wb-charts-dasharray-dashspace''' draw: "- - - - - - - - - - - - "
+* '''wb-charts-dasharray-dashspacedot''' draw: "- . - . - . - . - . - . - . - . - . - . - . - . "
+
+
 
 ====First Parameter/Option====
 * description of parameter
