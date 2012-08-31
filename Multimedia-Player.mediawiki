@@ -18,10 +18,8 @@ The media player is fairly straight forward and easy to implement, requiring the
 The media player supports several formats, listed below; however, we recommend at a minimum you provide any video media in MPEG4 (using the H264 and AAC codecs) to be able to reach every audience, as all mobile players and most browsers are able to play this format. We also recommend you provide media in the WebM format (using the VP8 codec) in addition to MPEG4 in order to take advantage of native browser support, for example FireFox.
 
 ====Compatible Formats====
-'''Video:''' MPEG4(H264+AAC), WebM(VP8)
-
-'''Audio:''' MP3, Ogg Vorbis 
-
+'''Video:''' MPEG4(H264+AAC), WebM(VP8)<br/>
+'''Audio:''' MP3, Ogg Vorbis<br/>
 '''Captions:''' TTML, HTML5 Data
 
 ===Required Elements===
