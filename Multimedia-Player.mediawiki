@@ -1,15 +1,24 @@
-This feature provides a multimedia player for embedding video and audio into web pages.
+This feature provides a multimedia player for embedding accessible video and audio into web pages.
 
 ==Background==
+Project Lead: Laurent Goderre ([[@LaurentGoderre | https://www.github.com/LaurentGoderre]])
 
+The multimedia player allows developers to easily embed audio or video files into their pages, and helps to achieve WCAG 2.0 compliance when providing such media. The media player enhances the HTML5 <code><video></code> and <code><audio></code> tags, and provides a polyfill utilizing the Flash player for browsers that do not support such tags.
 
 ===Purpose===
-This feature creates a polyfill for browsers that do not support the video or audio tags, and adds additional functionality to meet WCAG 2.0 accessibility requirements.
+The purpose of this feature is to help ensure video and audio media embedded on websites meet WCAG 2.0 requirements. 
 
 ===Rationale===
-It allows all major functions of a media player to be controlled via keyboard in addition to the existing methods provided by the browser. The list of function include: play, pause, stop, mute, fast-forward, rewind, and closed captioning.
+There are no media player plug-ins currently available that are fully keyboard accessible, meaning that some or most video player functions can only be accessed using a mouse. The WET media player ensures all player functions are tab focus-able and can be triggered via the Enter key.
 
 ==Implementation==
+The media player is fairly straight forward and easily to implement is requires the use of a few HTML5 tags and a link to the media source you wish to embed.
+
+===Media Formats==
+The media player supports several formats, listed below; however, we recommend at a minimum you provide any video media in MPEG4 (using the H264 and AAC codecs) to be able to reach every audience, as all mobile players and most browsers are able to play this format. We also recommend you provide media in the WebM format (using the VP8 codec) to allow for native browser support with the FireFox broswer.
+
+To ensure that your video or audio is able to play on all devices
+
 Video: MPEG4(H264+AAC), WebM(VP8)
 Audio: MP3, Ogg Vorbis 
 Captions: TTML, HTML5 Data
@@ -27,8 +36,7 @@ can only contain one video or audio element.
 
 
 ==Future==
-Add Volume Control, expand to fullscreen
+Add Volume Control, expand to fullscreen, loading indicator
 
 ==Version History==
 https://github.com/wet-boew/wet-boew/commits/master/src/js/workers/multimedia.js
-
