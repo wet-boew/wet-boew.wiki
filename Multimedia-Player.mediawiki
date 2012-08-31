@@ -14,29 +14,44 @@ There are no media player plug-ins currently available that are fully keyboard a
 ==Implementation==
 The media player is fairly straight forward and easily to implement is requires the use of a few HTML5 tags and a link to the media source you wish to embed.
 
-===Media Formats==
-The media player supports several formats, listed below; however, we recommend at a minimum you provide any video media in MPEG4 (using the H264 and AAC codecs) to be able to reach every audience, as all mobile players and most browsers are able to play this format. We also recommend you provide media in the WebM format (using the VP8 codec) to allow for native browser support with the FireFox broswer.
+===Media Formats===
+The media player supports several formats, listed below; however, we recommend at a minimum you provide any video media in MPEG4 (using the H264 and AAC codecs) to be able to reach every audience, as all mobile players and most browsers are able to play this format. We also recommend you provide media in the WebM format (using the VP8 codec) to allow for native browser support like with FireFox.
 
-To ensure that your video or audio is able to play on all devices
+====Compatible Formats====
+'''Video:''' MPEG4(H264+AAC), WebM(VP8)
+'''Audio:''' MP3, Ogg Vorbis 
+'''Captions:''' TTML, HTML5 Data
 
-Video: MPEG4(H264+AAC), WebM(VP8)
-Audio: MP3, Ogg Vorbis 
-Captions: TTML, HTML5 Data
-To take advantage of the responsive-design, ensure that the video is placed in a container that leverages the grids functionality.
-The video should be enclosed by a div element with the class wet-boew-multimedia
+===Required Elements===
+# Each media must be placed in its own div using the "wet-boew-multimedia" class: <code><div class="wet-boew-multimedia>"
+# Each container should contain one <code><video></code> or <code><audio></code> tag.
+# The <code><video></code> or <code><audio></code> tag should contain at least one <code><source></code> tag with a link to media source: <code><source src="http://31591.vws.magma.ca/sct-tbs/wet-boew/demo-eng.mp4" type="video/mp4"></code>
+'''Note:''' You may list multiple sources for the video, the player should play the first source that works (is available, compatible... etc.).
+# Finally you must include the track tag, which provides captions for the media: <code><track kind="captions" data-type="text/html" src="mediaplayer-transcript_captions-eng.html"></track> 
+The media player excepts two formats for the captions specified by the <code>data-type</code> property. Those are: [[application/ttml+xml|http://www.w3.org/TR/ttaf1-dfxp/]] specified by the W3C and [[text/html | https://github.com/wet-boew/wet-boew/wiki/Multimedia-Player-Caption-Format]] developed for WET.
 
-Inside the div you will used the video or audio tags and specify your preferences
-Then you will list the sources for your media
-Finally add the track element, kind=captions, data-type=text/html:Follow-up, application/ttml+xml:http://www.w3.org/TR/ttaf1-dfxp/, 
-can only contain one video or audio element.
-* how does a user implement this 
-* link to basic working example
+'''Note:''' To take advantage of responsive-design, ensure that the video is placed in a container that leverages the grids functionality.
+
+====Example Code====
+This code has been taken from the working example located [[here | http://wet-boew.github.com/wet-boew/demos/multimedia/multimedia-eng.html]].
+<pre>
+<div class="wet-boew-multimedia span-4">
+	<video width="480" height="270" poster="http://31591.vws.magma.ca/sct-tbs/wet-boew/thumbnail.png" title="Video Example">
+	    <source src="http://31591.vws.magma.ca/sct-tbs/wet-boew/demo-eng.webm" type="video/webm">
+	    <source src="http://31591.vws.magma.ca/sct-tbs/wet-boew/demo-eng.mp4" type="video/mp4">
+	    <track kind="captions" data-type="text/html" src="mediaplayer-transcript_captions-eng.html"></track>
+	</video>
+</div>
+</pre>
 
 ==Known Issues==
-
+There are no known issues at this point in time.
 
 ==Future==
-Add Volume Control, expand to fullscreen, loading indicator
+Requested features and options that will be added in future patches:
+* Volume Control
+* Expand to Fullscreen
+* Loading Indicator
 
 ==Version History==
 https://github.com/wet-boew/wet-boew/commits/master/src/js/workers/multimedia.js
