@@ -42,6 +42,18 @@ This code has been taken from the working example located [[here | http://wet-bo
 </div>
 </pre>
 
+
+==Development==
+'''Branch:''' [[https://github.com/wet-boew/wet-boew/tree/feature-multimedia-player]]
+
+The multimedia player is dependant on the progress bar polyfill.
+
+The code for the multimedia playter is located in several places within the source folder of WET:
+* [[js/workers/multimedia.js | https://github.com/wet-boew/wet-boew/blob/feature-multimedia-player/src/js/workers/multimedia.js]]
+* [[js/sass/multimedia.scss | https://github.com/wet-boew/wet-boew/blob/feature-multimedia-player/src/js/sass/multimedia.scss]]
+* [[js/sass/multimedia-ie7.scss | https://github.com/wet-boew/wet-boew/blob/feature-multimedia-player/src/js/sass/multimedia-ie7.scss]]
+* [[js/bin/multimedia.swf | https://github.com/wet-boew/wet-boew/tree/feature-multimedia-player/src/js/bin]] <br/> '''Note:''' the code for the flash player fallback can be found in the [[wet-boew-multimedia-fallback | https://github.com/wet-boew/wet-boew-multimedia-fallback]] repository.
+
 ==Known Issues==
 There are no known issues at this point in time.
 
