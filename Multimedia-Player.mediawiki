@@ -59,7 +59,7 @@ The working examples are located [[here | http://wet-boew.github.com/wet-boew/de
 
 The multimedia player is dependant on the progress bar polyfill.
 
-The code for the multimedia playter is located in several places within the source folder of WET:
+The code for the multimedia player is located in several places within the '''source''' folder of WET:
 * [[js/workers/multimedia.js | https://github.com/wet-boew/wet-boew/blob/feature-multimedia-player/src/js/workers/multimedia.js]] - contains the javascript code for the multimedia player
 * [[js/sass/multimedia.scss | https://github.com/wet-boew/wet-boew/blob/feature-multimedia-player/src/js/sass/multimedia.scss]] - contains the css for the multimedia player
 * [[js/sass/multimedia-ie7.scss | https://github.com/wet-boew/wet-boew/blob/feature-multimedia-player/src/js/sass/multimedia-ie7.scss]] - contains the ie7 specific css for the multimedia player
