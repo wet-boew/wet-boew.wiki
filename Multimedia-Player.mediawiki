@@ -52,7 +52,7 @@ The code for the multimedia playter is located in several places within the sour
 * [[js/workers/multimedia.js | https://github.com/wet-boew/wet-boew/blob/feature-multimedia-player/src/js/workers/multimedia.js]] - contains the javascript code for the multimedia player
 * [[js/sass/multimedia.scss | https://github.com/wet-boew/wet-boew/blob/feature-multimedia-player/src/js/sass/multimedia.scss]] - contains the css for the multimedia player
 * [[js/sass/multimedia-ie7.scss | https://github.com/wet-boew/wet-boew/blob/feature-multimedia-player/src/js/sass/multimedia-ie7.scss]] - contains the ie7 specific css for the multimedia player
-* [[js/bin/multimedia.swf | https://github.com/wet-boew/wet-boew/tree/feature-multimedia-player/src/js/bin]] <br/> - contains the fallback flash player for when the browser does not natively support the video.<br/> '''Note:''' the code for the flash player fallback can be found in the [[wet-boew-multimedia-fallback | https://github.com/wet-boew/wet-boew-multimedia-fallback]] repository.
+* [[js/bin/multimedia.swf | https://github.com/wet-boew/wet-boew/tree/feature-multimedia-player/src/js/bin]] - contains the fallback flash player for when the browser does not natively support the video.<br/> '''Note:''' the code for the flash player fallback can be found in the [[wet-boew-multimedia-fallback | https://github.com/wet-boew/wet-boew-multimedia-fallback]] repository.
 
 ==Known Issues==
 There are no known issues at this point in time.
