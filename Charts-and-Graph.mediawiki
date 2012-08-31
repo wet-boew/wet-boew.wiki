@@ -3,7 +3,13 @@ _Documentation currently in progress...._
 * This feature dynamically generates charts and graphs from a data table.
 
 ==Background==
-* multi-line/paragraph description.
+WET 2.2 release and earlier. Initially the charts and graph plugin was an integration of the [http://www.filamentgroup.com/lab/update_to_jquery_visualize_accessible_charts_with_html5_from_designing_with/ visualize project from Filament Group]. 
+
+WET 2.3 release. The charts and graph was fully re-written. That version was including the first version of the complex table parser build in directly in the charts. The web drawing backend was changed from "Canvas" to "SVG/VML" with the RaphaelJS library. An implementation of customizing the chart directly with the CSS class assigned to the table markup was used.
+
+WET 3.0 release (Current). Almost the same as the previous version. The table parser was re-written and partially removed from the chart and graph. This version include an hybrid version of the previous and the current table parser. That decision was made from technical reason and deadline issue. Unfortunately this version of the chart do not full benefit of the current table parser and partially support complex table as defined per twelve new HTML Technique. This version are including more CSS option class to provide more charts customization.
+
+WET 3.1 release (Spring 2013). The previous drawing backend supported with RaphaelJS library would be removed in favour of [https://github.com/duboisp/flot Flot project]. The goal is to provide the full advantage of the current table parser with the chart customization provided in the WET 3.0 release.
 
 ===Purpose===
 This feature dynamically generates charts from table data. The table data used to generate the graphic need to have a structure as defined in the techniques for tables. The graphic generated can be easily customized by using the CSS Option set to the tables elements.
@@ -23,7 +29,7 @@ This feature dynamically generates charts from table data. The table data used t
 ===Technique for tables===
 _Currently the full potential of the following techniques are not available for the charts and graph_
 
-*Please Note:* Only the technique about the layout cell, the row header structure and the column header structure is supported. Also in your table, only the first data row included in the first tbody section can be graphed.
+*Please Note:* Only the technique about the layout cell defined at the header group intersection, the row header structure and the column header structure is supported. You need to use the grouping table element thead and tbody. Only the first data row group can be graphed.
 
 ==Implementation==
 * how does a user implement this 
