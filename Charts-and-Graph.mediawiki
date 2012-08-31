@@ -83,7 +83,7 @@ The options in the charts and graph need to be prefixed with a namespace. The na
 * '''hide''': Boolean. This was replaced by the mechanism of using a details/summary element to provide access to the tabular data.
 
 '''Technical Cheat'''
-* ''execdelay''': ''new'' Number. This set the amount of time (in milisecond) to wait before to create the second and subsequent charts. By default the value is set to 200 milisecond. You
+* ''execdelay''': ''new'' Number. This set the amount of time (in milisecond) to wait before to create the second and subsequent charts. By default the value is set to 200 milisecond.
 
 ====tbody element====
 
