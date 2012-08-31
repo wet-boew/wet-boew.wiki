@@ -23,17 +23,32 @@ This feature dynamically generates charts from table data. The table data used t
 * Supports Firefox, Opera, Safari, Chrome, and IE 7+
 
 ===Rationale===
-* why does it work the way it does?
-* why is it necessary?
+As per the [http://www.w3.org/TR/UNDERSTANDING-WCAG20/text-equiv.html WCAG 2.0 Guideline 1.1] a chart need to have their tabular data equivalent. The chart and graph use the equivalent version (here the table element) to generate the graphic. The table data is used to provide a long description to the chart. The table caption and his description is present is used to provide the chart title and description.
+
+If you do not use the chart and graph project to create your chart, please do not forget to include a long description. The WCAG 2.0 Guideline 1.1 is "Provide text alternatives for any non-text content so that it can be changed into other forms people need, such as large print, braille, speech, symbols or simpler language."
 
 ===Technique for tables===
-_Currently the full potential of the following techniques are not available for the charts and graph_
+The following technique is supported by the chart and graph
+* [http://wet-boew.github.com/wet-boew/docs/tableparser/layoutcell-techniques.html Layout cell] (only the one defined at the header group intersection)
+* [http://wet-boew.github.com/wet-boew/docs/tableparser/headerrowgroupstructure-techniques.html Row header structure]
+* [http://wet-boew.github.com/wet-boew/docs/tableparser/headercolgroupstructure-techniques.html Column header structure]
 
-*Please Note:* Only the technique about the layout cell defined at the header group intersection, the row header structure and the column header structure is supported. You need to use the grouping table element thead and tbody. Only the first data row group can be graphed.
+You need to use the grouping table element thead and tbody. Only the first data row group can be graphed.
 
 ==Implementation==
-* how does a user implement this 
-* link to basic working example
+
+# Validate your HTML table using the [http://wet-boew.github.com/wet-boew/docs/tableparser/validator-htmltable.html HTML Table Validator] issued from the Optimal Development Tool project. For your information, by using the table validator you will get your ids/headers automaticly set correctly.
+# Add the class "wet-boew-charts" in the table element.
+# Customize your charts by using the CSS Option Class (documented bellow)
+
+*Note:* See the Technique for tables and the Know Issues section.
+
+
+Working Example
+* [http://wet-boew.github.com/wet-boew/demos/charts/simple-eng.html Charts - English examples]
+* [http://wet-boew.github.com/wet-boew/demos/charts/simpleCustomized-eng.html - Charts - Customized - English examples]
+* [http://wet-boew.github.com/wet-boew/demos/charts/complex-eng.html - Complex charts - English examples]
+
 
 ===Parameters/Options===
 * one line intro
