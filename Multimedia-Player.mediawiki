@@ -12,7 +12,7 @@ The purpose of this feature is to help ensure video and audio media embedded on 
 There are no media player plug-ins currently available that are fully keyboard accessible, meaning that some or most video player functions can only be accessed using a mouse. The WET media player ensures all player functions are tab focus-able and can be triggered via the Enter key.
 
 ==Implementation==
-The media player is fairly straight forward and easily to implement is requires the use of a few HTML5 tags and a link to the media source you wish to embed.
+The media player is fairly straight forward and easy to implement, requiring the use of a few HTML5 tags and a link to the media source you wish to embed.
 
 ===Media Formats===
 The media player supports several formats, listed below; however, we recommend at a minimum you provide any video media in MPEG4 (using the H264 and AAC codecs) to be able to reach every audience, as all mobile players and most browsers are able to play this format. We also recommend you provide media in the WebM format (using the VP8 codec) to allow for native browser support like with FireFox.
