@@ -75,6 +75,7 @@ The options in the charts and graph need to be prefixed with a namespace. The na
 * '''steps''': ''new'' Number. This force the step value to be taken to draw the chart. eg. "wb-charts-steps-5500"
 * '''parseDirection''': ''new'' Enumeration ("y", "x"). This define the direction on how the data table should be read. By default the value is "x".
 * '''noencapsulation''': ''new'' Boolean. This disable the moving of the data source html table inside a details/summary below the charts. eg. "wb-charts-noencapsulation-true"
+* '''maxwidth''': ''new'' Number. This set the maximum allowed width in pixel for the charts.
 
 '''Only available for pie chart'''
 * '''decimal''': ''new'' Number. This set decimal precision. For an example if you may have a pie chart with a quarter that is bellow 0.5 % can not be display properly. eg. "wb-charts-decimal-1, wb-charts-decimal-2"
