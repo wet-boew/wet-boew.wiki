@@ -1,6 +1,7 @@
-_Documentation currently in progress...._
-
-* This feature dynamically generates charts and graphs from a data table.
+==Project Lead==
+Pierre Dubois - Industry Canada - Canadian Intellectual Property Office
+* GitHub: [https://github.com/duboisp @duboisp]
+* Twitter: [http://twitter.com/#!/duboi5p @duboi5p]
 
 ==Background==
 WET 2.2 release and earlier. Initially the charts and graph plugin was an integration of the [http://www.filamentgroup.com/lab/update_to_jquery_visualize_accessible_charts_with_html5_from_designing_with/ visualize project from Filament Group]. 
@@ -50,7 +51,6 @@ Working Example
 * [http://wet-boew.github.com/wet-boew/demos/charts/simple-eng.html Charts - English examples]
 * [http://wet-boew.github.com/wet-boew/demos/charts/simpleCustomized-eng.html Charts - Customized - English examples]
 * [http://wet-boew.github.com/wet-boew/demos/charts/complex-eng.html Complex charts - English examples]
- 
 
 ===Parameters/Options===
 
@@ -60,7 +60,7 @@ The options in the charts and graph need to be prefixed with a namespace. The na
 
 '''wb-charts'''  Default required namespace for any parameters and options defined here.
 
-====table element====
+===="table" element====
 
 
 * '''type''' ''default'': Enumeration  ("line", "area", "bar", "stacked", "pie"). This define the default type of chart. FYI "wb-charts-line" and "wb-charts-type-line" are equivalent.
@@ -86,13 +86,13 @@ The options in the charts and graph need to be prefixed with a namespace. The na
 '''Technical Cheat'''
 * ''execdelay''': ''(new)'' Number. This set the amount of time (in milisecond) to wait before to create the second and subsequent charts. By default the value is set to 200 milisecond.
 
-====tbody element====
+===="tbody" element====
 
 '''Note''': Only the first tbody is used to create the graphic, all the subsequent data group are currently just ignored.
 
 * '''type''' ''default'': Enumeration  ("line", "area", "bar", "stacked", "pie"). This define the default type of chart. FYI "wb-charts-line" and "wb-charts-type-line" are equivalent. This will overwrite any value set for the table element
 
-====td element====
+===="td" element====
 
 '''Note''': Only available for the pie chart.
 
@@ -101,14 +101,14 @@ The options in the charts and graph need to be prefixed with a namespace. The na
 
 For an implementation example, please take a look at the pie chart in the complex charts working example.
 
-====th element (Defined in the header row group, thead)====
+===="th" element (Defined in the header row group, thead)====
 
 '''Note''': Only available for the Line, Area, Bar and Stacked Chart.
 
 * '''fill''': String. This allow you to set a custom background html color to this cell header once it's draw on the graphic. "wb-charts-fill-[Any HTML Color]" eg. "wb-charts-fill-red", "wb-charts-fill-orangered"
 * '''fillover''': String. This allow you to set a custom mouseover background html color to this cell header once it's draw on the graphic. "wb-charts-fillover-[Any HTML Color]" eg. "wb-charts-fillover-blue", "wb-charts-fillover-yellow"
 
-====th element (Defined in the first data row group, tbody)====
+===="th" element (Defined in the first data row group, tbody)====
 
 '''Note''': Only the type is available for a pie chart, all the other option is for an Line, Area, Bar and Stacked Chart.
 
@@ -141,26 +141,25 @@ There is no FAQ. But if you have any question please post on the github Issues.
 ==Known Issues==
 
 * Row grouping tag is required (thead, tbody)
-* Only the first data row group (tbody) can be use to create the charts.
-* The column group summaries technique are currently incompatible.
+* Only the first data row group (tbody) is use to create the charts.
+* The column group summaries technique is currently not supported.
 
 ==Future==
-* what are the plans for this?
-** proposed changes
-** whats under-development
-** etc...
+* Use [https://github.com/duboisp/flot Flot project]
+* Use the full potential of the complex table technique
 
 ==Version History==
-* description
-* link to project commit descriptions
+'''WET 3.0''': ''2012-09-17'' Current version
+'''2.01''': ''2012-03-14'' Percentage calculation for the pie chart was fixed because sometime it does not equal to 100%
+'''2.0''': ''2012-02-06'' Complete re-write and support for complex tables and complex graphic
+'''1.01''': ''2011-08-08'' Updated to latest versions of the HTML5 core markup structure, the CLF 2.0 theme, and the base theme
+'''1.0''': ''2011-02-07'' Initial release
 
 ==Related Pages==
 * list of other pages inside wiki that are related to this article
 
 ==References==
 * list of external links relevant to this article
-
-
 
 ==TO MOVE==
 
