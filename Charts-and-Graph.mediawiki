@@ -149,52 +149,43 @@ There is no FAQ. But if you have any question please post on the github Issues.
 * Use the full potential of the complex table technique
 
 ==Version History==
-* '''WET 3.0''': ''2012-09-17'' Current version
-* '''2.01''': ''2012-03-14'' Percentage calculation for the pie chart was fixed because sometime it does not equal to 100%
-* '''2.0''': ''2012-02-06'' Complete re-write and support for complex tables and complex graphic
-* '''1.01''': ''2011-08-08'' Updated to latest versions of the HTML5 core markup structure, the CLF 2.0 theme, and the base theme
-* '''1.0''': ''2011-02-07'' Initial release
-
-==Related Pages==
-* list of other pages inside wiki that are related to this article
+* ''2012-09-17'' '''WET 3.0''': Current version
+* ''2012-03-14'' '''2.01''': Percentage calculation for the pie chart was fixed because sometime it does not equal to 100%
+* ''2012-02-06'' '''2.0''': Complete re-write and support for complex tables and complex graphic
+* ''2011-08-08'' '''1.01''': Updated to latest versions of the HTML5 core markup structure, the CLF 2.0 theme, and the base theme
+* ''2011-02-07'' '''1.0''': Initial release
 
 ==References==
-* list of external links relevant to this article
+* [http://wet-boew.github.com/wet-boew/docs/tableparser/validator-htmltable.html HTML Table Validator]
 
-==TO MOVE==
+===HTML Tables Techniques===
+* [http://wet-boew.github.com/wet-boew/docs/tableparser/keycell-techniques.html Defining a Key Cell]
+* [http://wet-boew.github.com/wet-boew/docs/tableparser/rowgrouping-techniques.html Defining a Data Row Group]
+* [http://wet-boew.github.com/wet-boew/docs/tableparser/summariesrowgroup-techniques.html Summaries a Data Row Group]
+* [http://wet-boew.github.com/wet-boew/docs/tableparser/headerrowgroupstructure-techniques.html Structuring the Header Row]
+* [http://wet-boew.github.com/wet-boew/docs/tableparser/rowheader-description-techniques.html Describing a Row Header Cell]
+* [http://wet-boew.github.com/wet-boew/docs/tableparser/rowgroupheader-description-techniques.html Describing a Row Group Header Cell]
+* [http://wet-boew.github.com/wet-boew/docs/tableparser/colgroupheader-techniques.html Defining Column Group Header]
+* [http://wet-boew.github.com/wet-boew/docs/tableparser/headercolgroupstructure-techniques.html Structuring the Header Column Cell]
+* [http://wet-boew.github.com/wet-boew/docs/tableparser/datacolgroup-techniques.html Defining a Data Column Group]
+* [http://wet-boew.github.com/wet-boew/docs/tableparser/colgroupsummary-techniques.html Summaries a Data Column Group]
+* [http://wet-boew.github.com/wet-boew/docs/tableparser/colheader-description-techniques.html Describing a Column Header Cell]
+* [http://wet-boew.github.com/wet-boew/docs/tableparser/layoutcell-techniques.html Defining a Layout Cell]
 
-**Project Lead**: Pierre Dubois (GitHub: [@duboisp] (https://github.com/duboisp), Twitter: [@duboi5p](http://twitter.com/#!/duboi5p )) - Industry Canada - Canadian Intellectual Property Office
+===Zebra striping===
+* [http://wet-boew.github.com/wet-boew/demos/zebra/columnhightlight.html Column Highlight Table]
+* [http://wet-boew.github.com/wet-boew/demos/zebra/simple.html Simple Table]
+* [http://wet-boew.github.com/wet-boew/demos/zebra/invoice.html Invoice Table]
+* [http://wet-boew.github.com/wet-boew/demos/zebra/collevel.html Col and Row level with summary Table]
+* [http://wet-boew.github.com/wet-boew/demos/zebra/rowlevel.html Row level Table]
+* [http://wet-boew.github.com/wet-boew/demos/zebra/rowlevelwithsummary.html Row level with summary Table]
+* [http://wet-boew.github.com/wet-boew/demos/zebra/zebra-eng.html English working example]
+* [http://wet-boew.github.com/wet-boew/demos/zebra/zebra-fra.html French working example]
 
-## Charts and Graph
+===Complex Data Table===
+* [http://wet-boew.github.com/wet-boew/docs/tableparser/About-the-Table-Usability-Concept.html About the Table Usability Concept]
 
-Working example
+===Case Studies===
 
-* [Simple Chart](http://duboisp.github.com/wet-boew/demos/charts/simple-eng.html)
-* [Simple Chart customized](http://duboisp.github.com/wet-boew/demos/charts/simpleCustomized-eng.html)
-* [Complex Charting](http://duboisp.github.com/wet-boew/demos/charts/complex-eng.html)
-
-
-
-## Zebra striping
-* [Column Highlight Table](http://duboisp.github.com/wet-boew/demos/zebra/columnhightlight.html)
-* [Simple Table](http://duboisp.github.com/wet-boew/demos/zebra/simple.html)
-* [Invoice Table](http://duboisp.github.com/wet-boew/demos/zebra/invoice.html)
-* [Col and Row level with summary Table](http://duboisp.github.com/wet-boew/demos/zebra/collevel.html)
-* [Long Table](http://duboisp.github.com/wet-boew/demos/zebra/longtable.html)
-* [Row level Table](http://duboisp.github.com/wet-boew/demos/zebra/rowlevel.html)
-* [Row level with summary Table](http://duboisp.github.com/wet-boew/demos/zebra/rowlevelwithsummary.html)
-* [English working example - original](http://duboisp.github.com/wet-boew/demos/zebra/zebra-eng.html)
-* [French working example - original](http://duboisp.github.com/wet-boew/demos/zebra/zebra-fra.html)
-
-
-## Complex Data Table
-* [About the Table Usability Concept](http://duboisp.github.com/wet-boew/demos/table-parser/About-the-Table-Usability-Concept.html)
-* [Witch Zebra You Like ?](http://duboisp.github.com/wet-boew/demos/table-parser/Witch_Zebra_You_Like.html)
-* ["Keys" and "Description" cell in a table row - Table Usability](http://duboisp.github.com/wet-boew/demos/table-parser/Key-Description-Cell-Table-Row.html)
-* ["Summary" Cell - Table Usability](http://duboisp.github.com/wet-boew/demos/table-parser/Summary-Cell.html)
-* ["Data" Cell - Table Usability](http://duboisp.github.com/wet-boew/demos/table-parser/Data-Cell.html)
-
-### Case Studies
-
-* [Case Studies #1](http://duboisp.github.com/wet-boew/demos/table-parser/Table-CaseStudies.html) (_Please note there are currently no zebra for the row group summary_)
-* [Case Studies #2 - Nutrition Facts complex table](http://duboisp.github.com/wet-boew/demos/table-parser/Table-CaseStudies-2.html) (_Please note there are currently no zebra for the row group summary_)
+* [http://wet-boew.github.com/wet-boew/docs/tableparser/Table-CaseStudies.html Case Studies #1] 
+* [http://wet-boew.github.com/wet-boew/docs/tableparser/Table-CaseStudies-2.html Case Studies #2 - Nutrition Facts complex table]
