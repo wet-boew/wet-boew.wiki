@@ -66,29 +66,29 @@ The options in the charts and graph need to be prefixed with a namespace. The na
 * '''type''' ''default'': Enumeration  ("line", "area", "bar", "stacked", "pie"). This define the default type of chart. FYI "wb-charts-line" and "wb-charts-type-line" are equivalent.
 * '''width''': Number. This set the width of the graphic in pixel. eg. "wb-charts-width-300", "wb-charts-width-255".
 * '''height''': Number. This set the height of the graphic in pixel. eg. "wb-charts-height-500", "wb-charts-height-715".
-* '''graphclass''': String. This allow you to set custom class to the figure container element generated during the creation of the chart. By default the namespace ("wb-charts") is added to the figure element. With this you can set your own style. eg. Add the "bold" class to the graphic once generated "wb-charts-graphclass-bold". Once the charts is generated that will produce the action of adding the class "bold" to the figure element (<figure class="wb-charts bold">). This can be useful when you want to set specific style to the legend "ul" list, like by forcing 2 column rendering or completly hide the legend.
-* '''topvalue''': ''new'' Number. This set the top value used for y-axis in the chart. eg. "wb-charts-topvalue-4000000", wb-charts-topvalue-10
-* '''topvaluenegative''': ''new'' Boolean. This set the value set with "topvalue" to be in his negative form.
-* '''bottomvalue''': ''new'' Number. This set the bottom value used for the y-axis in the chart. eg "wb-charts-bottomvalue-0, wb-charts-bottomvalue-50".
+* '''graphclass''': String. This allow you to set custom class to the figure container element generated during the creation of the chart. With this you can set your own style to the chart container and legend. eg. Add the "bold" class to the graphic once generated "wb-charts-graphclass-bold". Once the charts is generated that will produce the action of adding the class "bold" to the figure element (<figure class="wb-charts bold">). This can be useful when you want to set specific style to the legend "ul" list, like by forcing 2 column rendering or completly hide the legend.
+* '''topvalue''': ''(new)'' Number. This set the top value used for y-axis in the chart. eg. "wb-charts-topvalue-4000000", wb-charts-topvalue-10
+* '''topvaluenegative''': ''(new)'' Boolean. This set the value set with "topvalue" to be in his negative form.
+* '''bottomvalue''': ''(new)'' Number. This set the bottom value used for the y-axis in the chart. eg "wb-charts-bottomvalue-0, wb-charts-bottomvalue-50".
 * '''bottomvaluenegative''': ''new'' Boolean. This set the value set with "bottomvalue" to be in his negative form.
-* '''nocutaxis''': ''new'' Boolean. This is to disable the auto axis cut. eg. "wb-charts-nocutaxis-true"
+* '''nocutaxis''': ''(new)'' Boolean. This is to disable the auto axis cut. eg. "wb-charts-nocutaxis-true"
 * '''steps''': ''new'' Number. This force the step value to be taken to draw the chart. eg. "wb-charts-steps-5500"
-* '''parseDirection''': ''new'' Enumeration ("y", "x"). This define the direction on how the data table should be read. By default the value is "x".
-* '''noencapsulation''': ''new'' Boolean. This disable the moving of the data source html table inside a details/summary below the charts. eg. "wb-charts-noencapsulation-true"
-* '''maxwidth''': ''new'' Number. This set the maximum allowed width in pixel for the charts.
+* '''parseDirection''': ''(new)'' Enumeration ("y", "x"). This define the direction on how the data table should be read. By default the value is "x".
+* '''noencapsulation''': ''(new)'' Boolean. This disable the moving of the data source html table inside a details/summary below the charts. eg. "wb-charts-noencapsulation-true"
+* '''maxwidth''': ''(new)'' Number. This set the maximum allowed width in pixel for the charts.
 
 '''Only available for pie chart'''
-* '''decimal''': ''new'' Number. This set decimal precision. For an example if you may have a pie chart with a quarter that is bellow 0.5 % can not be display properly. eg. "wb-charts-decimal-1, wb-charts-decimal-2"
+* '''decimal''': ''(new)'' Number. This set decimal precision. For an example if you may have a pie chart with a quarter that is bellow 0.5 % can not be display properly. eg. "wb-charts-decimal-1, wb-charts-decimal-2"
 
 '''Removed'''
-* '''hide''': Boolean. This was replaced by the mechanism of using a details/summary element to provide access to the tabular data.
+* '''hide''': Boolean. This was replaced by a build in mechanism that use a details/summary element under the chart to provide an access to the tabular data.
 
 '''Technical Cheat'''
-* ''execdelay''': ''new'' Number. This set the amount of time (in milisecond) to wait before to create the second and subsequent charts. By default the value is set to 200 milisecond.
+* ''execdelay''': ''(new)'' Number. This set the amount of time (in milisecond) to wait before to create the second and subsequent charts. By default the value is set to 200 milisecond.
 
 ====tbody element====
 
-'''Note''': Only the first tbody is used to create the graphic, all the subsequent are currently just ignored.
+'''Note''': Only the first tbody is used to create the graphic, all the subsequent data group are currently just ignored.
 
 * '''type''' ''default'': Enumeration  ("line", "area", "bar", "stacked", "pie"). This define the default type of chart. FYI "wb-charts-line" and "wb-charts-type-line" are equivalent. This will overwrite any value set for the table element
 
@@ -129,25 +129,20 @@ For an implementation example, please take a look at the pie chart in the comple
 * '''wb-charts-dasharray-dashspacedot''' draw: "- . - . - . - . - . - . - . - . - . - . - . - . "
 
 
-
-====First Parameter/Option====
-* description of parameter
-** range of excepted values
-** properties
-** when do we use this parameter
-** etc.
-* link to working example using parameter
-
-====Second Parameter====
-
-====... Parameter====
+====Working example using parameter====
+* [http://wet-boew.github.com/wet-boew/demos/charts/simpleCustomized-eng.html Charts - Customized - English examples]
 
 ==Development==
-* what do developers need to know?
+It possible to overwrite all the default setting above by using the WET setting mechanism. The variable to use is "wet_boew_charts". However the default color can not be overwritten.
 
 ==FAQ==
+There is no FAQ. But if you have any question please post on the github Issues. 
 
 ==Known Issues==
+
+* Row grouping tag is required (thead, tbody)
+* Only the first data row group (tbody) can be use to create the charts.
+* The column group summaries technique are currently incompatible.
 
 ==Future==
 * what are the plans for this?
