@@ -1,5 +1,5 @@
 ==Project Lead==
-Pierre Dubois - Industry Canada - Canadian Intellectual Property Office
+'''Pierre Dubois''' - ''Industry Canada - Canadian Intellectual Property Office''
 * GitHub: [https://github.com/duboisp @duboisp]
 * Twitter: [http://twitter.com/#!/duboi5p @duboi5p]
 
