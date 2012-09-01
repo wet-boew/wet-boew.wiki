@@ -149,11 +149,11 @@ There is no FAQ. But if you have any question please post on the github Issues.
 * Use the full potential of the complex table technique
 
 ==Version History==
-'''WET 3.0''': ''2012-09-17'' Current version
-'''2.01''': ''2012-03-14'' Percentage calculation for the pie chart was fixed because sometime it does not equal to 100%
-'''2.0''': ''2012-02-06'' Complete re-write and support for complex tables and complex graphic
-'''1.01''': ''2011-08-08'' Updated to latest versions of the HTML5 core markup structure, the CLF 2.0 theme, and the base theme
-'''1.0''': ''2011-02-07'' Initial release
+* '''WET 3.0''': ''2012-09-17'' Current version
+* '''2.01''': ''2012-03-14'' Percentage calculation for the pie chart was fixed because sometime it does not equal to 100%
+* '''2.0''': ''2012-02-06'' Complete re-write and support for complex tables and complex graphic
+* '''1.01''': ''2011-08-08'' Updated to latest versions of the HTML5 core markup structure, the CLF 2.0 theme, and the base theme
+* '''1.0''': ''2011-02-07'' Initial release
 
 ==Related Pages==
 * list of other pages inside wiki that are related to this article
