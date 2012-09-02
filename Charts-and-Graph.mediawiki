@@ -142,7 +142,8 @@ There is no FAQ. But if you have any question please post on the github Issues.
 
 * Row grouping tag is required (thead, tbody)
 * Only the first data row group (tbody) is use to create the charts.
-* The column group summaries technique is currently not supported.
+* The column group summaries technique is not supported.
+* Key cell and description cell for a row is not supported.
 
 ==Future==
 * Use [https://github.com/duboisp/flot Flot project]
