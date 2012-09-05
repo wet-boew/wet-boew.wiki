@@ -147,7 +147,7 @@ There are a series of different SASS files that are used in the website:
 * '''src/theme-gcwu-fegc/sass:''' This folder includes a series of different theme-specific SASS files. The SASS is initially broken up into different files based upon how your website can be viewed.  These files are located in the "includes" folder.
 
 ===Theme Development===
-Currently there is only one available theme for WET, the GC web usability theme.  The following will detail the steps for creating a new theme in WET.
+The following details the steps for creating a new theme in WET.
 
 In order to create a new theme, you will have to add a folder named after your theme to src.  This folder will contain any theme specific components you want to build into your website.
 
