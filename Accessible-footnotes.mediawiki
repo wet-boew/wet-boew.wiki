@@ -4,7 +4,9 @@ This feature provides a consistent, accessible way of handling footnotes across 
 '''Project Lead:''' Eric Dunsworth ([[@EricDunsworth | https://github.com/EricDunsworth]])
 
 <pre style="color:red">
-Some Content from [http://wet-boew.github.com/wet-boew/demos/footnotes/footnotes-eng.html here] put below.  Please review and edit and include examples below.
+Some content from 
+[[http://wet-boew.github.com/wet-boew/demos/footnotes/footnotes-eng.html here]) put below.  
+Please review and edit and include examples below.
 </pre>
 
 Accessible footnotes allows developers to easily embed footnotes into their Web pages, and helps to achieve WCAG 2.0 compliance when providing such footnotes. 
