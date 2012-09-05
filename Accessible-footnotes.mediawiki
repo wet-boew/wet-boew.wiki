@@ -3,6 +3,10 @@ This feature provides a consistent, accessible way of handling footnotes across 
 ==Background==
 '''Project Lead:''' Eric Dunsworth ([[@EricDunsworth | https://github.com/EricDunsworth]])
 
+<pre style="color:red">
+Some Content from [http://wet-boew.github.com/wet-boew/demos/footnotes/footnotes-eng.html here] put below.  Please review and edit and include examples below.
+<pre>
+
 Accessible footnotes allows developers to easily embed footnotes into their Web pages, and helps to achieve WCAG 2.0 compliance when providing such footnotes. 
 
 ===Purpose===
@@ -14,7 +18,8 @@ The purpose of this feature is to help ensure footnotes on Web pages conform to 
 
 ==Implementation==
 * how does a user implement this 
-* link to basic working example
+* link to basic working example  
+
 
 ===Parameters/Options===
 * one line intro
