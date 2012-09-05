@@ -32,9 +32,8 @@
 ==Development==
 * what do developers need to know?
 
-==FAQ==
-
 ==Known Issues==
+* list any known issues with the project here, and a reason for when this will be resolved or why it will not be
 
 ==Future==
 * what are the plans for this?
