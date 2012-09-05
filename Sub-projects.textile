@@ -23,7 +23,7 @@ h2. Plugins and widgets
 |"Geomap":https://github.com/wet-boew/wet-boew/wiki/Geomap|"@aleciaf":https://github.com/aleciaf||
 |Lightbox effect|"@ericpoirier":https://github.com/ericpoirier||
 |Menu bar|"@pjackson28":https://github.com/pjackson28||
-|Multimedia player|"@laurentgoderre":https://github.com/laurentgoderre||
+|"Multimedia player":https://github.com/wet-boew/wet-boew/wiki/Multimedia-Player|"@laurentgoderre":https://github.com/laurentgoderre||
 |Panorama||Merging into tabbed interface|
 |Prettify (source code)|"@pjackson28":https://github.com/pjackson28||
 |Rate this page|||
