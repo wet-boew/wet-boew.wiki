@@ -1,4 +1,6 @@
-* one line description/intro.
+'''Project Lead:'''  Eric Dunsworth ([[@EricDunsworth | https://github.com/EricDunsworth]])
+
+Accessible footnotes allows developers to easily embed footnotes into their pages, and helps to achieve WCAG 2.0 compliance when providing such footnotes. 
 
 ==Background==
 * multi-line/paragraph description.
