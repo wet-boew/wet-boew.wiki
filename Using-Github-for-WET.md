@@ -47,12 +47,12 @@ Create a user name and password at www.github.com.
 
 Forking is copying an existing repository to another repository under your user name.  If you do not have read + write privileges, this is the first step to contributing to WET.
 
-[[https://github.com/MaddyDaigle/Wiki_Images/raw/master/git-readonly.JPG|right|frame|alt=Notice that you only have privileges to read from the wet-boew repository, not write to it.]]
+[[https://github.com/MaddyDaigle/Wiki_Images/raw/master/git-readonly.JPG|right|frame|alt=You only have privileges to read from the wet-boew repository, not write to it.]]
 
- * Fork an existing repository by going to the repository page on git hub. In this case, you will want to navigate to: https://github.com/wet-boew/wet-boew.
+ * Fork an existing repository by going to the repository page on GitHub. In this case, you will want to navigate to: https://github.com/wet-boew/wet-boew.
  * Click on the "Fork" button on the top right. 
-  * This will create a copy of the repository on the git website. This repository is under your user name and does not modify the original wet-boew repository if changes are made to it.
-  * Notice how the repository your forked was called wet-boew/wet-boew? Your repository is called "yourusername"/wet-boew. 
+  * This will create a copy of the repository on the Git website. This repository is under your user name and does not modify the original wet-boew repository if changes are made to it.
+  * Notice how the repository you forked was called wet-boew/wet-boew? Your repository is called "yourusername"/wet-boew. The following image shows an example.
 
 [[https://github.com/MaddyDaigle/Wiki_Images/raw/master/git-forkrepo.JPG|right|frame|alt=Your repository will mention where it is forked from.]]
 
@@ -68,15 +68,15 @@ Forking is copying an existing repository to another repository under your user 
 
 A remote is a repository stored on another computer, in this case on GitHub’s server. 
 
-When we clone a project, a default remote called "origin" is automatically created which points to YOUR fork on GitHub (not the original repository). 
+When you clone a project, a default remote called "origin" is automatically created which points to YOUR fork on GitHub (not the original repository). 
 
 It is important to point back to the original wet-boew repository by adding a new remote. (This remote is usually named "upstream", but you can call it whatever you want.) This will allow you to fetch the changes made to the original repository and add them to your fork.
 
 `$ git remote add upstream git://github.com/wet-boew/wet-boew.git`
 
-[[https://github.com/MaddyDaigle/Wiki_Images/raw/master/git-remotes.JPG|right|frame|alt=A remote is a pointer to a repository on git hub.]]
+[[https://github.com/MaddyDaigle/Wiki_Images/raw/master/git-remotes.JPG|right|frame|alt=A remote is a pointer to a repository on GitHub.]]
 
-Get all of the changes to the wet repository and add them to your local machine using fetch and merge.  The pull command does just that;  it fetches the files and folders in the original wet-boew repository and attempts to merge it with the copy on your computer.  You may have to fix any merge conflicts if they appear.
+Get all of the changes to the WET repository and add them to your local machine using fetch and merge.  The pull command does just that; it fetches the files and folders in the original wet-boew repository and attempts to merge it with the copy on your computer.  You may have to fix any merge conflicts if they appear.
 
 `$ git pull upstream`
 
@@ -86,7 +86,7 @@ Get all of the changes to the wet repository and add them to your local machine 
 
 # <a name="commit"/> Commit
 
-A commit is essentially a snapshot of all the files in your project at a particular point in time. It is done locally, where you have stored your files, **not** on your GitHib repository. This means that you won't see any changes online - until you perform a [push](#pushfork).
+A commit is essentially a snapshot of all the files in your project at a particular point in time. It is done locally, where you have stored your files, **not** on your GitHub repository. This means that you won't see any changes online - until you perform a [push](#pushfork).
 
 First "add" the files you want to capture in your commit.
 
@@ -100,7 +100,7 @@ Then commit your changes and add a message.
 
 # <a name="pushfork"/> Push to your fork
 
-* You must Push your changes from your local machine to your repository on GitHub's servers. Remember that "origin" is the remote that points to your forked repository on GitHub. 
+* You must push your changes from your local machine to your repository on GitHub's servers. Remember that "origin" is the remote that points to your forked repository on GitHub. 
 
 * “Master” is the branch name. You can create multiple branches, but the default is master. More on that later. 
 
@@ -121,4 +121,4 @@ In order to inform the wet-boew/wet-boew group to add your files from the fork, 
 
 [[https://github.com/MaddyDaigle/Wiki_Images/raw/master/git-pullrequestbutton.JPG|right|frame|alt=Select "pull request" when in your repository fork page.]]
 
-If your request is accepted, your changes will be merged with the WET repository on Git Hub.
+If your request is accepted, your changes will be merged with the WET repository on GitHub.
