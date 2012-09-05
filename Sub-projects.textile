@@ -10,7 +10,7 @@ h2. Plugins and widgets
 
 |_.Sub project|_.Lead(s)|_.Description|
 |"Accessible footnotes":https://github.com/wet-boew/wet-boew/wiki/Accessible-footnotes|"@EricDunsworth":https://github.com/EricDunsworth||
-|Calendar interface (Events calendar)|"@berubs":https://github.com/berubs||
+|"Calendar interface":https://github.com/wet-boew/wet-boew/wiki/Calendar-interface|"@berubs":https://github.com/berubs||
 |"Charts and graphs":https://github.com/wet-boew/wet-boew/wiki/Charts-and-Graph|"@duboisp":https://github.com/duboisp|Create chart from a data table|
 |Checkbox list enhancement|||
 |Coda slider||Merging into tabbed interface|
