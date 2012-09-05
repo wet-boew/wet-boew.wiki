@@ -1,12 +1,12 @@
-'''Project Lead:'''  Eric Dunsworth ([[@EricDunsworth | https://github.com/EricDunsworth]])
-
-Accessible footnotes allows developers to easily embed footnotes into their pages, and helps to achieve WCAG 2.0 compliance when providing such footnotes. 
+This feature provides a consistent, accessible way of handling footnotes across websites.
 
 ==Background==
-* multi-line/paragraph description.
+'''Project Lead:''' Eric Dunsworth ([[@EricDunsworth | https://github.com/EricDunsworth]])
+
+Accessible footnotes allows developers to easily embed footnotes into their Web pages, and helps to achieve WCAG 2.0 compliance when providing such footnotes. 
 
 ===Purpose===
-* what is the purpose of this plug-in
+The purpose of this feature is to help ensure footnotes on Web pages conform to WCAG 2.0 requirements.  The main concept behind this solution is to place footnotes in a definition list, within a dedicated section
 
 ===Rationale===
 * why does it work the way it does?
