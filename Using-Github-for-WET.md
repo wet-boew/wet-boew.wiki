@@ -1,7 +1,3 @@
-**[Getting Started with WET](https://github.com/wet-boew/wet-boew/wiki/Getting-Started-with-WET)**
-
-**[Developing for WET](https://github.com/wet-boew/wet-boew/wiki/Developing-for-WET)**
-
 **[Using Git for WET](https://github.com/wet-boew/wet-boew/wiki/Using-Git-for-WET)**
 
  * [Contributing in Git](#contributegit)
@@ -18,7 +14,7 @@
 
  * [Contribute to Original Repository](#contorig)
 
-**[Implementing WET](https://github.com/wet-boew/wet-boew/wiki/Implementing-WET)**
+
 
 # <a name="contributegit"/> Contributing in Git
 
@@ -122,3 +118,8 @@ In order to inform the wet-boew/wet-boew group to add your files from the fork, 
 [[https://github.com/MaddyDaigle/Wiki_Images/raw/master/git-pullrequestbutton.JPG|right|frame|alt=Select "pull request" when in your repository fork page.]]
 
 If your request is accepted, your changes will be merged with the WET repository on GitHub.
+
+==Related Pages==
+*[[Getting Started with WET | https://github.com/wet-boew/wet-boew/wiki/Getting-Started-with-WET]]<br/>
+*[[Implementing WET | https://github.com/wet-boew/wet-boew/wiki/Implementing-WET]]<br/>
+*[[Developing for WET | https://github.com/wet-boew/wet-boew/wiki/Developing-for-WET]]<br/>
