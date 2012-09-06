@@ -1,16 +1,25 @@
 <p align="right" >''[[Accueil | français]]''</p>
-==WET Project Wiki==
-* [[Sub projects]]
-* [[Proposed changes from v2.x to v3.x ]]
-* [[Changes to class and id names from v2.3 to v3.0 ]]
-* [[Sub project testing schedule (v3.0)]]
-* [[WxT-Brainstorming-Session---new-components | Brainstorming new WxT components]]
+__TOC__
+==Background==
 * [http://www.tbs.gc.ca/ws-nw/wet-boew/terms  Terms and conditions]
-* [[Creating Documentation]]
-* [[Getting Started with WET]]
-
 ==Events==
 * [[WET Discovery Day]]
 * [[WxT CodeFest]]
-
-
+* [[Sub project testing schedule (v3.0)]]
+* [[WxT-Brainstorming-Session---new-components | Brainstorming new WxT components]]
+==Documentation==
+===Overview===
+* [[Sub projects]]
+* [[Creating Documentation]]
+===[[Getting Started with WET]]===
+====[[Implementing WET]]====
+====[[Developing for WET]]====
+===Technical Documentation===
+====Core Framework====
+====Components====
+====Themes====
+====Features====
+==Future==
+==History==
+* [[Proposed changes from v2.x to v3.x ]]
+* [[Changes to class and id names from v2.3 to v3.0 ]]
