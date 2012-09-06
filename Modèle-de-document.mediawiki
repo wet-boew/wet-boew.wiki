@@ -17,7 +17,7 @@
 ===Paramètres/options===
 * introduction d’une ligne
 
-===Premier paramètre/option===
+====Premier paramètre/option====
 * description du paramètre :
 ** gamme des valeurs exemptées
 ** propriétés
@@ -25,9 +25,9 @@
 ** etc.
 * lien vers un exemple pratique de l’utilisation du paramètre
 
-===Deuxième paramètre===
+====Deuxième paramètre====
 
-===Troisième paramètre, etc.===
+====Troisième paramètre, etc.====
 
 ==Développement==
 * ce que doivent savoir les développeurs
