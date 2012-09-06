@@ -16,7 +16,7 @@ h2. Plugins and widgets
 |Coda slider||Merging into tabbed interface|
 |Customizable interface|||
 |"Feedback form":https://github.com/wet-boew/wet-boew/wiki/Feedback-form|"@pjackson28":https://github.com/pjackson28||
-|Filterable content||WET 3.1||"@matty-tee":https://github.com/matty-tee||
+|Filterable content|"@matty-tee":https://github.com/matty-tee|WET 3.1|
 |Floating toolbar|||
 |Form enhancement|"@duboisp":https://github.com/duboisp||
 |Form validation|"@pjackson28":https://github.com/pjackson28||
