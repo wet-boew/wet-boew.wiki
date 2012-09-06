@@ -1,3 +1,4 @@
+<p align="right">''[[ Link to French Page | français]]''</p>
 * one line description/intro.
 
 ==Background==
