@@ -14,7 +14,3 @@
 * [[WxT CodeFest]]
 
 
-==Wiki du projet de la BOEW==
-* [[Calendrier d'essai des sous projets (v3.0)]]
-* [[Journée de codage de la BOEW]]
-* [http://www.sct.gc.ca/ws-nw/wet-boew/conditions Conditions régissant l'utilisation]
