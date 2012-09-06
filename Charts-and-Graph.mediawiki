@@ -1,3 +1,5 @@
+
+<p align="right">''[[ Link to French Page | français]]''</p>
 ==Project Lead==
 '''Pierre Dubois''' - ''Industry Canada - Canadian Intellectual Property Office''
 * GitHub: [https://github.com/duboisp @duboisp]
