@@ -1,20 +1,20 @@
 <p align="right" >''[[Accueil | français]]''</p>
 ==WET Project Wiki==
-* [[ Sub-projects | Sub projects]]
-* [[Proposed-changes-from-v2.x-to-v3.x | Proposed changes from v2.x to v3.x ]]
-* [[Changes-to-class-and-id-names-from-v2.3-to-v3.0 | Changes to class and id names from v2.3 to v3.0 ]]
-* [[Sub-project-testing-schedule-(v3.0) | Sub project testing schedule (v3.0)]]
+* [[Sub projects]]
+* [[Proposed changes from v2.x to v3.x ]]
+* [[Changes to class and id names from v2.3 to v3.0 ]]
+* [[Sub project testing schedule (v3.0)]]
 * [[WxT-Brainstorming-Session---new-components | Brainstorming new WxT components]]
-* [http://www.tbs.gc.ca/ws-nw/wet-boew/terms | Terms and conditions]
-* [[Creating-Documentation |Creating Documentation]]
-* [[Getting-Started-with-WET |Getting Started with WET]]
+* [http://www.tbs.gc.ca/ws-nw/wet-boew/terms  Terms and conditions]
+* [[Creating Documentation]]
+* [[Getting Started with WET]]
 
 ==Events==
-* [[WET-Discovery-Day |WET Discovery Day]]
-* [[WxT-CodeFest |WxT CodeFest]]
+* [[WET Discovery Day]]
+* [[WxT CodeFest]]
 
 
 ==Wiki du projet de la BOEW==
 * [[Calendrier d'essai des sous projets (v3.0)]]
-* "Journée de codage de la BOEW":https://github.com/wet-boew/wet-boew/wiki/Journ%C3%A9e-de-codage-de-la-BOEW
-* "Conditions régissant l'utilisation":http://www.sct.gc.ca/ws-nw/wet-boew/conditions
+* [[Journée de codage de la BOEW]]
+* [http://www.sct.gc.ca/ws-nw/wet-boew/conditions Conditions régissant l'utilisation]
