@@ -1,7 +1,7 @@
 * one line description/intro.
 
 <pre style="color:red">
-Content from [[here | http://wet-boew.github.com/wet-boew/demos/datepicker/datepicker-eng.html ]] and [[here | http://wet-boew.github.com/wet-boew/demos/eventscalendar/eventscalendar-eng.html ]] should be put below.  Please add content and include examples below.
+Content from [[here | http://wet-boew.github.com/wet-boew/demos/feedback/feedback-eng.html ]] should be put below.  Please add content and include examples below.
 </pre>
 
 ==Background==
