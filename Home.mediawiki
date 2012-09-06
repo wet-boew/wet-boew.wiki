@@ -15,6 +15,6 @@
 
 
 ==Wiki du projet de la BOEW==
-* [[Calendrier-d%27essai-des-sous-projets-%28v3.0%29 |Calendrier d'essai des sous-projets (v3.0)]]
+* [[Calendrier d'essai des sous projets (v3.0)]]
 * "Journée de codage de la BOEW":https://github.com/wet-boew/wet-boew/wiki/Journ%C3%A9e-de-codage-de-la-BOEW
 * "Conditions régissant l'utilisation":http://www.sct.gc.ca/ws-nw/wet-boew/conditions
