@@ -42,7 +42,6 @@
 ** modifications proposées
 ** nouveautés
 ** etc.
- 
 
 ==Antécédents de la version==
 * description
