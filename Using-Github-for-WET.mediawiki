@@ -60,7 +60,7 @@ Get all of the changes to the WET repository and add them to your local machine 
 
 ==Commit==
 
-A commit is essentially a snapshot of all the files in your project at a particular point in time. It is done locally, where you have stored your files, '''not''' on your GitHub repository. This means that you won't see any changes online - until you perform a [[Using-Github-for-WET#wiki-Push_to_your_fork | push]].
+A commit is essentially a snapshot of all the files in your project at a particular point in time. It is done locally, where you have stored your files, '''not''' on your GitHub repository. This means that you won't see any changes online - until you perform a [[Using Github for WET#wiki-Push_to_your_fork | push]].
 
 First "add" the files you want to capture in your commit.
 
