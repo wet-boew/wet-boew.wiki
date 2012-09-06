@@ -4,5 +4,5 @@ Voici quelques lignes directrices pour la création ou l’ajout de documents da
 
 # Verser tous les guides, les descriptions ou les directives pour la BOEW dans le wiki de GitHub.
 # Utiliser le langage de balisage de Mediawiki, la description des étiquettes et le formatage   [https://github.com/nricciar/wikicloth#supports ici] (en anglais seulement).
-# Suivre le [[modèle de documentation]].
+# Suivre le [[Modèle de documentation | modèle de documentation]].
 # Fournir au moins un exemple pour chaque attribut, thème ou élément de la BOEW. D’autres exemples doivent être donnés pour chaque paramètre ou option. 
