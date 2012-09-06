@@ -1,4 +1,5 @@
-h2. WET Project Wiki
+''[[en français | Accueil]]''
+==WET Project Wiki==
 
 * "Sub projects":https://github.com/wet-boew/wet-boew/wiki/Sub-projects
 * "Proposed changes from v2.x to v3.x":https://github.com/wet-boew/wet-boew/wiki/Proposed-changes-from-v2.x-to-v3.x
