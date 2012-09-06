@@ -11,9 +11,12 @@ __TOC__
 ===Overview===
 * [[Sub projects]]
 * [[Creating Documentation]]
-===[[Getting Started with WET]]===
-====[[Implementing WET]]====
-====[[Developing for WET]]====
+===Getting Started===
+* [[Getting Started with WET]]
+====Implementation====
+* [[Implementing WET]]
+====Development====
+* [[Developing for WET]]
 ===Technical Documentation===
 ====Core Framework====
 ====Components====
