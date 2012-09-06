@@ -1,4 +1,4 @@
-''[[Accueil | en français]]''
+<p align="right" >''[[Accueil | français]]''</p>
 ==WET Project Wiki==
 
 * "Sub projects":https://github.com/wet-boew/wet-boew/wiki/Sub-projects
