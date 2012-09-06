@@ -1,4 +1,4 @@
-''[[en français | Accueil]]''
+''[[en français | /Accueil]]''
 ==WET Project Wiki==
 
 * "Sub projects":https://github.com/wet-boew/wet-boew/wiki/Sub-projects
