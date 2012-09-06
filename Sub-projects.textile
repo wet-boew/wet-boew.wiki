@@ -15,7 +15,7 @@ h2. Plugins and widgets
 |Checkbox list enhancement|||
 |Coda slider||Merging into tabbed interface|
 |Customizable interface|||
-|Feedback form|"@pjackson28":https://github.com/pjackson28||
+|"Feedback form":https://github.com/wet-boew/wet-boew/wiki/Feedback-form|"@pjackson28":https://github.com/pjackson28||
 |Filterable content|"@matty-tee":https://github.com/matty-tee||
 |Floating toolbar|||
 |Form enhancement|"@duboisp":https://github.com/duboisp||
