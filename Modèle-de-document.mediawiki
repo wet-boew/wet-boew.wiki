@@ -1,3 +1,4 @@
+<p align="right">''[[ Documentation Example Template | english]]''</p>
 * description/introduction d’une ligne
 
 ==Contexte==
