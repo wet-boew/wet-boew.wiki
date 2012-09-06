@@ -55,10 +55,10 @@ The working examples are located [[here | http://wet-boew.github.com/wet-boew/de
 	    <source src="http://www.archive.org/download/RideOfTheValkyries/ride_of_the_valkyries_2.mp3" type="audio/mp3">
 	</audio>
 </div>
-</pre>
+</pre> 
 
 ==Development==
-'''Branch:''' [[https://github.com/wet-boew/wet-boew/tree/feature-multimedia-player]]
+'''Branch:''' [[https://github.com/wet-boew/wet-boew/tree/feature-multimedia-player feature-multimedia-player]]
 
 The multimedia player is dependant on the progress bar polyfill.
 
