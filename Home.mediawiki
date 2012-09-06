@@ -1,14 +1,14 @@
 <p align="right" >''[[Accueil | français]]''</p>
 ==WET Project Wiki==
 
-* "Sub projects":https://github.com/wet-boew/wet-boew/wiki/Sub-projects
-* "Proposed changes from v2.x to v3.x":https://github.com/wet-boew/wet-boew/wiki/Proposed-changes-from-v2.x-to-v3.x
-* "Changes to class and id names from v2.3 to v3.0":https://github.com/wet-boew/wet-boew/wiki/Changes-to-class-and-id-names-from-v2.3-to-v3.0
-* "Sub project testing schedule (v3.0)":https://github.com/wet-boew/wet-boew/wiki/Sub-project-testing-schedule-(v3.0)
-* "Brainstorming new WxT components":https://github.com/wet-boew/wet-boew/wiki/WxT-Brainstorming-Session---new-components
-* "Terms and conditions":http://www.tbs.gc.ca/ws-nw/wet-boew/terms
-* "Creating Documentation":https://github.com/wet-boew/wet-boew/wiki/Creating-Documentation
-* "Getting Started with WET":https://github.com/wet-boew/wet-boew/wiki/Getting-Started-with-WET
+* [[ Sub-projects | Sub projects]]
+* [[Proposed-changes-from-v2.x-to-v3.x | Proposed changes from v2.x to v3.x ]]
+* [[Changes-to-class-and-id-names-from-v2.3-to-v3.0 | Changes to class and id names from v2.3 to v3.0 ]]
+* [[Sub-project-testing-schedule-(v3.0) | Sub project testing schedule (v3.0)]]
+* [[WxT-Brainstorming-Session---new-components | Brainstorming new WxT components]]
+* [[http://www.tbs.gc.ca/ws-nw/wet-boew/terms | Terms and conditions]]
+* [[Creating-Documentation |Creating Documentation]]
+* [[Getting-Started-with-WET |Getting Started with WET]]
 
 h2. Events
 * "WET Discovery Day":https://github.com/wet-boew/wet-boew/wiki/WET-Discovery-Day
