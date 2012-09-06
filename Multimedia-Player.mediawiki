@@ -47,7 +47,7 @@ The working examples are located [[here | http://wet-boew.github.com/wet-boew/de
 </pre>
 
 =====Audio=====
-''[http://wet-boew.github.com/wet-boew/demos/multimedia/multimedia-audio-eng.html Audio Examples]''
+''[http://wet-boew.github.com/wet-boew/demos/multimedia/multimedia-audio-eng.html Audio Example]''
 <pre>
 <div class="wet-boew-multimedia span-4">
 	<audio title="Audio Example">
