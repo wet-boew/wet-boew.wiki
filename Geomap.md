@@ -1,5 +1,4 @@
 
-<p align="right">''[[ Link to French Page | français]]''</p>
 # Overview
 This feature adds a Web map to your page through a simple wrapper for OpenLayers (http://www.openlayers.org/). Anything that is possible with OpenLayers, is also possible with the Geomap feature.
 
