@@ -1,5 +1,4 @@
-
-<p align="right">''[[ Link to French Page | français]]''</p>
+<p align="right">''[[Notes de bas de page accessibles | français]]''</p>
 This feature provides a consistent, accessible way of handling footnotes across websites.
 
 ==Background==
