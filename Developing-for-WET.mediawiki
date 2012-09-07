@@ -59,7 +59,7 @@ You can see the progress of the build below your code view in the Console window
 
 The build will download several files during the first build so those behind restrictive firewalls may encounter issues.
 
-You will need to set your proxy information in the ANT_OPTS environmental variable. See the [Ant Proxy manual](http://ant.apache.org/manual/proxy.html) for further information.
+You will need to set your proxy information in the ANT_OPTS environmental variable. See the Ant Proxy manual (http://ant.apache.org/manual/proxy.html) for further information.
 
 * On Windows you can use the build.cmd to set the ANT_OPTS variable: 
 <code>build.cmd -Dhttp.proxyHost=PROXY -Dhttp.proxyPort=PORT</code>
