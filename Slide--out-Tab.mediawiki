@@ -5,7 +5,7 @@ This feature provides
 '''Project Lead:''' Stephane Berube ([[@berubs | https://github.com/berubs]])
 
 <pre style="color:red">
-Some content from [[here | http://wet-boew.github.com/wet-boew/demos/footnotes/footnotes-eng.html ]] put below.  Please review and edit and include examples below.
+Please add to content and include examples below.
 </pre>
 
 The Slide-out tab allows.
