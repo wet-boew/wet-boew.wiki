@@ -1,5 +1,5 @@
 <p align="right">''[[Onglet coulissant | français]]''</p>
-This feature provides ....
+This feature provides
 
 ==Background==
 '''Project Lead:''' Stephane Berube ([[@berubs | https://github.com/berubs])
