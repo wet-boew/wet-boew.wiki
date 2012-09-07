@@ -17,6 +17,8 @@ __TOC__
 * [[Implementing WET]]
 ====Development====
 * [[Developing for WET]]
+====Using GIT====
+* [[Using Github for WET]]
 ===Technical Documentation===
 ====Core Framework====
 ====Components====
