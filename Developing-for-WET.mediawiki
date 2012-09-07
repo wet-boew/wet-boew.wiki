@@ -123,9 +123,38 @@ When the plugin is finished, and the project has been built, your plugin will be
 
 '''Note 2:''' You can still create or add additional plugins that do not depend on the PE object or WET and leverage the <code>$(document).ready(function()</code>, it should not cause a conflict with WET.
 
-====Executing Plugins on Unenhanced Content===
+====Executing Plugins on Unenhanced Content====
 
 The wb_load function (<code>wb_load: function (options, finished_event)</code>)allows you to execute plugins on unenhanced content (e.g., content that was added to the page after the initial page load). It's useful to developers who want to dynamically add a tabbed interface or a multimedia player after the page has already loaded.
+
+The first parameter is an object with all the options and the second is the event name to use for the event handler (used to determine when loading has finished).
+
+Here are the options that can be included in the options object (all optional):
+Handles loading of the plugins, dependencies and polyfills
+
+#"plugins": {"plugin_name1": elms1, "plugin_name2": elms2, ...} - Names of plugins to load and elements to load them on (no longer need to specify dependencies or polyfills separately)
+#"global": [plugin_name1, plugin_name2, ...] - Names of global plugins to load
+#"deps": [dependency_name1, dependenccy_name2, ...] - Names of dependences to load
+#"poly": [polyfill_name1, polyfill_name2, ...] - Names of polyfills to load
+#"checkdom": true/false - Enable/disable checking the DOM for "wet-boew-*" triggers
+#"polycheckdom": true/false - Enable/disable checking the DOM for elements to polyfill
+
+For example, if you just want to load the tabbed interface plugin on $('.target') then you would call the following:
+<pre>
+$(document).on('my-event-name', function () {
+... do something ...
+});
+wb_load: function ({"plugins": {["tabbedinterface": $(".target")]}}, "my-event-name");
+</pre>
+
+If you just want to load a polyfill, you would just do this:
+
+<pre>
+$(document).on('my-event-name', function () {
+... do something ...
+});
+wb_load: function ({'datepicker', "my-event-name");
+</pre>
 
 ===Adding SASS/SCSS===
 ====SASS Overview====
