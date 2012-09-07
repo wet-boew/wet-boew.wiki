@@ -127,7 +127,7 @@ Although there isn't any code to change in the HTML for mobile support (what I'v
 ===Browser Support===
 WET 3.0 uses polyfills, which are essentially a way to automatically properly display pages using any browser.  It provides functionality that isn't natively available in a Web browser.  For example, polyfills will solve the issue of HTML5 tags that don't work natively on some browsers by loading JavaScript to mimic that functionality.  This means that when coding a page, you don't have to worry about certain tags not working on different browsers.
 
-===Server Configuration===
+==Server Configuration==
 WET v3.0 requires .inc to be mapped to the text/html MIME type in the server configuration for some servers to be able to support AJAXing in the the mega menu (which is done by default with WET v3.0). For example,  IIS 5 renders the MegaMenu correctly (drop-downs, down-arrow image, etc.), while IIS 7.5 does not.
 
 ==Related Pages==
