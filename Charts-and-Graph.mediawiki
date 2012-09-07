@@ -1,4 +1,3 @@
-
 <p align="right">''[[ Link to French Page | français]]''</p>
 ==Project Lead==
 '''Pierre Dubois''' - ''Industry Canada - Canadian Intellectual Property Office''
@@ -136,9 +135,6 @@ For an implementation example, please take a look at the pie chart in the comple
 
 ==Development==
 It possible to overwrite all the default setting above by using the WET setting mechanism. The variable to use is "wet_boew_charts". However the default color can not be overwritten.
-
-==FAQ==
-There is no FAQ. But if you have any question please post on the github Issues. 
 
 ==Known Issues==
 
