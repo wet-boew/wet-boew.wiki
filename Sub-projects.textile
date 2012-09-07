@@ -29,7 +29,7 @@ h2. Plugins and widgets
 |Rate this page|||
 |Session timeout|"@rlambert27":https://github.com/rlambert27||
 |Share widget|"@pjackson28":https://github.com/pjackson28||
-|Slide-out tab widget|"@berubs":https://github.com/berubs||
+|"Slide-out tab":https://github.com/wet-boew/wet-boew/wiki/Slide-out-Tab|"@berubs":https://github.com/berubs||
 |Tabbed interface|"@berubs":https://github.com/berubs||
 |Table enhancement|"@jeresiv":https://github.com/jeresiv||
 |Text highlighting|"@pjackson28":https://github.com/pjackson28||
