@@ -1,0 +1,66 @@
+<p align="right">''[[ Modèle de documentation | français]]''</p>
+
+===Purpose===
+Adds zebra stripes to ordered list, unordered list, definition list, table rows, table columns and provide visual support for the complex data table relationship.
+
+===Rationale===
+* why does it work the way it does?
+* why is it necessary?
+
+==Implementation==
+* how does a user implement this 
+* link to basic working example
+
+===Parameters/Options===
+* one line intro
+
+====First Parameter/Option====
+* description of parameter
+** range of excepted values
+** properties
+** when do we use this parameter
+** etc.
+* link to working example using parameter
+
+====Second Parameter====
+
+====... Parameter====
+
+==Development==
+* what do developers need to know?
+
+==Known Issues==
+* list any known issues with the project here, and a reason for when this will be resolved or why it will not be
+
+==Future==
+* what are the plans for this?
+** proposed changes
+** whats under-development
+** etc...
+
+==Version History==
+* description
+* link to project commit descriptions
+
+* 1.2 	2012-02-06 	
+** Added French working example
+** Cleaned up the markup in the working examples
+** Added missing CSS properties
+** Updated to the latest version of the GC Web Usability theme
+* 1.1 	2011-08-08 	
+** Updated to latest versions of the HTML5 core markup structure and the CLF 2.0 theme
+** Added support for tables with header rows
+** Replaced JavaScript-based hover effects with CSS-based hover effects
+** Added missing table elements and attributes
+** Removed the need to declare the selector in the params var
+** Corrected heading structure
+** Corrected translation errors
+* 1.0 	2010-08-09 	
+** Initial release 
+
+
+==Related Pages==
+* list of other pages inside wiki that are related to this article
+
+==References==
+* list of external links relevant to this article
