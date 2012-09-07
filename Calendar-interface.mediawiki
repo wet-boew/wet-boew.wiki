@@ -1,4 +1,4 @@
-<p align="right">''[[ Link to French Page | français]]''</p>
+<p align="right">''[[ Interface du calendrier | français]]''</p>
 * one line description/intro.
 
 ==Background==
