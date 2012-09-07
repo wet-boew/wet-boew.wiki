@@ -11,7 +11,7 @@ h2. Plugins and widgets
 |_.Sub project|_.Lead(s)|_.Description|
 |[[Accessible footnotes]]|"@EricDunsworth":https://github.com/EricDunsworth||
 |[[Calendar interface]]|"@berubs":https://github.com/berubs||
-|[[Charts and graphs]]|"@duboisp":https://github.com/duboisp|Create chart from a data table|
+|[[Charts and graph]]|"@duboisp":https://github.com/duboisp|Create chart from a data table|
 |Checkbox list enhancement||Merging into the core and CSS Grid System|
 |Coda slider||Merging into tabbed interface|
 |Customizable interface|||
@@ -20,7 +20,7 @@ h2. Plugins and widgets
 |Floating toolbar|||
 |Form enhancement|"@duboisp":https://github.com/duboisp||
 |Form validation|"@pjackson28":https://github.com/pjackson28||
-|[["Geomap"]]|"@aleciaf":https://github.com/aleciaf||
+|[[Geomap]]|"@aleciaf":https://github.com/aleciaf||
 |Lightbox effect|"@ericpoirier":https://github.com/ericpoirier||
 |Menu bar|"@pjackson28":https://github.com/pjackson28||
 |[[Multimedia player]]|"@laurentgoderre":https://github.com/laurentgoderre||
