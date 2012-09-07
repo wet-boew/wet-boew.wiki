@@ -10,27 +10,27 @@ h2. Plugins and widgets
 
 |_.Sub project|_.Lead(s)|_.Description|
 |[[Accessible footnotes]]|"@EricDunsworth":https://github.com/EricDunsworth||
-|"Calendar interface":https://github.com/wet-boew/wet-boew/wiki/Calendar-interface|"@berubs":https://github.com/berubs||
-|"Charts and graphs":https://github.com/wet-boew/wet-boew/wiki/Charts-and-Graph|"@duboisp":https://github.com/duboisp|Create chart from a data table|
+|[[Calendar interface]]|"@berubs":https://github.com/berubs||
+|[[Charts and graphs]]|"@duboisp":https://github.com/duboisp|Create chart from a data table|
 |Checkbox list enhancement||Merging into the core and CSS Grid System|
 |Coda slider||Merging into tabbed interface|
 |Customizable interface|||
-|"Feedback form":https://github.com/wet-boew/wet-boew/wiki/Feedback-form|"@pjackson28":https://github.com/pjackson28||
+|[[Feedback form]]|"@pjackson28":https://github.com/pjackson28||
 |Filterable content|"@matty-tee":https://github.com/matty-tee|WET 3.1|
 |Floating toolbar|||
 |Form enhancement|"@duboisp":https://github.com/duboisp||
 |Form validation|"@pjackson28":https://github.com/pjackson28||
-|"Geomap":https://github.com/wet-boew/wet-boew/wiki/Geomap|"@aleciaf":https://github.com/aleciaf||
+|[["Geomap"]]|"@aleciaf":https://github.com/aleciaf||
 |Lightbox effect|"@ericpoirier":https://github.com/ericpoirier||
 |Menu bar|"@pjackson28":https://github.com/pjackson28||
-|"Multimedia player":https://github.com/wet-boew/wet-boew/wiki/Multimedia-Player|"@laurentgoderre":https://github.com/laurentgoderre||
+|[[Multimedia player]]|"@laurentgoderre":https://github.com/laurentgoderre||
 |Panorama||Merging into tabbed interface|
 |Prettify (source code)|"@pjackson28":https://github.com/pjackson28||
 |Rate this page|||
 |Session timeout|"@rlambert27":https://github.com/rlambert27||
 |Share widget|"@pjackson28":https://github.com/pjackson28||
-|"Slide-out tab":https://github.com/wet-boew/wet-boew/wiki/Slide-out-Tab|"@berubs":https://github.com/berubs||
-|"Tabbed interface":https://github.com/wet-boew/wet-boew/wiki/Tabbed-Interface|"@berubs":https://github.com/berubs||
+|[[Slide-out tab]]|"@berubs":https://github.com/berubs||
+|[[Tabbed interface]]|"@berubs":https://github.com/berubs||
 |Table enhancement|"@jeresiv":https://github.com/jeresiv||
 |Text highlighting|"@pjackson28":https://github.com/pjackson28||
 |Tracked changes|"@thomasgohard":https://github.com/thomasgohard||
