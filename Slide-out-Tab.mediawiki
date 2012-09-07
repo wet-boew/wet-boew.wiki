@@ -8,10 +8,10 @@ This feature provides ....
 Some content from [[here | http://wet-boew.github.com/wet-boew/demos/footnotes/footnotes-eng.html ]] put below.  Please review and edit and include examples below.
 </pre>
 
-The Slide-out tab allows...
+The Slide-out tab allows.
 
 ===Purpose===
-The purpose of this feature is to...
+The purpose of this feature is to.
 
 ===Rationale===
 * why does it work the way it does?
