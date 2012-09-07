@@ -16,6 +16,7 @@ The purpose of this feature is to help ensure footnotes on Web pages conform to 
 ===Rationale===
 * why does it work the way it does?
 * why is it necessary?
+* when should we use it?
 
 ==Implementation==
 * how does a user implement this 
@@ -39,8 +40,6 @@ The purpose of this feature is to help ensure footnotes on Web pages conform to 
 
 ==Development==
 * what do developers need to know?
-
-==FAQ==
 
 ==Known Issues==
 
