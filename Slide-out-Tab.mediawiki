@@ -4,57 +4,74 @@ This feature provides
 ==Background==
 '''Project Lead:''' Stephane Berube ([[@berubs | https://github.com/berubs]])
 
-<pre style="color:red">
-Please add to content and include examples below.
-</pre>
-
-The Slide-out tab allows.
+This feature provides a tab at the edge of the content area that can slide out to show content.
 
 ===Purpose===
-The purpose of this feature is to.
+The purpose of this feature is to add a mechanism for providing additional content (such as a table of contents) without wasting valuable space on the page.
 
 ===Rationale===
-* why does it work the way it does?
-* why is it necessary?
-* when should we use it?
+This feature can be used on any page where using a "Table of Contents" might make sense.
 
 ==Implementation==
-* how does a user implement this 
-* link to basic working example  
+In your content, add a container with the "wet-boew-slideout" class:
 
+<pre>
+<div class="wet-boew-slideout">
+    <h2>Table of Contents</h2>
+    <ul id="list">
+        <li><a href="#">Context</a></li>
+        <li><a href="#">Technology Roadmapping &mdash; The Process</a></li>
+        <li><a href="#">Industry Structure and Overview</a></li>
+        <li><a href="http://alpha.gcwwwtemplates.tbs-sct.ircan.gc.ca/theme-clf2-nsi2/slideout-eng.html">Current page</a></li>
+        <li><a href="#">Partnerships</a></li>
+        <li><a href="#">E-commerce</a></li>
+        <li><a href="#">Marketing</a></li>
+        <li><a href="#">Productivity</a></li>
+    </ul>
+</div>
+</pre>
+
+* [[Working example | http://wet-boew.github.com/wet-boew/demos/slideout/slideout-eng.html]]
 
 ===Parameters/Options===
-* one line intro
+To change the images used in the tab, you can use the following parameters in the "data-wet-boew" attribute of the above container.
 
-====First Parameter/Option====
-* description of parameter
-** range of excepted values
-** properties
-** when do we use this parameter
-** etc.
-* link to working example using parameter
+====imgShow====
+Contains the properties of the image used when the slide out panel is closed.
 
-====Second Parameter====
+=====Properties=====
+'''src:''' ''string''<br />
+URI of the image to display when the slide out panel is closed.
 
-====... Parameter====
+'''height:''' ''integer''<br />
+Height (in pixels) of the image referenced with imgShow.path<br />
+Defaults to '147' which is the height of the default image
+
+'''width:''' ''integer''<br />
+Width (in pixels) of the image referenced with imgShow.path<br />
+Defaults to '30' which is the width of the default image
+
+'''alt:''' ''string''<br />
+Text to place in the "alt" attribute of the image called by 'imgShow'.<br />
+Defaults to 'Show table of contents' on English pages and 'Afficher la table des matières' on French pages.
+
+====imgHide====
+Contains the properties of the image used when the slide out panel is opened.
+
+It has the same properties as "imgShow" above.
 
 ==Development==
-* what do developers need to know?
+The code for the slide out tab is located in several places within the source folder of WET: 
+
+* [[js/workers/slideout.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/workers/slideout.js]] - contains the javascript code for the slide out tab
+* [[js/sass/slideout.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/slideout.scss]] - contains the css for the slide out tab
+* [[js/sass/slideout-ie7.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/slideout-ie7.scss]] - contains the ie7 specific css for the slide out tab
 
 ==Known Issues==
+There are no known issues at this point in time. 
 
 ==Future==
-* what are the plans for this?
-** proposed changes
-** whats under-development
-** etc...
+Feel free to suggest feature/enhancements in the [[issue tracker | https://github.com/wet-boew/wet-boew/issues]].
 
 ==Version History==
-* description
-* link to project commit descriptions
-
-==Related Pages==
-* list of other pages inside wiki that are related to this article
-
-==References==
-* list of external links relevant to this article
+[[slideout.js|https://github.com/wet-boew/wet-boew/blob/master/src/js/workers/slideout.js]]
