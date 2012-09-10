@@ -11,6 +11,7 @@
 * why does it work the way it does?
 * why is it necessary?
 * when should we use it?
+* when should we not use it?
 
 ==Implementation==
 * how does a user implement this 
