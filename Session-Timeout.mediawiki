@@ -1,0 +1,61 @@
+<p align="right">''[[Expiration de la session | français]]''</p>
+This feature provides a consistent, accessible way of handling footnotes across websites.
+
+==Background==
+'''Project Lead:''' Roch Lambert ([[@rlamber27 | https://github.com/rlambert27]])
+
+<pre style="color:red">
+Some content from [[here | http://wet-boew.github.com/wet-boew/demos/footnotes/footnotes-eng.html ]] and 
+[[here | http://wet-boew.github.com/wet-boew/demos/footnotes/footnotes-eng.html ]] put below.  Please review and edit and include examples below.
+</pre>
+
+Accessible footnotes allows developers to easily embed footnotes into their Web pages, and helps to achieve WCAG 2.0 compliance when providing such footnotes. 
+
+===Purpose===
+The purpose of this feature is to help ensure footnotes on Web pages conform to WCAG 2.0 requirements.  The main concept behind this solution is to place footnotes in a definition list, within a dedicated section
+
+===Rationale===
+* why does it work the way it does?
+* why is it necessary?
+* when should we use it?
+
+==Implementation==
+* how does a user implement this 
+* link to basic working example  
+
+
+===Parameters/Options===
+* one line intro
+
+====First Parameter/Option====
+* description of parameter
+** range of excepted values
+** properties
+** when do we use this parameter
+** etc.
+* link to working example using parameter
+
+====Second Parameter====
+
+====... Parameter====
+
+==Development==
+* what do developers need to know?
+
+==Known Issues==
+
+==Future==
+* what are the plans for this?
+** proposed changes
+** whats under-development
+** etc...
+
+==Version History==
+* description
+* link to project commit descriptions
+
+==Related Pages==
+* list of other pages inside wiki that are related to this article
+
+==References==
+* list of external links relevant to this article
