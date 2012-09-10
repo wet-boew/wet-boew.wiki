@@ -2,5 +2,27 @@
 Cette fonctionnalité offre un lecteur multimédia qui permet d’intégrer dans des pages Web des fichiers vidéo et audio accessibles. 
 ==Contexte== 
 '''Responsable de projet :''' Laurent Goderre ([[@LaurentGoderre | https://www.github.com/LaurentGoderre]])
-Ce lecteur multimédia permet aux concepteurs d’intégrer facilement des fichiers audio ou vidéo dans leurs pages Web, en plus de les aider à assurer la conformité aux WCAG 2.0. Il améliore les balises HTML5 <code>video</code> et <code>audio</code> et fournit un script polyfill qui permet d’utiliser le lecteur Flash pour les navigateurs qui ne prennent pas en charge les balises susmentionnées. 
 
+Ce lecteur multimédia permet aux concepteurs d’intégrer facilement des fichiers audio ou vidéo dans leurs pages Web, en plus de les aider à assurer la conformité aux WCAG 2.0. Il améliore les balises HTML5 <code>video</code> et <code>audio</code> et fournit un script polyfill qui permet d’utiliser le lecteur Flash pour les navigateurs qui ne prennent pas en charge les balises susmentionnées. 
+===Objet===
+Le but de cette fonctionnalité est d’aider les utilisateurs à s’assurer que les fichiers vidéo et audio intégrés dans leurs sites Web respectent les exigences des WCAG 2.0. 
+===Justification===
+Il n’existe actuellement aucun module d’extension pour lecteur multimédia qui permet l’accessibilité complète à partir d’un clavier : en effet, il faut une souris pour accéder à une partie, voir à la plupart des fonctions des lecteurs vidéo. Le lecteur multimédia BOEW (Boîte à outils de l’expérience Web) permet à l’utilisateur de sélectionner toutes ses fonctions à l’aide de la touche de tabulation et de les activer en appuyant sur Entrée. 
+==Mise en œuvre==
+Ce lecteur multimédia est simple à mettre en œuvre et à utiliser; il ne nécessite l’utilisation que de quelques balises HTML5 et du lien vers la source multimédia à intégrer. 
+===Formats de fichiers multimédias===
+Ce lecteur multimédia prend en charge plusieurs formats de fichiers, indiqués ci-dessous. Toutefois, nous vous recommandons de fournir les fichiers vidéo au moins dans le format MPEG4 (à l’aide des codecs H264 et AAC), afin que n’importe qui puisse les écouter : tous les lecteurs pour appareil mobile ainsi que la plupart des navigateurs Web sont en mesure de lire ce type de fichier. Nous vous recommandons également d’accompagner les fichiers MPEG4 d’une version en format WebM (à l’aide du codec VP8), afin de tirer profit de la prise en charge native des navigateurs, comme FireFox. 
+====Formats compatibles====
+* '''Vidéo :''' MPEG4 (H264+AAC), WebM(VP8)
+* '''Audio :''' MP3, Ogg Vorbis
+* '''Sous-titres :''' TTML, HTML5 Data
+===Éléments requis===
+# Il faut placer chaque fichier multimédia dans son propre élément <code>div</code> en utilisant la classe « wet-boew-multimedia » : <pre><div class="wet-boew-multimedia"></pre>
+# Chaque conteneur doit contenir une balise <video> ou <audio>.
+# La balise <video> ou <audio> doit contenir au moins une balise <source> comprenant un lien vers la source multimédia : 
+<source src="http://31591.vws.magma.ca/sct-tbs/wet-boew/demo-eng.mp4" type="video/mp4">
+Remarque : Vous pouvez indiquer plus d’une source pour le vidéo : le lecteur lit simplement la première qui fonctionne (c.-à-d. qui est accessible, compatible, etc.)
+4.	Finalement, vous devez inclure la balise <track> lorsque vous utilisez celle <video>, car elle fournit les sous-titres associés à la vidéo : 
+<track kind="captions" data-type="text/html" src="mediaplayer-transcript_captions-eng.html"></track>
+Remarque : Lorsque vous utilisez la balise <audio>, vous devez inclure sur la page un lien vers une transcription du fichier audio en question.
+Ce lecteur multimédia prend en charge deux formats de sous-titres qui dépendent de la propriété « data-type ». Il s’agit des formats suivants : application/ttml+xml, spécifié par le W3C et text/html, conçu pour la BOEW.
