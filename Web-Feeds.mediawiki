@@ -1,0 +1,58 @@
+<p align="right">''[[Gadget des fils de syndication | français]]''</p>
+This feature provides
+
+==Background==
+'''Project Lead:''' Mario Bonito ([[@masterbee | https://github.com/masterbee]])
+
+<pre style="color:red">
+Some content from [[here | http://wet-boew.github.com/wet-boew/demos/webfeeds/webfeeds-eng.html ]] put below.  Please review and edit and include examples below.
+</pre>
+
+===Purpose===
+The purpose of this feature is to 
+
+===Rationale===
+* why does it work the way it does?
+* why is it necessary?
+* when should we use it?
+
+==Implementation==
+* how does a user implement this 
+* link to basic working example  
+
+
+===Parameters/Options===
+* one line intro
+
+====First Parameter/Option====
+* description of parameter
+** range of excepted values
+** properties
+** when do we use this parameter
+** etc.
+* link to working example using parameter
+
+====Second Parameter====
+
+====... Parameter====
+
+==Development==
+* what do developers need to know?
+
+==Known Issues==
+
+==Future==
+* what are the plans for this?
+** proposed changes
+** whats under-development
+** etc...
+
+==Version History==
+* description
+* link to project commit descriptions
+
+==Related Pages==
+* list of other pages inside wiki that are related to this article
+
+==References==
+* list of external links relevant to this article
