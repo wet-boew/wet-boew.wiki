@@ -2,7 +2,7 @@
 * one line description/intro.
 
 <pre style="color:red">
-Content from [[here | http://wet-boew.github.com/wet-boew/demos/feedback/feedback-eng.html ]] should be put below.  Please add content and include examples below.
+ Please add content and include examples below.
 </pre>
 
 ==Background==
