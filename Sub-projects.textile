@@ -21,7 +21,7 @@ h2. Plugins and widgets
 |Form enhancement|"@duboisp":https://github.com/duboisp||
 |[[Form Validation]]|"@pjackson28":https://github.com/pjackson28||
 |[[Geomap]]|"@aleciaf":https://github.com/aleciaf||
-|Lightbox effect|"@ericpoirier":https://github.com/ericpoirier||
+|[[Lightbox]]|"@ericpoirier":https://github.com/ericpoirier||
 |Menu bar|"@pjackson28":https://github.com/pjackson28||
 |[[Multimedia player]]|"@laurentgoderre":https://github.com/laurentgoderre||
 |Panorama||Merging into tabbed interface|
