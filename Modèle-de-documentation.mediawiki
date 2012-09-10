@@ -11,6 +11,7 @@
 * description du fonctionnement
 * explication du besoin
 * quand doit-on l'utiliser?
+* quand ne pas l'utiliser?
 
 ==Mise en œuvre==
 * description de la mise en œuvre pour l’utilisateur
