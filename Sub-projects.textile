@@ -27,7 +27,7 @@ h2. Plugins and widgets
 |Panorama||Merging into tabbed interface|
 |Prettify (source code)|"@pjackson28":https://github.com/pjackson28||
 |Rate this page|||
-|Session timeout|"@rlambert27":https://github.com/rlambert27||
+|[[Session Timeout]]|"@rlambert27":https://github.com/rlambert27||
 |Share widget|"@pjackson28":https://github.com/pjackson28||
 |[[Slide-out tab]]|"@berubs":https://github.com/berubs||
 |[[Tabbed interface]]|"@berubs":https://github.com/berubs||
