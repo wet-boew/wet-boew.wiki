@@ -34,7 +34,7 @@ h2. Plugins and widgets
 |Table enhancement|"@jeresiv":https://github.com/jeresiv||
 |Text highlighting|"@pjackson28":https://github.com/pjackson28||
 |Tracked changes|"@thomasgohard":https://github.com/thomasgohard||
-|Web feeds widget|"@masterbee":https://github.com/masterbee||
+|[[Web Feeds]]|"@masterbee":https://github.com/masterbee||
 |Zebra striping|"@duboisp":https://github.com/duboisp||
 
 h2. HTML5 polyfills
