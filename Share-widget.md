@@ -1,8 +1,9 @@
 <p align="right">''[[Gadget de partage | français]]''</p>
+
 This feature facilitates sharing web content on social media platforms.
 
 ==Background==
-'''Project Lead:''' Mario Bonito ([[@pjackson28 | https://github.com/pjackson28]])
+'''Project Lead:''' Paul Jackson ([[@pjackson28 | https://github.com/pjackson28]])
 
 <pre style="color:red">
 Some content from [[here | http://wet-boew.github.com/wet-boew/demos/share/share-eng.html ]] put below.  Please review and edit and include examples below.
