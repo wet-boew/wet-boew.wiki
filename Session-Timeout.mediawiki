@@ -1,5 +1,5 @@
 <p align="right">''[[Expiration de la session | français]]''</p>
-This feature provides a consistent, accessible way of handling footnotes across websites.
+This feature provides 
 
 ==Background==
 '''Project Lead:''' Roch Lambert ([[@rlamber27 | https://github.com/rlambert27]])
@@ -8,10 +8,9 @@ This feature provides a consistent, accessible way of handling footnotes across 
 Some content from [[here | http://wet-boew.github.com/wet-boew/demos/sessiontimeout/sessiontimeout-eng.html ]] put below.  Please review and edit and include examples below.
 </pre>
 
-Accessible footnotes allows developers to easily embed footnotes into their Web pages, and helps to achieve WCAG 2.0 compliance when providing such footnotes. 
 
 ===Purpose===
-The purpose of this feature is to help ensure footnotes on Web pages conform to WCAG 2.0 requirements.  The main concept behind this solution is to place footnotes in a definition list, within a dedicated section
+The purpose of this feature is to 
 
 ===Rationale===
 * why does it work the way it does?
