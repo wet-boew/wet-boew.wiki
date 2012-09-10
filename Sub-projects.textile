@@ -19,7 +19,7 @@ h2. Plugins and widgets
 |Filterable content|"@matty-tee":https://github.com/matty-tee|WET 3.1|
 |Floating toolbar|||
 |Form enhancement|"@duboisp":https://github.com/duboisp||
-|Form validation|"@pjackson28":https://github.com/pjackson28||
+|Form Validation|"@pjackson28":https://github.com/pjackson28||
 |[[Geomap]]|"@aleciaf":https://github.com/aleciaf||
 |Lightbox effect|"@ericpoirier":https://github.com/ericpoirier||
 |Menu bar|"@pjackson28":https://github.com/pjackson28||
