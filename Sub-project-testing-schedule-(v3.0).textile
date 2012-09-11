@@ -35,4 +35,3 @@ p. Starting dates for core working group testing of the WET v3.0 sub-projects.
 |Drupal variant|
 |Session timeout|
 |September 10, 2012|Mathematical/scientific formula display|
-|WET v3.0|Floating toolbar|
