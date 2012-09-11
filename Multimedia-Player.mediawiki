@@ -81,5 +81,5 @@ Requested features and options that will be added in future patches:
 [https://github.com/wet-boew/wet-boew/commits/master/src/js/workers/multimedia.js Multimedia.js] 
 
 ==Related Pages==
-* [[Multimedia Player Caption Format | https://github.com/wet-boew/wet-boew/wiki/Multimedia-Player-Caption-Format]]
+* [[Multimedia Player Caption Format]]
 * Progress Bar Polyfill ''coming soon''
