@@ -28,11 +28,49 @@ Ce lecteur multimédia prend en charge plusieurs formats de fichiers, indiqués 
 Les exemples fonctionnels se trouvent ici. 
 
 =====Vidéo=====
-[Lien] vers l’exemple de vidéo bientôt disponible. 
+''[Lien] vers l’exemple de vidéo bientôt disponible. ''
 <pre><div class="wet-boew-multimedia span-4">
 	<video width="480" height="270" poster="http://31591.vws.magma.ca/sct-tbs/wet-boew/thumbnail.png" title="Exemple de vidéo">
-	 <source src="http://31591.vws.magma.ca/sct-tbs/wet-boew/demo-eng.webm" type="video/webm">
-	 <source src="http://31591.vws.magma.ca/sct-tbs/wet-boew/demo-eng.mp4" type="video/mp4">
-	 <track kind="captions" data-type="text/html" src="mediaplayer-transcript_captions-eng.html"></track>
+		<source src="http://31591.vws.magma.ca/sct-tbs/wet-boew/demo-eng.webm" type="video/webm">
+		<source src="http://31591.vws.magma.ca/sct-tbs/wet-boew/demo-eng.mp4" type="video/mp4">
+		<track kind="captions" data-type="text/html" src="mediaplayer-transcript_captions-eng.html"></track>
 	</video>
 </div></pre>
+
+=====Audio=====
+''[Lien] vers l’exemple de fichier audio bientôt disponible.'' 
+<pre><div class="wet-boew-multimedia span-4">
+	<audio title="Exemple de fichier audio">
+		<source src="http://www.archive.org/download/RideOfTheValkyries/ride_of_the_valkyries.ogg" type="audio/ogg">
+		<source src="http://www.archive.org/download/RideOfTheValkyries/ride_of_the_valkyries_2.mp3" type="audio/mp3">
+	</audio>
+</div></pre>
+
+==Développement==
+'''Direction générale :''' [[feature-multimedia-player ]]
+
+Le lecteur multimédia dépend du script polyfill de barre de progression. 
+
+Le code pour ce lecteur multimédia se trouve à plusieurs endroits dans le répertoire '''source''' de la BOEW : 
+* js/workers/multimedia.js : contient le code JavaScript du lecteur multimédia;
+* js/sass/multimedia.scss : contient le fichier css du lecteur multimédia;
+* js/sass/multimedia-ie7.scss : contient le fichier css particulier à IE7 du lecteur multimédia;
+* js/bin/multimedia.swf : contient le lecteur Flash de secours utilisé lorsque le navigateur Web n’offre pas la prise en charge native du format de vidéo employé. <br/>'''Remarque :''' Le code pour ce lecteur Flash de secours est accessible à partir du référentiel suivant : wet-boew-multimedia-fallback.
+
+
+==Problèmes connus==
+Il n’existe actuellement aucun problème connu. 
+
+==À venir==
+Les options et fonctionnalités demandées seront ajoutées dans des mises à jour à venir : 
+* le contrôle du volume;
+* l’affichage plein écran;
+* l’indicateur de chargement.
+
+
+==Historique des versions==
+https://github.com/wet-boew/wet-boew/commits/master/src/js/workers/multimedia.js 
+
+==Pages connexes==
+* Format des sous-titres pour le lecteur multimédia
+* À venir : script polyfill de barre de progression 
