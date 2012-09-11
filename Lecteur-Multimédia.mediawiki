@@ -72,5 +72,5 @@ Les options et fonctionnalités demandées seront ajoutées dans des mises à jo
 https://github.com/wet-boew/wet-boew/commits/master/src/js/workers/multimedia.js 
 
 ==Pages connexes==
-* Format des sous-titres pour le lecteur multimédia
+* [[Format des sous-titres pour le lecteur multimédia]]
 * À venir : script polyfill de barre de progression 
