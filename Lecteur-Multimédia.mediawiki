@@ -47,7 +47,7 @@ Les exemples fonctionnels se trouvent ici.
 </div></pre>
 
 ==Développement==
-'''Direction générale :''' [[feature-multimedia-player ]]
+'''Direction générale :''' [https://github.com/wet-boew/wet-boew/tree/feature-multimedia-player feature-multimedia-player]
 
 Le lecteur multimédia dépend du script polyfill de barre de progression. 
 
