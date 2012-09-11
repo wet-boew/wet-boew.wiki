@@ -17,7 +17,6 @@ h2. Plugins and widgets
 |Customizable interface|||
 |[[Feedback form]]|"@pjackson28":https://github.com/pjackson28||
 |Filterable content|"@matty-tee":https://github.com/matty-tee|WET 3.1|
-|Floating toolbar|||
 |Form enhancement|"@duboisp":https://github.com/duboisp||
 |[[Form Validation]]|"@pjackson28":https://github.com/pjackson28||
 |[[Geomap]]|"@aleciaf":https://github.com/aleciaf||
