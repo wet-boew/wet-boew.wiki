@@ -52,10 +52,10 @@ Les exemples fonctionnels se trouvent ici.
 Le lecteur multimédia dépend du script polyfill de barre de progression. 
 
 Le code pour ce lecteur multimédia se trouve à plusieurs endroits dans le répertoire '''source''' de la BOEW : 
-* js/workers/multimedia.js : contient le code JavaScript du lecteur multimédia;
-* js/sass/multimedia.scss : contient le fichier css du lecteur multimédia;
-* js/sass/multimedia-ie7.scss : contient le fichier css particulier à IE7 du lecteur multimédia;
-* js/bin/multimedia.swf : contient le lecteur Flash de secours utilisé lorsque le navigateur Web n’offre pas la prise en charge native du format de vidéo employé. <br/>'''Remarque :''' Le code pour ce lecteur Flash de secours est accessible à partir du référentiel suivant : wet-boew-multimedia-fallback.
+* [[js/workers/multimedia.js | https://github.com/wet-boew/wet-boew/blob/feature-multimedia-player/src/js/workers/multimedia.js]] : contient le code JavaScript du lecteur multimédia;
+* [[js/sass/multimedia.scss | https://github.com/wet-boew/wet-boew/blob/feature-multimedia-player/src/js/sass/multimedia.scss]] : contient le fichier css du lecteur multimédia;
+* [[js/sass/multimedia-ie7.scss | https://github.com/wet-boew/wet-boew/blob/feature-multimedia-player/src/js/sass/multimedia-ie7.scss]] : contient le fichier css particulier à IE7 du lecteur multimédia;
+* [[js/bin/multimedia.swf | https://github.com/wet-boew/wet-boew/tree/feature-multimedia-player/src/js/bin]] : contient le lecteur Flash de secours utilisé lorsque le navigateur Web n’offre pas la prise en charge native du format de vidéo employé. <br/>'''Remarque :''' Le code pour ce lecteur Flash de secours est accessible à partir du référentiel suivant : wet-boew-multimedia-fallback.
 
 
 ==Problèmes connus==
