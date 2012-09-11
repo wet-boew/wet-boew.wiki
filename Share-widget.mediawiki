@@ -21,9 +21,9 @@ Use on specific content that you want users to share or that users would find us
 Rather than automatically including the share button on every page of your site, think about users and when and where they may want to take a call to action to digg, share, tweet or follow. A well designed site will facilitate a 'frictionless' experience for the user where they would otherwise have to copy and paste. (Source).
 
 ====Do not use when====
-*The page does not contain useful content (i.e.: Splash page)
-*The page does not have a unique URL. Sharing the page would send people to a different page if users clicked on the shared link.
-*Automatically on every page. 
+* The page does not contain useful content (i.e.: Splash page)
+* The page does not have a unique URL. Sharing the page would send people to a different page if users clicked on the shared link.
+* Automatically on every page. 
 
 
 ==Implementation==
