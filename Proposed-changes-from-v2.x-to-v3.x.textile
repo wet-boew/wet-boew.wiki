@@ -21,7 +21,7 @@ h2. Display enhancement features
 |*DONE:* Integrate BootStrap|
 |/2.Lightbox effect|*DONE:* Returning to active status|/2.n/a|/2.July 26, 2012|/2. In testing|
 |*DONE:* Will use ColorBox|
-|/2.Mathematical/scientific formula display|*DONE:* Returning to active status|/2.95%|/2.WET v3.0|/2.Performance issues need to be addressed.|
+|/2.Mathematical/scientific formula display|*DONE:* Returning to active status|/2.95%|/2.September 10, 2012|/2.In testing|
 |*DONE:* Will use MathJax, relying on MathJax CDN|
 |Prettify (source code)|*DONE:* Use google-code-prettify for source code syntax highlighting.|0%|July 30, 2012|In testing|
 |Progress bar|*DONE:* Use HTML5 progress element with a 3rd party progress bar polyfill|80%|August 17, 2012|In testing|
