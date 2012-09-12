@@ -13,13 +13,13 @@ This feature provides a consistent, accessible way of handling footnotes across 
 Some content from [[here | http://wet-boew.github.com/wet-boew/demos/footnotes/footnotes-eng.html ]] put below.  Please review and edit and include examples below.
 </pre>
 
-Accessible footnotes allows developers to easily embed footnotes into their Web pages, and helps to achieve WCAG 2.0 compliance when providing such footnotes. 
+Accessible footnotes allow developers to easily embed footnotes into their Web pages, and helps to achieve WCAG 2.0 compliance when providing such footnotes. 
 
 ===Purpose===
 The purpose of this feature is to help ensure footnotes on Web pages conform to WCAG 2.0 requirements.  The main concept behind this solution is to place footnotes in a definition list, within a dedicated section. A supporting plugin is used to enhance navigation, automatically add-in certain ARIA roles, and assist with IE7 support.
 
 ===Rationale===
-
+The rationale for this feature is to provide a consistent, accessible means of implementing footnotes throughout Web sites.
 
 * why does it work the way it does?
 * why is it necessary?
@@ -56,12 +56,16 @@ This section explains how to set-up a dedicated footnotes section.
 
 Use the following code as a basis to create the section:
 
+'''Temp Note: Move <code><section></code> tags under this spot in working example pages.'''
+
 <pre>
 <div class="wet-boew-footnotes" role="note">
-	<h2 id="fnb" class="wb-invisible">Footnotes</h2>
-	<dl>
-		<!--PLACE FOOTNOTES HERE-- >
-	</dl>
+	<section>
+		<h2 id="fnb" class="wb-invisible">Footnotes</h2>
+		<dl>
+			<!<!---->--PLACE FOOTNOTES HERE-<!---->->
+		</dl>
+	</section>
 </div>
 </pre>
 
@@ -75,11 +79,11 @@ This is a footnote that is referenced only once within a given page's content.
 Use the following code as a basis to create a standard footnote:
 
 <pre>
-		<dt>Footnote 1</dt>
-		<dd id="fnb1">
-			<p>Example of a standard footnote.</p>
-			<p class="float-left"><a href="#fnb1-ref"><span class="wb-invisible">Return to footnote </span>1<span class="wb-invisible"> referrer</span></a></p>
-		</dd>
+<dt>Footnote 1</dt>
+<dd id="fnb1">
+	<p>Example of a standard footnote.</p>
+	<p class="float-left"><a href="#fnb1-ref"><span class="wb-invisible">Return to footnote </span>1<span class="wb-invisible"> referrer</span></a></p>
+</dd>
 </pre>
 
 ====Multi-referenced Footnote====
@@ -89,11 +93,11 @@ This is a footnote that is referenced two or more times within a given page's co
 Use the following code as a basis to create a footnote that can be referenced by multiple pieces of content:
 
 <pre>
-		<dt>Footnote 2</dt>
-		<dd id="fnb2">
-			<p>Example of a footnote being referenced by multiple pieces of content.</p>
-			<p class="float-left"><a href="#fnb2a-ref"><span class="wb-invisible">Return to <span>first</span> footnote </span>2<span class="wb-invisible"> referrer</span></a></p>
-		</dd>
+<dt>Footnote 2</dt>
+<dd id="fnb2">
+	<p>Example of a footnote being referenced by multiple pieces of content.</p>
+	<p class="float-left"><a href="#fnb2a-ref"><span class="wb-invisible">Return to <span>first</span> footnote </span>2<span class="wb-invisible"> referrer</span></a></p>
+</dd>
 </pre>
 
 '''Note 1:''' The HREF attributes of return links in multi-referenced footnotes should always contain an "a" after the footnote number (e.g. <code>href="#fnb2a-ref"</code>).
@@ -107,67 +111,63 @@ Footnotes containing two or more paragraphs are supported. They can take the for
 Use the following code as a basis to create a footnote containing multiple paragraphs:
 
 <pre>
-		<dt>Footnote 3</dt>
-		<dd id="fnb3">
-			<p>Example of a footnote containing multiple paragraphs (first paragraph).</p>
-			<p>Example of a footnote containing multiple paragraphs (second paragraph).</p>
-			<p>Example of a footnote containing multiple paragraphs (third paragraph).</p>
-			<p class="float-left"><a href="#fnb3-ref"><span class="wb-invisible">Return to footnote </span>3<span class="wb-invisible"> referrer</span></a></p>
-		</dd>
+<dt>Footnote 3</dt>
+<dd id="fnb3">
+	<p>Example of a footnote containing multiple paragraphs (first paragraph).</p>
+	<p>Example of a footnote containing multiple paragraphs (second paragraph).</p>
+	<p>Example of a footnote containing multiple paragraphs (third paragraph).</p>
+	<p class="float-left"><a href="#fnb3-ref"><span class="wb-invisible">Return to footnote </span>3<span class="wb-invisible"> referrer</span></a></p>
+</dd>
 </pre>
 
 ===Migrating from WET 2.x to WET 3.x===
 If a WET 2.x implementation of this sub-project is migrated into WET 3.x, the following HTML mark-up changes should be implemented:
+
 * ID attributes of footnote links are no longer placed on <code><a></code> elements; they should be now be placed on <code><sup></code> elements (as of v1.01 in WET 2.3)
-* Footnote links... (retailor first item into something that starts with this)
-* Footnotes section's class name has changed from "footnotes-container" to "wet-boew-footnotes"
+* Footnotes section's class name has changed from <code>footnotes-container</code> to <code>wet-boew-footnotes</code>
+* Please ensure a <code><section></code> element is situated directly around the footnotes section or its container
 * Footnote IDs are now defined directly on <code><dd></code> elements (instead of <code><dt></code> elements)
-* Multi-referenced footnotes now use additional nested spans around the "first" text in their hidden return links (i.e. "first" now becomes "<code><span>first</span></code>")
-* Multi-paragraph footnotes no longer require a <code><div></code> element to render properly
+* Multi-referenced footnotes now use additional nested spans around the "first" text in their hidden return links (i.e. <code>first</code> now becomes <code><span>first</span></code>)
+* Multi-paragraph footnotes no longer require a container <code><div></code> element to render properly
 
 ===Paramaters/Options===
-At this time, the footnotes plugin doesn't leverage any paramaters.
+The footnotes plugin doesn't currently leverage any paramaters at this time.
 
 ==Development==
-* what do developers need to know?
+The footnotes sub-project's source code can be found within the following files under the WET repository:
 
-===Source Code===
-The footnotes sub-project's source code can be found within the following files in the WET repository's source folder ('''temp note: ''' example pages aren't in source folder..., and possibly scrap source code section)
-
-* [[src/js/workers/footnotes.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/workers/footnotes.js]] - Contains the footnotes plugin's JavaScript code
-* [[src/js/sass/footnotes.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/footnotes.scss]] - Contains standard footnotes SCSS styles
-* [[src/js/sass/footnotes-ie7.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/footnotes-ie7.scss]] - Contains IE7-specific footnotes SCSS overrides
-* [[src/js/sass/footnotes-ie8.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/footnotes-ie8.scss]] - Contains IE8-specific footnotes SCSS overrides
-* [[demos/footnotes/footnotes-eng.html | https://github.com/wet-boew/wet-boew/blob/master/demos/footnotes/footnotes-eng.html]] - Contains English working example page's HTML code
-* [[demos/footnotes/footnotes-fra.html | https://github.com/wet-boew/wet-boew/blob/master/demos/footnotes/footnotes-fra.html]] - Contains French working example page's HTML code
+* [[Footnotes JavaScript plugin | https://github.com/wet-boew/wet-boew/blob/master/src/js/workers/footnotes.js]]
+* [[Footnotes SCSS styles | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/footnotes.scss]]
+* [[Footnotes SCSS styles for IE7 | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/footnotes-ie7.scss]]
+* [[Footnotes SCSS styles for IE8 | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/footnotes-ie8.scss]]
 
 ==Known Issues==
+The following potential issues are currently known to exist within this sub-project:
+
 * Print CSS may break in Opera (appears to be a general problem with the browser itself)
-* Dynamic return links in multi-referenced footnotes aren't currently being "reset" upon getting clicked
-* HTML mark-up may change from version to version, breaking backwards-compatibility; long-term maintenance strategies should be strongly considered...
+* HTML mark-up may change from version to version, breaking backwards-compatibility; long-term maintenance strategies should be considered
 
 ==Future==
 The following enhancements are slated to be implemented in future versions of this sub-project:
 
 * Leverage placeholder selectors in SCSS (requires SASS v2.3.0 or higher; wasn't available in WET 3.0)
 * Properly "reset" dynamic return links in multi-referenced footnotes upon getting clicked
-* Footnote content pop-up feature (tentative)
+* Fade-in/fade-out effect on highlighted footnotes (tentative)
+* Footnote "pop-up"" feature (tentative)
 
 ==Version History==
-The following consists of this sub-project's full version history in both its current (GitHub - WET 3.x and newer) and previous incarnations (IRCan - WET 2.x).
+The following consists of this sub-project's full version history in both its current (WET 3.x) and previous (WET 2.x) incarnations.
 
-===GitHub===
-The GitHub (WET 3.x and newer) commit histories of this sub-project's source files can be found below:
+===WET 3.x===
+This project's WET 3.x file commit histories can be found below:
 
-* [[src/js/workers/footnotes.js | https://github.com/wet-boew/wet-boew/commits/master/src/js/workers/footnotes.js]] - Contains the footnotes plugin's JavaScript code
-* [[src/js/sass/footnotes.scss | https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/footnotes.scss]] - Contains standard footnotes SCSS styles
-* [[src/js/sass/footnotes-ie7.scss | https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/footnotes-ie7.scss]] - Contains IE7-specific footnotes SCSS overrides
-* [[src/js/sass/footnotes-ie8.scss | https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/footnotes-ie8.scss]] - Contains IE8-specific footnotes SCSS overrides
-* [[demos/footnotes/footnotes-eng.html | https://github.com/wet-boew/wet-boew/commits/master/demos/footnotes/footnotes-eng.html]] - Contains English working example page's HTML code
-* [[demos/footnotes/footnotes-fra.html | https://github.com/wet-boew/wet-boew/commits/master/demos/footnotes/footnotes-fra.html]] - Contains French working example page's HTML code
+* [[History of footnotes JavaScript plugin | https://github.com/wet-boew/wet-boew/commits/master/src/js/workers/footnotes.js]]
+* [[History of footnotes SCSS styles | https://github.com/wet-boew/wet-boew/blob/commits/src/js/sass/footnotes.scss]]
+* [[History of footnotes SCSS styles for IE7 | https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/footnotes-ie7.scss]]
+* [[History of footnotes SCSS styles for IE8 | https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/footnotes-ie8.scss]]
 
-===IRCan===
-The following table contains an overview of this sub-project's IRCan (WET 2.x) history:
+===WET 2.x===
+The following table contains an overview of this sub-project's WET 2.x history:
 
 {|
 ! Version
