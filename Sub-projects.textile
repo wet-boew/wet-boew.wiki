@@ -71,8 +71,8 @@ h2. Documentation
 |_.Activity|_.Lead(s)|_.Description|
 |Developing for WET v3.0|"@maddydaigle":https://github.com/maddydaigle||
 |Developing with SASS/SCSS|"@sylus":https://github.com/sylus||
-|How to use/implement WET v3.0|"@jeresiv":https://github.com/jeresiv| "@MaddyDaigle":https://github.com/maddydaigle|
-|GitHub for WET v3.0|"@MaddyDaigle":https://github.com/maddydaigle|
+|How to use/implement WET v3.0|"@jeresiv":https://github.com/jeresiv "@MaddyDaigle":https://github.com/maddydaigle||
+|GitHub for WET v3.0|"@MaddyDaigle":https://github.com/maddydaigle||
 
 h2. Other
 
