@@ -8,10 +8,8 @@
 Content from [[here | http://wet-boew.github.com/wet-boew/demos/datepicker/datepicker-eng.html ]] should be put below.  Please add content and include examples below.
 </pre>
 
-* multi-line/paragraph description.
-
 ===Purpose===
-* what is the purpose of this plug-in
+The HTML5 progress allows to display the progress of a task. Because some browsers do not support this functionality natively, this polyfill emulates the same functionality using generic HTML and WAI-ARIA.
 
 ===Rationale===
 * why does it work the way it does?
