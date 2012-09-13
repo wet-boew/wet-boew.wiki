@@ -11,7 +11,6 @@ __TOC__
 
 ===Benefits===
 * Helps users to find certain words on a Web page
-* Includes a simple search form that allow users to set which words to highlight 
 * Words can be highlighted by default through the query string
 * Conforms to WCAG 2.0 AA
 * Uses WAI-ARIA to enhance accessibility
