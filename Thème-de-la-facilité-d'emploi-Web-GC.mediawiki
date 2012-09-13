@@ -1,4 +1,4 @@
-<p class="right">''[[ GC Web Usability theme | english]]''</p>
+<p align="right">''[[ GC Web Usability theme | english]]''</p>
 
 Le thème de la facilité d'emploi Web GC a été créé pour assurer la conformité à la Norme sur la facilité d'emploi des sites Web.
 
