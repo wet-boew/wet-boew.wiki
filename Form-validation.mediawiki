@@ -1,12 +1,11 @@
 <p align="right">''[[ Validation des formulaires | français]]''</p>
 
-What is the purpose of this plug-in?
+This component provides generic validation and error message handling for Web forms.
 
 __TOC__
 
 ==Overview==
 '''Project Lead:''' Paul Jackson ([[@pjackson28 | https://github.com/pjackson28]])
-* multi-line/paragraph description.
 
 ===Rationale===
 * Multiple validation methods
