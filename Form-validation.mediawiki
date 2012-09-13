@@ -21,7 +21,7 @@ __TOC__
 * Enabling only the client-side form field validation can open the door for malicious attacks on the server 
 
 === 3rd party software used by this feature ===
-* "jQuery Validation plugin":http://bassistance.de/jquery-plugins/jquery-plugin-validation/ - "MIT license":http://www.opensource.org/licenses/mit-license.php, "GPL license":http://www.gnu.org/licenses/gpl.html
+* [[jQuery Validation plugin | http://bassistance.de/jquery-plugins/jquery-plugin-validation/]] - [[MIT license | http://www.opensource.org/licenses/mit-license.php]], [[GPL license | http://www.gnu.org/licenses/gpl.html]]
 
 ==Implementation==
 * how does a user implement this 
