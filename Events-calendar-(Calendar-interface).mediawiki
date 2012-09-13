@@ -1,4 +1,4 @@
-<p align="right">''[[ Interface du calendrier | français]]''</p>
+<p align="right">''[[ Calendrier d'événements (Interface du calendrier) | français]]''</p>
 * one line description/intro.
 
 ==Background==
