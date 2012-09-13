@@ -1,6 +1,6 @@
 <p class="right">''[[ Form validation | english]]''</p>
 
-Cette composante fournit la validation générique et le soutien de message d'erreur générique pour les formulaires Web.
+Ce composant fournit la validation générique et le soutien de message d'erreur générique pour les formulaires Web.
 
 == Vue d’ensemble ==
 '''Chef du projet&#160;:''' Paul Jackson ([[@pjackson28 | https://github.com/pjackson28]])
