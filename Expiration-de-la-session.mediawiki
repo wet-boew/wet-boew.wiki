@@ -1,1 +1,18 @@
 <p align="right">''[[Session Timeout | english]]''</p>
+
+Ce composant aidera les propriétaires d'actifs Web à configurer leurs actifs avec une fonction « Expiration de la session ».
+
+== Vue d’ensemble ==
+'''Chef du projet&#160;:''' Roch Lambert ([[@rlambert27 | https://github.com/rlambert27]])
+
+=== Avantages ===
+* Les délais peuvent être ajuster dans les paramètres 
+* Conformes à WCAG 2.0 AA
+* Approche d'amélioration progressive
+
+===Utilisation recommandée===
+* Sur toutes les pages, au besoin. 
+
+===Risques possibles===
+* Fournir un délai très court peut provoquer des problèmes avec certains groupes de personnes handicapées 
+* Ne fonctionne pas si JavaScript est désactivé
