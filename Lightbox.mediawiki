@@ -7,9 +7,9 @@ Lightbox est un plugin jQuery qui vous aide à construire galerie de photos à p
 * Navigation facile dans des galeries d'images à l'aide de la souris, un écran tactile ou d'un clavier.
 
 ==Exécution==
-Chaque groupe galerie de photos et des images simples doivent être à l'intérieur de son propre <code><div></code> en utilisant la classe '''wet-boew-lightbox'''. En outre, chaque <code><img></code> éléments doivent être à l'intérieur de son propre <code><a></code>.
+Chaque groupe de galerie de photos et des éléments seul doivent être à l'intérieur de son propre <code><div></code> en utilisant la classe '''wet-boew-lightbox'''. Aussi, chaque <code><img></code> éléments doivent être à l'intérieur de leur propre <code><a></code>.
 
-Exemple:
+'''Exemple :'''
 
 <pre>
 <div class="wet-boew-lightbox">
@@ -19,17 +19,17 @@ Exemple:
 </div>
 </pre>
 
-'''Remarque :''' La classe '''lb-item''' est utilisé ici comme exemple. Ci-dessous sont les options pour mettre en œuvre l'option Lumière.
+'''Remarque :''' La classe '''lb-item''' est utilisé ici comme exemple. Ci-dessous sont les options pour mettre en œuvre le Lightbox.
 
 ==Options==
 
 ===Éléments seul===
-Pour mettre en œuvre Lightbox à une seule image/photo sur votre page, vous devez utiliser la classe lb-item sur les <code><a></code>.
+Pour mettre en œuvre Lightbox à une seule image/photo sur votre page, vous devez utiliser la classe lb-item sur les éléments <code><a></code>.
 
 <pre>
 <div class="wet-boew-lightbox">
-  <a class="lb-item" href="images/image_source.jpg" title="Alt text for the image">
-    <img src="images/image_source.jpg" alt="Alt text for the image" class="image-actual" />
+  <a class="lb-item" href="images/image_source.jpg" title="Texte alternatif pour l'image">
+    <img src="images/image_source.jpg" alt="Texte alternatif pour l'image" class="image-actual" />
   </a>
 </div>
 </pre>
@@ -37,14 +37,14 @@ Pour mettre en œuvre Lightbox à une seule image/photo sur votre page, vous dev
 Exemple : [[ici | http://wet-boew.github.com/wet-boew/demos/lightbox/lightbox-fra.html#examples1]]
 
 ===Gallerie de photos===
-Pour mettre en œuvre Lightbox à un '''groupe d'images/photos''' sur votre page dont vous avez besoin pour utiliser ce code :
+Pour mettre en œuvre Lightbox à un '''groupe d'images ou de photos''' sur votre page, vous devez utiliser la classe '''lb-item-gal''' sur l'élément <code><a></code> ainsi que la classe '''lb-gallery''' sur l'élément <code><ul></code> :
 
 <pre>
 <div class="wet-boew-lightbox">
   <ul class="lb-gallery">
     <li>
-      <a class="lb-item-gal" href="images/image_source.jpg" title="Alt text for the image">
-        <img src="images/image_source.jpg" alt="Alt text for the image" class="image-actual" />
+      <a class="lb-item-gal" href="images/image_source.jpg" title="Texte alternatif pour l'image">
+        <img src="images/image_source.jpg" alt="Texte alternatif pour l'image" class="image-actual" />
       </a>
     </li>
     <li>...</li>
@@ -56,13 +56,13 @@ Pour mettre en œuvre Lightbox à un '''groupe d'images/photos''' sur votre page
 Exemple : [[ici | http://wet-boew.github.com/wet-boew/demos/lightbox/lightbox-fra.html#examples2]]
 
 ===Gallerie de photos cachée===
-Pour mettre en œuvre Lightbox à un '''groupe d'images cachées/photos''' sur votre page dont vous avez besoin pour utiliser ce code :
+Pour mettre en œuvre Lightbox à un '''groupe d'images ou de photos cachées''' sur votre page vous devez utiliser la classe '''lb-item-gal''' sur l'élément <code><a></code> ainsi que la classe '''lb-gallery-hidden''' sur l'élément <code><ul></code> :
 <pre>
 <div class="wet-boew-lightbox">
   <ul class="lb-gallery-hidden">
     <li>
-      <a class="lb-item-gal" href="images/image_source.jpg" title="Alt text for the image">
-        <img src="images/image_source.jpg" alt="Alt text for the image" class="image-actual" />
+      <a class="lb-item-gal" href="images/image_source.jpg" title="Texte alternatif pour l'image">
+        <img src="images/image_source.jpg" alt="Texte alternatif pour l'image" class="image-actual" />
       </a>
     </li>
     <li>...</li>
