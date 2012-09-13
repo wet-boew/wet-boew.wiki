@@ -47,15 +47,22 @@ Forking is copying an existing repository to another repository under your user 
 $ git checkout -b branchname
 
 * Switch between branches using checkout. Remember that "master" is your main branch. 
+
 $ git checkout branchname
-•Once you’re finished working on your branch and are ready to combine it back into the master branch, use merge. 
-◦Make sure you checkout to the master branch if you want to merge with the master branch. 
+
+* Once you’re finished working on your branch and are ready to combine it back into the master branch, use merge. 
+ 
+**Make sure you checkout to the master branch if you want to merge with the master branch. 
+
 $ git checkout master
+
 $ git merge branchname
-•Delete the beanch using branch -d 
-◦Note: if you haven’t merged a branch, Git won’t let you delete it with this command; you’ll need to use an uppercase D in the option. 
+
+* Delete the beanch using branch -d 
+
+* Note: if you haven’t merged a branch, Git won’t let you delete it with this command; you’ll need to use an uppercase D in the option.
+ 
 $ git branch -d branchname
-Retrieved from "http://pre.pub.rcmp-grc.gc.ca/mediawiki/eng/index.php?title=GIT_Quick_Reference&oldid=5800"Side navigation (left column)
 
 ==Configure Remotes==
 
