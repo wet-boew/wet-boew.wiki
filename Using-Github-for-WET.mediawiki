@@ -100,7 +100,7 @@ Then commit your changes and add a message.
 ==Push to your fork==
 
 * You must push your changes from your local machine to your repository on GitHub's servers. Remember that "origin" is the remote that points to your forked repository on GitHub. 
-* “Master” is the branch name. You can create multiple branches, but the default is master. More on that later. 
+* "Master" is the branch name. You can create multiple branches, but the default is master. More on that later.
 
 <code>$ git push -u origin master</code>
 
