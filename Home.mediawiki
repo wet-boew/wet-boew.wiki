@@ -11,13 +11,14 @@ View the Terms and Conditions [http://www.tbs.gc.ca/ws-nw/wet-boew/terms here].
 ==Events==
 Events related to WET are listed here.
 ===Upcoming===
-* GTEC 2012 (Nov 5-8 2012)
+* [http://www.gtec.ca/ GTEC 2012] (Nov 5-8 2012)
 ===Past===
 * [[WET Discovery Day]] (August 17 2012)
 * COE Usability Discovery Day (July 19 2012)
 * [[WxT CodeFest]] (July 10, 2012)
 * [[Sub project testing schedule (v3.0)]]
 * [[WxT-Brainstorming-Session---new-components | Brainstorming new WxT components]]
+
 ==Documentation==
 ===Overview===
 * [[Sub projects]]
@@ -32,7 +33,9 @@ Events related to WET are listed here.
 ** Components
 * Themes
 * Features
+
 ==Future==
+
 ==History==
 * [[Proposed changes from v2.x to v3.x ]]
 * [[Changes to class and id names from v2.3 to v3.0 ]]
