@@ -1,4 +1,4 @@
-<p align="right">''[[ Validation des formulaires | français]]''</p>
+<p class="right">''[[ Validation des formulaires | français]]''</p>
 
 This component provides generic validation and error message handling for Web forms.
 
