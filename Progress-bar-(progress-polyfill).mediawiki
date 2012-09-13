@@ -18,19 +18,13 @@ Browsers that do not support the progress element natively ignore the progress b
 To use the polyfill, a standard progress element must be used. In cases where browser don't support the progress element, the polyfill is automatically loaded.
 
 ===Parameters/Options===
-* one line intro
+The progress bar polyfill accepts two parameters: max and value. Neither of these parameters are required. 
 
-====First Parameter/Option====
-* description of parameter
-** range of excepted values
-** properties
-** when do we use this parameter
-** etc.
-* link to working example using parameter
+====Value Parameter====
+This parameter represent the progress of the task and can be any decimal number between 0 and the max value. If the value is omitted, the progress bar is considered to be undeterminate, which means that there is no indication on the actual progress of the task.
 
-====Second Parameter====
+====Max Parameter====
 
-====... Parameter====
 
 ==Development==
 * what do developers need to know?
