@@ -26,11 +26,11 @@ Events related to WET are listed here.
 ** [[Using Github for WET]]
 ** [[Implementing WET]]
 ** [[Developing for WET]]
-===Technical Documentation===
-====Core Framework====
-====Components====
-====Themes====
-====Features====
+===Reference===
+* Core Framework
+** Components
+* Themes
+* Features
 ==Future==
 ==History==
 * [[Proposed changes from v2.x to v3.x ]]
