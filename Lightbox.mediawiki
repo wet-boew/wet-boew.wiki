@@ -1,1 +1,77 @@
 <p align="right">''[[ Light Box | english]]''</p>
+
+Lightbox est un plugin jQuery qui vous aide à construire galerie de photos à partir de photos sur une page Web.
+
+==But==
+* Affiche les images et autres contenus en utilisant le plugin ColorBox ([[http://www.jacklmoore.com/colorbox]]).
+* Navigation facile dans des galeries d'images à l'aide de la souris, un écran tactile ou d'un clavier.
+
+==Exécution==
+Chaque groupe galerie de photos et des images simples doivent être à l'intérieur de son propre <code> <div> </ code> en utilisant la classe '''wet-boew-lightbox'''. En outre, chaque <code><img></code> éléments doivent être à l'intérieur de son propre <code><a></code>.
+
+Exemple:
+
+<pre>
+<div class="wet-boew-lightbox">
+  <a class="lb-item" href="image/image_source.jpg" title="Alt text for the image">
+    <img src="image/image_source.jpg" alt="Alt text for the image">
+  </a>
+</div>
+</pre>
+
+'''Remarque :''' La classe '''lb-item''' est utilisé ici comme exemple. Ci-dessous sont les options pour mettre en œuvre l'option Lumière.
+
+==Options==
+
+===Éléments seul===
+Pour mettre en œuvre Lightbox à une seule image/photo sur votre page, vous devez utiliser la classe lb-item sur les <code><a></code>.
+
+<pre>
+<div class="wet-boew-lightbox">
+  <a class="lb-item" href="images/image_source.jpg" title="Alt text for the image">
+    <img src="images/image_source.jpg" alt="Alt text for the image" class="image-actual" />
+  </a>
+</div>
+</pre>
+
+Exemple : [[ici | http://wet-boew.github.com/wet-boew/demos/lightbox/lightbox-fra.html#examples1]]
+
+===Gallerie de photos===
+Pour mettre en œuvre Lightbox à un '''groupe d'images/photos''' sur votre page dont vous avez besoin pour utiliser ce code :
+
+<pre>
+<div class="wet-boew-lightbox">
+  <ul class="lb-gallery">
+    <li>
+      <a class="lb-item-gal" href="images/image_source.jpg" title="Alt text for the image">
+        <img src="images/image_source.jpg" alt="Alt text for the image" class="image-actual" />
+      </a>
+    </li>
+    <li>...</li>
+    <li>...</li>
+  </ul>
+</div>
+</pre>
+
+Exemple : [[ici | http://wet-boew.github.com/wet-boew/demos/lightbox/lightbox-fra.html#examples2]]
+
+===Gallerie de photos cachée===
+Pour mettre en œuvre Lightbox à un '''groupe d'images cachées/photos''' sur votre page dont vous avez besoin pour utiliser ce code :
+<pre>
+<div class="wet-boew-lightbox">
+  <ul class="lb-gallery-hidden">
+    <li>
+      <a class="lb-item-gal" href="images/image_source.jpg" title="Alt text for the image">
+        <img src="images/image_source.jpg" alt="Alt text for the image" class="image-actual" />
+      </a>
+    </li>
+    <li>...</li>
+    <li>...</li>
+  </ul>
+</div>
+</pre>
+
+Exemple : [[ici | http://wet-boew.github.com/wet-boew/demos/lightbox/lightbox-eng.html#examples3]]
+
+==Problèmes connus==
+Aucun problèmes connus pour le moment.
