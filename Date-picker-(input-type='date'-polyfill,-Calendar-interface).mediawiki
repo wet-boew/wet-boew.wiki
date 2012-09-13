@@ -1,9 +1,9 @@
-<p align="right">''[[Sélecteur de date (correctif pour l'élément progress) | français]]''</p>
+<p align="right">''[[Sélecteur de date (correctif pour input type="date", Interface du calendrier) | français]]''</p>
 * one line description/intro.
 
 ==Background==
 
-'''Project Lead:''' Laurent Goderre ([[@LaurentGoderre| https://github.com/LaurentGoderre]])
+'''Project Lead:''' Stephane Berube ([[@berubs | https://github.com/berubs]])
 
 <pre style="color:red">
 Content from [[here | http://wet-boew.github.com/wet-boew/demos/datepicker/datepicker-eng.html ]] should be put below.  Please add content and include examples below.
