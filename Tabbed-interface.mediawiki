@@ -1,5 +1,5 @@
 <p align="right">''[[Interface à onglets | français]]''</p>
-This feature provides ...
+This component dynamically transforms multiple sections of content into a tabbed interface.
 
 ==Background==
 '''Project Lead:''' Stephane Berube ([[@berubs | https://github.com/berubs]])
@@ -16,6 +16,20 @@ The purpose of this feature is to
 * why does it work the way it does?
 * why is it necessary?
 * when should we use it?
+
+===Benefits===
+* Supports multiple tabs on the same page. 
+* Supports multiple design options. 
+* Supports setting the default tab 
+* Supports automatic tab rotation and allows the rotation speed to be configured 
+* Allows tab panels to be forced to the same height (height of the tallest tab panel) 
+* Compatible with the CSS Grid System 
+* Conforms to WCAG 2.0 AA 
+* Uses WAI-ARIA to enhance accessibility 
+* Progressive enhancement approach
+
+===Recommended usage===
+* On all pages, as appropriate. 
 
 ==Implementation==
 * how does a user implement this 
@@ -41,6 +55,16 @@ The purpose of this feature is to
 * what do developers need to know?
 
 ==Known Issues==
+* Content that is hidden by default can be missed by users 
+* Extra user effort is required to view all the content 
+* A large page load may initially show all the tab content prior to the feature restyling it. 
+* Tab headings may have accessibility issues if they are not descriptive enough (e.g., using "1", "2", and "3" for the the news slider). Use the wn-invisible class to make tab headings more descriptive without affecting the appearance. For example: 
+1<span class="wn-invisible"> Top news today</span> 
+2<span class="wn-invisible"> Did you know?</span> 
+* Adding transition effects to the tabs (e.g., elegant fade in/out) creates the risk of a user selecting two tabs in a row before the transition effect for the first tab can complete. In such a situation, the second tab will be selected but the first tab panel will be displayed. Because of this risk, this feature does not demonstrate, nor recommend adjusting the animate setting (currently set to "false"). 
+
+=== 3rd party software used by this feature ===
+* [[jQuery-EasyTabs | http://github.com/JangoSteve/jQuery-EasyTabs]] - [[MIT license | http://www.opensource.org/licenses/mit-license.php]], [[GPL license | http://www.gnu.org/licenses/gpl.html]]
 
 ==Future==
 * what are the plans for this?
