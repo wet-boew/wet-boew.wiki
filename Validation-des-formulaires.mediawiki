@@ -3,7 +3,7 @@
 Cette composante fournit la validation générique et le soutien de message d'erreur générique pour les formulaires Web.
 
 == Vue d’ensemble ==
-'''Chef de projet&#160;:''' Paul Jackson ([[@pjackson28 | https://github.com/pjackson28]])
+'''Chef du projet&#160;:''' Paul Jackson ([[@pjackson28 | https://github.com/pjackson28]])
 
 === Avantages ===
 * Plusieurs méthodes de validation
