@@ -1,0 +1,21 @@
+<p class="right">''[[ Text highlighting | english]]''</p>
+
+Ce composant met automatiquement en surbrillance certains mots dans une page Web. La nature des mots ainsi mis en évidence peut être déterminée au moyen de la chaîne d'interrogation.
+
+== Vue d’ensemble ==
+'''Chef du projet&#160;:''' Paul Jackson ([[@pjackson28 | https://github.com/pjackson28]])
+
+=== Avantages ===
+* Aide les utilisateurs à trouver certains mots sur une page Web 
+* Approche pour mettre les mots en surbrillance par défaut à travers la chaîne d'interrogation 
+* Conformes à WCAG 2.0 AA
+* Recours aux WAI-ARIA pour accroître l’accessibilité
+* Approche d'amélioration progressive
+
+===Utilisation recommandée===
+* Mettre en surbrillance les termes de recherche dans une page de résultats de recherche 
+* Mettre en surbrillance des mots clés dans une page Web 
+* Aider l’utilisateur à retrouver toutes les occurrences d’un ou de plusieurs mots dans une page Web 
+
+===Risques possibles===
+* N’aide pas l’utilisateur à accéder aux mots mis en surbrillance évidence 
