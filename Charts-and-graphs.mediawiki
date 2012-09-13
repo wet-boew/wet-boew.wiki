@@ -5,9 +5,9 @@
 * Twitter: [http://twitter.com/#!/duboi5p @duboi5p]
 
 ==Background==
-WET 2.2 release and earlier. Initially the charts and graph plugin was an integration of the [http://www.filamentgroup.com/lab/update_to_jquery_visualize_accessible_charts_with_html5_from_designing_with/ visualize project from Filament Group]. 
+WET 2.2 release and earlier. Initially the Charts and graphs component was an integration of the [http://www.filamentgroup.com/lab/update_to_jquery_visualize_accessible_charts_with_html5_from_designing_with/ visualize project from Filament Group]. 
 
-WET 2.3 release. The charts and graph was fully re-written. That version was including the first version of the complex table parser build in directly in the charts. The web drawing backend was changed from "Canvas" to "SVG/VML" with the RaphaelJS library. An implementation of customizing the chart directly with the CSS class assigned to the table markup was used.
+WET 2.3 release. The Charts and graphs component was fully re-written. That version was including the first version of the complex table parser build in directly in the charts. The web drawing backend was changed from "Canvas" to "SVG/VML" with the RaphaelJS library. An implementation of customizing the chart directly with the CSS class assigned to the table markup was used.
 
 WET 3.0 release (Current). Almost the same as the previous version. The table parser was re-written and partially removed from the chart and graph. This version include an hybrid version of the previous and the current table parser. That decision was made from technical reason and deadline issue. Unfortunately this version of the chart do not full benefit of the current table parser and partially support complex table as defined per twelve new HTML Technique. This version are including more CSS option class to provide more charts customization.
 
@@ -55,7 +55,7 @@ Working Example
 
 ===Parameters/Options===
 
-The options in the charts and graph need to be prefixed with a namespace. The namespace used and default options can be overwritten by using the javascript setting file.
+The options in the Charts and graphs component need to be prefixed with a namespace. The namespace used and default options can be overwritten by using the javascript setting file.
 
 ====Required Namespace====
 
