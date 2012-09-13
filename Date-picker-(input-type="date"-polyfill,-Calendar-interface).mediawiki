@@ -1,4 +1,4 @@
-<p align="right">''[[ Sélecteur de date (correctif pour input type="date", Interface du calendrier) | français]]''</p>
+<p align="right">''[[Sélecteur de date (correctif pour input type="date", Interface du calendrier) | français]]''</p>
 * one line description/intro.
 
 ==Background==
