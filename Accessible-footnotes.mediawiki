@@ -25,7 +25,7 @@ Throughout the web, many websites implement footnotes in inconsistent and/or ina
 
 Please refer to this section for guidance on how to implement this component.
 
-Working examples of an implementation (based on this section's guidance) can be found on the following demo pages:
+Working examples of an implementation (based on this section's guidance) can be found on the following pages:
 * [[English examples | http://wet-boew.github.com/wet-boew/demos/footnotes/footnotes-eng.html]]
 * [[French examples | http://wet-boew.github.com/wet-boew/demos/footnotes/footnotes-fra.html]]
 
@@ -141,6 +141,7 @@ The following issues are currently known to exist within this component:
 ==Future==
 The following enhancements are slated to be implemented in future versions of this component:
 
+* Update dummy content in working example pages
 * Leverage placeholder selectors in SCSS (requires SASS 2.3.0 or higher; wasn't available in WET 3.0)
 * Properly "reset" dynamic return links in multi-referenced footnotes upon getting clicked
 * Fade-in/fade-out effect on highlighted footnotes via CSS3 <code>transition</code> property (and jQuery for supported legacy browsers)
