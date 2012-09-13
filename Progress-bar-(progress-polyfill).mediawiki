@@ -12,13 +12,10 @@ Content from [[here | http://wet-boew.github.com/wet-boew/demos/datepicker/datep
 The HTML5 progress allows to display the progress of a task. Because some browsers do not support this functionality natively, this polyfill emulates the same functionality using generic HTML and WAI-ARIA.
 
 ===Rationale===
-* why does it work the way it does?
-* why is it necessary?
-* when should we use it?
+Browsers that do not support the progress element natively ignore the progress bar and therefore, nothing is displayed and its content is not exposed to assistive technologies. This polyfill ensures that the progress is visually conveyed through a progress bar and exposed to assistive technologies by adding ARIA.
 
 ==Implementation==
-* how does a user implement this 
-* link to basic working example
+To use the polyfill, a standard progress element must be used. In cases where browser don't support the progress element, the polyfill is automatically loaded.
 
 ===Parameters/Options===
 * one line intro
