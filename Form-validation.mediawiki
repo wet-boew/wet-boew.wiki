@@ -5,7 +5,7 @@ This component provides generic validation and error message handling for Web fo
 __TOC__
 
 ==Overview==
-'''Project Lead:''' Paul Jackson ([[@pjackson28 | https://github.com/pjackson28]])
+'''Project lead:''' Paul Jackson ([[@pjackson28 | https://github.com/pjackson28]])
 
 ===Rationale===
 
