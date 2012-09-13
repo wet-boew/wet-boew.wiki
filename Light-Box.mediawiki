@@ -1,59 +1,76 @@
 <p align="right">''[[ Lightbox | français]]''</p>
-* one line description/intro.
-
-<pre style="color:red">
-Content from [[here | http://wet-boew.github.com/wet-boew/demos/lightbox/lightbox-eng.html ]] should be put below.  Please add content and include examples below.
-</pre>
 
 ==Background==
 '''Project Lead:''' Eric Poirier ([[@ericpoirier| https://github.com/ericpoirier]])
-* multi-line/paragraph description.
+
+Light box is a jQuery plugin that helps you build photo gallery out of pictures on a web page.
 
 ===Purpose===
-* what is the purpose of this plug-in
-
-===Rationale===
-* why does it work the way it does?
-* why is it necessary?
-* when should we use it?
+* Displays images and other content using the ColorBox plugin ([[http://www.jacklmoore.com/colorbox]]).
+* Easy navigation in image galleries using mouse, touchscreen or keyboard.
 
 ==Implementation==
-* how does a user implement this 
-* link to basic working example
+Each picture gallery groups and single pictures must be inside its own <code><div></code> using the "'''wet-boew-lightbox'''" class. Also, every <code><img></code> elements must be inside its own <code><a></code>.
 
-===Parameters/Options===
-* one line intro
+Example:
 
-====First Parameter/Option====
-* description of parameter
-** range of excepted values
-** properties
-** when do we use this parameter
-** etc.
-* link to working example using parameter
+<pre>
+<div class="wet-boew-lightbox">
+  <a class="lb-item" href="image/image_source.jpg" title="Alt text for the image">
+    <img src="image/image_source.jpg" alt="Alt text for the image">
+  </a>
+</div>
+</pre>
 
-====Second Parameter====
+'''Note:''' The class "lb-item" is used here as an example. Bellow are the options to implement the Light box.
 
-====... Parameter====
+==Options==
 
-==Development==
-* what do developers need to know?
+===Single Items===
+To implement Light box to a '''single image/picture''' on your page you need to use the class lb-item on the <code><a></code> tags. 
+<pre>
+<div class="wet-boew-lightbox">
+  <a class="lb-item" href="images/image_source.jpg" title="Alt text for the image">
+    <img src="images/image_source.jpg" alt="Alt text for the image" class="image-actual" />
+  </a>
+</div>
+</pre>
+Working Demo [[here | http://wet-boew.github.com/wet-boew/demos/lightbox/lightbox-eng.html#examples1]]
+
+===Item Gallery===
+To implement Light box to a '''group of images/pictures''' on your page you need to use this code:
+
+<pre>
+<div class="wet-boew-lightbox">
+  <ul class="lb-gallery">
+    <li>
+      <a class="lb-item-gal" href="images/image_source.jpg" title="Alt text for the image">
+        <img src="images/image_source.jpg" alt="Alt text for the image" class="image-actual" />
+      </a>
+    </li>
+    <li>...</li>
+    <li>...</li>
+  </ul>
+</div>
+</pre>
+Working Demo [[here | http://wet-boew.github.com/wet-boew/demos/lightbox/lightbox-eng.html#examples2]]
+
+===Hidden Item Gallery===
+To implement Light box to a '''group of hidden images/pictures''' on your page you need to use this code:
+<pre>
+<div class="wet-boew-lightbox">
+  <ul class="lb-gallery-hidden">
+    <li>
+      <a class="lb-item-gal" href="images/image_source.jpg" title="Alt text for the image">
+        <img src="images/image_source.jpg" alt="Alt text for the image" class="image-actual" />
+      </a>
+    </li>
+    <li>...</li>
+    <li>...</li>
+  </ul>
+</div>
+</pre>
+Working Demo [[here | http://wet-boew.github.com/wet-boew/demos/lightbox/lightbox-eng.html#examples3]]
 
 ==Known Issues==
-* list any known issues with the project here, and a reason for when this will be resolved or why it will not be
-
-==Future==
-* what are the plans for this?
-** proposed changes
-** whats under-development
-** etc...
-
-==Version History==
-* description
-* link to project commit descriptions
-
-==Related Pages==
-* list of other pages inside wiki that are related to this article
-
-==References==
-* list of external links relevant to this article
+There are no known issues at this point in time.
