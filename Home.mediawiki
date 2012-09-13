@@ -30,7 +30,6 @@ Events related to WET are listed here.
 ** [[Developing for WET]]
 ===Reference===
 * [[Core Framework]]
-** [[Components]]
 * [[Themes]]
 * [[Features]]
 
