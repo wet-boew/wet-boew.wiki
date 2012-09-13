@@ -29,10 +29,10 @@ Events related to WET are listed here.
 ** [[Implementing WET]]
 ** [[Developing for WET]]
 ===Reference===
-* Core Framework
-** Components
-* Themes
-* Features
+* [[Core Framework]]
+** [[Components]]
+* [[Themes]]
+* [[Features]]
 
 ==History==
 * [[Proposed changes from v2.x to v3.x ]]
