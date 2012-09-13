@@ -1,21 +1,25 @@
-<p align="right">''[[ Link to French Page | français]]''</p>
-* one line description/intro.
+<p class="right">''[[ Feuille de réponse | français]]''</p>
 
-<pre style="color:red">
-Content from [[here | http://wet-boew.github.com/wet-boew/demos/feedback/feedback-eng.html ]] should be put below.  Please add content and include examples below.
-</pre>
+This component allows users to submit feedback for a specific Web page or the Web site in general.
+
+__TOC__
 
 ==Background==
 '''Project Lead:''' Paul Jackson ([[@pjackson28 | https://github.com/pjackson28]])
 * multi-line/paragraph description.
 
-===Purpose===
-* what is the purpose of this plug-in
-
 ===Rationale===
-* why does it work the way it does?
-* why is it necessary?
-* when should we use it?
+
+===Benefits===
+* Provides a common way for users to provide feedback 
+* Makes it easier for users to provide helpful feedback 
+* Hides the fields that users should not complete 
+* Conforms to WCAG 2.0 AA 
+* Uses WAI-ARIA to enhance accessibility 
+* Progressive enhancement approach 
+
+===Recommended usage===
+* Common feedback form that is accessible from anywhere on a Web site 
 
 ==Implementation==
 * how does a user implement this 
@@ -40,7 +44,8 @@ Content from [[here | http://wet-boew.github.com/wet-boew/demos/feedback/feedbac
 * what do developers need to know?
 
 ==Known Issues==
-* list any known issues with the project here, and a reason for when this will be resolved or why it will not be
+* Sending the submitted data to an email account may create security and privacy risks for certain types of data 
+* Managing the submitted data without a database can result in more overhead 
 
 ==Future==
 * what are the plans for this?
