@@ -7,7 +7,7 @@ Lightbox est un plugin jQuery qui vous aide à construire galerie de photos à p
 * Navigation facile dans des galeries d'images à l'aide de la souris, un écran tactile ou d'un clavier.
 
 ==Exécution==
-Chaque groupe galerie de photos et des images simples doivent être à l'intérieur de son propre <code> <div> </ code> en utilisant la classe '''wet-boew-lightbox'''. En outre, chaque <code><img></code> éléments doivent être à l'intérieur de son propre <code><a></code>.
+Chaque groupe galerie de photos et des images simples doivent être à l'intérieur de son propre <code><div></code> en utilisant la classe '''wet-boew-lightbox'''. En outre, chaque <code><img></code> éléments doivent être à l'intérieur de son propre <code><a></code>.
 
 Exemple:
 
