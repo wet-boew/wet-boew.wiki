@@ -1,7 +1,7 @@
 <p align="right">''[[lecteur multimédia | français]]''</p>
 This feature provides a multimedia player for embedding accessible video and audio into web pages.
 
-==Background==
+==Overview==
 '''Project Lead:''' Laurent Goderre ([[@LaurentGoderre | https://www.github.com/LaurentGoderre]])
 
 The multimedia player allows developers to easily embed audio or video files into their pages, and helps to achieve WCAG 2.0 compliance when providing such media. The media player enhances the HTML5 <code><video></code> and <code><audio></code> tags, and provides a polyfill utilizing the Flash player for browsers that do not support such tags.
