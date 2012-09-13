@@ -1,7 +1,7 @@
 <p align="right">''[[ Documentation Example Template | english]]''</p>
 * description/introduction d’une ligne
 
-==Contexte==
+==Aperçu==
 * description sur plusieurs lignes/dans un paragraphe
 
 ===Objet===
