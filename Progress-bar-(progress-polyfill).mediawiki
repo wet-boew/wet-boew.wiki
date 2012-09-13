@@ -9,16 +9,16 @@ Content from [[here | http://wet-boew.github.com/wet-boew/demos/datepicker/datep
 </pre>
 
 ===Purpose===
-The HTML5 progress allows to display the progress of a task. Because some browsers do not support this functionality natively, this polyfill emulates the same functionality using generic HTML and WAI-ARIA.
+The HTML5 <code>progress</code> element allows to display the progress of a task. Because some browsers do not support this functionality natively, this polyfill emulates the same functionality using generic HTML and WAI-ARIA.
 
 ===Rationale===
-Browsers that do not support the progress element natively ignore the progress bar and therefore, nothing is displayed and its content is not exposed to assistive technologies. This polyfill ensures that the progress is visually conveyed through a progress bar and exposed to assistive technologies by adding ARIA.
+Browsers that do not support the <code>progress</code> element natively ignore the progress bar and therefore, nothing is displayed and its content is not exposed to assistive technologies. This polyfill ensures that the progress is visually conveyed through a progress bar and exposed to assistive technologies by adding ARIA.
 
 ==Implementation==
 To use the polyfill, a standard progress element must be used. In cases where browser don't support the progress element, the polyfill is automatically loaded.
 
 ===Parameters/Options===
-The progress bar polyfill accepts two parameters: max and value. Neither of these parameters are required. 
+The progress bar polyfill accepts two parameters: <code>max</code> and <code>value</code>. Neither of these parameters are required. 
 
 ====Value Parameter====
 This parameter represent the progress of the task and can be any decimal number between 0 and the max value. If the value is omitted, the progress bar is considered to be undeterminate, which means that there is no indication on the actual progress of the task.
