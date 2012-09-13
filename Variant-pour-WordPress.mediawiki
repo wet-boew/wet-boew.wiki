@@ -1,0 +1,54 @@
+<p align="right">''[[ WordPress variant | english]]''</p>
+
+Ce composant adapte la BOEW pour WorPress.
+
+== Vue d’ensemble ==
+'''Chef du projet&#160;:''' Jobe Roberts ([[@Joberrr | https://github.com/joberrr]])
+
+=== Avantages ===
+* Facile à installer comme tout autre thème WordPress. 
+* Prise en charge du français et de l’anglais dans une seule instance WordPress. 
+* Conformes à WCAG 2.0 AA 
+* Recours aux WAI-ARIA pour accroître l’accessibilité 
+
+===Utilisation recommandée===
+* Appliquer le cadre fondamental de la BOEW et le thème de la facilité d'emploi Web GC à WordPress. 
+
+==Comment mettre en œuvre cette composante==
+
+===Comment mettre en œuvre les plugiciels requis===
+# [http://wordpress.org/extend/plugins/qtranslate/ Plugiciel qTranslate]&#160;: Permet le soutien multilingue  
+## Ouvrir une session dans une instance WordPress à titre d’administrateur. 
+## Sélectionner '''Languages''' dans le menu '''Settings'''. 
+## Activer le soutien pour le français et désactiver le soutien pour les autres langues qui ne sont pas nécessaires. 
+# [http://wordpress.org/extend/plugins/qtranslate-meta/ Plugiciel qTranslate meta]&#160;: Permet d’étendre le soutien qTranslate pour la prise en charge des métadonnées 
+## Au moment de modifier une page ou un article, les onglets des langues française et anglaise seront disponibles lorsqu’on ajoute de nouveaux onglets de métadonnées. 
+## Les onglets de métadonnées de date sont pris en charge automatiquement par WordPress. Les autres onglets de métadonnées devront être réglés une seule fois pour l’ensemble du site. On peut effectuer cette opération en modifiant les lignes 25 à 30 dans '''header.php'''. 
+# [http://wordpress.org/extend/plugins/breadcrumb-navxt/ Plugiciel Breadcrumb NavXT]:&#160;: Permet la prise en charge de la fonction de fils d’Ariane 
+## Sélectionner '''Breadcrumb NavXT''' dans le menu '''Settings'''. 
+## Sélectionner l’onglet '''General'''. 
+## Changer « blog » pour le nom du site Web sous '''Main Site Breadcrumb: Main Site Home'''. 
+
+===Réglages facultatifs de WordPress===
+
+====Option Settings > General====
+# Régler le titre en anglais et en français en ajoutant ce qui suit dans le champ '''Site Title : English Title[:fr]Titre en Français'''. 
+# Régler le fuseau horaire. 
+
+====Option Settings > Discussion====
+# Sélectionner la case '''An administrator must always approve the comment''' pour l’option '''Before a comment appears'''. 
+
+====Option Settings > Permalink====
+Le réglage par défaut utilise les numéros de page comme permaliens. Pour utiliser des adresses URL propres (c’est-à-dire des URL utilisant des mots), sélectionner '''Day and Name''' ou '''Month and Name,'''. [http://www.helicontech.com/isapi_rewrite/ ISAPI Rewrite] doit être installé si votre site tourne sous MS IIS.
+
+===Disposition en une ou deux colonnes===
+La disposition par défaut est en deux colonnes : la colonne de gauche pour la navigation, et la colonne de droite pour le contenu. La disposition en une colonne peutt être sélectionnée dans le menu '''Page Attributes'''.
+
+===Plugiciels optionnels===
+* [http://wordpress.org/extend/plugins/broken-link-checker/ Broken Link Checker]
+* [http://wordpress.org/extend/plugins/google-sitemap-generator/ Google XML Sitemap generator] 
+* [http://wordpress.org/extend/plugins/simple-javascript-management/ Simple Javascript Management] (permet l’utilisation de différents scripts sur chaque page)
+* [http://wordpress.org/extend/plugins/wptouch/ WPtouch] (permet d’afficher un site sur un appareil mobile) 
+* [http://wordpress.org/extend/plugins/search-unleashed/ Search Unleashed] (améliore les fonctions de recherche) 
+* [http://wordpress.org/extend/plugins/per-page-sidebars/ Per Page Sidebars]
+* [http://wordpress.org/extend/plugins/contact-form-7/ Contact Form 7]
