@@ -64,7 +64,7 @@ h2. Variants
 |"@sinkinsona":https://github.com/sinkinsona|
 |[[PHP variant]]|"@jeffdavidgordon":https://github.com/jeffdavidgordon|"wet-boew-php":https://github.com/wet-boew/wet-boew-wordpress||
 |[[SSI variant]]|"@jeffdavidgordon":https://github.com/jeffdavidgordon|"wet-boew-ssi":https://github.com/wet-boew/wet-boew-wordpress||
-|WordPress variant|"@Joberrr":https://github.com/joberrr|"wet-boew-wordpress":https://github.com/wet-boew/wet-boew-wordpress||
+|[[WordPress variant]]|"@Joberrr":https://github.com/joberrr|"wet-boew-wordpress":https://github.com/wet-boew/wet-boew-wordpress||
 
 h2. Documentation
 
