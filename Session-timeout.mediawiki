@@ -1,8 +1,8 @@
 <p align="right">''[[Expiration de la session | français]]''</p>
-This feature provides 
+This component helps Web asset owners to provide session timeout and inactivity timeout functionality.
 
 ==Background==
-'''Project Lead:''' Roch Lambert ([[@rlamber27 | https://github.com/rlambert27]])
+'''Project lead:''' Roch Lambert ([[@rlamber27 | https://github.com/rlambert27]])
 
 <pre style="color:red">
 Some content from [[here | http://wet-boew.github.com/wet-boew/demos/sessiontimeout/sessiontimeout-eng.html ]] put below.  Please review and edit and include examples below.
@@ -13,9 +13,14 @@ Some content from [[here | http://wet-boew.github.com/wet-boew/demos/sessiontime
 The purpose of this feature is to 
 
 ===Rationale===
-* why does it work the way it does?
-* why is it necessary?
-* when should we use it?
+
+===Benefits===
+* Timing can be adjusted easily in the parameters 
+* Conforms to WCAG 2.0 AA 
+* Progressive enhancement approach 
+
+===Recommended usage===
+* On all pages, as appropriate 
 
 ==Implementation==
 * how does a user implement this 
@@ -41,6 +46,8 @@ The purpose of this feature is to
 * what do developers need to know?
 
 ==Known Issues==
+* Providing a very short time frame could cause issues with certain disability groups 
+* Will not work if JavaScript is disabled 
 
 ==Future==
 * what are the plans for this?
