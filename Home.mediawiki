@@ -8,7 +8,10 @@ The toolkit complies with the new Standards on Web [http://www.tbs-sct.gc.ca/pol
 
 * [http://www.tbs.gc.ca/ws-nw/wet-boew/terms  Terms and conditions]
 ==Events==
+This section contains information on events related to WET.
+===Past===
 * [[WET Discovery Day]]
+* [[COE Usability Discovery Day]] ''coming soon''
 * [[WxT CodeFest]]
 * [[Sub project testing schedule (v3.0)]]
 * [[WxT-Brainstorming-Session---new-components | Brainstorming new WxT components]]
