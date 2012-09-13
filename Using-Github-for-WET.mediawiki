@@ -60,7 +60,7 @@ Forking is copying an existing repository to another repository under your user 
 * Delete the beanch using <code>git branch -d </code>
 
 * Note: if you haven’t merged a branch, Git won’t let you delete it with this command; you’ll need to use an uppercase D in the option.
- 
+
 <code>$ git branch -d branchname</code>
 
 ==Configure Remotes==
