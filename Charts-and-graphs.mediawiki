@@ -1,6 +1,6 @@
 <p align="right">''[[ Link to French Page | français]]''</p>
 ==Overview==
-'''Pierre Dubois''' ([https://github.com/duboisp @duboisp]) - ''Industry Canada, Canadian Intellectual Property Office''
+'''Project Lead: '''Pierre Dubois ([https://github.com/duboisp @duboisp]) - ''Industry Canada, Canadian Intellectual Property Office''
 
 WET 2.2 release and earlier. Initially the Charts and graphs component was an integration of the [http://www.filamentgroup.com/lab/update_to_jquery_visualize_accessible_charts_with_html5_from_designing_with/ visualize project from Filament Group]. 
 
