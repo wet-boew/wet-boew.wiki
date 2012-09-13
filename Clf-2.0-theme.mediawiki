@@ -5,7 +5,7 @@ The CLF 2.0 theme was developed to comply with CLF 2.0.
 __TOC__
 
 ==Overview==
-'''Project lead:''' Paul Jackson ([[@pjackson28 | https://github.com/pjackson28]])
+'''Project lead:''' Madeleine Daigle ([[@maddydaigle | https://github.com/maddydaigle]])
 
 ===Rationale===
 
