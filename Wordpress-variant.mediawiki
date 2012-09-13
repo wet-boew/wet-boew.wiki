@@ -25,30 +25,30 @@ __TOC__
 === How to implement the required plugins ===
 # [http://wordpress.org/extend/plugins/qtranslate/ qTranslate]: Enables support for multiple languages
 ## Log into the WordPress instance as admin.
-## Select *Languages* in the *Settings* menu
+## Select '''Languages''' in the *Settings* menu
 ## Enable support for French and disable support for other languages that are not required
 # [http://wordpress.org/extend/plugins/qtranslate-meta/ qTranslate meta]: Extends qTranslate support to metadata
 ## When editing pages or posts, English and French tabs will be available when adding new metadata tags.
-## Date metadata tags are automatically handled by WordPress. Other metatags will need to be set once across the site. This can be done by editing lines 25 to 30 in *header.php*.
+## Date metadata tags are automatically handled by WordPress. Other metatags will need to be set once across the site. This can be done by editing lines 25 to 30 in '''header.php'''.
 # [http://wordpress.org/extend/plugins/breadcrumb-navxt/ Breadcrumb NavXT]: Enables support for breadcrumbs
-## Select *Breadcrumb NavXT* in the *Settings* menu
-## Select the *General* tab
-## Change 'blog" to the Web site name under *Main Site Breadcrumb: Main Site Home*
+## Select '''Breadcrumb NavXT''' in the '''Settings''' menu
+## Select the '''General''' tab
+## Change '''blog''' to the Web site name under '''Main Site Breadcrumb: Main Site Home'''
 
 ===Optional WordPress settings===
 
 ====Settings > General====
-# Set the title in both English and French by adding the following to the *Site Title* field: *[:en]English Title[:fr]Titre en Français*.
+# Set the title in both English and French by adding the following to the '''Site Title''' field: '''[:en]English Title[:fr]Titre en Français'''.
 # Set the time zone
 
 ====Settings > Discussion====
-# Select the *An administrator must always approve the comment* checkbox for *Before a comment appears*.
+# Select the '''An administrator must always approve the comment''' checkbox for '''Before a comment appears'''.
 
 ====Settings > Permalink====
-The default setting is to use page numbers for permalinks. To use clean urls (urls with words) choose *Day and Name* or *Month and Name*. [http://www.helicontech.com/isapi_rewrite/ ISAPI Rewrite] must be installed if your site is running on MS IIS. 
+The default setting is to use page numbers for permalinks. To use clean urls (urls with words) choose '''Day and Name''' or '''Month and Name'''. [http://www.helicontech.com/isapi_rewrite/ ISAPI Rewrite] must be installed if your site is running on MS IIS. 
 
 ===1 or 2 layouts for pages===
-The default layout is a two column layout with the left column used for navigation and the right column used for content. A one column layout can be selected in the *Page Attributes* menu.
+The default layout is a two column layout with the left column used for navigation and the right column used for content. A one column layout can be selected in the '''Page Attributes''' menu.
 
 ===Optional plugins===
 * [http://wordpress.org/extend/plugins/broken-link-checker/ Broken Link Checker]
