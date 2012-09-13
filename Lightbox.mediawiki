@@ -13,8 +13,8 @@ Chaque groupe de galerie de photos et des éléments seul doivent être à l'int
 
 <pre>
 <div class="wet-boew-lightbox">
-  <a class="lb-item" href="image/image_source.jpg" title="Alt text for the image">
-    <img src="image/image_source.jpg" alt="Alt text for the image">
+  <a class="lb-item" href="image/image_source.jpg" title="Texte alternatif pour l'image">
+    <img src="image/image_source.jpg" alt="Texte alternatif pour l'image">
   </a>
 </div>
 </pre>
