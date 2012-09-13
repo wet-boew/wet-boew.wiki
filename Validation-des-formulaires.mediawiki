@@ -11,7 +11,6 @@ Cette composante fournit la validation générique et le soutien de message d'er
 * Conformes à WCAG 2.0 AA
 * Recours aux WAI-ARIA pour accroître l’accessibilité
 * Approche d'amélioration progressive
-* Soutien pour Firefox, Opera, Safari, Chrome et IE 7+
 
 ===Utilisation recommandée===
 * Formulaires Web
