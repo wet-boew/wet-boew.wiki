@@ -40,7 +40,7 @@ h2. HTML5 polyfills
 
 |_.Sub project|_.Lead(s)|_.Description|
 |Auto-complete for text input fields (input list + datalist polyfill)|"@ericpoirier":https://github.com/ericpoirier||
-|Calendar interface (Date picker, input type="date" polyfill)|"@berubs":https://github.com/berubs||
+|[[Date picker (input type="date" polyfill, Calendar interface)]]|"@berubs":https://github.com/berubs||
 |Custom typography|||
 |Dialog box|"@charlesmorin":https://github.com/charlesmorin||
 |Expandable/collapsible content (details/summary polyfill)|"@canasa":https://github.com/canasa||
