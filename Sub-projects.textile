@@ -69,10 +69,10 @@ h2. Variants
 h2. Documentation
 
 |_.Activity|_.Lead(s)|_.Description|
-|Developing for WET v3.0|"@maddydaigle":https://github.com/maddydaigle||
+|[[Developing for WET]]|"@maddydaigle":https://github.com/maddydaigle||
 |Developing with SASS/SCSS|"@sylus":https://github.com/sylus||
-|How to use/implement WET v3.0|"@maddydaigle":https://github.com/maddydaigle "@jeresiv":https://github.com/jeresiv ||
-|GitHub for WET v3.0|"@maddydaigle":https://github.com/maddydaigle||
+|[[Implementing WET]]|"@maddydaigle":https://github.com/maddydaigle "@jeresiv":https://github.com/jeresiv ||
+|[[Using GitHub for WET]]|"@maddydaigle":https://github.com/maddydaigle||
 
 h2. Other
 
