@@ -1,10 +1,11 @@
-{{TOCright}}
-<p align="right">''[[ Validation des formulaires | français]]''</p>
-* one line description/intro.
-
-<pre style="color:red">
- Please add content and include examples below.
-</pre>
+<table width="30%" align="right">
+<tr>
+<td align="right">''[[ Validation des formulaires | français]]''</td>
+</tr>
+<tr>
+<td>__TOC__</td>
+</tr>
+</table>
 
 ==Background==
 '''Project Lead:''' Paul Jackson ([[@pjackson28 | https://github.com/pjackson28]])
