@@ -44,25 +44,25 @@ Forking is copying an existing repository to another repository under your user 
 
 *Create a new branch and make it active: 
 
-$ git checkout -b branchname
+<code>$ git checkout -b branchname</code>
 
 * Switch between branches using checkout. Remember that "master" is your main branch. 
 
-$ git checkout branchname
+<code>$ git checkout branchname</code>
 
 * Once you’re finished working on your branch and are ready to combine it back into the master branch, use merge. 
  
 **Make sure you checkout to the master branch if you want to merge with the master branch. 
 
-$ git checkout master
+<code>$ git checkout master</code>
 
-$ git merge branchname
+<code>$ git merge branchname</code>
 
-* Delete the beanch using branch -d 
+* Delete the beanch using <code>git branch -d </code>
 
 * Note: if you haven’t merged a branch, Git won’t let you delete it with this command; you’ll need to use an uppercase D in the option.
  
-$ git branch -d branchname
+<code>$ git branch -d branchname</code>
 
 ==Configure Remotes==
 
