@@ -1,17 +1,9 @@
 <p align="right">''[[Notes de bas de page accessibles | français]]''</p>
 
-<pre style="color:red">
-Please note that this page's content is still a WIP.
-</pre>
-
 This component provides a consistent, accessible way of handling footnotes across websites.
 
 ==Background==
 '''Project Lead:''' Eric Dunsworth ([[@EricDunsworth | https://github.com/EricDunsworth]])
-
-<pre style="color:red">
-Some content from [[here | http://wet-boew.github.com/wet-boew/demos/footnotes/footnotes-eng.html ]] put below.  Please review and edit and include examples below.
-</pre>
 
 This component allows developers to easily embed footnotes into their Web pages, and helps to achieve WCAG 2.0 compliance when providing such footnotes. 
 
