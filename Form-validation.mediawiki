@@ -1,3 +1,4 @@
+{{TOCright}}
 <p align="right">''[[ Validation des formulaires | français]]''</p>
 * one line description/intro.
 
