@@ -31,7 +31,7 @@ Events related to WET are listed here.
 ===Reference===
 * [[Core Framework]]
 * [[Themes]]
-* [[Features]]
+* [[Components]]
 
 ==History==
 * [[Proposed changes from v2.x to v3.x ]]
