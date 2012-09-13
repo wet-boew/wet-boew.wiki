@@ -59,8 +59,8 @@ The purpose of this feature is to
 * Extra user effort is required to view all the content 
 * A large page load may initially show all the tab content prior to the feature restyling it. 
 * Tab headings may have accessibility issues if they are not descriptive enough (e.g., using "1", "2", and "3" for the the news slider). Use the wn-invisible class to make tab headings more descriptive without affecting the appearance. For example: 
-1<span class="wn-invisible"> Top news today</span> 
-2<span class="wn-invisible"> Did you know?</span> 
+<pre><code>1&lt;span class="wn-invisible"&gt; Top news today&lt;/span&gt;</code></pre>
+<pre><code>2&lt;span class="wn-invisible"&gt; Did you know?&lt;/span&gt;</code></pre>
 * Adding transition effects to the tabs (e.g., elegant fade in/out) creates the risk of a user selecting two tabs in a row before the transition effect for the first tab can complete. In such a situation, the second tab will be selected but the first tab panel will be displayed. Because of this risk, this feature does not demonstrate, nor recommend adjusting the animate setting (currently set to "false"). 
 
 === 3rd party software used by this feature ===
