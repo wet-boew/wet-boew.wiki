@@ -10,7 +10,7 @@ h2. Plugins and widgets
 
 |_.Sub project|_.Lead(s)|_.Description|
 |[[Accessible footnotes]]|"@EricDunsworth":https://github.com/EricDunsworth|Provides a consistent, accessible way of handling footnotes across websites.|
-|[[Charts and graphs]]|"@duboisp":https://github.com/duboisp|Create chart from a data table|
+|[[Charts and graphs]]|"@duboisp":https://github.com/duboisp|Dynamically generates charts from table data|
 |Checkbox list enhancement||Merging into the core and CSS Grid System|
 |Coda slider||Merging into tabbed interface|
 |Customizable interface|||
