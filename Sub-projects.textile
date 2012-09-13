@@ -31,7 +31,7 @@ h2. Plugins and widgets
 |[[Slide-out tab]]|"@berubs":https://github.com/berubs||
 |[[Tabbed interface]]|"@berubs":https://github.com/berubs||
 |Table enhancement|"@jeresiv":https://github.com/jeresiv||
-|Text highlighting|"@pjackson28":https://github.com/pjackson28||
+|[[Text highlighting]]|"@pjackson28":https://github.com/pjackson28||
 |Tracked changes|"@thomasgohard":https://github.com/thomasgohard||
 |[[Web feeds]]|"@masterbee":https://github.com/masterbee||
 |[[Zebra striping]]|"@duboisp":https://github.com/duboisp||
