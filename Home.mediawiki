@@ -11,7 +11,7 @@ View the [http://www.tbs.gc.ca/ws-nw/wet-boew/terms Terms and Conditions].
 ==Events==
 Events related to WET are listed here.
 ===Upcoming===
-* [http://www.gtec.ca/ GTEC 2012] (Nov 5-8 2012) - WET is an honouree as part of Web Renewal in the Federal Awards Tier
+* [http://www.gtec.ca/ GTEC 2012] (Nov 5-8 2012) - the Government Technology Exhibition and Conference, this year WET is an honouree as part of Web Renewal in the Federal Awards Tier
 ===Past===
 * [[WET Discovery Day]] (August 17 2012) - a session for developers who are new to WET
 * COE Usability Discovery Day (July 19 2012) - a session on User-Centred Design and other Usability concepts
