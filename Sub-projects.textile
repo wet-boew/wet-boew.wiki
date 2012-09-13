@@ -9,7 +9,7 @@ h2. Core framework
 h2. Plugins and widgets
 
 |_.Sub project|_.Lead(s)|_.Description|
-|[[Accessible footnotes]]|"@EricDunsworth":https://github.com/EricDunsworth||
+|[[Accessible footnotes]]|"@EricDunsworth":https://github.com/EricDunsworth|Provides a consistent, accessible way of handling footnotes across websites.|
 |[[Charts and graphs]]|"@duboisp":https://github.com/duboisp|Create chart from a data table|
 |Checkbox list enhancement||Merging into the core and CSS Grid System|
 |Coda slider||Merging into tabbed interface|
