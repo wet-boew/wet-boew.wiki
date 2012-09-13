@@ -3,14 +3,17 @@
 This component provides a consistent, accessible way of handling footnotes across websites.
 
 ==Background==
+
 '''Project Lead:''' Eric Dunsworth ([[@EricDunsworth | https://github.com/EricDunsworth]])
 
 This component allows developers to easily embed footnotes into their Web pages, and helps to achieve WCAG 2.0 compliance when providing such footnotes. 
 
 ===Purpose===
+
 The purpose of this component is to help ensure footnotes on Web pages conform to WCAG 2.0 requirements. Its main concept is to place footnotes in a definition list, within a dedicated section. A supporting plugin is used to enhance navigation, accessibility, and provide backwards compatibility to supported legacy browsers.
 
 ===Rationale===
+
 Throughout the web, many websites implement footnotes in inconsistent and/or inaccessible manners. This component aims to alleviate such issues on websites that implement WET.
 
 ==Implementation==
@@ -18,20 +21,26 @@ Throughout the web, many websites implement footnotes in inconsistent and/or ina
 Please refer to this section for guidance on how to implement this component.
 
 Working examples of an implementation (based on this section's guidance) can be found on the following pages:
+
 * [[English examples | http://wet-boew.github.com/wet-boew/demos/footnotes/footnotes-eng.html]]
 * [[French examples | http://wet-boew.github.com/wet-boew/demos/footnotes/footnotes-fra.html]]
 
 ===Linking to Footnotes===
+
 This section discusses how to link to footnotes.
 
 ====Link to Footnotes Section====
+
 Use the following code to link to a footnotes section.
+
 <pre>
 <a href="#fnb">Footnotes</a>
 </pre>
 
 ====Link to a Footnote====
+
 Use the following code as a basis to link to a particular footnote.
+
 <pre>
 <sup id="fnb1-ref"><a class="footnote-link" href="#fnb1"><span class="wb-invisible">Footnote </span>1</a></sup>
 </pre>
@@ -56,6 +65,7 @@ Use the following code as a basis to create the section:
 </pre>
 
 ===Types of Footnotes===
+
 This section explains how to create different types of footnotes, which are expected to be placed within the footnotes section.
 
 ====Standard Footnote====
@@ -107,6 +117,7 @@ Use the following code as a basis to create a footnote containing multiple parag
 </pre>
 
 ===Migrating from WET 2.x to WET 3.x===
+
 If a WET 2.x implementation of this component is migrated into WET 3.x, the following HTML mark-up changes should be applied:
 
 * ID attributes of footnote links are no longer placed on <code><a></code> elements; they should be now be placed on <code><sup></code> elements (as of version 1.01 in WET 2.3)
@@ -117,6 +128,7 @@ If a WET 2.x implementation of this component is migrated into WET 3.x, the foll
 * Multi-paragraph footnotes no longer require a container <code><div></code> to render properly
 
 ==Development==
+
 This component's source code can be found within the following files under the [[WET repository | https://github.com/wet-boew/wet-boew]]:
 
 * [[jQuery plugin | https://github.com/wet-boew/wet-boew/blob/master/src/js/workers/footnotes.js]]
@@ -125,12 +137,14 @@ This component's source code can be found within the following files under the [
 * [[SCSS overrides for IE7 | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/footnotes-ie7.scss]]
 
 ==Known Issues==
+
 The following issues are currently known to exist within this component:
 
 * Print CSS may break in Opera (appears to be a general problem with the browser itself)
 * HTML mark-up may change from version to version, breaking backwards-compatibility; long-term maintenance strategies should be considered
 
 ==Future==
+
 The following enhancements are slated to be implemented in future versions of this component:
 
 * Update dummy content in working example pages
@@ -140,9 +154,11 @@ The following enhancements are slated to be implemented in future versions of th
 * Optional footnote "pop-up"" feature (tentative)
 
 ==Version History==
+
 The following consists of this component's full version history in both its current (WET 3.x) and previous (WET 2.x) incarnations.
 
 ===WET 3.x===
+
 This component's WET 3.x source file commit histories can be found below:
 
 * [[History of jQuery plugin | https://github.com/wet-boew/wet-boew/commits/master/src/js/workers/footnotes.js]]
@@ -151,6 +167,7 @@ This component's WET 3.x source file commit histories can be found below:
 * [[History of SCSS overrides for IE7 | https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/footnotes-ie7.scss]]
 
 ===WET 2.x===
+
 The following table contains an overview of this component's WET 2.x history:
 
 {|
