@@ -23,14 +23,14 @@ __TOC__
 * link to basic working example
 
 === How to implement the required plugins ===
-# "qTranslate":http://wordpress.org/extend/plugins/qtranslate/: Enables support for multiple languages
+# [http://wordpress.org/extend/plugins/qtranslate/ qTranslate]: Enables support for multiple languages
 ## Log into the WordPress instance as admin.
 ## Select *Languages* in the *Settings* menu
 ## Enable support for French and disable support for other languages that are not required
-# "qTranslate meta":http://wordpress.org/extend/plugins/qtranslate-meta/: Extends qTranslate support to metadata
+# [http://wordpress.org/extend/plugins/qtranslate-meta/ qTranslate meta]: Extends qTranslate support to metadata
 ## When editing pages or posts, English and French tabs will be available when adding new metadata tags.
 ## Date metadata tags are automatically handled by WordPress. Other metatags will need to be set once across the site. This can be done by editing lines 25 to 30 in *header.php*.
-# "Breadcrumb NavXT":http://wordpress.org/extend/plugins/breadcrumb-navxt/: Enables support for breadcrumbs
+# [http://wordpress.org/extend/plugins/breadcrumb-navxt/ Breadcrumb NavXT]: Enables support for breadcrumbs
 ## Select *Breadcrumb NavXT* in the *Settings* menu
 ## Select the *General* tab
 ## Change 'blog" to the Web site name under *Main Site Breadcrumb: Main Site Home*
