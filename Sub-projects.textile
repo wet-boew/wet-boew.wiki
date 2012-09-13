@@ -54,7 +54,7 @@ h2. Themes
 |_.Sub project|_.Lead(s)|_.Description|
 |CLF 2.0 theme|"@maddydaigle":https://github.com/maddydaigle||
 |[[GC Web Usability theme]]|"@pjackson28":https://github.com/pjackson28||
-|GC Web Usability Intranet theme|"@cfarquharson":https://github.com/cfarquharson||
+|[[GC Web Usability Intranet theme]]|"@cfarquharson":https://github.com/cfarquharson||
 
 h2. Variants
 
