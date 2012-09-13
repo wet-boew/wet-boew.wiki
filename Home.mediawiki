@@ -23,12 +23,9 @@ Events related to WET are listed here.
 * [[Creating Documentation]]
 ===Getting Started===
 * [[Getting Started with WET]]
-====Implementation====
-* [[Implementing WET]]
-====Development====
-* [[Developing for WET]]
-====Using GIT====
-* [[Using Github for WET]]
+** [[Using Github for WET]]
+** [[Implementing WET]]
+** [[Developing for WET]]
 ===Technical Documentation===
 ====Core Framework====
 ====Components====
