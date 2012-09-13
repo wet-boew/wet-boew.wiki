@@ -9,9 +9,9 @@ Le thème de la facilité d'emploi Web GC a été créé pour assurer la conform
 * Conformes à la Norme sur l'accessibilité des sites Web et la Norme sur la facilité d'emploi des sites Web 
 * Conformes à WCAG 2.0 AA 
 * Conception réactive avec le soutien pour les appareils mobiles et les ordinateurs de table
-* Recours aux balises sémantiques HTML5 et à la spécification WAI-ARIA pour accroître l’accessibilité (pages Web de HTML5 seulement) 
+* Recours aux balises sémantiques HTML5 et à la spécification WAI-ARIA pour accroître l’accessibilité
 * Regroupe le gros de la navigation sous le domaine du contenu 
-* Conformité aux critères HTML5 et XML (pages Web de HTML5 seulement) 
+* Conformité aux critères HTML5 et XML
 
 ===Utilisation recommandée===
 * Fournir la couche de présentation pour les pages Web 
