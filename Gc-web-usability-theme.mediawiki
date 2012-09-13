@@ -1,6 +1,6 @@
 <p align="right">''[[ Thème de la facilité d'emploi Web GC | français]]''</p>
 
-The GC Web Usability theme was developed to comply with the Standard on Web Usability
+The GC Web Usability theme was developed to comply with the Standard on Web Usability.
 
 __TOC__
 
