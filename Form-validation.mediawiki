@@ -1,23 +1,28 @@
-<table width="30%" align="right">
-<tr>
-<td align="right">''[[ Validation des formulaires | français]]''</td>
-</tr>
-<tr>
-<td>__TOC__</td>
-</tr>
-</table>
+<p align="right">''[[ Validation des formulaires | français]]''</p>
 
-==Background==
+What is the purpose of this plug-in?
+
+__TOC__
+
+==Overview==
 '''Project Lead:''' Paul Jackson ([[@pjackson28 | https://github.com/pjackson28]])
 * multi-line/paragraph description.
 
-===Purpose===
-* what is the purpose of this plug-in
-
 ===Rationale===
-* why does it work the way it does?
-* why is it necessary?
-* when should we use it?
+* Multiple validation methods
+* Customized error messages
+* Conforms to WCAG 2.0 AA
+* Uses WAI-ARIA to enhance accessibility
+* Progressive enhancement approach 
+
+===Recommended usage===
+* Web forms
+
+===Potential risks===
+* Enabling only the client-side form field validation can open the door for malicious attacks on the server 
+
+=== 3rd party software used by this feature ===
+* "jQuery Validation plugin":http://bassistance.de/jquery-plugins/jquery-plugin-validation/ - "MIT license":http://www.opensource.org/licenses/mit-license.php, "GPL license":http://www.gnu.org/licenses/gpl.html
 
 ==Implementation==
 * how does a user implement this 
