@@ -1,4 +1,4 @@
-<p class="right">''[[ Form validation | english]]''</p>
+<p align="right">''[[ Form validation | english]]''</p>
 
 Ce composant fournit la validation générique et le soutien de message d'erreur générique pour les formulaires Web.
 
