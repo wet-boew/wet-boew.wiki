@@ -32,6 +32,7 @@ Events related to WET are listed here.
 * [[Core Framework]]
 * [[Themes]]
 * [[Components]]
+* [[External Projects used in WET]]
 
 ==History==
 * [[Proposed changes from v2.x to v3.x ]]
