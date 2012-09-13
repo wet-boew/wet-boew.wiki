@@ -1,1 +1,25 @@
 <p align="right">''[[Web Feeds | english]]''</p>
+
+Ce composant est un gadget logiciel permettant de regrouper et d’afficher des données d'un ou plusieurs fils de syndication. Les formats soutenus sont Atom, RSS et Media RSS.
+
+== Vue d’ensemble ==
+'''Chef du projet&#160;:''' Mario Bonito ([[@masterbee | https://github.com/masterbee]])
+
+=== Avantages ===
+* Affichage des données d'un ou plusiers fils Atom, RSS ou Media RSS dans une page Web sans agrégateur de fil Web 
+* Récupération dynamique des cinq derniers éléments de n’importe quel fil public d'Atom, RSS ou Media RSS 
+* Fonctionnalité de promotion croisée et de partage d’information entre sites Web 
+* Conformes à WCAG 2.0 AA 
+* Recours aux WAI-ARIA pour accroître l’accessibilité 
+* Approche d'amélioration progressive 
+
+===Utilisation recommandée===
+* Promotion et partage de données provenant de fils de syndication dans une page Web 
+
+===Risques possibles===
+* Par défaut, les données sont actualisées toutes les cinq minutes, ce qui risque de créer un délai notable avant que le gadget ne publie la mise à jour d’un fil de syndication. 
+* Il y a un risque de ralentissement lorsque le trafic sur le serveur est important. 
+
+===Logiciel tiers distribué avec cette composante===
+* [[Google Feed API | http://code.google.com/apis/feed/]] - [[Terms of Service | http://code.google.com/apis/feed/terms.html]]
+* [[jQuery Timers | http://plugins.jquery.com/project/timers]] - [[Licence WTFPL | http://sam.zoy.org/wtfpl]]
