@@ -1,4 +1,4 @@
-<p class="right">''[[ Text highlighting | english]]''</p>
+<p align="right">''[[ Text highlighting | english]]''</p>
 
 Ce composant met automatiquement en surbrillance certains mots dans une page Web. La nature des mots ainsi mis en évidence peut être déterminée au moyen de la chaîne d'interrogation.
 
