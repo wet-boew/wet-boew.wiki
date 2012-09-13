@@ -35,7 +35,6 @@
 ==Développement==
 * ce que doivent savoir les développeurs
 
-==FAQ==
 
 ==Enjeux connus==
 
