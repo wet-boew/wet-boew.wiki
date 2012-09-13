@@ -1,4 +1,5 @@
 <p align="right" >''[[Accueil | français]]''</p>
+Welcome to the Wiki for the Web Experience Toolkit (WET).
 __TOC__
 ==Background==
 Web Experience Toolkit (WET) includes ready-made tools and solutions for building and maintaining innovative websites that are accessible, usable, and interoperable. These tools and solutions are open source software and free for use by departments and external Web communities.
