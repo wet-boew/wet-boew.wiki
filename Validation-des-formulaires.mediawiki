@@ -1,1 +1,23 @@
-<p align="right">''[[ Form Validation | english]]''</p>
+<p class="right">''[[ Form validation | english]]''</p>
+
+Cette composante fournit la validation générique et le soutien de message d'erreur générique pour les formulaires Web.
+
+== Vue d’ensemble ==
+'''Chef de projet&#160;:''' Paul Jackson ([[@pjackson28 | https://github.com/pjackson28]])
+
+=== Avantages ===
+* Plusieurs méthodes de validation
+* Messages d'erreur personnalisés
+* Conformes à WCAG 2.0 AA
+* Recours aux WAI-ARIA pour accroître l’accessibilité
+* Approche d'amélioration progressive
+* Soutien pour Firefox, Opera, Safari, Chrome et IE 7+
+
+===Utilisation recommandée===
+* Formulaires Web
+
+===Risques possibles===
+* Fournir seulement la validation de côté client pour les champs de formulaire peut permettre des assauts malveillants sur le serveur
+
+===Logiciel tiers distribué avec cette composante===
+* [[jQuery Validation plugin | http://bassistance.de/jquery-plugins/jquery-plugin-validation/]] - [[Licence MIT | http://www.opensource.org/licenses/mit-license.php]], [[Licence GPL | http://www.gnu.org/licenses/gpl.html]]
