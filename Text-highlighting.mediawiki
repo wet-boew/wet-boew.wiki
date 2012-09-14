@@ -22,23 +22,21 @@ __TOC__
 * Helping the user to find all instances of one or more words on a Web page
 
 ==Implementation==
-* how does a user implement this 
-* link to basic working example
+# Define your search area. Add the "wet-boew-texthighlight" class to the tag whose contents you want to search in.
+# Specify the search criteria in a URL query string. Add "texthighlight=<text_1>+<text_2>+<text_3>" to the query string.
 
-===Parameters/Options===
-* one line intro
+'''Note:''' HTML markup validation requires all spaces in links to be replaced by %20.
 
-====First Parameter/Option====
-* description of parameter
-** range of excepted values
-** properties
-** when do we use this parameter
-** etc.
-* link to working example using parameter
+===Example===
+'''Sample search criteria:'''
+* avian influenza
+* world
+* cook
+* flu-like symptoms
+* Don't Forget...
+* causes sickness in birds, it can also infect people.
 
-====Second Parameter====
-
-====... Parameter====
+'''Query string:''' <pre>?texthighlight=avian%20influenza+world+cook+flu-like%20symptoms+Don't%20Forget...+causes%20sickness%20in%20birds,%20it%20can%20also%20infect%20people.</pre>
 
 ==Development==
 * what do developers need to know?
