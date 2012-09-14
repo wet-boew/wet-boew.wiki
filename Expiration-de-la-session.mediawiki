@@ -19,7 +19,7 @@ Ce sous-projet aidera les propriétaires d'actifs Web à configurer leurs actifs
 * Fournir un délai très court peut provoquer des problèmes avec certains groupes de personnes handicapées 
 * Ne fonctionne pas si JavaScript est désactivé
 
-== Mise en oeuvre
+== Mise en oeuvre ==
 Le code que vous êtes autorisés à modifier (dans la page) est&#160;:
 <pre><span class="wet-boew-sessiontimeout"> data-wet-boew="{inactivity: 1200000, reactionTime: 30000, sessionalive: 1200000, logouturl: './', refreshCallbackUrl: './'}"></span></pre>
 
