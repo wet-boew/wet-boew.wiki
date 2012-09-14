@@ -19,5 +19,5 @@ Ce composant permet aux utilisateurs de présenter leurs commentaires relativeme
 ===Risques possibles===
 * Fournir seulement la validation de côté client pour les champs de formulaire peut permettre des assauts malveillants sur le serveur
 
-==Comment mettre en oeuvre==
+==Mise en œuvre==
 Faites passer les fichiers .html vers la présentation et la conception du site Web. Le champs &#171;&#160;Raison pour communiquer avec nous&#160;&#187; peut être choisi sur le chargement de la page en ajoutant &#171;&#160;feedback=[valeur]&#160;&#187 à la cha&icirc;ne d'interrogation (p.ex., &#171;&#160;feedback=web&#160;&#187;).
