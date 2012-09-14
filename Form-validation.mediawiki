@@ -23,20 +23,22 @@ __TOC__
 * [[jQuery Validation plugin | http://bassistance.de/jquery-plugins/jquery-plugin-validation/]] - [[MIT license | http://www.opensource.org/licenses/mit-license.php]], [[GPL license | http://www.gnu.org/licenses/gpl.html]]
 
 ==Implementation==
-# Add *class="wet-boew-formvalid"* to a *div* element surrounding the *form* element
+# Add '''class="wet-boew-formvalid"''' to a '''div''' element surrounding the *form* element 
 <pre>
 <div class="wet-boew-formvalid">
 <form action="#" method="post">
 </div>
 </pre>
-# *Optional:* Wrap each form field name with *<span class="field-name">...</span>*. This specifies the prefix to use for the error message summary.
-<pre><label for="fname"><span class="field-name">First Name</span> <strong>(required)</strong></label></pre>
+# '''Optional:''' Wrap each form field name with *<span class="field-name">...</span>*. This specifies the prefix to use for the error message summary. <pre><label for="fname"><span class="field-name">First Name</span> <strong>(required)</strong></label></pre>
 # Add '''required="required"''' to each mandatory form field <pre><input id="fname" name="fname" type="text" required="required" /></pre>
-# *Optional:* For input fields, add one of the following HTML5 input type values for specialized validation:
+# '''Optional:''' For input fields, add one of the following HTML5 input type values for specialized validation:
 
 {|
 ! Validation type
 ! Syntax
+|-
+|Alphanumeric
+|class="{validate:{alphanumeric:true}}"
 |-
 |Date
 |type="date"
@@ -44,8 +46,30 @@ __TOC__
 |Date (ISO)
 |type="date" class="{validate:{dateISO:true}}"
 |-
+|Digits only
+|type="number"
+|-
+|Letters only
+|class="{validate:{lettersonly:true}}"
+|Letters and basic punctuation only (allowed punctuation: [. , ( ) "])
+|class="{validate:{letterswithbasicpunc:true}}"
+|-
+|Maximum length of x
+|class="{validate:{maxlength:x}}"
+|-
+|Maximum number x
+|max="x"
+|-
+|Minimum length of x
+|class="{validate:{minlength:x}}"
+|Minimum number x
+|min="x"
+|-
 |Email
 |type="email"
+|-
+|Range length x to y
+|{validate:{rangelength:[x,y]}}
 |-
 |Telephone number (US)
 |type="tel" class="{validate:{phoneUS:true}}"
@@ -60,30 +84,7 @@ __TOC__
 |type="url" class="{validate:{ipv6:true}}"
 |}
 
-
-Add one of the following
-
-# *Optional:* Add one of the following validation types using the class attribute or data-* attribute (HTML5-only) of each form field to add specialized field validation. *Note:* Some validation types require rules to be set.
-
-* how does a user implement this 
-* link to basic working example
-
-[http://docs.jquery.com/Plugins/Validation jQuery Validation Plugin - Documentation]
-
-===Parameters/Options===
-* one line intro
-
-====First Parameter/Option====
-* description of parameter
-** range of excepted values
-** properties
-** when do we use this parameter
-** etc.
-* link to working example using parameter
-
-====Second Parameter====
-
-====... Parameter====
+See [http://docs.jquery.com/Plugins/Validation jQuery Validation Plugin - Documentation] for more details.
 
 ==Development==
 * what do developers need to know?
