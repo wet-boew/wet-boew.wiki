@@ -50,9 +50,6 @@ or
 <progress max="50" />
 </pre>
 
-==Development==
-* what do developers need to know?
-
 ==Known Issues==
 There are no known issues at this point in time. 
 
