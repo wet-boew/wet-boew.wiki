@@ -60,7 +60,7 @@ h2. Variants
 
 |_.Sub project|_.Lead(s)|_.Repository|_.Description|
 |.NET variant|"@MBlondin":https://github.com/mblondin|"wet-boew-net":https://github.com/wet-boew/wet-boew-net||
-|/2.Drupal variant|"@sylus":https://github.com/sylus|/2."wet-boew-drupal":https://github.com/wet-boew/wet-boew-drupal|/2.|
+|/2."Drupal variant":https://github.com/wet-boew/wet-boew-drupal/wiki|"@sylus":https://github.com/sylus|/2."wet-boew-drupal":https://github.com/wet-boew/wet-boew-drupal|/2.|
 |"@sinkinsona":https://github.com/sinkinsona|
 |[[PHP variant]]|"@jeffdavidgordon":https://github.com/jeffdavidgordon|"wet-boew-php":https://github.com/wet-boew/wet-boew-wordpress||
 |[[SSI variant]]|"@jeffdavidgordon":https://github.com/jeffdavidgordon|"wet-boew-ssi":https://github.com/wet-boew/wet-boew-wordpress||
