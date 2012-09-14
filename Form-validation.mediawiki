@@ -26,6 +26,8 @@ __TOC__
 * how does a user implement this 
 * link to basic working example
 
+[http://docs.jquery.com/Plugins/Validation jQuery Validation Plugin - Documentation]
+
 ===Parameters/Options===
 * one line intro
 
