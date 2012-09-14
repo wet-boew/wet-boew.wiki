@@ -1,0 +1,46 @@
+<p align="right">''[[ Méthodologie d’évaluation sur l’accessibilité des sites Web | français]]''</p>
+
+Provides an assessment methodology that assists with measuring conformance to the Web Content Accessibility Guidelines (WCAG) 2.0 Level A, AA, and AAA Success Criteria.
+
+__TOC__
+
+==Background==
+'''Project Lead:''' Paul Jackson ([[@pjackson28 | https://github.com/pjackson28]])
+* multi-line/paragraph description.
+
+===Rationale===
+
+===Benefits===
+* Provides a common way for users to provide feedback 
+* Makes it easier for users to provide helpful feedback 
+* Hides the fields that users should not complete 
+* Conforms to WCAG 2.0 AA 
+* Uses WAI-ARIA to enhance accessibility 
+* Progressive enhancement approach 
+
+===Recommended usage===
+* Common feedback form that is accessible from anywhere on a Web site 
+
+==Implementation==
+Migrate the *.html files to the Web site's layout and design.
+
+==Development==
+* what do developers need to know?
+
+==Known Issues==
+
+==Future==
+* what are the plans for this?
+** proposed changes
+** whats under-development
+** etc...
+
+==Version History==
+* description
+* link to project commit descriptions
+
+==Related Pages==
+* list of other pages inside wiki that are related to this article
+
+==References==
+* list of external links relevant to this article
