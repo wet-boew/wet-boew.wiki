@@ -22,6 +22,7 @@ __TOC__
 # Create a div element with the wet-boew-menubar class
 # If creating a megamenu add the mb-mega class to the div created earlier.
 
+
 * how does a user implement this 
 * link to basic working example
 
