@@ -23,24 +23,51 @@ __TOC__
 * [[jQuery Validation plugin | http://bassistance.de/jquery-plugins/jquery-plugin-validation/]] - [[MIT license | http://www.opensource.org/licenses/mit-license.php]], [[GPL license | http://www.gnu.org/licenses/gpl.html]]
 
 ==Implementation==
-# Add *formValidation:""* to the params var in the progressive enhancement section of the Web page:
+# Add *class="wet-boew-formvalid"* to a *div* element surrounding the *form* element
 <pre>
-var params = {
-       formValidation:""
-};
-</pre>
-# Add *class="wet-boew-form-validation"* to the *form* element or a surrounding *div* element
-<pre>
-<form class="wet-boew-form-validation" action="#" method="post">
+<div class="wet-boew-formvalid">
+<form action="#" method="post">
+</div>
 </pre>
 # *Optional:* Wrap each form field name with *<span class="field-name">...</span>*. This specifies the prefix to use for the error message summary.
 <pre>
 <label for="fname"><span class="field-name">First Name</span> <strong>(required)</strong></label>
 </pre>
-# Add *class="required"* to each mandatory form field
+# Add '''required="required"''' to each mandatory form field
 <pre>
-<input id="fname" name="fname" type="text" class="required" />
+<input id="fname" name="fname" type="text" required="required" />
 </pre>
+# *Optional:* For input fields, add one of the following HTML5 input type values for specialized validation:
+
+{|
+! Validation type
+! Syntax
+|-
+|Date
+|type="date"
+|-
+|Date (ISO)
+|type="date" class="{validate:{dateISO:true}}"
+|-
+|Email
+|type="email"
+|-
+|Telephone number (US)
+|type="tel" class="{validate:{phoneUS:true}}"
+|-
+|Time
+|type="time"
+|-
+|URL (IPv4)
+|type="url"
+|-
+|URL (IPv6)
+|type="url" class="{validate:{ipv6:true}}"
+|}
+
+
+Add one of the following
+
 # *Optional:* Add one of the following validation types using the class attribute or data-* attribute (HTML5-only) of each form field to add specialized field validation. *Note:* Some validation types require rules to be set.
 
 * how does a user implement this 
