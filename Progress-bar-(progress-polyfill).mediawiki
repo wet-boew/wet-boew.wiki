@@ -24,7 +24,7 @@ The progress bar polyfill accepts two parameters: <code>max</code> and <code>val
 This parameter represent the progress of the task and can be any decimal number between 0 and the <code>max</code> value. If <code>value</code> is omitted, the progress bar is considered to be undeterminate, which means that there is no indication on the actual progress of the task.
 
 ====Max Parameter====
-This parameter represent the maximum progress for the task. When the value parameter is set to the maximum value, the task is considered complete. The <code>max</code> parameter can be any positive
+This parameter represent the maximum progress for the task. When the value parameter is set to the maximum value, the task is considered complete. The <code>max</code> parameter can be any positive decimal number. If the parameter is omitted, the default value of 1.0 is assumed.
 
 ==Development==
 * what do developers need to know?
