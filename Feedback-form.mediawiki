@@ -22,7 +22,7 @@ __TOC__
 * Common feedback form that is accessible from anywhere on a Web site 
 
 ==Implementation==
-Migrate the *.html files to the Web site's layout and design. The "Reason for contacting us" field can be selected on page load by adding "feedback=[value]" to the query string (e.g. "feedback=web").
+Migrate the '''*.html''' files to the Web site's layout and design. The '''Reason for contacting us''' field can be selected on page load by adding '''feedback=[value]''' to the query string (e.g. '''feedback=web''').
 
 ==Development==
 * what do developers need to know?
