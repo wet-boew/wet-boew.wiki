@@ -12,5 +12,5 @@ __TOC__
 ==Mise en oeuvre==
 # Appliquer '''class="wet-boew-prettify"''' à un élément sur la page pour charger le composant (une fois par page).
 # Appliquer '''class="prettyprint"''' à un élément pre ou code pour appliquer la mise en surbrillance de syntaxe. Comme alternative utiliser class="wet-boew-prettify all-pre" pour appliquer la mise en surbrillance de syntaxe à tous les éléments pre sur la page.
-# Appliquer '''class="linenums"''' à un élément pre ou code pour ajouter les nombres de ligne. Comme alternative utiliser '''class="wet-boew-prettify linenums"''' à tous les éléments pre applicables. Spécifier le nombre commençant en ajoutant linenums:# avant linenums.
+# Appliquer '''class="linenums"''' à un élément pre ou code pour ajouter les nombres de ligne. Comme alternative utiliser '''class="wet-boew-prettify linenums"''' à tous les éléments pre applicables. Spécifier le nombre commençant en ajoutant '''linenums:#''' avant '''linenums'''.
 # Ajouter le soutien supplémentaire de langage de programmation avec '''class="wet-boew-prettify lang-*"''' (p. ex., '''class="wet-boew-prettify lang-css"''') et en ajoutant '''class="lang-*"''' à chaque élément '''pre''' ou '''code''' applicable.
