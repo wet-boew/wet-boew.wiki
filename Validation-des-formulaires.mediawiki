@@ -22,4 +22,62 @@ Ce composant fournit la validation générique et le soutien de message d'erreur
 * [[jQuery Validation plugin | http://bassistance.de/jquery-plugins/jquery-plugin-validation/]] - [[Licence MIT | http://www.opensource.org/licenses/mit-license.php]], [[Licence GPL | http://www.gnu.org/licenses/gpl.html]]
 
 ==Mise en œuvre==
-[http://docs.jquery.com/Plugins/Validation jQuery Validation Plugin - Documentation]
+# Ajouter '''class="wet-boew-formvalid"''' à l'élément '''div''' qui est à l'entour de lélément '''form''' <pre><div class="wet-boew-formvalid"><form action="#" method="post">...</form></div></pre>
+# '''Facultatif :''' Entourer le nom de chaque champ de formulaire avec '''<span class="field-name">...</span>'''. Ceci spécifie le préfixe pour chaque message d'erreur. <pre><label for="fname"><span class="field-name">Prénom</span> <strong>(obligatoire)</strong></label></pre>
+# Ajouter '''required="required"''' à chaque champ de formulaire obligatoire <pre><input id="fname" name="fname" type="text" required="required" /></pre>
+# '''Facultatif :''' Pour les champs de saisie, ajouter la syntaxe suivante pour la validation spécializée&#160;:
+
+{|
+! Type de validation
+! Syntaxe
+|-
+|Adresse de courriel
+|type="email"
+|-
+|Alphanumérique
+|class="{validate:{alphanumeric:true}}"
+|-
+|Chiffres seulement
+|type="number"
+|-
+|Date
+|type="date"
+|-
+|Date (ISO)
+|type="date" class="{validate:{dateISO:true}}"
+|-
+|Heure
+|type="time"
+|-
+|Lettres et des signes de ponctuation simples seulement (ponctuation qui est permis : [. , ( ) "]) 
+|class="{validate:{letterswithbasicpunc:true}}"
+|-
+|Lettres seulement
+|class="{validate:{lettersonly:true}}"
+|-
+|Longeur entre x et y
+|{validate:{rangelength:[x,y]}}
+|-
+|Longeur maximum de x
+|class="{validate:{maxlength:x}}"
+|-
+|Longeur minimum de x
+|class="{validate:{minlength:x}}"
+|-
+|Nombre maximum de x
+|max="x"
+|-
+|Nombre minimum x
+|min="x"
+|-
+|Numéro de téléphone (É.-U.)
+|type="tel" class="{validate:{phoneUS:true}}"
+|-
+|URL (IPv4)
+|type="url"
+|-
+|URL (IPv6)
+|type="url" class="{validate:{ipv6:true}}"
+|}
+
+Liser [http://docs.jquery.com/Plugins/Validation jQuery Validation Plugin - Documentation] pour des renseignements supplémentaires.
