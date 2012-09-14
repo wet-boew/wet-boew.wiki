@@ -21,5 +21,5 @@ Ce composant fournit la validation générique et le soutien de message d'erreur
 ===Logiciel tiers distribué avec cette composante===
 * [[jQuery Validation plugin | http://bassistance.de/jquery-plugins/jquery-plugin-validation/]] - [[Licence MIT | http://www.opensource.org/licenses/mit-license.php]], [[Licence GPL | http://www.gnu.org/licenses/gpl.html]]
 
-==Comment mettre en oeuvre==
+==Mise en œuvre==
 [http://docs.jquery.com/Plugins/Validation jQuery Validation Plugin - Documentation]
