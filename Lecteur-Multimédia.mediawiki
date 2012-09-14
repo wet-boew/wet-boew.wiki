@@ -1,4 +1,4 @@
-<p align="right">''[[Multimedia-Player| english]]''</p>
+<p class="right">''[[Multimedia-Player| english]]''</p>
 Cette fonctionnalité offre un lecteur multimédia qui permet d’intégrer dans des pages Web des fichiers vidéo et audio accessibles. 
 ==Aperçu== 
 '''Responsable de projet :''' Laurent Goderre ([[@LaurentGoderre | https://www.github.com/LaurentGoderre]])
