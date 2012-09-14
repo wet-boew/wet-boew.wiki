@@ -1,4 +1,4 @@
-<p align="right">''[[Home | english]]''</p>
+<p class="right">''[[Home | english]]''</p>
 ==Wiki du projet de la BOEW==
 * [[Calendrier d'essai des sous projets (v3.0)]]
 * [[Journée de codage de la BOEW]]
