@@ -26,6 +26,9 @@ This parameter represent the progress of the task and can be any decimal number 
 ====Max Parameter====
 This parameter represent the maximum progress for the task. When the value parameter is set to the maximum value, the task is considered complete. The <code>max</code> parameter can be any positive decimal number. If the parameter is omitted, the default value of 1.0 is assumed.
 
+===Example Code===
+The working examples are located [[here | http://wet-boew.github.com/wet-boew/demos/progress/progress-eng.html]]
+
 ==Development==
 * what do developers need to know?
 
