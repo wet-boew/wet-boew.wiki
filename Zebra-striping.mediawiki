@@ -1,47 +1,95 @@
-<p align="right">''[[ Modèle de documentation | français]]''</p>
+<p align="right">''[[ Link to French Page | français]]''</p>
+==Overview==
+'''Project Lead: '''Pierre Dubois ([https://github.com/duboisp @duboisp]) - ''Industry Canada, Canadian Intellectual Property Office''
 
 ===Purpose===
 Adds zebra stripes to ordered list, unordered list, definition list, table rows, table columns and provide visual support for the complex data table relationship.
 
-===Rationale===
-* why does it work the way it does?
-* why is it necessary?
-
 ==Implementation==
-* how does a user implement this 
-* link to basic working example
+* add the class "wet-boew-zebra" at the first element in ul, ol, dl or table
 
-===Parameters/Options===
-* one line intro
+Working Example
+* [http://wet-boew.github.com/wet-boew/demos/zebra/zebra-eng.html Zebra striping]
+* [http://wet-boew.github.com/wet-boew/demos/zebra/simple.html Simple Table]
+* [http://wet-boew.github.com/wet-boew/demos/zebra/simplegrouping.html Simple Group Table]
 
-====First Parameter/Option====
-* description of parameter
-** range of excepted values
-** properties
-** when do we use this parameter
-** etc.
-* link to working example using parameter
+===Parameters/Options for list object===
+"list object" make reference to unordered list (ul), ordered list (ol) and definition list (dl)
 
-====Second Parameter====
+====alterwg class====
+Generate the striping with an alternate white and gray stripe on list object
 
-====... Parameter====
+====nohover class====
+Disable the default hover effect on list object
+
+====nomargin class====
+Remove the default left margin on list object
+
+===Parameters/Options for table object===
+
+====columnhighlight class====
+This do a column base stripping. To get it working your table must contain the "col" element.
+
+====norowheaderhighlight class====
+Remove the row cell header highlight on data cell mouse hover.
+
+====nocolheaderhighlight class====
+Remove the column cell header highlight on data cell mouse hover.
+
+====justgroup class====
+Disable the alternate white and blue striping. But keep the grouping stripping and styling.
 
 ==Development==
-* what do developers need to know?
+The zebra stripping for table use an advance table parser to auto detect the data cell relationship. The cell (th, td) relationship is determined base on their placement, the size and on which group (colgroup, col, thead, tbody, tfoot) they belong too.
+
+* [http://wet-boew.github.com/wet-boew/demos/tableparser/About-the-Table-Usability-Concept.html About the Table Usability Concept]
+* [http://wet-boew.github.com/wet-boew/demos/tableparser/ExtendedDefinition.html Extended definition of HTML 5 table elements]
+
+Case Studies
+* [http://wet-boew.github.com/wet-boew/demos/tableparser/Table-CaseStudies.html Case Studies #1]
+* [http://wet-boew.github.com/wet-boew/demos/tableparser/Table-CaseStudies-2.html Nutrition Facts table]
+* [http://wet-boew.github.com/wet-boew/demos/tableparser/Table-CaseStudies-3.html Ottawa Senators vs. Buffalo Sabres - Game ID # 270519002]
+
+HTML Table Validator
+* [http://wet-boew.github.com/wet-boew/demos/tableparser/validator-htmltable.html HTML Table Validator] ''(With ids/headers/aria-describedby auto assignation)''
+
+Draft WCAG 2.0 Technique
+# [http://wet-boew.github.com/wet-boew/demos/tableparser/keycell-techniques.html Defining a Key Cell]
+# [http://wet-boew.github.com/wet-boew/demos/tableparser/rowgrouping-techniques.html Defining a Data Row Group]
+# [http://wet-boew.github.com/wet-boew/demos/tableparser/summariesrowgroup-techniques.html Summaries a Data Row Group]
+# [http://wet-boew.github.com/wet-boew/demos/tableparser/headerrowgroupstructure-techniques.html Structuring the Header Row]
+# [http://wet-boew.github.com/wet-boew/demos/tableparser/rowheader-description-techniques.html Describing a Row Header Cell]
+# [http://wet-boew.github.com/wet-boew/demos/tableparser/rowgroupheader-description-techniques.html Describing a Row Group Header Cell]
+# [http://wet-boew.github.com/wet-boew/demos/tableparser/colgroupheader-techniques.html Defining Column Group Header]
+# [http://wet-boew.github.com/wet-boew/demos/tableparser/headercolgroupstructure-techniques.html Structuring the Header Column Cell]
+# [http://wet-boew.github.com/wet-boew/demos/tableparser/datacolgroup-techniques.html Defining a Data Column Group]
+# [http://wet-boew.github.com/wet-boew/demos/tableparser/colgroupsummary-techniques.html Summaries a Data Column Group]
+# [http://wet-boew.github.com/wet-boew/demos/tableparser/colheader-description-techniques.html Describing a Column Header Cell]
+# [http://wet-boew.github.com/wet-boew/demos/tableparser/layoutcell-techniques.html Defining a Layout Cell]
+
+WCAG 2.0 Technique
+* [http://www.w3.org/TR/2010/NOTE-WCAG20-TECHS-20101014/H51 H51: Using table markup to present tabular information]
+* [http://www.w3.org/TR/2010/NOTE-WCAG20-TECHS-20101014/H39 H39: Using caption elements to associate data table captions with data tables]
+* [http://www.w3.org/TR/2010/NOTE-WCAG20-TECHS-20101014/H73 H73: Using the summary attribute of the table element to give an overview of data tables]
+* [http://www.w3.org/TR/2010/NOTE-WCAG20-TECHS-20101014/H63 H63: Using the scope attribute to associate header cells and data cells in data tables]
+* [http://www.w3.org/TR/2010/NOTE-WCAG20-TECHS-20101014/H43 H43: Using id and headers attributes to associate data cells with header cells in data tables]
+* [http://www.w3.org/TR/2010/NOTE-WCAG20-TECHS-20101014/H79 H79: Identifying the purpose of a link using link text combined with its enclosing table cell and associated table headings]
+* [http://www.w3.org/TR/2010/NOTE-WCAG20-TECHS-20101014/F34 F34: Failure of Success Criterion 1.3.1 and 1.3.2 due to using white space characters to format tables in plain text content]
+* [http://www.w3.org/TR/2010/NOTE-WCAG20-TECHS-20101014/F49 F49: Failure of Success Criterion 1.3.2 due to using an HTML layout table that does not make sense when linearized]
+* [http://www.w3.org/TR/2010/NOTE-WCAG20-TECHS-20101014/F46 F46: Failure of Success Criterion 1.3.1 due to using th elements, caption elements, or non-empty summary attributes in layout tables]
+* [http://www.w3.org/TR/2010/NOTE-WCAG20-TECHS-20101014/G57 G57: Ordering the content in a meaningful sequence]
+
 
 ==Known Issues==
-* list any known issues with the project here, and a reason for when this will be resolved or why it will not be
+* There are no know issue currently. If you find one, please contribute by filing an issue.
 
 ==Future==
-* what are the plans for this?
-** proposed changes
-** whats under-development
-** etc...
+* Revise the zebra styling for complex multi-level table 
 
 ==Version History==
-* description
-* link to project commit descriptions
-
+* WET 3.0 2012-09-17
+** Complex Table Support
+** Definition List Support
 * 1.2 	2012-02-06 	
 ** Added French working example
 ** Cleaned up the markup in the working examples
@@ -60,7 +108,4 @@ Adds zebra stripes to ordered list, unordered list, definition list, table rows,
 
 
 ==Related Pages==
-* list of other pages inside wiki that are related to this article
-
-==References==
-* list of external links relevant to this article
+* [http://wet-boew.github.com/wet-boew/demos/tableparser/index-eng.html HTML Tables and WET Table Parser]
