@@ -29,6 +29,27 @@ This parameter represent the maximum progress for the task. When the value param
 ===Example Code===
 The working examples are located [[here | http://wet-boew.github.com/wet-boew/demos/progress/progress-eng.html]]
 
+====Task in Progress====
+<pre>
+<progress value="25" max="100" />
+</pre>
+
+====Completed Task====
+<pre>
+<progress value="50" max="50" />
+</pre>
+
+====Task of Unknown Progress====
+<pre>
+<progress />
+</pre>
+
+or
+
+<pre>
+<progress max="50" />
+</pre>
+
 ==Development==
 * what do developers need to know?
 
