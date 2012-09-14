@@ -63,6 +63,7 @@ __TOC__
 |-
 |Minimum length of x
 |class="{validate:{minlength:x}}"
+|-
 |Minimum number x
 |min="x"
 |-
