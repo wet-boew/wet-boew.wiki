@@ -22,23 +22,7 @@ __TOC__
 * Common feedback form that is accessible from anywhere on a Web site 
 
 ==Implementation==
-* how does a user implement this 
-* link to basic working example
-
-===Parameters/Options===
-* one line intro
-
-====First Parameter/Option====
-* description of parameter
-** range of excepted values
-** properties
-** when do we use this parameter
-** etc.
-* link to working example using parameter
-
-====Second Parameter====
-
-====... Parameter====
+Migrate the *.html files to the Web site's layout and design.
 
 ==Development==
 * what do developers need to know?
