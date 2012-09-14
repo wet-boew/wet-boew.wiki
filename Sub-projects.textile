@@ -47,7 +47,7 @@ h2. HTML5 polyfills
 |Geo-targeting (Geolocation API polyfill)|"@cranepr":https://github.com/cranepr||
 |Mathematical/Scientific formula display (MathML polyfill)|"@thomasgohard":https://github.com/thomasgohard||
 |[[Progress bar (progress polyfill)]]|"@laurentgoderre":https://github.com/laurentgoderre||
-|Slider control (input type="range" polyfill)|"@sbed":https://github.com/sbed||
+|Slider control (input type='range' polyfill)|"@sbed":https://github.com/sbed||
 
 h2. Themes
 
