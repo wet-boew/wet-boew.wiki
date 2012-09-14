@@ -57,11 +57,4 @@ or
 There are no known issues at this point in time. 
 
 ==Version History==
-* description
-* link to project commit descriptions
-
-==Related Pages==
-* list of other pages inside wiki that are related to this article
-
-==References==
-* list of external links relevant to this article
+[https://github.com/wet-boew/wet-boew/blob/master/src/js/polyfills/progress.js Progress.js] 
