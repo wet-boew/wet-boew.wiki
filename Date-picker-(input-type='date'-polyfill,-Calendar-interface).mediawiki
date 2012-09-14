@@ -25,7 +25,7 @@ Code example:
 </div>
 <div>
   <label for="enddate">End Date (<abbr title="Four digits year">YYYY</abbr>-<abbr title="Two digits month">MM</abbr>-<abbr title="Two digits day">DD</abbr>):</label>
-  <input type="date" id="enddate" name="enddate" min="2009-01-01" max="2010-01-01" data-date-format="DD-MM-YYYY" />
+  <input type="date" id="enddate" name="enddate" min="2009-01-01" max="2010-01-01" />
 </div>
 </pre>
 
