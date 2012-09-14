@@ -56,7 +56,7 @@ Ce composant fournit la validation générique et le soutien de message d'erreur
 |class="{validate:{lettersonly:true}}"
 |-
 |Longeur entre x et y
-|{validate:{rangelength:[x,y]}}
+|class="{validate:{rangelength:[x,y]}}"
 |-
 |Longeur maximum de x
 |class="{validate:{maxlength:x}}"
