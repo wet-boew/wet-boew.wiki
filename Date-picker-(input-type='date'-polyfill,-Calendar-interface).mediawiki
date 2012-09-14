@@ -1,61 +1,54 @@
 <p align="right">''[[Sélecteur de date (correctif pour input type="date", Interface du calendrier) | français]]''</p>
-* one line description/intro.
+This feature dynamically generates a calendar interface for selecting a date in a form.
 
 ==Background==
 
 '''Project Lead:''' Stephane Berube ([[@berubs | https://github.com/berubs]])
 
-<pre style="color:red">
-Content from [[here | http://wet-boew.github.com/wet-boew/demos/datepicker/datepicker-eng.html ]] should be put below.  Please add content and include examples below.
-</pre>
-
-* multi-line/paragraph description.
-
 ===Purpose===
-* what is the purpose of this plug-in
+The purpose of this feature is to provide an interface for selecting a date in a form.
 
 ===Rationale===
-* why does it work the way it does?
-* why is it necessary?
-* when should we use it?
+This feature can be used on any page where selecting a date in a form is required.
 
 ==Implementation==
-* how does a user implement this 
-* link to basic working example
+# Add a text input field for each date that will be requested. Each text input field must have the "date" type applied to it.
+# Optional: Change the value of "max" to the latest date that can be selected by the user
+# Optional: Change the value of "min" to the earliest date that can be selected by the user
 
-===Parameters/Options===
-* one line intro
+Code example:
 
-====First Parameter/Option====
-* description of parameter
-** range of excepted values
-** properties
-** when do we use this parameter
-** etc.
-* link to working example using parameter
+<pre>
+<div>
+  <label for="startdate">Start Date (<abbr title="Four digits year">YYYY</abbr>-<abbr title="Two digits month">MM</abbr>-<abbr title="Two digits day">DD</abbr>):</label>
+  <input type="date" id="startdate" name="startdate" min="2008-01-01" max="2009-01-01" />
+</div>
+<div>
+  <label for="enddate">End Date (<abbr title="Four digits year">YYYY</abbr>-<abbr title="Two digits month">MM</abbr>-<abbr title="Two digits day">DD</abbr>):</label>
+  <input type="date" id="enddate" name="enddate" min="2009-01-01" max="2010-01-01" data-date-format="DD-MM-YYYY" />
+</div>
+</pre>
 
-====Second Parameter====
-
-====... Parameter====
+* [[ Working example | http://wet-boew.github.com/wet-boew/demos/datepicker/datepicker-eng.html]]
 
 ==Development==
-* what do developers need to know?
+The code for the date picker is located in several places within the source folder of WET:
+* [[datepicker.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/polyfills/datepicker.js]]
+* [[datepicker.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/datepicker.scss]]
+* [[calendar-base.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/calendar-base.scss]]
+* [[calendar-theme.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/calendar-theme.scss]]
 
 ==Known Issues==
-* list any known issues with the project here, and a reason for when this will be resolved or why it will not be
+There are no known issues at this point in time. 
 
 ==Future==
-* what are the plans for this?
-** proposed changes
-** whats under-development
-** etc...
+Feel free to suggest feature/enhancements in the [[issue tracker | https://github.com/wet-boew/wet-boew/issues]].
 
 ==Version History==
-* description
-* link to project commit descriptions
+* [[datepicker.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/polyfills/datepicker.js]]
 
 ==Related Pages==
-* list of other pages inside wiki that are related to this article
+[[Events-calendar-(Calendar-interface)]]
 
 ==References==
-* list of external links relevant to this article
+* [[WAI-ARIA 1.0 Authoring Practices | http://www.w3.org/TR/wai-aria-practices/#datepicker]]
