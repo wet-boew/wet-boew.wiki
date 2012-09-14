@@ -1,4 +1,4 @@
-<p align="right">''[[ Variant pour PHP | français]]''</p>
+<p align="right">''[[ Sélecteur de langue | français]]''</p>
 
 This component provides ASP, Javascript, Perl, and PHP approaches for automatically linking to different language versions of the current page.
 
