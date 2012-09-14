@@ -1,4 +1,4 @@
-<p class="right">''[[ Language selector | english]]''</p>
+<p align="right">''[[ Language selector | english]]''</p>
 
 Ce composant permet d’établir des liens de façon automatique vers différentes versions linguistiques de la même page, dans les méthodes de conception ASP, Javascript, Perl et PHP.
 
