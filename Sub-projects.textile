@@ -79,7 +79,7 @@ h2. Other
 |_.Sub project|_.Lead(s)|_.Description|
 |Accessibility responsibility breakdown|"@dboudreau":https://github.com/dboudreau||
 |GC Style Guide|"@cfarquharson":https://github.com/cfarquharson||
-|Language selector|"@jeffdavidgordon":https://github.com/jeffdavidgordon||
+|[[Language selector]]|"@jeffdavidgordon":https://github.com/jeffdavidgordon||
 |"Optimal content examples":http://wet-boew.github.com/wet-boew/demos/opt-cont/index-eng.html|"@jeffdavidgordon":https://github.com/jeffdavidgordon||
 |Optimal content development tools|"@duboisp":https://github.com/duboisp||
 |Web Accessibility Assessment Methodology|"@pjackson28":https://github.com/pjackson28||
