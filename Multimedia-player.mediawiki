@@ -82,4 +82,4 @@ Requested features and options that will be added in future patches:
 
 ==Related Pages==
 * [[Multimedia Player Caption Format]]
-* Progress Bar Polyfill ''coming soon''
+* [[Progress bar (progress polyfill]]
