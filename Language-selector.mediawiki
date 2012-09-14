@@ -26,7 +26,7 @@ __TOC__
 * what do developers need to know?
 
 ==Known Issues==
-* Some browsers can be configured to block the HTTP_REFERER value
+* Some browsers can be configured to block the '''HTTP_REFERER''' value
 
 ==Future==
 * what are the plans for this?
