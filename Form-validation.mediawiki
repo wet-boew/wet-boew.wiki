@@ -51,6 +51,7 @@ __TOC__
 |-
 |Letters only
 |class="{validate:{lettersonly:true}}"
+|-
 |Letters and basic punctuation only (allowed punctuation: [. , ( ) "])
 |class="{validate:{letterswithbasicpunc:true}}"
 |-
