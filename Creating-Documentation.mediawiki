@@ -1,5 +1,5 @@
 __NOTOC__
-<p align="right">''[[Créer des documents  | français]]''</p>
+<p class="right">''[[Créer des documents  | français]]''</p>
 The following are some guidelines for creating or adding documentation for WET.
 
 # Any and all descriptions, guides, or instructions for WET should be placed in this wiki.
