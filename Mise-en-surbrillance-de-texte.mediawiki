@@ -5,9 +5,12 @@ Ce composant met automatiquement en surbrillance certains mots dans une page Web
 == Vue d’ensemble ==
 '''Chef du projet&#160;:''' Paul Jackson ([[@pjackson28 | https://github.com/pjackson28]])
 
+Le composant de mise en subrillance de texte met en surbrillance n'importe quel texte dans un secteur pré-défini qui satisfait des critères de recherche. Les critères de recherche sont insensibles à la casse et sont spécifiés par la chaîne d'interrogation d'une addresse URL. Les chaînes avec plusieurs mots sont supportées, y compris les espaces et la ponctuation fondamentale.
+
 === Avantages ===
 * Aide les utilisateurs à trouver certains mots sur une page Web 
 * Approche pour mettre les mots en surbrillance par défaut à travers la chaîne d'interrogation 
+* Les chaînes avec plusieurs mots sont supportées, y compris les espaces et la ponctuation fondamentale
 * Conformes à WCAG 2.0 AA
 * Recours aux WAI-ARIA pour accroître l’accessibilité
 * Approche d'amélioration progressive
@@ -19,3 +22,24 @@ Ce composant met automatiquement en surbrillance certains mots dans une page Web
 
 ===Risques possibles===
 * N’aide pas l’utilisateur à accéder aux mots mis en surbrillance évidence 
+
+==Mise en oeuvre==
+# Définir votre zone de recherche. Ajouter la classe '''wet-boew-texthighlight''' à l'étiquette dont vous voulez chercher.
+# Spécifier les critères de recherche dans la chaîne d'interrogation de l'addresse URL. Ajouter '''texthighlight=<texte_1>+<texte_2>+<texte_3>''' à la chaîne d'interrogation.
+
+'''Nota 1 :''' Les critères de recherche regroupant des caractères spéciaux d'expression régulière (« regex », p.ex., « " », « | », « ? », « + », « ( » ou « ) ») peuvent être partiellement ou entièrement exclus des résultats.
+'''Nota 2 :''' La validation des balises HTML exige que tous les espaces dans les liens soit remplacés par « %20 ».
+
+=== Exemple ===
+'''Critères de recherche - Exemple :'''
+* influenza aviaire
+* monde
+* suffis
+* symptômes semblables à ceux de l'influenza
+* À titre de rappel
+* À de rares occasions, des humains ont été infectés par ce virus.
+
+'''La chaîne d'interrogation :''' <pre>?texthighlight=influenza%20aviaire+monde+suffis+symptômes%20semblables%20à%20ceux%20de%20l'influenza
++À%20titre%20de%20rappel...+À%20de%20rares%20occasions,%20des%20humains%20ont%20été%20infectés%20par%20ce%20virus.</pre>
+
+[http://wet-boew.github.com/wet-boew/demos/texthighlight/texthighlight-fra.html?texthighlight=influenza%20aviaire+monde+suffis+sympt%C3%B4mes%20semblables%20%C3%A0%20ceux%20de%20l%27influenza+%C3%80%20titre%20de%20rappel...+%C3%80%20de%20rares%20occasions,%20des%20humains%20ont%20%C3%A9t%C3%A9%20infect%C3%A9s%20par%20ce%20virus.#exemple Mise en surbrillance le texte qui satisfait les critères de recherche]
