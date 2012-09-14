@@ -30,13 +30,8 @@ __TOC__
 </div>
 </pre>
 # *Optional:* Wrap each form field name with *<span class="field-name">...</span>*. This specifies the prefix to use for the error message summary.
-<pre>
-<label for="fname"><span class="field-name">First Name</span> <strong>(required)</strong></label>
-</pre>
-# Add '''required="required"''' to each mandatory form field
-<pre>
-<input id="fname" name="fname" type="text" required="required" />
-</pre>
+<pre><label for="fname"><span class="field-name">First Name</span> <strong>(required)</strong></label></pre>
+# Add '''required="required"''' to each mandatory form field <pre><input id="fname" name="fname" type="text" required="required" /></pre>
 # *Optional:* For input fields, add one of the following HTML5 input type values for specialized validation:
 
 {|
