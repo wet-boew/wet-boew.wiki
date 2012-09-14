@@ -28,7 +28,8 @@ The Text highlighting sub project highlights any text within a pre-defined area 
 # Define your search area. Add the '''wet-boew-texthighlight''' class to the tag whose contents you want to search in.
 # Specify the search criteria in a URL query string. Add '''texthighlight=<text_1>+<text_2>+<text_3>''' to the query string.
 
-'''Note:''' HTML markup validation requires all spaces in links to be replaced by %20.
+'''Note 1:''' Search criteria using special regex characters such as ", |, ?, +, ( or ) may be partially or fully excluded from the results.
+'''Note 2:''' HTML markup validation requires all spaces in links to be replaced by %20.
 
 ===Example===
 '''Sample search criteria:'''
@@ -40,6 +41,8 @@ The Text highlighting sub project highlights any text within a pre-defined area 
 * causes sickness in birds, it can also infect people.
 
 '''Query string:''' <pre>?texthighlight=avian%20influenza+world+cook+flu-like%20symptoms+Don't%20Forget...+causes%20sickness%20in%20birds,%20it%20can%20also%20infect%20people.</pre>
+
+[http://wet-boew.github.com/wet-boew/demos/texthighlight/texthighlight-eng.html?texthighlight=avian%20influenza+world+cook+flu-like%20symptoms+Don%27t%20Forget...+causes%20sickness%20in%20birds,%20it%20can%20also%20infect%20people.#example Highlight example text that meets the search criteria]
 
 ==Development==
 * what do developers need to know?
