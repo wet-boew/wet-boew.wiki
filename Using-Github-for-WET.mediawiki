@@ -38,31 +38,6 @@ Forking is copying an existing repository to another repository under your user 
 
 <code>$ cd "repository name"</code>
 
-==Branching==
-
-*Branching is helpful if you want to test out new things without putting your main project at risk. 
-
-*Create a new branch and make it active: 
-
-<code>$ git checkout -b branchname</code>
-
-* Switch between branches using checkout. Remember that "master" is your main branch. 
-
-<code>$ git checkout branchname</code>
-
-* Once you’re finished working on your branch and are ready to combine it back into the master branch, use merge.
-**Make sure you checkout to the master branch if you want to merge with the master branch. 
-
-<code>$ git checkout master</code>
-
-<code>$ git merge branchname</code>
-
-* Delete the beanch using <code>git branch -d </code>
-
-* Note: if you haven’t merged a branch, Git won’t let you delete it with this command; you’ll need to use an uppercase D in the option.
-
-<code>$ git branch -d branchname</code>
-
 ==Configure Remotes==
 
 A remote is a repository stored on another computer, in this case on GitHub’s server. 
@@ -82,6 +57,32 @@ Get all of the changes to the WET repository and add them to your local machine 
 ===Remove a remote===
 
 <code>$ git remote rm upstream</code>
+
+==Branching==
+
+In order to contribute back to the wet-boew/wet-boew project without any merge conflicts, you will have to set up a branch. A branch allows you to keep the WET files forked from wet-boew/wet-boew untouched while you work on your variation of these files.
+
+* Create a new branch and make it active ("myBranch" can be any name you specify): 
+
+<code>$ git checkout -b myBranch</code>
+
+* Switch between branches using checkout. Remember that "master" is your main branch. 
+
+<code>$ git checkout "branchname"</code>
+
+* Once you’re finished working on your branch and are ready to combine it back into the master branch, use merge. Make sure you checkout to the master branch if you want to merge with the master branch. 
+
+<code>$ git checkout master</code>
+
+<code>$ git merge myBranch</code>
+
+* You may see a variety of conflicts as you are doing this. Make sure to resolve these conflicts.
+
+* Once you are finished with your branch, delete it using <code>git branch -d </code>
+
+* Note: if you haven’t merged a branch, Git won’t let you delete it with this command; you’ll need to use an uppercase D in the option.
+
+<code>$ git branch -d branchname</code>
 
 ==Commit==
 
