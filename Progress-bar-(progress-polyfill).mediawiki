@@ -54,13 +54,7 @@ or
 * what do developers need to know?
 
 ==Known Issues==
-* list any known issues with the project here, and a reason for when this will be resolved or why it will not be
-
-==Future==
-* what are the plans for this?
-** proposed changes
-** whats under-development
-** etc...
+There are no known issues at this point in time. 
 
 ==Version History==
 * description
