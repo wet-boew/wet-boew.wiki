@@ -1,5 +1,5 @@
 <p align="right">''[[Gadget des fils de syndication | français]]''</p>
-This component provides a widget for aggregating and displaying the entries from one or more Web feeds on a Web page. Supported Web feed formats are Atom, RSS, and Media RSS.
+This component provides a widget for aggregating and displaying the entries from one or more Web feeds on a Web page. Supported Web feed formats are Atom, RSS, and Media RSS. The widget can also display Twitter feeds as well as weather information from Environment Canada.
 
 ==Background==
 '''Project Lead:''' Mario Bonito ([[@masterbee | https://github.com/masterbee]])
@@ -32,8 +32,8 @@ The purpose of this feature is to
 * [[jQuery Timers | http://plugins.jquery.com/project/timers]] - [[WTFPL license | http://sam.zoy.org/wtfpl]]
 
 ==Implementation==
-* how does a user implement this 
-* link to basic working example  
+# Each feed must be placed in its own <code><div></code> using the "wet-boew-webwidget" class: <pre><div class="wet-boew-webwidget"></pre>
+#
 
 
 ===Parameters/Options===
