@@ -24,7 +24,7 @@ h2. Plugins and widgets
 |[[Menu bar]]|"@pjackson28":https://github.com/pjackson28||
 |[[Multimedia player]]|"@laurentgoderre":https://github.com/laurentgoderre||
 |Panorama||Merging into tabbed interface|
-|Prettify (source code)|"@pjackson28":https://github.com/pjackson28||
+|[[Prettify (source code)]]|"@pjackson28":https://github.com/pjackson28||
 |Rate this page|||
 |[[Session timeout]]|"@rlambert27":https://github.com/rlambert27||
 |[[Share widget]] |"@pjackson28":https://github.com/pjackson28||
