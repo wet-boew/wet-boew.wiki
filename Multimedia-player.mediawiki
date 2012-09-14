@@ -35,7 +35,7 @@ The media player supports several formats, listed below; however, we recommend a
 The working examples are located [[here | http://wet-boew.github.com/wet-boew/demos/multimedia/multimedia-eng.html]].
 
 =====Video=====
-''[Video Example | http://wet-boew.github.com/wet-boew/demos/multimedia/multimedia-eng.html]''
+''[http://wet-boew.github.com/wet-boew/demos/multimedia/multimedia-eng.html Video Example]''
 <pre>
 <div class="wet-boew-multimedia span-4">
 	<video width="480" height="270" poster="http://31591.vws.magma.ca/sct-tbs/wet-boew/thumbnail.png" title="Video Example">
