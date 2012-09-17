@@ -8,6 +8,7 @@ __TOC__
 '''Project lead:''' Paul Jackson ([[@pjackson28 | https://github.com/pjackson28]])
 
 ===Benefits===
+* Includes support for mega menus
 * Conforms to WCAG 2.0 AA
 * Uses WAI-ARIA to enhance accessibility
 * Progressive enhancement approach 
