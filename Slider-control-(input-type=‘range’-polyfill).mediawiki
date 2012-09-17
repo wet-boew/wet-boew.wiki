@@ -21,6 +21,7 @@ Specifies the minimum value allowed. Default value is 0.
 
 ====Max Parameter====
 Specifies the maximum value allowed. Default value is 100.
+<pre><input type="range" min="0" max="10" step="2" value="2"/></pre>
 
 ====Step Parameter====
 Specifies the legal number intervals. Default value is 1.
@@ -30,7 +31,7 @@ Specifies the default starting value (required)
 
 ====data-fd-slider-vertical====
 Set attribute data-fd-slider-vertical="v-s" to set the slider in vertical position.
-<pre><input type="range" data-fd-slider-vertical="v-s" /></pre>
+<pre><input type="range" data-fd-slider-vertical="v-s" value="1"/></pre>
 
 ===Example Code===
 The working examples are located [[here | http://wet-boew.github.com/wet-boew/demos/slider/slider-eng.html]]
