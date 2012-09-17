@@ -19,8 +19,8 @@ This component dynamically transforms multiple sections of content into a tabbed
 * On all pages, as appropriate. 
 
 ==Implementation==
-* Create a tab container for each set of tabs using '''<div class="wet-boew-tabbed-interface"></div>'''. 
-* Add '''<div class="tabs-panel">''' to each tab container and include '''<div id...>''' for each tab panel. The '''id''' for each tab panel must match the '''href''' for the associated tab (following the "#" symbol). For example: 
+* Create a tab container for each set of tabs using '''&lt;div class="wet-boew-tabbed-interface"&gt;&lt;/div&gt;'''. 
+* Add '''&lt;div class="tabs-panel"&gt;''' to each tab container and include '''&lt;div id...&gt;''' for each tab panel. The '''id''' for each tab panel must match the '''href''' for the associated tab (following the "#" symbol). For example: 
 <pre><div class="wet-boew-tabbed-interface">
     <ul class="tabs">
         <li><a href="#tab1">National events</a></li>
@@ -49,7 +49,7 @@ This component dynamically transforms multiple sections of content into a tabbed
 ** '''tabs-style-4:''' Slideshow design with text-based links below 
 ** '''tabs-style-5:''' Slideshow design without text-based links
 
-'''Note:''' '''tabs-style-2''' and '''tabs-style-3''' have a news scroller design with no inner padding so images can have a full bleed. Paragraphs and other text-based content must be wrapped by '''<div class="tabs-panel">''' to pad them in. For example:
+'''Note:''' '''tabs-style-2''' and '''tabs-style-3''' have a news scroller design with no inner padding so images can have a full bleed. Paragraphs and other text-based content must be wrapped by '''&lt;div class="tabs-panel"&gt;''' to pad them in. For example:
 <pre><div class="wet-boew-tabbed-interface tabs-style-3">
     <img height="220" width="220" class="float-right" alt="photo of x" src="x.jpg"/> 
     <div class="tabs-content-pad">
