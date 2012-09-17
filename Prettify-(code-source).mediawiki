@@ -32,5 +32,5 @@ Il n’existe actuellement aucun problème connu.
 * [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/prettify.scss Prettify.scss]
 * [https://github.com/wet-boew/wet-boew/commits/master/src/js/dependencies/prettify.js Prettify.js (google-code-prettify)]
 
-==Reférences==
+==Références==
 * [http://code.google.com/p/google-code-prettify/ google-code-prettify]
