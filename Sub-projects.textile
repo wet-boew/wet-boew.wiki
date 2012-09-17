@@ -1,4 +1,4 @@
-"Français":https://github.com/wet-boew/wet-boew/wiki/Sous-projets
+"{float:right}Français":https://github.com/wet-boew/wet-boew/wiki/Sous-projets
 
 h2. Core framework
 
