@@ -40,6 +40,9 @@ The purpose of this feature is to provides a widget for aggregating and displayi
 # For every feed source to display add a list element containing a link to the feed: <pre><li><a href="http://canada.gc.ca/sample.atom">Sample Atom Feed</a></pre>
 
 ===Example Code===
+
+The working examples are located [[here | http://wet-boew.github.com/wet-boew/demos/webfeeds/webfeeds-eng.html]].
+
 <pre>
 <div class="wet-boew-webwidget limit-5 span-4"><div class="widget-container">
 	<section>
