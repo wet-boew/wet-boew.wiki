@@ -1,4 +1,4 @@
-<p align="right">''[[Interface à onglets | Français]]''</p>
+&lt;p align="right"&gt;''[[Interface à onglets | Français]]''&lt;/p&gt;
 This component dynamically transforms multiple sections of content into a tabbed interface.
 
 ==Overview==
@@ -19,29 +19,29 @@ This component dynamically transforms multiple sections of content into a tabbed
 * On all pages, as appropriate. 
 
 ==Implementation==
-* Create a tab container for each set of tabs using '''<div class="wet-boew-tabbed-interface"></div>'''. 
-* Add '''<div class="tabs-panel">''' to each tab container and include '''<div id...>''' for each tab panel. The '''id''' for each tab panel must match the '''href''' for the associated tab (following the "#" symbol). For example: 
-<pre><div class="wet-boew-tabbed-interface">
-    <ul class="tabs">
-        <li><a href="#tab1">National events</a></li>
-        <li><a href="#tab2">Regional events</a></li>
-        <li><a href="#tab3">Local events</a></li>
-    </ul>
-    <div class="tabs-panel">
-        <div id="tab1">
-            <p>tab 1 - Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
-            <p><a href="#">fake link</a></p>
-        </div>
-        <div id="tab2">
-            <p >tab 2 - Consectetur adipiscing elit. Praesent sit amet felis.</p>
-            <p><a href="#">fake link</a></p>
-        </div>
-        <div id="tab3">
-            <p>tab 3 - Praesent sit amet felis. Etiam malesuada.</p>
-            <p><a href="#">fake link</a></p>
-        </div>
-    </div>
-</div></pre>
+* Create a tab container for each set of tabs using '''&lt;div class="wet-boew-tabbed-interface"&gt;&lt;/div&gt;'''. 
+* Add '''&lt;div class="tabs-panel"&gt;''' to each tab container and include '''&lt;div id...&gt;''' for each tab panel. The '''id''' for each tab panel must match the '''href''' for the associated tab (following the "#" symbol). For example: 
+<pre>&lt;div class="wet-boew-tabbed-interface"&gt;
+    &lt;ul class="tabs"&gt;
+        &lt;li&gt;&lt;a href="#tab1"&gt;National events&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href="#tab2"&gt;Regional events&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href="#tab3"&gt;Local events&lt;/a&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+    &lt;div class="tabs-panel"&gt;
+        &lt;div id="tab1"&gt;
+            &lt;p&gt;tab 1 - Lorem ipsum dolor sit amet, consectetur adipiscing elit.&lt;/p&gt;
+            &lt;p&gt;&lt;a href="#"&gt;fake link&lt;/a&gt;&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div id="tab2"&gt;
+            &lt;p &gt;tab 2 - Consectetur adipiscing elit. Praesent sit amet felis.&lt;/p&gt;
+            &lt;p&gt;&lt;a href="#"&gt;fake link&lt;/a&gt;&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div id="tab3"&gt;
+            &lt;p&gt;tab 3 - Praesent sit amet felis. Etiam malesuada.&lt;/p&gt;
+            &lt;p&gt;&lt;a href="#"&gt;fake link&lt;/a&gt;&lt;/p&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+&lt;/div&gt;</pre>
 * '''Optional:''' Change the default appearance of a tab set by adding one of the following classes to the tab container: 
 ** '''tabs-style-1:''' Stylized horizontal tabs design 
 ** '''tabs-style-2:''' Horizontal news scroller design
@@ -49,30 +49,30 @@ This component dynamically transforms multiple sections of content into a tabbed
 ** '''tabs-style-4:''' Slideshow design with text-based links below 
 ** '''tabs-style-5:''' Slideshow design without text-based links
 
-'''Note:''' '''tabs-style-2''' and '''tabs-style-3''' have a news scroller design with no inner padding so images can have a full bleed. Paragraphs and other text-based content must be wrapped by '''<div class="tabs-panel">''' to pad them in. For example:
-<pre><div class="wet-boew-tabbed-interface tabs-style-3">
-    <img height="220" width="220" class="float-right" alt="photo of x" src="x.jpg"/> 
-    <div class="tabs-content-pad">
-        <h2>Top news today</h2>
-        <p><a href="#">X heading</a> Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
-    </div>
-</div
+'''Note:''' '''tabs-style-2''' and '''tabs-style-3''' have a news scroller design with no inner padding so images can have a full bleed. Paragraphs and other text-based content must be wrapped by '''&lt;div class="tabs-panel"&gt;''' to pad them in. For example:
+<pre>&lt;div class="wet-boew-tabbed-interface tabs-style-3"&gt;
+    &lt;img height="220" width="220" class="float-right" alt="photo of x" src="x.jpg"/&gt; 
+    &lt;div class="tabs-content-pad"&gt;
+        &lt;h2&gt;Top news today&lt;/h2&gt;
+        &lt;p&gt;&lt;a href="#"&gt;X heading&lt;/a&gt; Lorem ipsum dolor sit amet, consectetur adipiscing elit.&lt;/p&gt;
+    &lt;/div&gt;
+&lt;/div
 </pre>
 
 * '''Optional:''' Specify which tab is selected by adding '''class="default"''' to that tab. For example: 
 <pre>
-    <ul class="tabs">
-        <li><a href="#tab1">National events</a></li>
-        <li class="default"><a href="#tab2">Regional events</a></li>
-        <li><a href="#tab3">Local events</a></li>
-    </ul>
+    &lt;ul class="tabs"&gt;
+        &lt;li&gt;&lt;a href="#tab1"&gt;National events&lt;/a&gt;&lt;/li&gt;
+        &lt;li class="default"&gt;&lt;a href="#tab2"&gt;Regional events&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href="#tab3"&gt;Local events&lt;/a&gt;&lt;/li&gt;
+    &lt;/ul&gt;
 </pre>
 * '''Optional:''' Add '''class="auto-height-none"''' to the tab container to disable forcing all tab panels to be the same height:
-<pre><div class="wet-boew-tabbed-interface auto-height-none"></pre>
+<pre>&lt;div class="wet-boew-tabbed-interface auto-height-none"&gt;</pre>
 * '''Optional:''' Add '''class="cycle-fast"''', '''class="cycle"''' or '''class="cycle-slow"''' to the tab container to add a "Play"/"Pause" ("Jouer"/"Pause") button for automatically rotating the tabs. The tabs rotate every 6 seconds for '''cycle-fast''', every 10 seconds for '''cycle''' and every 12 seconds for '''cycle-slow'''. The tabs will automatically rotate by default unless '''class="auto-play-none"''' is added to the tab container.
-<pre><div class="wet-boew-tabbed-interface cycle auto-play-none"></pre>
+<pre>&lt;div class="wet-boew-tabbed-interface cycle auto-play-none"&gt;</pre>
 * '''Optional:''' Add '''class="animate-fast"''', '''class="animate"''' or '''class="animate-slow"''' to the tab container for a fast, medium or slow fade effect when transitioning between tab panels.
-<pre><div class="wet-boew-tabbed-interface animate"></pre>
+<pre>&lt;div class="wet-boew-tabbed-interface animate"&gt;</pre>
 * '''Optional:''' Implement complex layouts within the tab containers. When creating parent/child grids, you must use '''row-start''' and '''row-end'''. There are rare times where this may not be desirable. For example with drag and drop widgets, each grid cell must be the same size so the addition of '''row-start''' or '''row-end''' on some of them may cause layout problems when the box is moved from one column to another. Therefore, you can use the class '''embedded-grid'''. This CSS acts as a container for the tabs and you do not need to put them in a grid cell. It also removes the borders so the full with of the space is available.
 
 ==Development==
@@ -90,8 +90,8 @@ The code for the multimedia player is located in several places within the '''so
 * Extra user effort is required to view all the content 
 * A large page load may initially show all the tab content prior to the feature restyling it. 
 * Tab headings may have accessibility issues if they are not descriptive enough (e.g., using "1", "2", and "3" for the the news slider). Use the '''wn-invisible''' class to make tab headings more descriptive without affecting the appearance. For example: 
-<pre>1<span class="wn-invisible"> Top news today</span>
-2<span class="wn-invisible"> Did you know?</span></pre>
+<pre>1&lt;span class="wn-invisible"&gt; Top news today&lt;/span&gt;
+2&lt;span class="wn-invisible"&gt; Did you know?&lt;/span&gt;</pre>
 * Adding transition effects to the tabs (e.g., elegant fade in/out) creates the risk of a user selecting two tabs in a row before the transition effect for the first tab can complete. In such a situation, the second tab will be selected but the first tab panel will be displayed. Because of this risk, this feature does not demonstrate, nor recommend adjusting the animate setting (currently set to "false"). 
 
 ==Version History==
