@@ -1,1 +1,1 @@
-text
+<p align="right">''[[ Slider control (input type=‘range’ polyfill) | english]]''</p>
