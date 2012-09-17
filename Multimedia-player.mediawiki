@@ -60,7 +60,7 @@ The working examples are located [[here | http://wet-boew.github.com/wet-boew/de
 ==Development==
 '''Branch:''' [https://github.com/wet-boew/wet-boew/tree/feature-multimedia-player feature-multimedia-player]
 
-The multimedia player is dependent on the progress bar polyfill.
+The multimedia player is dependent on the [[Progress bar (progress polyfill) | progress bar polyfill]].
 
 The code for the multimedia player is located in several places within the '''source''' folder of WET:
 * [[js/workers/multimedia.js | https://github.com/wet-boew/wet-boew/blob/feature-multimedia-player/src/js/workers/multimedia.js]] - contains the JavaScript code for the multimedia player
