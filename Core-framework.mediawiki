@@ -70,6 +70,3 @@ Here is an example using the Prettify component: <pre><h2 id="examples" class="w
 In this example the ''component-name'' is "prettify" and there is only one ''parameter'' "all-pre" which is passed.
 
 For more detailed instructions regarding components see the documentation regarding each individual [[Components | component]].
-
-==Development==
-''coming soon''
