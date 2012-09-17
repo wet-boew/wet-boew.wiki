@@ -6,6 +6,7 @@ Ce composant fournit une barre de menu avec des sous-menus facultatifs en forme 
 '''Chef du projet&#160;:''' Paul Jackson ([[@pjackson28 | https://github.com/pjackson28]])
 
 === Avantages ===
+* Soutien pour les mégamenus
 * Conformes à WCAG 2.0 AA
 * Recours aux WAI-ARIA pour accroître l’accessibilité
 * Approche d'amélioration progressive
@@ -13,3 +14,51 @@ Ce composant fournit une barre de menu avec des sous-menus facultatifs en forme 
 ===Utilisation recommandée===
 * Navigation principale d'une site Web
 * Navigation horizontale
+
+==Mise en oeuvre==
+# Créez un élément '''div''' avec la classe '''wet-boew-menubar'''
+# '''Facultatif :''' Si vous voulez des mégamenus, ajoutez la classe '''mb-mega''' à l'élément '''div''' que vous avez créé auparavant.
+
+==Exemples==
+* [http://wet-boew.github.com/wet-boew/demos/menubar/megamenu-eng.html Exemple en anglais - Mégamenu]
+* [http://wet-boew.github.com/wet-boew/demos/menubar/megamenu-fra.html Exemple en français - Mégamenu]
+* [http://wet-boew.github.com/wet-boew/demos/menubar/hsitenavbar-eng.html Exemple en anglais - Barre de navigation horizontale]
+* [http://wet-boew.github.com/wet-boew/demos/menubar/hsitenavbar-fra.html French example - Barre de navigation horizontale]
+
+==Développement==
+La barre de menu est dépendent sur les plugiciels tiers suivants&#160;:
+* [http://irama.org/web/dhtml/resize-events/ Resize Events] ([http://www.gnu.org/licenses/gpl.html licence GPL])
+* [https://github.com/filamentgroup/jQuery-Equal-Heights jQuery Equal Heights] ([http://www.opensource.org/licenses/gpl-license.php license GPL])
+* [http://cherne.net/brian/resources/jquery.hoverIntent.html hoverIntent] ([opensource.org/licenses/mit-license.php licence MIT], [http://www.opensource.org/licenses/gpl-license.php licence GPL])
+* [http://benalman.com/projects/jquery-outside-events-plugin/ jQuery outside events] ([http://benalman.com/about/license/ licences MIT et GPL])
+
+Le code pour la barre de menu se trouve dans plusieurs endroits dans le dossier '''source''' de la BOEW&#160;:
+* [[js/workers/menubar.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/workers/menubar.js]] - contient le code JavaScript pour la barre de menu
+* [[js/sass/menubar.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/menubar.scss]] - contient le CSS pour la barre de menu
+* [[js/sass/menubar-ie7.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/menubar-ie7.scss]] - contien le CSS spécifique à IE7 pour la barre de menu
+* [[js/dependencies/resize.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/resize.js]] - fichier script pour Resize Events
+* [[js/dependencies/equalheights.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/equalheights.js]] - fichier script pour jQuery Equal Heights
+* [[js/dependencies/hoverintent.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/hoverintent.js]] - fichier script pour hoverIntent
+* [[js/dependencies/outside.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/outside.js]] - fichier script pour jQuery outside events
+
+==Known Issues==
+There are no known issues at this point in time.
+
+==Future==
+* Using native HTML5 elements where possible
+* Refining the mobile view
+
+==Version History==
+* [https://github.com/wet-boew/wet-boew/blob/master/src/js/workers/menubar.js Menubar.js]
+* [https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/menubar.scss Menubar.scss]
+* [https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/menubar-ie7.scss Menubar-ie7.scss]
+* [https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/resize.js Resize.js]
+* [https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/equalheights.js Equalheight.js]
+* [https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/hoverintent.js Hoverintent.js]
+* [https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/outside.js Outside.js]
+
+==References==
+* [https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/resize.js Resize Events]
+* [https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/equalheights.js jQuery Equal Heights]
+* [https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/hoverintent.js hoverIntent]
+* [https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/outside.js jQuery outside events]
