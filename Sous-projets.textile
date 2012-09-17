@@ -11,13 +11,11 @@ h2. Cadre fondamental
 h2. Plugiciels et gadgets
 
 |_.Sous projet|_.Chef(s)|
-|[[Notes de bas de page accessibles]]|"@EricDunsworth":https://github.com/EricDunsworth|
-|[[Représentations graphiques]]|"@duboisp":https://github.com/duboisp|
 |Amélioration de formulaire|"@duboisp":https://github.com/duboisp|
 |Amélioration de liste de case à cocher||
 |Amélioration des tableaux|"@jeresiv":https://github.com/jeresiv|
 |[[Barre de menu]]|"@pjackson28":https://github.com/pjackson28|
-|[[Calendrier d'évènements (interface de calendrier)]]|"@berubs":https://github.com/berubs|
+|[[Calendrier d'événements (interface du calendrier)]]|"@berubs":https://github.com/berubs|
 |Contenu filtrable|"@matty-tee":https://github.com/matty-tee|
 |Coulisse coda||
 |Évaluer cette page||
@@ -32,9 +30,11 @@ h2. Plugiciels et gadgets
 |[[Lightbox]]|"@ericpoirier":https://github.com/ericpoirier|
 |Panorama||
 |[[Mise en surbrillance de texte]]|"@pjackson28":https://github.com/pjackson28|
+|[[Notes de bas de page accessibles]]|"@EricDunsworth":https://github.com/EricDunsworth|
 |[[Onglet coulissant]]|"@berubs":https://github.com/berubs|
 |[[Prettify (code source)]]|"@pjackson28":https://github.com/pjackson28|
 |[[Rayage du zèbre]]|"@duboisp":https://github.com/duboisp|
+|[[Représentations graphiques]]|"@duboisp":https://github.com/duboisp|
 |Suivi des modifications|"@thomasgohard":https://github.com/thomasgohard|
 |[[Validation des formulaires]]|"@pjackson28":https://github.com/pjackson28|
 
