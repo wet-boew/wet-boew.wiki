@@ -48,7 +48,7 @@ h2. Correctifs HTML5
 |Contenu affichable/masquable (correctif pour les éléments details/summary)|"@canasa":https://github.com/canasa|
 |Géociblage (correctif de l"API de Geo-localization)|"@cranepr":https://github.com/cranepr|
 |Remplissage automatique des champs de saisie (correctif pour l'élément input list + datalist)|"@ericpoirier":https://github.com/ericpoirier|
-|[[Sélecteur de date (correctif pour l'élément input type='date', interface de calendrier)]]|"@berubs":https://github.com/berubs|
+|[[Sélecteur de date (correctif pour input type='date', interface du calendrier)]]|"@berubs":https://github.com/berubs|
 |Typographie personnalisée||
 
 h2. Thèmes
