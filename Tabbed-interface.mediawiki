@@ -43,11 +43,11 @@ This component dynamically transforms multiple sections of content into a tabbed
     </div>
 </div></pre>
 * '''Optional:''' Change the default appearance of a tab set by adding one of the following classes to the tab container: 
-** '''tabs-style-1:''' Stylized horizontal tabs design (e.g., '''<div class="wet-boew-tabbed-interface tabs-style-1">''') 
-** '''tabs-style-2:''' Horizontal news scroller design (e.g., '''<div class="wet-boew-tabbed-interface tabs-style-2">''') 
-** '''tabs-style-3:''' Vertical news scroller design with links on the right (e.g., '''<div class="wet-boew-tabbed-interface tabs-style-3">''') 
-** '''tabs-style-4:''' Slideshow design with text-based links below (e.g., '''<div class="wet-boew-tabbed-interface tabs-style-4">''') 
-** '''tabs-style-5:''' Slideshow design without text-based links (e.g., '''<div class="wet-boew-tabbed-interface tabs-style-5">''') 
+** '''tabs-style-1:''' Stylized horizontal tabs design 
+** '''tabs-style-2:''' Horizontal news scroller design
+** '''tabs-style-3:''' Vertical news scroller design with links on the right 
+** '''tabs-style-4:''' Slideshow design with text-based links below 
+** '''tabs-style-5:''' Slideshow design without text-based links
 
 '''Note:''' '''tabs-style-2''' and '''tabs-style-3''' have a news scroller design with no inner padding so images can have a full bleed. Paragraphs and other text-based content must be wrapped by '''<div class="tabs-panel">''' to pad them in. For example:
 <pre><div class="wet-boew-tabbed-interface tabs-style-3">
