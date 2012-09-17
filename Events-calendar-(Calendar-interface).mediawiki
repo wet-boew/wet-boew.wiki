@@ -1,7 +1,7 @@
 <p align="right">''[[ Calendrier d'événements (Interface du calendrier) | français]]''</p>
 This feature dynamically generates a calendar interface for navigating a list of events
 
-==Background==
+==Overview==
 '''Project Lead:''' Stephane Berube ([[@berubs | https://github.com/berubs]])
 
 ===Purpose===
