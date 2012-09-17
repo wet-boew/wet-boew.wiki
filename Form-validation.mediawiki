@@ -86,7 +86,7 @@ See [http://docs.jquery.com/Plugins/Validation jQuery Validation Plugin - Docume
 Form validation is dependent on [http://bassistance.de/jquery-plugins/jquery-plugin-validation/ jQuery Validation] ([[GPL license | http://www.gnu.org/licenses/gpl.html]]). It is also enhanced by the [[Date picker (input type='date' polyfill, Calendar interface) | datepicker polyfill]] and the [http://wet-boew.github.com/wet-boew/demos/grids/grid-base-eng.html CSS Grid System].
 
 The code for form validation is located in several places within the '''source''' folder of WET:
-* [[js/workers/formvalid.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/workers/formvalid]] - contains the JavaScript for form validation
+* [[js/workers/formvalid.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/workers/formvalid.js]] - contains the JavaScript for form validation
 * [[js/sass/formvalid.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/formvalid.scss]] - contains the css for the multimedia player
 * [[js/dependencies/validate.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/validate.js]] - main jQuery Validation plugin script file
 * [[js/dependencies/validateAdditional.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/validateAdditional.js]] - additional validation methods for jQuery Validation
