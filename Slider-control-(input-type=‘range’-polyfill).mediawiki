@@ -5,7 +5,7 @@
 '''Project Lead:''' Serge Bédard([[@sbed| https://github.com/sbed]])
 
 ===Purpose===
-The  <code>slider control</code> element allows to display a slider control bar. Because some browsers do not support this functionality natively, this polyfill emulates the same functionality using generic HTML and WAI-ARIA. 
+The  <code><input type="range" /></code> allows to display a slider control bar. Because some browsers do not support this functionality natively, this polyfill emulates the same functionality using generic HTML and WAI-ARIA. 
 
 ===Rationale===
 Browsers that do not support the <code><input type="range" /></code> natively ignore the type range therefore, a normal text box is displayed and its content is not exposed to assistive technologies. This polyfill ensures that the <code><input type="range" /></code> is visually conveyed through a slider control and exposed to assistive technologies by adding ARIA. 
