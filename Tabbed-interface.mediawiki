@@ -29,15 +29,15 @@ This component dynamically transforms multiple sections of content into a tabbed
     </ul>
     <div class="tabs-panel">
         <div id="tab1">
-            <p>tab 1 - Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent sit amet felis. Etiam malesuada. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent sit amet felis. Etiam malesuada.</p>
+            <p>tab 1 - Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
             <p><a href="#">fake link</a></p>
         </div>
         <div id="tab2">
-            <p >tab 2 - Consectetur adipiscing elit. Praesent sit amet felis. Etiam malesuada. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent sit amet felis. Etiam malesuada.</p>
+            <p >tab 2 - Consectetur adipiscing elit. Praesent sit amet felis.</p>
             <p><a href="#">fake link</a></p>
         </div>
         <div id="tab3">
-            <p>tab 3 - Praesent sit amet felis. Etiam malesuada. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent sit amet felis. Etiam malesuada. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent sit amet felis. Etiam malesuada. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent sit amet felis. Etiam malesuada.</p>
+            <p>tab 3 - Praesent sit amet felis. Etiam malesuada.</p>
             <p><a href="#">fake link</a></p>
         </div>
     </div>
@@ -54,7 +54,7 @@ This component dynamically transforms multiple sections of content into a tabbed
     <img height="220" width="220" class="float-right" alt="photo of x" src="x.jpg"/> 
     <div class="tabs-content-pad">
         <h2>Top news today</h2>
-        <p><a href="#">X heading</a> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent sit amet felis. Etiam malesuada. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent sit amet felis. Etiam malesuada.</p>
+        <p><a href="#">X heading</a> Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
     </div>
 </div
 </pre>
