@@ -1,3 +1,4 @@
+<p align="right">''[[Mathematical/Scientific formula display (MathML polyfill) | English]]''</p>
 ==Vue d'ensemble==
 '''Chef de projet :''' Thomas Gohard ([https://github.com/thomasgohard @thomasgohard])
 ===Objet===
