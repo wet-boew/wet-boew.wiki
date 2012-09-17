@@ -20,7 +20,7 @@ Ce composant permet aux utilisateurs de présenter leurs commentaires relativeme
 Faites passer les fichiers '''*.html''' vers la présentation et la conception du site Web. Le champ '''Raison pour communiquer avec nous''' peut être choisi sur le chargement de la page en ajoutant '''feedback=[valeur]''' à la cha&icirc;ne d'interrogation (p. ex., '''feedback=web''').
 
 ==Développement==
-La feuille de réponse est dépendant sur le composant [[Validation de formulaire]] et est amélioré par le [http://wet-boew.github.com/wet-boew/demos/grids/grid-base-eng.html système de grille CSS].
+La feuille de réponse est dépendant sur le composant [[Validation des formulaires]] et est amélioré par le [http://wet-boew.github.com/wet-boew/demos/grids/grid-base-eng.html système de grille CSS].
 
 Le code pour la feuille de réponse se trouve dans plusieurs places dans le dossier source de la BOEW&#160;:
 * [[js/workers/feedback.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/workers/feedback.js]]  - contient le JavaScript pour la feuille de réponse
