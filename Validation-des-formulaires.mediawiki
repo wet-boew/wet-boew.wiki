@@ -15,9 +15,6 @@ Ce composant fournit la validation générique et le soutien de message d'erreur
 ===Utilisation recommandée===
 * Formulaires Web
 
-===Risques possibles===
-* Fournir seulement la validation de côté client pour les champs de formulaire peut permettre des assauts malveillants sur le serveur
-
 ===Logiciel tiers distribué avec cette composante===
 * [[jQuery Validation plugin | http://bassistance.de/jquery-plugins/jquery-plugin-validation/]] - [[Licence MIT | http://www.opensource.org/licenses/mit-license.php]], [[Licence GPL | http://www.gnu.org/licenses/gpl.html]]
 
@@ -81,3 +78,37 @@ Ce composant fournit la validation générique et le soutien de message d'erreur
 |}
 
 Liser [http://docs.jquery.com/Plugins/Validation jQuery Validation Plugin - Documentation] pour des renseignements supplémentaires.
+
+==Exemples==
+* [http://wet-boew.github.com/wet-boew/demos/formvalid/formvalid-eng.html Exemples en anglais]
+* [http://wet-boew.github.com/wet-boew/demos/formvalid/formvalid-fra.html Exemples en français]
+
+==Développement==
+La validation des formulaires est dépendent sur [http://bassistance.de/jquery-plugins/jquery-plugin-validation/ jQuery Validation] ([http://www.opensource.org/licenses/mit-license.php licence MIT], [http://www.gnu.org/licenses/gpl.html | licence GPL]). Elle est aussi améliorer par le [[Sélecteur de date (correctif pour input type='date' | correctif de sélecteur de date]] et le [http://wet-boew.github.com/wet-boew/demos/grids/grid-base-eng.html système de grille CSS].
+
+Le code pour la validation des formulaires est situé dans plusieurs endroits dans le dossier '''source''' de la BOEW&#160;:
+* [[js/workers/formvalid.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/workers/formvalid]] - contient le JavaScript pour la validation des formulaires
+* [[js/sass/formvalid.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/formvalid.scss]] - contient le CSS pour la validation des formulaires
+* [[js/dependencies/validate.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/validate.js]] - fichier de script principal de jQuery Validation
+* [[js/dependencies/validateAdditional.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/validateAdditional.js]] - méthodes de validation supplémentaires pour jQuery Validation
+* [[js/i18n/formvalid/ | https://github.com/wet-boew/wet-boew/tree/master/src/js/i18n/formvalid]] - fichiers d'internalisation pour jQuery Validation]]
+
+==Problèmes connus==
+* Fournir seulement la validation de côté client pour les champs de formulaire peut permettre des assauts malveillants sur le serveur
+
+==Futur==
+* On ajoutera des exemples pour les boutons radio et les cases à cocher
+* On utilisera '''data-*''' au lieu de '''class''' pour transmettre les paramètres complexes au composant
+
+==Historique des versions==
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/workers/formvalid.js Formvalid.js] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/formvalid.scss Formvalid.scss] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/dependencies/validate.js Validate.js]
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/dependencies/validateAdditional.js validateAdditional.js]
+
+==Pages reliés==
+* [[Sélecteur de date (correctif pour input type='date', interface du calendrier)]]
+* [http://wet-boew.github.com/wet-boew/demos/grids/grid-base-eng.html Système de grille CSS]
+
+==References==
+* [http://bassistance.de/jquery-plugins/jquery-plugin-validation/ jQuery Validation]
