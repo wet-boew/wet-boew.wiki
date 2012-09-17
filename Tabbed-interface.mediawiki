@@ -1,21 +1,8 @@
 <p align="right">''[[Interface à onglets | français]]''</p>
 This component dynamically transforms multiple sections of content into a tabbed interface.
 
-==Background==
+==Overview==
 '''Project Lead:''' Stephane Berube ([[@berubs | https://github.com/berubs]])
-
-<pre style="color:red">
-Please add to content and include examples below.
-</pre>
-
-
-===Purpose===
-The purpose of this feature is to 
-
-===Rationale===
-* why does it work the way it does?
-* why is it necessary?
-* when should we use it?
 
 ===Benefits===
 * Supports multiple tabs on the same page. 
@@ -32,24 +19,61 @@ The purpose of this feature is to
 * On all pages, as appropriate. 
 
 ==Implementation==
-* how does a user implement this 
-* link to basic working example  
+* Create a tab container for each set of tabs using '''<div class="wet-boew-tabbed-interface"></div>'''. 
+* Add '''<div class="tabs-panel">''' to each tab container and include '''<div id...>''' for each tab panel. The '''id''' for each tab panel must match the '''href''' for the associated tab (following the "#" symbol). For example: <pre>
+<div class="wet-boew-tabbed-interface">
+    <ul class="tabs">
+        <li><a href="#tab1">National events</a></li>
+        <li><a href="#tab2">Regional events</a></li>
+        <li><a href="#tab3">Local events</a></li>
+    </ul>
+    <div class="tabs-panel">
+        <div id="tab1">
+            <p>tab 1 - Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent sit amet felis. Etiam malesuada. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent sit amet felis. Etiam malesuada.</p>
+            <p><a href="#">fake link</a></p>
+        </div>
+        <div id="tab2">
+            <p >tab 2 - Consectetur adipiscing elit. Praesent sit amet felis. Etiam malesuada. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent sit amet felis. Etiam malesuada.</p>
+            <p><a href="#">fake link</a></p>
+        </div>
+        <div id="tab3">
+            <p>tab 3 - Praesent sit amet felis. Etiam malesuada. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent sit amet felis. Etiam malesuada. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent sit amet felis. Etiam malesuada. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent sit amet felis. Etiam malesuada.</p>
+            <p><a href="#">fake link</a></p>
+        </div>
+    </div>
+</div></pre>
+* '''Optional:''' Change the default appearance of a tab set by adding one of the following classes to the tab container: 
+** '''tabs-style-1:''' Stylized horizontal tabs design (e.g., '''<div class="wet-boew-tabbed-interface tabs-style-1">''') 
+** '''tabs-style-2:''' Horizontal news scroller design (e.g., '''<div class="wet-boew-tabbed-interface tabs-style-2">''') 
+** '''tabs-style-3:''' Vertical news scroller design with links on the right (e.g., '''<div class="wet-boew-tabbed-interface tabs-style-3">''') 
+** '''tabs-style-4:''' Slideshow design with text-based links below (e.g., '''<div class="wet-boew-tabbed-interface tabs-style-4">''') 
+** '''tabs-style-5:''' Slideshow design without text-based links (e.g., '''<div class="wet-boew-tabbed-interface tabs-style-5">''') 
 
+'''Note:''' '''tabs-style-2''' and '''tabs-style-3''' have a news scroller design with no inner padding so images can have a full bleed. Paragraphs and other text-based content must be wrapped by '''<div class="tabs-panel">''' to pad them in. For example:
+<pre><div class="wet-boew-tabbed-interface tabs-style-3">
+    <img height="220" width="220" class="float-right" alt="photo of x" src="x.jpg"/> 
+    <div class="tabs-content-pad">
+        <h2>Top news today</h2>
+        <p><a href="#">X heading</a> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent sit amet felis. Etiam malesuada. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent sit amet felis. Etiam malesuada.</p>
+    </div>
+</div
+</pre>
 
-===Parameters/Options===
-* one line intro
-
-====First Parameter/Option====
-* description of parameter
-** range of excepted values
-** properties
-** when do we use this parameter
-** etc.
-* link to working example using parameter
-
-====Second Parameter====
-
-====... Parameter====
+* '''Optional:''' Specify which tab is selected by adding '''class="default"''' to that tab. For example: 
+<pre>
+    <ul class="tabs">
+        <li><a href="#tab1">National events</a></li>
+        <li class="default"><a href="#tab2">Regional events</a></li>
+        <li><a href="#tab3">Local events</a></li>
+    </ul>
+</pre>
+* '''Optional:''' Add '''class="auto-height-none"''' to the tab container to disable forcing all tab panels to be the same height:
+<pre><div class="wet-boew-tabbed-interface auto-height-none"></pre>
+* '''Optional:''' Add '''class="cycle-fast"''', '''class="cycle"''' or '''class="cycle-slow"''' to the tab container to add a "Play"/"Pause" ("Jouer"/"Pause") button for automatically rotating the tabs. The tabs rotate every 6 seconds for cycle-fast, every 10 seconds for cycle and every 12 seconds for '''cycle-slow'''. The tabs will automatically rotate by default unless '''class="auto-play-none"''' is added to the tab container.
+<pre><div class="wet-boew-tabbed-interface cycle auto-play-none"></pre>
+* '''Optional:''' Add '''class="animate-fast"''', '''class="animate"''' or '''class="animate-slow"''' to the tab container for a fast, medium or slow fade effect when transitioning between tab panels.
+<pre><div class="wet-boew-tabbed-interface animate"></pre>
+* '''Optional:''' Implement complex layouts within the tab containers. When creating parent/child grids, you must use '''row-start''' and '''row-end'''. There are rare times where this may not be desirable. For example with drag and drop widgets, each grid cell must be the same size so the addition of '''row-start''' or row-end on some of them may cause layout problems when the box is moved from one column to another. Therefore, you can use the class '''embedded-grid'''. This CSS acts as a container for the tabs and you do not need to put them in a grid cell. It also removes the borders so the full with of the space is available.
 
 ==Development==
 The tabbed interface is dependent upon [http://os.alfajango.com/easytabs/ EasyTabs.js] ([[MIT license | http://www.opensource.org/licenses/mit-license.php]], [[GPL license | http://www.gnu.org/licenses/gpl.html]]), [http://filamentgroup.com/lab/setting_equal_heights_with_jquery/ EqualHeights] ([http://www.opensource.org/licenses/gpl-license.php GPL license]) and the [http://archive.plugins.jquery.com/project/metadata jQuery Metadata plugin] ([[MIT license | http://www.opensource.org/licenses/mit-license.php]], [[GPL license | http://www.gnu.org/licenses/gpl.html]]).
