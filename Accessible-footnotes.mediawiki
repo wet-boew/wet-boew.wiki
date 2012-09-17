@@ -2,7 +2,7 @@
 
 This component provides a consistent, accessible way of handling footnotes across websites.
 
-==Background==
+==Overview==
 
 '''Project Lead:''' Eric Dunsworth ([[@EricDunsworth | https://github.com/EricDunsworth]])
 
