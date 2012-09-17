@@ -46,7 +46,7 @@ Ce composant fournit la validation générique et le soutien de message d'erreur
 |Heure
 |type="time"
 |-
-|Lettres et des signes de ponctuation simples seulement (ponctuation qui est permis : [. , ( ) "]) 
+|Lettres et des signes de ponctuation simples seulement (ponctuation qui est permis&#160;: [. , ( ) "]) 
 |class="{validate:{letterswithbasicpunc:true}}"
 |-
 |Lettres seulement
@@ -84,7 +84,7 @@ Liser [http://docs.jquery.com/Plugins/Validation jQuery Validation Plugin - Docu
 * [http://wet-boew.github.com/wet-boew/demos/formvalid/formvalid-fra.html Exemples en français]
 
 ==Développement==
-La validation des formulaires est dépendent sur [http://bassistance.de/jquery-plugins/jquery-plugin-validation/ jQuery Validation] ([http://www.opensource.org/licenses/mit-license.php licence MIT], [http://www.gnu.org/licenses/gpl.html | licence GPL]). Elle est aussi améliorer par le [[Sélecteur de date (correctif pour input type='date') | correctif de sélecteur de date]] et le [http://wet-boew.github.com/wet-boew/demos/grids/grid-base-eng.html système de grille CSS].
+La validation des formulaires est dépendent sur [http://bassistance.de/jquery-plugins/jquery-plugin-validation/ jQuery Validation] ([http://www.opensource.org/licenses/mit-license.php licence MIT], [http://www.gnu.org/licenses/gpl.html | licence GPL]). Elle est aussi améliorer par le [[Sélecteur de date (correctif pour input type='date', interface du calendrier) | correctif de sélecteur de date]] et le [http://wet-boew.github.com/wet-boew/demos/grids/grid-base-eng.html système de grille CSS].
 
 Le code pour la validation des formulaires est situé dans plusieurs endroits dans le dossier '''source''' de la BOEW&#160;:
 * [[js/workers/formvalid.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/workers/formvalid]] - contient le JavaScript pour la validation des formulaires
