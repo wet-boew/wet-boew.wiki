@@ -35,3 +35,4 @@ The working examples are located [[here | http://wet-boew.github.com/wet-boew/de
 There are no known issues at this point in time. 
 
 ==Version History==
+[https://github.com/wet-boew/wet-boew/blob/master/src/js/polyfills/slider.js slider.js] 
