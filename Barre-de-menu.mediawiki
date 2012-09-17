@@ -41,14 +41,14 @@ Le code pour la barre de menu se trouve dans plusieurs endroits dans le dossier 
 * [[js/dependencies/hoverintent.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/hoverintent.js]] - fichier script pour hoverIntent
 * [[js/dependencies/outside.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/outside.js]] - fichier script pour jQuery outside events
 
-==Known Issues==
-There are no known issues at this point in time.
+==Problèmes connus==
+Il n’existe actuellement aucun problème connu. 
 
-==Future==
-* Using native HTML5 elements where possible
-* Refining the mobile view
+==Futur==
+* Utilisation des éléments HTML5 où possible
+* Amélioration l'affichage pour les appareils mobile
 
-==Version History==
+==Historique des versions==
 * [https://github.com/wet-boew/wet-boew/blob/master/src/js/workers/menubar.js Menubar.js]
 * [https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/menubar.scss Menubar.scss]
 * [https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/menubar-ie7.scss Menubar-ie7.scss]
@@ -57,7 +57,7 @@ There are no known issues at this point in time.
 * [https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/hoverintent.js Hoverintent.js]
 * [https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/outside.js Outside.js]
 
-==References==
+==Reférences==
 * [https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/resize.js Resize Events]
 * [https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/equalheights.js jQuery Equal Heights]
 * [https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/hoverintent.js hoverIntent]
