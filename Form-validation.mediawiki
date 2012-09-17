@@ -97,7 +97,7 @@ The code for form validation is located in several places within the '''source''
 
 ==Future==
 * Adding examples for radio buttons and checkboxes
-* Using data-* instead of class to pass complex parameters to the component
+* Using '''data-*''' instead of '''class''' to pass complex parameters to the component
 
 ==Version History==
 * [https://github.com/wet-boew/wet-boew/commits/master/src/js/workers/formvalid.js Formvalid.js] 
