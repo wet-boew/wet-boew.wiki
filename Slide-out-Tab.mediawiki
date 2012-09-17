@@ -74,4 +74,6 @@ There are no known issues at this point in time.
 Feel free to suggest feature/enhancements in the [[issue tracker | https://github.com/wet-boew/wet-boew/issues]].
 
 ==Version History==
-[[slideout.js|https://github.com/wet-boew/wet-boew/blob/master/src/js/workers/slideout.js]]
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/workers/slideout.js Slideout.js]
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/slideout.scss Slideout.scss]
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/slideout-ie7.scss Slideout-ie7.scss]
