@@ -18,8 +18,7 @@ __TOC__
 
 ==Implementation==
 # Create a '''div''' element with the '''wet-boew-menubar''' class
-# If creating a megamenu add the '''mb-mega''' class to the div created earlier.
-<pre></pre>
+# '''Optional:''' If creating mega menus add the '''mb-mega''' class to the div created earlier.
 
 ==Examples==
 * [http://wet-boew.github.com/wet-boew/demos/menubar/megamenu-eng.html English example - Mega menu]
