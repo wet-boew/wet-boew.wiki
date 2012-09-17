@@ -1,4 +1,49 @@
 <p class="right">''[[Home | english]]''</p>
+Bienvenue au Wiki de la Boîte à outils de l'expérience Web (BOEW).
+__TOC__
+==Aperçu==
+The Web Experience Toolkit (WET) includes ready-made tools and solutions for building and maintaining innovative websites that are accessible, usable, and interoperable. These tools and solutions are open source software and free for use by departments and external Web communities.
+
+The toolkit complies with the new Standards on Web [http://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=23601 Accessibility], [http://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=24227 Usability] and [http://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=25875 Interoperability]. WET is highly recommended for use on Government of Canada Websites.
+
+View the [http://www.tbs.gc.ca/ws-nw/wet-boew/terms Terms and Conditions].
+
+==Évènements==
+Events related to WET are listed here.
+===Upcoming===
+* [http://www.gtec.ca/ GTEC 2012] (Nov 5-8 2012) - the Government Technology Exhibition and Conference, this year WET is an honouree as part of Web Renewal in the Federal Awards Tier
+===Past===
+* [[WET Discovery Day]] (August 17 2012) - a session for developers who are new to WET
+* COE Usability Discovery Day (July 19 2012) - a session on User-Centred Design and other Usability concepts
+* [[WxT CodeFest]] (July 10, 2012) - a festival to code, contribute and learn about WET
+* [[Sub project testing schedule (v3.0)]]
+* [[WxT-Brainstorming-Session---new-components | Brainstorming new WxT components]]
+
+==Documentation==
+===Introduction===
+WET operates on the principle of progressive enhancement, and implements well established techniques increase the accessibility and usability of web content. If you are new to WET, please begin with our ''Getting Started'' section, which contains all the information anyone new requires to access, implement or contribute to the toolkit. Otherwise, see the ''Reference'' section.
+
+If you wish to create or edit the existing documentation please follow the [[Creating Documentation | guidelines]].
+
+* [[Sous projects]]
+
+===Getting Started===
+* [[Getting Started with WET]]
+** [[Using Github for WET]]
+** [[Implementing WET]]
+** [[Developing for WET]]
+===Reference===
+* [[Core Framework]]
+* [[Themes]]
+* [[Components]]
+* [[Polyfills]]
+* [[Variants]]
+* [[External Projects used in WET]]
+
+==Historique==
+* [[Proposed changes from v2.x to v3.x ]]
+* [[Changes to class and id names from v2.3 to v3.0 ]]
+
 ==Wiki du projet de la BOEW==
 * [[Calendrier d'essai des sous projets (v3.0)]]
 * [[Journée de codage de la BOEW]]
