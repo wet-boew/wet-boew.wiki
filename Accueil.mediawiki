@@ -2,6 +2,7 @@
 Bienvenue au Wiki de la Boîte à outils de l'expérience Web (BOEW).
 __TOC__
 ==Aperçu==
+
 La Boîte à outils de l’expérience Web (BOEW) rassemble différents composants réutilisables et prêts-à-utiliser pour la conception et la mise à jour de sites Web innovateurs qui sont à la fois accessibles, conviviaux et interopérables. Tous ces composants réutilisables sont des logiciels libres mis à la disposition des ministères et des collectivités Web externes.
 
 La Boîte à outils est conforme à la Norme sur l'accessibilité des sotes Web et la Norme sur la facilité des sites Web et sera conforme à la Norme sur l’interopérabilité du Web. Il est fortement recommandé d’utiliser la BOEW pour tous les sites Web du gouvernement du Canada.
@@ -9,18 +10,19 @@ La Boîte à outils est conforme à la Norme sur l'accessibilité des sotes Web 
 Voir les [http://www.tbs.gc.ca/ws-nw/wet-boew/conditions Conditions régissant l'utilisation].
 
 ==Évènements==
-Events related to WET are listed here.
-===Upcoming===
+Les évènements relatif à la BOEW sont listés ci-bas.
+===À venir===
 * [http://www.gtec.ca/ GTEC 2012] (Nov 5-8 2012) - the Government Technology Exhibition and Conference, this year WET is an honouree as part of Web Renewal in the Federal Awards Tier
-===Past===
+===Passé===
 * [[WET Discovery Day]] (August 17 2012) - a session for developers who are new to WET
 * COE Usability Discovery Day (July 19 2012) - a session on User-Centred Design and other Usability concepts
-* [[WxT CodeFest]] (July 10, 2012) - a festival to code, contribute and learn about WET
-* [[Sub project testing schedule (v3.0)]]
+* [[Journée de codage de la BOEW]] (10 juillet 2012) - un festival pour coder, contribuer et apprendre à propos de la BOEW
+* [[Calendrier d'essai des sous projets (v3.0)]]
 * [[WxT-Brainstorming-Session---new-components | Brainstorming new WxT components]]
 
 ==Documentation==
 ===Introduction===
+
 WET operates on the principle of progressive enhancement, and implements well established techniques increase the accessibility and usability of web content. If you are new to WET, please begin with our ''Getting Started'' section, which contains all the information anyone new requires to access, implement or contribute to the toolkit. Otherwise, see the ''Reference'' section.
 
 If you wish to create or edit the existing documentation please follow the [[Creating Documentation | guidelines]].
@@ -43,8 +45,3 @@ If you wish to create or edit the existing documentation please follow the [[Cre
 ==Historique==
 * [[Proposed changes from v2.x to v3.x ]]
 * [[Changes to class and id names from v2.3 to v3.0 ]]
-
-==Wiki du projet de la BOEW==
-* [[Calendrier d'essai des sous projets (v3.0)]]
-* [[Journée de codage de la BOEW]]
-* [http://www.sct.gc.ca/ws-nw/wet-boew/conditions Conditions régissant l'utilisation]
