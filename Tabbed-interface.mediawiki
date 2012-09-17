@@ -1,4 +1,4 @@
-<p align="right">''[[Interface à onglets | Français]]''</p>
+<p align="right">''[[Interface à onglets | français]]''</p>
 This component dynamically transforms multiple sections of content into a tabbed interface.
 
 ==Overview==
