@@ -1,4 +1,4 @@
-<p align="right">''[[| français]]''</p>
+<p class="right">''[[| français]]''</p>
 ==Overview==
 There are the various variants of WET.
 
