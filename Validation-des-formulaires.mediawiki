@@ -96,7 +96,7 @@ Le code pour la validation des formulaires est situé dans plusieurs endroits da
 ==Problèmes connus==
 * Fournir seulement la validation de côté client pour les champs de formulaire peut permettre des assauts malveillants sur le serveur
 
-==Futur==
+==À venir==
 * On ajoutera des exemples pour les boutons radio et les cases à cocher
 * On utilisera '''data-*''' au lieu de '''class''' pour transmettre les paramètres complexes au composant
 
