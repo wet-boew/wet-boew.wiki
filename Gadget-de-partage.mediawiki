@@ -1,4 +1,4 @@
-<p align="right">''[[Share widget | english]]''</p>
+<p align="right">''[[Share widget | English]]''</p>
 
 Ce composant aide à partager le contenu Web dans divers résaux sociaux.
 
