@@ -36,6 +36,10 @@ Need help with the conversion? See: http://www.calculateme.com/Time/Minutes/ToMi
 
 '''IMPORTANT NOTE:''' Your '''sessionalive''' and '''inactivity''' parameters should be equal to your web server session alive time minus the '''reactionTime''' time. If you set your '''sessionalive''' time and '''inactivity''' time to the same as your web server without taking into consideration the '''reactionTime''' time then the session will have ended by the server as soon as the popup appears to extend the session.
 
+==Examples==
+* [http://wet-boew.github.com/wet-boew/demos/sessiontimeout/sessiontimeout-eng.html English example]
+* [http://wet-boew.github.com/wet-boew/demos/sessiontimeout/sessiontimeout-fra.html French example]
+
 ==Development==
 The code for the session timeout is located in several places within the '''source''' folder of WET:
 * [[js/workers/sessiontimeout.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/workers/	sessiontimeout.js]] - contains the JavaScript code for the session timeout
