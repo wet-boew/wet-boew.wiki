@@ -14,15 +14,22 @@ Browsers that do not support the <code><input type="range" /></code> natively ig
 To use the polyfill, a standard input element with the attribute type set to range must be used <code><input type="range" /></code>. In cases where browser don't support the type range, the polyfill is automatically loaded. 
 
 ===Parameters/Options===
+The slider control polyfill accepts the following parameters: min, max, step and value. All of these parameters are required. 
 
-
-====Value Parameter====
+====Min Parameter====
+Specifies the minimum value allowed (required)
 
 ====Max Parameter====
+Specifies the maximum value allowed (required)
+
+====Step Parameter====
+Specifies the legal number intervals (required)
+
+====Value Parameter====
+Specifies the default value (required)
 
 ===Example Code===
 The working examples are located [[here | http://wet-boew.github.com/wet-boew/demos/slider/slider-eng.html]]
-
 
 ==Known Issues==
 There are no known issues at this point in time. 
