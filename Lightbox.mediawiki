@@ -1,4 +1,4 @@
-<p align="right">''[[ Light Box | english]]''</p>
+<p align="right">''[[ Light Box | English]]''</p>
 
 Lightbox est un plugiciel jQuery qui vous aide à construire galerie de photos à partir de photos sur une page Web.
 
