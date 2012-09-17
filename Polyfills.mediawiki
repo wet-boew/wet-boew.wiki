@@ -15,4 +15,3 @@ The poly-fills are javascript components that mimic the behaviour of HTML5 tags 
 * [[Custom typography | Custom Typography]] - 
 * [[Dialog box | Dialog Box]] - 
 * [[Geo-Targeting]] - 
-* ''' ''' - 
