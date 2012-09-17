@@ -2,7 +2,6 @@
 This feature dynamically generates a calendar interface for navigating a list of events
 
 ==Background==
-
 '''Project Lead:''' Stephane Berube ([[@berubs | https://github.com/berubs]])
 
 ===Purpose===
@@ -138,6 +137,10 @@ Events that do not have the <code>calendar-display-onshow</code> class will alwa
     </section>
 </div>
 </pre>
+
+==Examples==
+* [http://wet-boew.github.com/wet-boew/demos/eventscalendar/eventscalendar-eng.html English examples]
+* [http://wet-boew.github.com/wet-boew/demos/eventscalendar/eventscalendar-fra.html French examples]
 
 ==Development==
 The code for the event calendar is located in several places within the source folder of WET: 
