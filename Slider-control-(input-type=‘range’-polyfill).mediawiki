@@ -11,7 +11,7 @@ The  <code>slider control</code> element allows to display a slider control bar.
 Browsers that do not support the <code><input type="range" /></code> natively ignore the type range therefore, a normal text box is displayed and its content is not exposed to assistive technologies. This polyfill ensures that the <code><input type="range" /></code> is visually conveyed through a slider control and exposed to assistive technologies by adding ARIA. 
 
 ==Implementation==
-
+To use the polyfill, a standard input element with the attribute type set to range must be used <code><input type="range" /></code>. In cases where browser don't support the type range, the polyfill is automatically loaded. 
 
 ===Parameters/Options===
 
