@@ -1,0 +1,5 @@
+|''.Sub project|''.Lead(s)|_.Description|<br />
+|[[http://wet-boew.github.com/wet-boew/demos/grids/grid-base-eng.html|"@cfarquharson":https://github.com/cfarquharson|CSS Grid System]], [https://github.com/laurentgoderre <tt>markrcmp&quot;:https://github.com/markrcmp ||
+|jQuery integration|&quot;</tt>laurentgoderre], [https://github.com/sylus <tt>masterbee&quot;:https://github.com/masterbee||
+|Sass integration|&quot;</tt>sylus], [[https://github.com/duboisp|Data|<tt>devonmitton&quot;:https://github.com/devonmitton||
+|Table Parser|&quot;</tt>duboisp]] Table utility with custom JQuery selector|
