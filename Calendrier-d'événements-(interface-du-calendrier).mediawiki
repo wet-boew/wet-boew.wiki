@@ -1,4 +1,4 @@
-<p align="right">''[[ Events calendar (Calendar interface) | English]]''</p>
+<p align="right">''[[ Events calendar (Calendar interface) | english]]''</p>
 Cette composante permet de produire de façon dynamique une interface de calendrier pour parcourir une liste d'événements
 
 ==Aperçu==
