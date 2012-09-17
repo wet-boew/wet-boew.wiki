@@ -6,9 +6,6 @@ __TOC__
 
 ==Background==
 '''Project Lead:''' Paul Jackson ([[@pjackson28 | https://github.com/pjackson28]])
-* multi-line/paragraph description.
-
-===Rationale===
 
 ===Benefits===
 * Provides a common way for users to provide feedback 
@@ -25,24 +22,19 @@ __TOC__
 Migrate the '''*.html''' files to the Web site's layout and design. The '''Reason for contacting us''' field can be selected on page load by adding '''feedback=[value]''' to the query string (e.g. '''feedback=web''').
 
 ==Development==
-* what do developers need to know?
+The feedback form is dependent upon the [[Form validation]] component and is styled by the CSS Grid System.
+
+The code for the feedback form multimedia player is located in several places within the source folder of WET:
+* [[js/workers/feedback.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/workers/feedback.js]]  - contains the javascript code for the feedback form
+* [[js/sass/feedback.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/feedback.scss]] - contains the css for the feedback form
 
 ==Known Issues==
 * Sending the submitted data to an email account may create security and privacy risks for certain types of data 
 * Managing the submitted data without a database can result in more overhead 
 
-==Future==
-* what are the plans for this?
-** proposed changes
-** whats under-development
-** etc...
-
 ==Version History==
-* description
-* link to project commit descriptions
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/workers/feedback.js feedback.js]
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/feedback.scss feedback.scss]
 
 ==Related Pages==
-* list of other pages inside wiki that are related to this article
-
-==References==
-* list of external links relevant to this article
+* [[Form validation]]
