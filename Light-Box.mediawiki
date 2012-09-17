@@ -1,6 +1,6 @@
-<p align="right">''[[ Lightbox | français]]''</p>
+<p align="right">''[[ Lightbox | Français]]''</p>
 
-==Background==
+==Overview==
 '''Project Lead:''' Eric Poirier ([[@ericpoirier| https://github.com/ericpoirier]])
 
 Light box is a jQuery plugin that helps you build photo gallery out of pictures on a web page.
