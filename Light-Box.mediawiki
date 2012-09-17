@@ -35,7 +35,7 @@ To implement Light box to a '''single image/picture''' on your page you need to 
   </a>
 </div>
 </pre>
-Working Demo [[here | http://wet-boew.github.com/wet-boew/demos/lightbox/lightbox-eng.html#examples1]]
+[[Working Demo | http://wet-boew.github.com/wet-boew/demos/lightbox/lightbox-eng.html#examples1]]
 
 ===Item Gallery===
 To implement Light box to a '''group of images/pictures''' on your page you need to use this code:
@@ -53,7 +53,7 @@ To implement Light box to a '''group of images/pictures''' on your page you need
   </ul>
 </div>
 </pre>
-Working Demo [[here | http://wet-boew.github.com/wet-boew/demos/lightbox/lightbox-eng.html#examples2]]
+[[Working Demo | http://wet-boew.github.com/wet-boew/demos/lightbox/lightbox-eng.html#examples2]]
 
 ===Hidden Item Gallery===
 To implement Light box to a '''group of hidden images/pictures''' on your page you need to use this code:
@@ -70,7 +70,28 @@ To implement Light box to a '''group of hidden images/pictures''' on your page y
   </ul>
 </div>
 </pre>
-Working Demo [[here | http://wet-boew.github.com/wet-boew/demos/lightbox/lightbox-eng.html#examples3]]
+[[Working Demo | http://wet-boew.github.com/wet-boew/demos/lightbox/lightbox-eng.html#examples3]]
+
+==Examples==
+* [http://wet-boew.github.com/wet-boew/demos/lightbox/lightbox-eng.html English examples]
+* [http://wet-boew.github.com/wet-boew/demos/lightbox/lightbox-fra.html French examples]
+
+==Development==
+Lightbox depends on [http://www.jacklmoore.com/colorbox ColorBox] ([http://www.opensource.org/licenses/mit-license.php MIT license]).
+
+The code for Lightbox is located in several places within the '''source''' folder of WET:
+* [[js/workers/lightbox.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/workers/lightbox.js]] - contains the JavaScript code for Lightbox
+* [[js/sass/lightbox.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/lightbox.scss]] - contains the CSS for Lightbox
+* [[js/images/lightbox | https://github.com/wet-boew/wet-boew/blob/master/src/js/images/loghtbox/]] - contains the images for Lightbox
+* [[js/dependencies/colorbox.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/colorbox.scss]] - script file for ColorBox
 
 ==Known Issues==
 There are no known issues at this point in time.
+
+==Version History==
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/workers/lightbox.js Lightbox.js] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/lightbox.scss Lightbox.scss] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/dependencies/colorbox.js Colorbox.js] 
+
+==References==
+* [http://www.jacklmoore.com/colorbox ColorBox]
