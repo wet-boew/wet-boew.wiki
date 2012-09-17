@@ -20,8 +20,8 @@ This component dynamically transforms multiple sections of content into a tabbed
 
 ==Implementation==
 * Create a tab container for each set of tabs using '''<div class="wet-boew-tabbed-interface"></div>'''. 
-* Add '''<div class="tabs-panel">''' to each tab container and include '''<div id...>''' for each tab panel. The '''id''' for each tab panel must match the '''href''' for the associated tab (following the "#" symbol). For example: <pre>
-<div class="wet-boew-tabbed-interface">
+* Add '''<div class="tabs-panel">''' to each tab container and include '''<div id...>''' for each tab panel. The '''id''' for each tab panel must match the '''href''' for the associated tab (following the "#" symbol). For example: 
+<pre><div class="wet-boew-tabbed-interface">
     <ul class="tabs">
         <li><a href="#tab1">National events</a></li>
         <li><a href="#tab2">Regional events</a></li>
@@ -69,11 +69,11 @@ This component dynamically transforms multiple sections of content into a tabbed
 </pre>
 * '''Optional:''' Add '''class="auto-height-none"''' to the tab container to disable forcing all tab panels to be the same height:
 <pre><div class="wet-boew-tabbed-interface auto-height-none"></pre>
-* '''Optional:''' Add '''class="cycle-fast"''', '''class="cycle"''' or '''class="cycle-slow"''' to the tab container to add a "Play"/"Pause" ("Jouer"/"Pause") button for automatically rotating the tabs. The tabs rotate every 6 seconds for cycle-fast, every 10 seconds for cycle and every 12 seconds for '''cycle-slow'''. The tabs will automatically rotate by default unless '''class="auto-play-none"''' is added to the tab container.
+* '''Optional:''' Add '''class="cycle-fast"''', '''class="cycle"''' or '''class="cycle-slow"''' to the tab container to add a "Play"/"Pause" ("Jouer"/"Pause") button for automatically rotating the tabs. The tabs rotate every 6 seconds for '''cycle-fast''', every 10 seconds for '''cycle''' and every 12 seconds for '''cycle-slow'''. The tabs will automatically rotate by default unless '''class="auto-play-none"''' is added to the tab container.
 <pre><div class="wet-boew-tabbed-interface cycle auto-play-none"></pre>
 * '''Optional:''' Add '''class="animate-fast"''', '''class="animate"''' or '''class="animate-slow"''' to the tab container for a fast, medium or slow fade effect when transitioning between tab panels.
 <pre><div class="wet-boew-tabbed-interface animate"></pre>
-* '''Optional:''' Implement complex layouts within the tab containers. When creating parent/child grids, you must use '''row-start''' and '''row-end'''. There are rare times where this may not be desirable. For example with drag and drop widgets, each grid cell must be the same size so the addition of '''row-start''' or row-end on some of them may cause layout problems when the box is moved from one column to another. Therefore, you can use the class '''embedded-grid'''. This CSS acts as a container for the tabs and you do not need to put them in a grid cell. It also removes the borders so the full with of the space is available.
+* '''Optional:''' Implement complex layouts within the tab containers. When creating parent/child grids, you must use '''row-start''' and '''row-end'''. There are rare times where this may not be desirable. For example with drag and drop widgets, each grid cell must be the same size so the addition of '''row-start''' or '''row-end''' on some of them may cause layout problems when the box is moved from one column to another. Therefore, you can use the class '''embedded-grid'''. This CSS acts as a container for the tabs and you do not need to put them in a grid cell. It also removes the borders so the full with of the space is available.
 
 ==Development==
 The tabbed interface is dependent upon [http://os.alfajango.com/easytabs/ EasyTabs.js] ([[MIT license | http://www.opensource.org/licenses/mit-license.php]], [[GPL license | http://www.gnu.org/licenses/gpl.html]]), [http://filamentgroup.com/lab/setting_equal_heights_with_jquery/ EqualHeights] ([http://www.opensource.org/licenses/gpl-license.php GPL license]) and the [http://archive.plugins.jquery.com/project/metadata jQuery Metadata plugin] ([[MIT license | http://www.opensource.org/licenses/mit-license.php]], [[GPL license | http://www.gnu.org/licenses/gpl.html]]).
@@ -89,7 +89,7 @@ The code for the multimedia player is located in several places within the '''so
 * Content that is hidden by default can be missed by users 
 * Extra user effort is required to view all the content 
 * A large page load may initially show all the tab content prior to the feature restyling it. 
-* Tab headings may have accessibility issues if they are not descriptive enough (e.g., using "1", "2", and "3" for the the news slider). Use the wn-invisible class to make tab headings more descriptive without affecting the appearance. For example: 
+* Tab headings may have accessibility issues if they are not descriptive enough (e.g., using "1", "2", and "3" for the the news slider). Use the '''wn-invisible''' class to make tab headings more descriptive without affecting the appearance. For example: 
 <pre>1<span class="wn-invisible"> Top news today</span>
 2<span class="wn-invisible"> Did you know?</span></pre>
 * Adding transition effects to the tabs (e.g., elegant fade in/out) creates the risk of a user selecting two tabs in a row before the transition effect for the first tab can complete. In such a situation, the second tab will be selected but the first tab panel will be displayed. Because of this risk, this feature does not demonstrate, nor recommend adjusting the animate setting (currently set to "false"). 
