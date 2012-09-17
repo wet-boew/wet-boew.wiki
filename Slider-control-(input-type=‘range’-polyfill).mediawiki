@@ -26,7 +26,7 @@ Specifies the maximum value allowed. Default value is 100.
 Specifies the legal number intervals. Default value is 1.
 
 ====Value Parameter====
-Specifies the default value (required)
+Specifies the default starting value (required)
 
 ===Example Code===
 The working examples are located [[here | http://wet-boew.github.com/wet-boew/demos/slider/slider-eng.html]]
