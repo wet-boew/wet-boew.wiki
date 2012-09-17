@@ -57,7 +57,7 @@ Il n’existe actuellement aucun problème connu.
 * [https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/hoverintent.js Hoverintent.js]
 * [https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/outside.js Outside.js]
 
-==Reférences==
+==Références==
 * [https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/resize.js Resize Events]
 * [https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/equalheights.js jQuery Equal Heights]
 * [https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/hoverintent.js hoverIntent]
