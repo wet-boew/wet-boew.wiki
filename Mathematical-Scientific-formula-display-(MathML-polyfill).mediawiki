@@ -1,3 +1,4 @@
+<p align="right">''[[Affichage de formules mathématiques et scientifiques (correctif MathML) | Français]]''</p>
 ==Overview==
 '''Project lead:''' Thomas Gohard ([https://github.com/thomasgohard @thomasgohard])
 ===Purpose===
