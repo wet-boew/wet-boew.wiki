@@ -1,5 +1,4 @@
 <p align="right">''[[Gadget des fils de syndication | français]]''</p>
-This component provides a widget for aggregating and displaying the entries from one or more Web feeds on a Web page. Supported Web feed formats are Atom, RSS, and Media RSS. The widget can also display Twitter feeds as well as weather information from Environment Canada.
 
 ==Background==
 '''Project Lead:''' Mario Bonito ([[@masterbee | https://github.com/masterbee]])
@@ -9,7 +8,7 @@ Some content from [[here | http://wet-boew.github.com/wet-boew/demos/webfeeds/we
 </pre>
 
 ===Purpose===
-The purpose of this feature is to 
+The purpose of this feature is to provides a widget for aggregating and displaying the entries from one or more Web feeds on a Web page. Supported Web feed formats are Atom, RSS, and Media RSS. The widget can also display Twitter feeds as well as weather information from Environment Canada.
 
 ===Rationale===
 * why does it work the way it does?
@@ -17,8 +16,8 @@ The purpose of this feature is to
 * when should we use it?
 
 ===Benefits===
-* Displays entries from one or more Atom, RSS, and Media RSS feeds on a Web page without the need for a Web feed reader 
-* Dynamically fetches the top five items of any public Atom, RSS, or Media RSS feed 
+* Displays entries from one or more Atom, RSS, and Media RSS and Twitter feeds on a Web page without the need for a Web feed reader 
+* Dynamically fetches the top items of any public Atom, RSS, or Media RSS feed 
 * Enables cross-promotion and sharing of information between Web sites 
 * Conforms to WCAG 2.0 AA 
 * Uses WAI-ARIA to enhance accessibility 
@@ -32,9 +31,9 @@ The purpose of this feature is to
 * [[jQuery Timers | http://plugins.jquery.com/project/timers]] - [[WTFPL license | http://sam.zoy.org/wtfpl]]
 
 ==Implementation==
-# Each feed must be placed in its own <code><div></code> using the "wet-boew-webwidget" class: <pre><div class="wet-boew-webwidget"></pre>
-#
-
+# For each feed create a <code><div></code> using the "wet-boew-webwidget" class: <pre><div class="wet-boew-webwidget"></pre>
+# Add an unordered list (<code><ul></code>) to each feed.
+# For every feed source to display add a list element containing a link to the feed: <pre><li><a href="http://canada.gc.ca/sample.atom">Sample Atom Feed</a></pre>
 
 ===Parameters/Options===
 * one line intro
