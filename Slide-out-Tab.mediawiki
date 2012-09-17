@@ -1,7 +1,7 @@
-<p align="right">''[[Onglet coulissant | français]]''</p>
+<p align="right">''[[Onglet coulissant | Français]]''</p>
 This component provides a tab at the edge of the content area that can slide out to show content.
 
-==Background==
+==Overview==
 '''Project Lead:''' Stephane Berube ([[@berubs | https://github.com/berubs]])
 
 ===Purpose===
