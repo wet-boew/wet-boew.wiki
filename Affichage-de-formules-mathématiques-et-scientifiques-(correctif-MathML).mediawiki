@@ -10,8 +10,8 @@ Coder quelconque formule à ajouter à une page Web en MathML et ajouter le code
 ===Paramètres/options===
 Aucun en ce moment.
 ==Développement==
-Le correctif MathML dépend de [https://github.com/thomasgohard MathJax] ([http://cdn.mathjax.org/mathjax/2.0-latest/LICENSE license Apache, version 2.0]), qui est téléchargé à partir du MathJax CDN.
+Le correctif MathML dépend de [http://www.mathjax.org/ MathJax] ([http://cdn.mathjax.org/mathjax/2.0-latest/LICENSE license Apache, version 2.0]), qui est téléchargé à partir du MathJax CDN.
 ==Enjeux connus==
 La performance sous certains fureteurs (Internet Explorer 8 en particulier) and sur certains appareils mobiles laisse à désirer. Les pages comprennent une grande quantité de formules peuvent prendre un certain temps à charger (jusqu'à quelques minutes).
 ==Références==
-* [https://github.com/thomasgohard MathJax]
+* [http://www.mathjax.org/ MathJax]
