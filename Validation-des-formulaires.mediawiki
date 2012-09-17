@@ -110,5 +110,5 @@ Le code pour la validation des formulaires est situé dans plusieurs endroits da
 * [[Sélecteur de date (correctif pour input type='date', interface du calendrier)]]
 * [http://wet-boew.github.com/wet-boew/demos/grids/grid-base-eng.html Système de grille CSS]
 
-==References==
+==Références==
 * [http://bassistance.de/jquery-plugins/jquery-plugin-validation/ jQuery Validation]
