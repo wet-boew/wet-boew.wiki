@@ -33,31 +33,31 @@ Dans votre contenu, affichez un élément avec la classe '''wet-boew-slideout'''
 * [[Exemple pratique | http://wet-boew.github.com/wet-boew/demos/slideout/slideout-fra.html]]
 
 ===Paramètres/Options===
-To change the images used in the tab, you can use the following parameters in the "data-wet-boew" attribute of the above container.
+Utilisés les paramètres suivants dans l'attribut '''data-wet-boew''' pour changer l'image qui est utilsée par l'onglet coulissant.
 
 ====imgShow====
-Contains the properties of the image used when the slide out panel is closed.
+Contient les propriétés de l'image quand le panneau de l'onglet coulissant est fermé.
 
-=====Properties=====
-'''src:''' ''string''<br />
-URI of the image to display when the slide out panel is closed.
+=====Propriétés=====
+'''src:''' ''cha&icirc;ne''<br />
+URI de L'image à afficher quand le panneau de l'onglet coulissant est fermé.
 
-'''height:''' ''integer''<br />
-Height (in pixels) of the image referenced with imgShow.path<br />
-Defaults to '147' which is the height of the default image
+'''height:''' ''intègre''<br />
+Hauteur (en pixels) de l'image qui est référencée par '''imgShow.path'''<br />
+C'est une hauteur de '147' par défaut qui est l'hauteur de l'image par défault.
 
-'''width:''' ''integer''<br />
-Width (in pixels) of the image referenced with imgShow.path<br />
-Defaults to '30' which is the width of the default image
+'''width:''' ''intègre''<br />
+Largeur (en pixels) de l'image qui est référencée par '''imgShow.path'''<br />
+C'est une largeur de '30' par défault qui est la largeur de l'image par défault.
 
-'''alt:''' ''string''<br />
-Text to place in the "alt" attribute of the image called by 'imgShow'.<br />
-Defaults to 'Show table of contents' on English pages and 'Afficher la table des matières' on French pages.
+'''alt:''' ''cha&icirc;ne''<br />
+Le text d'afficher dans l'attribute '''alt''' de l'image qui est référencée par '''imgShow'''.<br />
+Par défault c'est '''Show table of contents''' en anglais et '''Afficher la table des matières''' en français.
 
 ====imgHide====
-Contains the properties of the image used when the slide out panel is opened.
+Contient les propriétés de l'image quand le panneau de l'onglet coulissant est ouvert.
 
-It has the same properties as "imgShow" above.
+Il a les mêmes propriétés que '''imgShow''' auparavant.
 
 ==Exemples==
 * [http://wet-boew.github.com/wet-boew/demos/slideout/slideout-eng.html Exemple en anglais]
@@ -73,7 +73,7 @@ Le code pour l'onglet coulissant se trouve à plusieurs endroits dans le répert
 ==Problèmes connus==
 Il n’existe actuellement aucun problème connu. 
 
-==À venirFuture==
+==À venir==
 [[Soumettre vos suggestions | https://github.com/wet-boew/wet-boew/issues]].
 
 ==Historique des versions==
