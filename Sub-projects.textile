@@ -2,88 +2,87 @@
 
 h2. Core framework
 
-|_.Sub project|_.Lead(s)|_.Description|
-|"CSS Grid System":http://wet-boew.github.com/wet-boew/demos/grids/grid-base-eng.html|"@cfarquharson":https://github.com/cfarquharson, "@markrcmp":https://github.com/markrcmp ||
-|jQuery integration|"@laurentgoderre":https://github.com/laurentgoderre, "@masterbee":https://github.com/masterbee||
-|Sass integration|"@sylus":https://github.com/sylus, "@devonmitton":https://github.com/devonmitton||
-|Table Parser|"@duboisp":https://github.com/duboisp|Data Table utility with custom JQuery selector|
+|_.Sub project|_.Lead(s)|
+|"CSS Grid System":http://wet-boew.github.com/wet-boew/demos/grids/grid-base-eng.html|"@cfarquharson":https://github.com/cfarquharson, "@markrcmp":https://github.com/markrcmp |
+|jQuery integration|"@laurentgoderre":https://github.com/laurentgoderre, "@masterbee":https://github.com/masterbee|
+|Sass integration|"@sylus":https://github.com/sylus, "@devonmitton":https://github.com/devonmitton|
+|Table Parser|"@duboisp":https://github.com/duboisp|
 
 h2. Plugins and widgets
 
-|_.Sub project|_.Lead(s)|_.Description|
-|[[Accessible footnotes]]|"@EricDunsworth":https://github.com/EricDunsworth|Provides a consistent, accessible way of handling footnotes across websites.|
-|[[Charts and graphs]]|"@duboisp":https://github.com/duboisp|Dynamically generates charts from table data|
-|Checkbox list enhancement||Merging into the core and CSS Grid System|
+|_.Sub project|_.Lead(s)|
+|[[Accessible footnotes]]|"@EricDunsworth":https://github.com/EricDunsworth|
+|[[Charts and graphs]]|"@duboisp":https://github.com/duboisp|
 |Coda slider||Merging into tabbed interface|
-|Customizable interface|||
-|[[Events calendar (Calendar interface)]]|"@berubs":https://github.com/berubs||
-|[[Feedback form]]|"@pjackson28":https://github.com/pjackson28||
-|Filterable content|"@matty-tee":https://github.com/matty-tee|WET 3.1|
-|Form enhancement|"@duboisp":https://github.com/duboisp||
-|[[Form validation]]|"@pjackson28":https://github.com/pjackson28||
-|[[Geomap]]|"@aleciaf":https://github.com/aleciaf||
-|[[Light Box]]|"@ericpoirier":https://github.com/ericpoirier||
-|[[Menu bar]]|"@pjackson28":https://github.com/pjackson28||
-|[[Multimedia player]]|"@laurentgoderre":https://github.com/laurentgoderre||
-|Panorama||Merging into tabbed interface|
-|[[Prettify (source code)]]|"@pjackson28":https://github.com/pjackson28||
-|Rate this page|||
-|[[Session timeout]]|"@rlambert27":https://github.com/rlambert27||
-|[[Share widget]] |"@pjackson28":https://github.com/pjackson28||
-|[[Slide-out tab]]|"@berubs":https://github.com/berubs||
-|[[Tabbed interface]]|"@berubs":https://github.com/berubs||
-|Table enhancement|"@jeresiv":https://github.com/jeresiv||
-|[[Text highlighting]]|"@pjackson28":https://github.com/pjackson28||
-|Tracked changes|"@thomasgohard":https://github.com/thomasgohard||
-|[[Web feeds]]|"@masterbee":https://github.com/masterbee||
-|[[Zebra striping]]|"@duboisp":https://github.com/duboisp||
+|Customizable interface||
+|[[Events calendar (Calendar interface)]]|"@berubs":https://github.com/berubs|
+|[[Feedback form]]|"@pjackson28":https://github.com/pjackson28|
+|Filterable content|"@matty-tee":https://github.com/matty-tee|
+|Form enhancement|"@duboisp":https://github.com/duboisp|
+|[[Form validation]]|"@pjackson28":https://github.com/pjackson28|
+|[[Geomap]]|"@aleciaf":https://github.com/aleciaf|
+|[[Light Box]]|"@ericpoirier":https://github.com/ericpoirier|
+|[[Menu bar]]|"@pjackson28":https://github.com/pjackson28|
+|[[Multimedia player]]|"@laurentgoderre":https://github.com/laurentgoderre|
+|Panorama|
+|[[Prettify (source code)]]|"@pjackson28":https://github.com/pjackson28|
+|Rate this page||
+|[[Session timeout]]|"@rlambert27":https://github.com/rlambert27|
+|[[Share widget]] |"@pjackson28":https://github.com/pjackson28|
+|[[Slide-out tab]]|"@berubs":https://github.com/berubs|
+|[[Tabbed interface]]|"@berubs":https://github.com/berubs|
+|Table enhancement|"@jeresiv":https://github.com/jeresiv|
+|[[Text highlighting]]|"@pjackson28":https://github.com/pjackson28|
+|Tracked changes|"@thomasgohard":https://github.com/thomasgohard|
+|[[Web feeds]]|"@masterbee":https://github.com/masterbee|
+|[[Zebra striping]]|"@duboisp":https://github.com/duboisp|
 
 h2. HTML5 polyfills
 
-|_.Sub project|_.Lead(s)|_.Description|
-|Auto-complete for text input fields (input list + datalist polyfill)|"@ericpoirier":https://github.com/ericpoirier||
-|[[Date picker (input type='date' polyfill, Calendar interface)]]|"@berubs":https://github.com/berubs||
-|[[Custom typography]]||WET 3.1|
-|[[Dialog box]]|"@charlesmorin":https://github.com/charlesmorin|WET 3.1|
-|Expandable/collapsible content (details/summary polyfill)|"@canasa":https://github.com/canasa||
-|[[Geo-targeting (Geolocation API polyfill)]]|"@cranepr":https://github.com/cranepr|WET 3.1|
-|[[Mathematical/Scientific formula display (MathML polyfill)]]|"@thomasgohard":https://github.com/thomasgohard||
-|[[Progress bar (progress polyfill)]]|"@laurentgoderre":https://github.com/laurentgoderre||
-|[[Slider control (input type=‘range’ polyfill)]]|"@sbed":https://github.com/sbed||
+|_.Sub project|_.Lead(s)|
+|Auto-complete for text input fields (input list + datalist polyfill)|"@ericpoirier":https://github.com/ericpoirier|
+|[[Date picker (input type='date' polyfill, Calendar interface)]]|"@berubs":https://github.com/berubs|
+|[[Custom typography]]||
+|[[Dialog box]]|"@charlesmorin":https://github.com/charlesmorin|
+|Expandable/collapsible content (details/summary polyfill)|"@canasa":https://github.com/canasa|
+|[[Geo-targeting (Geolocation API polyfill)]]|"@cranepr":https://github.com/cranepr|
+|[[Mathematical/Scientific formula display (MathML polyfill)]]|"@thomasgohard":https://github.com/thomasgohard|
+|[[Progress bar (progress polyfill)]]|"@laurentgoderre":https://github.com/laurentgoderre|
+|[[Slider control (input type=‘range’ polyfill)]]|"@sbed":https://github.com/sbed|
 
 h2. Themes
 
-|_.Sub project|_.Lead(s)|_.Description|
-|[[CLF 2.0 theme]]|"@maddydaigle":https://github.com/maddydaigle||
-|[[GC Web Usability theme]]|"@pjackson28":https://github.com/pjackson28||
-|[[GC Web Usability Intranet theme]]|"@cfarquharson":https://github.com/cfarquharson||
+|_.Sub project|_.Lead(s)|
+|[[CLF 2.0 theme]]|"@maddydaigle":https://github.com/maddydaigle|
+|[[GC Web Usability theme]]|"@pjackson28":https://github.com/pjackson28|
+|[[GC Web Usability Intranet theme]]|"@cfarquharson":https://github.com/cfarquharson|
 
 h2. Variants
 
-|_.Sub project|_.Lead(s)|_.Repository|_.Description|
-|.NET variant|"@MBlondin":https://github.com/mblondin|"wet-boew-dotnet":https://github.com/wet-boew/wet-boew-dotnet||
-|/2."Drupal variant":https://github.com/wet-boew/wet-boew-drupal/wiki|"@sylus":https://github.com/sylus|/2."wet-boew-drupal":https://github.com/wet-boew/wet-boew-drupal|/2.|
+|_.Sub project|_.Lead(s)|_.Repository|
+|.NET variant|"@MBlondin":https://github.com/mblondin|"wet-boew-dotnet":https://github.com/wet-boew/wet-boew-dotnet|
+|/2."Drupal variant":https://github.com/wet-boew/wet-boew-drupal/wiki|"@sylus":https://github.com/sylus|/2."wet-boew-drupal":https://github.com/wet-boew/wet-boew-drupal|
 |"@sinkinsona":https://github.com/sinkinsona|
-|[[PHP variant]]|"@jeffdavidgordon":https://github.com/jeffdavidgordon|"wet-boew-php":https://github.com/wet-boew/wet-boew-wordpress||
-|[[SSI variant]]|"@jeffdavidgordon":https://github.com/jeffdavidgordon|"wet-boew-ssi":https://github.com/wet-boew/wet-boew-wordpress||
-|[[WordPress variant]]|"@Joberrr":https://github.com/joberrr|"wet-boew-wordpress":https://github.com/wet-boew/wet-boew-wordpress||
+|[[PHP variant]]|"@jeffdavidgordon":https://github.com/jeffdavidgordon|"wet-boew-php":https://github.com/wet-boew/wet-boew-wordpress|
+|[[SSI variant]]|"@jeffdavidgordon":https://github.com/jeffdavidgordon|"wet-boew-ssi":https://github.com/wet-boew/wet-boew-wordpress|
+|[[WordPress variant]]|"@Joberrr":https://github.com/joberrr|"wet-boew-wordpress":https://github.com/wet-boew/wet-boew-wordpress|
 
 h2. Documentation
 
 |_.Activity|_.Lead(s)|_.Description|
-|[[Developing for WET]]|"@maddydaigle":https://github.com/maddydaigle||
-|Developing with SASS/SCSS|"@sylus":https://github.com/sylus||
-|[[Implementing WET]]|"@maddydaigle":https://github.com/maddydaigle "@jeresiv":https://github.com/jeresiv ||
-|[[Using GitHub for WET]]|"@maddydaigle":https://github.com/maddydaigle||
+|[[Developing for WET]]|"@maddydaigle":https://github.com/maddydaigle|
+|Developing with SASS/SCSS|"@sylus":https://github.com/sylus|
+|[[Implementing WET]]|"@maddydaigle":https://github.com/maddydaigle "@jeresiv":https://github.com/jeresiv |
+|[[Using GitHub for WET]]|"@maddydaigle":https://github.com/maddydaigle|
 
 h2. Other
 
 |_.Sub project|_.Lead(s)|_.Description|
-|[[Accessibility responsibility breakdown]]|"@dboudreau":https://github.com/dboudreau||
-|GC Style Guide|"@cfarquharson":https://github.com/cfarquharson||
-|[[Language selector]]|"@jeffdavidgordon":https://github.com/jeffdavidgordon||
-|"Optimal content examples":http://wet-boew.github.com/wet-boew/demos/opt-cont/index-eng.html|"@jeffdavidgordon":https://github.com/jeffdavidgordon||
-|Optimal content development tools|"@duboisp":https://github.com/duboisp||
-|[[Web Accessibility Assessment Methodology]]|"@pjackson28":https://github.com/pjackson28||
-|Web Monitoring and Management|"@irwink":https://github.com/irwink|"wet-boew-wpss repository":https://github.com/wet-boew/wet-boew-wpss|
-|WET feature detection|"@andrewnordlund":https://github.com/andrewnordlund ||
+|[[Accessibility responsibility breakdown]]|"@dboudreau":https://github.com/dboudreau|
+|GC Style Guide|"@cfarquharson":https://github.com/cfarquharson|
+|[[Language selector]]|"@jeffdavidgordon":https://github.com/jeffdavidgordon|
+|"Optimal content examples":http://wet-boew.github.com/wet-boew/demos/opt-cont/index-eng.html|"@jeffdavidgordon":https://github.com/jeffdavidgordon|
+|Optimal content development tools|"@duboisp":https://github.com/duboisp|
+|[[Web Accessibility Assessment Methodology]]|"@pjackson28":https://github.com/pjackson28|
+|"Web Monitoring and Management":https://github.com/wet-boew/wet-boew-wpss|"@irwink":https://github.com/irwink|
+|WET feature detection|"@andrewnordlund":https://github.com/andrewnordlund |
