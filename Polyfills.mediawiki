@@ -3,7 +3,7 @@
 The poly-fills are javascript components that mimic the behaviour of HTML5 tags in browsers that do not recognized such tags. They provide backwards compatibility for HTML5 in browsers that do not support HTML5.
 
 ==Current Polyfills==
-* [[Auto-complete]] 
+* [[Auto-Complete]] 
 * [[Date picker (input type='date' polyfill, Calendar interface) | Date Picker / Calendar Interface]] - This feature dynamically generates a calendar interface for selecting a date in a form.
 * [[Details/Summary]] 
 * [[Mathematical/Scientific Formula Display]] 
