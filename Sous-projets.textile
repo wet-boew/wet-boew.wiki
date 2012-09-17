@@ -20,7 +20,7 @@ h2. Plugiciels et gadgets
 |Coulisse coda||
 |Évaluer cette page||
 |[[Expiration de la session]]|"@rlambert27":https://github.com/rlambert27|
-|[[Formulaire de rétroaction]]|"@pjackson28":https://github.com/pjackson28|
+|[[Feuille de réponse]]|"@pjackson28":https://github.com/pjackson28|
 |[[Gadget de partage]] |"@pjackson28":https://github.com/pjackson28|
 |[[Gadget des fils de syndication]]|"@masterbee":https://github.com/masterbee|
 |[[Géocarte]]|"@aleciaf":https://github.com/aleciaf|
