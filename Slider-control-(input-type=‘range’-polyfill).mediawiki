@@ -1,4 +1,4 @@
-<p align="right">''[[ Commande de barre coulissante| français]]''</p>
+<p align="right">''[[ Commande de barre coulissante (correctif pour l'élément input type='range')| français]]''</p>
 
 ==Background==
 '''Project Lead:''' Serge Bédard([[@sbed| https://github.com/sbed]])
