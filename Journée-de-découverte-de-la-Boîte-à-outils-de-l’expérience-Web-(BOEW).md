@@ -1,4 +1,5 @@
-## Journée de découverte de la Boîte à outils de l’expérience Web (BOEW)   
+[English](https://github.com/wet-boew/wet-boew/wiki/WET-Discovery-Day)
+
 **Quoi:** Journée de découverte de la Boîte à outils de l’expérience Web (BOEW) – séance technique  
 **Quand:** Le vendredi 17 août 2012, de 12 h à 17 h HNE (UTC – 05 h 00)  
 **Où:** Conseil de recherche en sciences naturelles et en génie, 360, rue Albert, 2er étage, salle 2-450  
