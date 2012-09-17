@@ -13,7 +13,7 @@ h2. Plugins and widgets
 |_.Sub project|_.Lead(s)|
 |[[Accessible footnotes]]|"@EricDunsworth":https://github.com/EricDunsworth|
 |[[Charts and graphs]]|"@duboisp":https://github.com/duboisp|
-|Coda slider||Merging into tabbed interface|
+|Coda slider||
 |Customizable interface||
 |[[Events calendar (Calendar interface)]]|"@berubs":https://github.com/berubs|
 |[[Feedback form]]|"@pjackson28":https://github.com/pjackson28|
@@ -24,7 +24,7 @@ h2. Plugins and widgets
 |[[Light Box]]|"@ericpoirier":https://github.com/ericpoirier|
 |[[Menu bar]]|"@pjackson28":https://github.com/pjackson28|
 |[[Multimedia player]]|"@laurentgoderre":https://github.com/laurentgoderre|
-|Panorama|
+|Panorama||
 |[[Prettify (source code)]]|"@pjackson28":https://github.com/pjackson28|
 |Rate this page||
 |[[Session timeout]]|"@rlambert27":https://github.com/rlambert27|
