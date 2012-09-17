@@ -1,7 +1,6 @@
 <p align="right">''[[ Commande de barre coulissante| français]]''</p>
 
 ==Background==
-
 '''Project Lead:''' Serge Bédard([[@sbed| https://github.com/sbed]])
 
 ===Purpose===
@@ -31,7 +30,7 @@ Specifies the default starting value (required)
 
 ====data-fd-slider-vertical====
 Set attribute data-fd-slider-vertical="v-s" to set the slider in vertical position.
-<pre><input type="range" data-fd-slider-vertical="v-s" value="1"/></pre>
+<pre><input type="range" data-fd-slider-vertical="v-s" min="0" max="100" step="1" value="1"/></pre>
 
 ===Example Code===
 The working examples are located [[here | http://wet-boew.github.com/wet-boew/demos/slider/slider-eng.html]]
