@@ -1,15 +1,11 @@
 <p align="right">''[[Expiration de la session | français]]''</p>
 This component helps Web asset owners to provide session timeout and inactivity timeout functionality.
 
-==Background==
+==Overview==
 '''Project lead:''' Roch Lambert ([[@rlamber27 | https://github.com/rlambert27]])
 
-This sub project will help web asset owners provide session timeout and inactivity timeout functionality. When a user requests a page with this plugin implemented their session will begin. After the specified session period, they will be notified that their session is about to timeout. At this point, they will have the option to remain logged in by clicking "OK", or logging out by clicking "Cancel". At anytime during the session, if the user remains idle for a specified amount of time, they will be notified that they're session is about to time out. In either case, if the user does not respond to the timeout notification within a specified amount of time, once they click either "OK" or "Cancel" they will be automatically redirected to the log out page.
-
 ===Purpose===
-The purpose of this feature is to 
-
-===Rationale===
+This sub project will help web asset owners provide session timeout and inactivity timeout functionality. When a user requests a page with this plugin implemented their session will begin. After the specified session period, they will be notified that their session is about to timeout. At this point, they will have the option to remain logged in by clicking "OK", or logging out by clicking "Cancel". At anytime during the session, if the user remains idle for a specified amount of time, they will be notified that they're session is about to time out. In either case, if the user does not respond to the timeout notification within a specified amount of time, once they click either "OK" or "Cancel" they will be automatically redirected to the log out page.
 
 ===Benefits===
 * Timing can be adjusted easily in the parameters 
@@ -41,24 +37,19 @@ Need help with the conversion? See: http://www.calculateme.com/Time/Minutes/ToMi
 '''IMPORTANT NOTE:''' Your '''sessionalive''' and '''inactivity''' parameters should be equal to your web server session alive time minus the '''reactionTime''' time. If you set your '''sessionalive''' time and '''inactivity''' time to the same as your web server without taking into consideration the '''reactionTime''' time then the session will have ended by the server as soon as the popup appears to extend the session.
 
 ==Development==
-* what do developers need to know?
+The code for the session timeout is located in several places within the '''source''' folder of WET:
+* [[js/workers/sessiontimeout.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/workers/	sessiontimeout.js]] - contains the JavaScript code for the session timeout
+* [[js/sass/sessiontimeout.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/sessiontimeout.js]] - contains the CSS for the session timeout
+* [[js/sass/sessiontimeout-ie7.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/sessiontimeout-ie7.scss]] - contains the IE7 specific CSS for the session timeout
+* [[js/sass/sessiontimeout-ie8.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/sessiontimeout-ie8.scss]] - contains the IE8 specific CSS for the session timeout
+* [[js/images/sessiontimeout/ | https://github.com/wet-boew/wet-boew/blob/master/src/js/images/sessiontimeout/]] - contains the images for the session timeout
 
 ==Known Issues==
 * Providing a very short time frame could cause issues with certain disability groups 
 * Will not work if JavaScript is disabled 
 
-==Future==
-* what are the plans for this?
-** proposed changes
-** whats under-development
-** etc...
-
 ==Version History==
-* description
-* link to project commit descriptions
-
-==Related Pages==
-* list of other pages inside wiki that are related to this article
-
-==References==
-* list of external links relevant to this article
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/workers/sessiontimeout.js Sessiontimeout.js]
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/sessiontimeout.scss Sessiontimeout.scss] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/sessiontimeout-ie7.scss Sessiontimeout-ie7.scss] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/sessiontimeout-ie8.scss Sessiontimeout-ie8.scss] 
