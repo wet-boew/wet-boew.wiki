@@ -4,12 +4,11 @@
 
 '''Project Lead:''' Serge Bédard([[@sbed| https://github.com/sbed]])
 
-<pre style="color:red">
-Content from [[here | http://wet-boew.github.com/wet-boew/demos/datepicker/datepicker-eng.html ]] should be put below.  Please add content and include examples below.
-</pre>
-
 ===Purpose===
-The HTML5 <code>progress</code> element allows to display the progress of a task. Because some browsers do not support this functionality natively, this polyfill emulates the same functionality using generic HTML and WAI-ARIA.
+The  <code>slider control</code> element allows 
+
+
+to display the progress of a task. Because some browsers do not support this functionality natively, this polyfill emulates the same functionality using generic HTML and WAI-ARIA.
 
 ===Rationale===
 Browsers that do not support the <code>progress</code> element natively ignore the progress bar and therefore, nothing is displayed and its content is not exposed to assistive technologies. This polyfill ensures that the progress is visually conveyed through a progress bar and exposed to assistive technologies by adding ARIA.
