@@ -44,7 +44,7 @@ Le code pour la barre de menu se trouve dans plusieurs endroits dans le dossier 
 ==Problèmes connus==
 Il n’existe actuellement aucun problème connu. 
 
-==Futur==
+==À venir==
 * Utilisation des éléments HTML5 où possible
 * Amélioration l'affichage pour les appareils mobile
 
