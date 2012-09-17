@@ -14,7 +14,7 @@ Browsers that do not support the <code><input type="range" /></code> natively ig
 To use the polyfill, a standard input element with the attribute type set to range must be used <code><input type="range" /></code>. In cases where browser don't support the type range, the polyfill is automatically loaded. 
 
 ===Parameters/Options===
-The slider control polyfill accepts the following parameters: <code>min</code>, <code>max</code>, <code>step</code> and <code>value</code>.
+The slider control polyfill accepts the following parameters: <code>min</code>, <code>max</code>, <code>step</code>, <code>value</code> and <code>data-fd-slider-vertical</code>.
 
 ====Min Parameter====
 Specifies the minimum value allowed. Default value is 0.
@@ -27,6 +27,10 @@ Specifies the legal number intervals. Default value is 1.
 
 ====Value Parameter====
 Specifies the default starting value (required)
+
+====data-fd-slider-vertical====
+Set attribute data-fd-slider-vertical="v-s" to set the slider in vertical position.
+<pre><input type="range" data-fd-slider-vertical="v-s" /></pre>
 
 ===Example Code===
 The working examples are located [[here | http://wet-boew.github.com/wet-boew/demos/slider/slider-eng.html]]
