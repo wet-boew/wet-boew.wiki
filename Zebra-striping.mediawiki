@@ -6,7 +6,24 @@
 Adds zebra stripes to ordered list, unordered list, definition list, table rows, table columns and provide visual support for the complex data table relationship.
 
 ==Implementation==
-* add the class "wet-boew-zebra" at the first element in ul, ol, dl or table
+To implement this feature, add the class "wet-boew-zebra" to the top <code>ul</code>, <code>ol</code>, <code>dl</code> or <code>table</code> element.
+
+<pre>
+<table class="wet-boew-zebra">
+	<caption class="align-left">Example 1</caption>
+	<thead>
+		<tr><th id="tbl5">Header</th><th id="tbl6">Header</th></tr>
+	</thead>
+	<tbody>
+		<tr><td>Data</td><td>Data</td></tr>
+		<tr><td>Data</td><td>Data</td></tr>
+		<tr><td>Data</td><td>Data</td></tr>
+		<tr><td>Data</td><td>Data</td></tr>
+		<tr><td>Data</td><td>Data</td></tr>
+		<tr><td>Data</td><td>Data</td></tr>
+	</tbody>
+</table>
+</pre>
 
 Working Example
 * [http://wet-boew.github.com/wet-boew/demos/zebra/zebra-eng.html Zebra striping]
