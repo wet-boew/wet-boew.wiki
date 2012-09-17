@@ -44,7 +44,7 @@ h2. HTML5 polyfills
 |Auto-complete for text input fields (input list + datalist polyfill)|"@ericpoirier":https://github.com/ericpoirier||
 |[[Date picker (input type='date' polyfill, Calendar interface)]]|"@berubs":https://github.com/berubs||
 |Custom typography|||
-|[[Dialog box]]|"@charlesmorin":https://github.com/charlesmorin||
+|[[Dialog box]]|"@charlesmorin":https://github.com/charlesmorin|WET 3.1|
 |Expandable/collapsible content (details/summary polyfill)|"@canasa":https://github.com/canasa||
 |[[Geo-targeting (Geolocation API polyfill)]]|"@cranepr":https://github.com/cranepr|WET 3.1|
 |Mathematical/Scientific formula display (MathML polyfill)|"@thomasgohard":https://github.com/thomasgohard||
