@@ -1,4 +1,4 @@
-[Français]()
+[Français](https://github.com/wet-boew/wet-boew/wiki/Journ%C3%A9e-de-d%C3%A9couverte-de-la-Bo%C3%AEte-%C3%A0-outils-de-l%E2%80%99exp%C3%A9rience-Web-%28BOEW%29)
 
 **Title:** WET Discovery Day - Technical Session  
 **When:** Friday August 17, 2012 12:00pm - 5:00pm (GMT-05:00)  
