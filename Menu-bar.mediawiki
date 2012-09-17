@@ -17,9 +17,15 @@ __TOC__
 * Horizontal navigation 
 
 ==Implementation==
-# Create a div element with the wet-boew-menubar class
-# If creating a megamenu add the mb-mega class to the div created earlier.
+# Create a '''div''' element with the '''wet-boew-menubar''' class
+# If creating a megamenu add the '''mb-mega''' class to the div created earlier.
 <pre></pre>
+
+==Examples==
+* [http://wet-boew.github.com/wet-boew/demos/menubar/megamenu-eng.html English example - Mega menu]
+* [http://wet-boew.github.com/wet-boew/demos/menubar/megamenu-fra.html French example - Mega menu]
+* [http://wet-boew.github.com/wet-boew/demos/menubar/hsitenavbar-eng.html English example - Horizontal site menu bar]
+* [http://wet-boew.github.com/wet-boew/demos/menubar/hsitenavbar-fra.html French example - Horizontal site menu bar]
 
 ==Development==
 Menu bar is dependent upon the following 3rd party plugins:
