@@ -14,16 +14,16 @@ Browsers that do not support the <code><input type="range" /></code> natively ig
 To use the polyfill, a standard input element with the attribute type set to range must be used <code><input type="range" /></code>. In cases where browser don't support the type range, the polyfill is automatically loaded. 
 
 ===Parameters/Options===
-The slider control polyfill accepts the following parameters: min, max, step and value. All of these parameters are required. 
+The slider control polyfill accepts the following parameters: min, max, step and value.
 
 ====Min Parameter====
-Specifies the minimum value allowed (required)
+Specifies the minimum value allowed. Default value is 0.
 
 ====Max Parameter====
-Specifies the maximum value allowed (required)
+Specifies the maximum value allowed. Default value is 100.
 
 ====Step Parameter====
-Specifies the legal number intervals (required)
+Specifies the legal number intervals. Default value is 1.
 
 ====Value Parameter====
 Specifies the default value (required)
