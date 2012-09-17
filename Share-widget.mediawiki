@@ -1,6 +1,6 @@
 <p align="right">''[[Gadget de partage | français]]''</p>
 
-This feature facilitates sharing Web content on social media platforms.
+This component facilitates sharing Web content on social media platforms.
 
 ==Background==
 '''Project lead:''' Paul Jackson ([[@pjackson28 | https://github.com/pjackson28]])
