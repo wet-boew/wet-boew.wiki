@@ -53,19 +53,10 @@ The purpose of this feature is to provides a widget for aggregating and displayi
 </pre>
 
 ===Parameters/Options===
-* one line intro
+The web feeds widget accept the following parameter: limit
 
-====First Parameter/Option====
-* description of parameter
-** range of excepted values
-** properties
-** when do we use this parameter
-** etc.
-* link to working example using parameter
-
-====Second Parameter====
-
-====... Parameter====
+====Limit Parameter/Option====
+Each feed widget can specify a limit of element to display. To use this parameter add a class to the parent element (the div with the "wet-boew-webwidget" class) that start with "limit" followed by a dash then followed by the number of elements to limit the feed too. For a 5 items limit, use the following class : <code>class="limit-5"</code>. If no class is provided then no limit is set.
 
 ==Development==
 * what do developers need to know?
