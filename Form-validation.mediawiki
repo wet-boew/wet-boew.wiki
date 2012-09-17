@@ -7,8 +7,6 @@ __TOC__
 ==Overview==
 '''Project lead:''' Paul Jackson ([[@pjackson28 | https://github.com/pjackson28]])
 
-===Rationale===
-
 ===Benefits===
 * Multiple validation methods
 * Customized error messages
@@ -83,24 +81,36 @@ __TOC__
 
 See [http://docs.jquery.com/Plugins/Validation jQuery Validation Plugin - Documentation] for more details.
 
+==Examples==
+* [http://wet-boew.github.com/wet-boew/demos/formvalid/formvalid-eng.html English examples]
+* [http://wet-boew.github.com/wet-boew/demos/formvalid/formvalid-fra.html French examples]
+
 ==Development==
-* what do developers need to know?
+Form validation is dependent on [http://bassistance.de/jquery-plugins/jquery-plugin-validation/ jQuery Validation]. It is also enhanced by the [[Date picker (input type='date' polyfill, Calendar interface) | datepicker polyfill]] and the [http://wet-boew.github.com/wet-boew/demos/grids/grid-base-eng.html CSS Grid System].
+
+The code for form validation is located in several places within the '''source''' folder of WET:
+* [[js/workers/formvalid.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/workers/formvalid]] - contains the JavaScript for form validation
+* [[js/sass/formvalid.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/formvalid.scss]] - contains the css for the multimedia player
+* [[js/dependencies/validate.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/validate.js]] - main jQuery Validation plugin script file
+* [[js/dependencies/validateAdditional.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/validateAdditional.js]] - additional validation methods for jQuery Validation
+* [[js/i18n/formvalid/ | https://github.com/wet-boew/wet-boew/tree/master/src/js/i18n/formvalid]] - internationalization files for jQuery Validation]]
 
 ==Known Issues==
 * Enabling only the client-side form field validation can open the door for malicious attacks on the server 
 
 ==Future==
-* what are the plans for this?
-** proposed changes
-** whats under-development
-** etc...
+* Adding examples for radio buttons and checkboxes
+* Using data-* instead of class to pass complex parameters to the component
 
 ==Version History==
-* description
-* link to project commit descriptions
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/workers/formvalid.js Formvalid.js] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/formvalid.scss Formvalid.scss] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/dependencies/validate.js Validate.js]
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/dependencies/validateAdditional.js validateAdditional.js]
 
 ==Related Pages==
-* list of other pages inside wiki that are related to this article
+* [[Date picker (input type='date' polyfill, Calendar interface)]]
+* [http://wet-boew.github.com/wet-boew/demos/grids/grid-base-eng.html CSS Grid System]
 
 ==References==
-* list of external links relevant to this article
+* [http://bassistance.de/jquery-plugins/jquery-plugin-validation/ jQuery Validation]
