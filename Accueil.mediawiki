@@ -2,11 +2,11 @@
 Bienvenue au Wiki de la Boîte à outils de l'expérience Web (BOEW).
 __TOC__
 ==Aperçu==
-The Web Experience Toolkit (WET) includes ready-made tools and solutions for building and maintaining innovative websites that are accessible, usable, and interoperable. These tools and solutions are open source software and free for use by departments and external Web communities.
+La Boîte à outils de l’expérience Web (BOEW) rassemble différents composants réutilisables et prêts-à-utiliser pour la conception et la mise à jour de sites Web innovateurs qui sont à la fois accessibles, conviviaux et interopérables. Tous ces composants réutilisables sont des logiciels libres mis à la disposition des ministères et des collectivités Web externes.
 
-The toolkit complies with the new Standards on Web [http://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=23601 Accessibility], [http://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=24227 Usability] and [http://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=25875 Interoperability]. WET is highly recommended for use on Government of Canada Websites.
+La Boîte à outils est conforme à la Norme sur l'accessibilité des sotes Web et la Norme sur la facilité des sites Web et sera conforme à la Norme sur l’interopérabilité du Web. Il est fortement recommandé d’utiliser la BOEW pour tous les sites Web du gouvernement du Canada.
 
-View the [http://www.tbs.gc.ca/ws-nw/wet-boew/terms Terms and Conditions].
+View the [http://www.tbs.gc.ca/ws-nw/wet-boew/conditions Conditions régissant l'utilisation].
 
 ==Évènements==
 Events related to WET are listed here.
@@ -25,7 +25,7 @@ WET operates on the principle of progressive enhancement, and implements well es
 
 If you wish to create or edit the existing documentation please follow the [[Creating Documentation | guidelines]].
 
-* [[Sous projects]]
+* [[Sous projets]]
 
 ===Getting Started===
 * [[Getting Started with WET]]
