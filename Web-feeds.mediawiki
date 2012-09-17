@@ -41,10 +41,10 @@ The purpose of this feature is to provides a widget for aggregating and displayi
 <div class="wet-boew-webwidget limit-5 span-4"><div class="widget-container">
 	<section>
 	<h3 class="widget-title-dark">RSS Feed</h3>
-	<ul class="widget-content">
-	<li><a href="http://www.tc.gc.ca/mediaroom/rss/road.xml">Road News Releases (All)</a></li>
-	<li><a href="http://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/Search/Rss-Search.aspx">Road Safety Recalls</a></li>
-	</ul>
+		<ul class="widget-content">
+			<li><a href="http://www.tc.gc.ca/mediaroom/rss/road.xml">Road News Releases (All)</a></li>
+			<li><a href="http://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/Search/Rss-Search.aspx">Road Safety Recalls</a></li>
+		</ul>
 	</section>
 </div></div>
 </pre>
