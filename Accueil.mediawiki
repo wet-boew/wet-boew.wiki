@@ -6,7 +6,7 @@ La Boîte à outils de l’expérience Web (BOEW) rassemble différents composan
 
 La Boîte à outils est conforme à la Norme sur l'accessibilité des sotes Web et la Norme sur la facilité des sites Web et sera conforme à la Norme sur l’interopérabilité du Web. Il est fortement recommandé d’utiliser la BOEW pour tous les sites Web du gouvernement du Canada.
 
-View the [http://www.tbs.gc.ca/ws-nw/wet-boew/conditions Conditions régissant l'utilisation].
+Voir les [http://www.tbs.gc.ca/ws-nw/wet-boew/conditions Conditions régissant l'utilisation].
 
 ==Évènements==
 Events related to WET are listed here.
