@@ -4,7 +4,7 @@ There are the various variants of WET.
 
 ==Variants==
 * .NET variant
-* [[Drupal variant]]
+* [https://github.com/wet-boew/wet-boew-drupal/wiki Drupal variant]
 * [[PHP variant]]
 * [[SSI variant]]
 * [[Wordpress variant]]
