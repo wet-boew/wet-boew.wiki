@@ -1,4 +1,4 @@
-<p class="right">''[[Home | english]]''</p>
+<p class="right">''[[Home | English]]''</p>
 Bienvenue au Wiki de la Boîte à outils de l'expérience Web (BOEW).
 __TOC__
 ==Aperçu==
