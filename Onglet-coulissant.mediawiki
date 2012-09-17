@@ -1,4 +1,4 @@
-<p align="right">''[[Slide-out Tab | english]]''</p>
+<p align="right">''[[Slide-out Tab | English]]''</p>
 
 Ce composant affiche un onglet au bord de la zone de contenu avec la capacité de glisser pour afficher le contenu.
 
