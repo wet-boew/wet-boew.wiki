@@ -27,7 +27,7 @@ The following are the only two folders you need to take from the WET project:
 
 Plugins are created using a class-based system. In order to use a plugin in your html, just call the plugin using a class named '''wet-boew-''pluginname'''''.  For example, to use the zebra plugin, your table tag must include a class with the name "wet-boew-zebra": <pre><table class="wet-boew-zebra"></pre>  Plugins have a series of different classes that can be used to style and change the functionality.  View the sample pages in the demos folder to see how different plugins and functionality can be applied in your website.
 
-Visit http://wet-boew.github.com/wet-boew/demos/index-eng.html for a list of examples of plugins and how to use them.
+[http://wet-boew.github.com/wet-boew/demos/index-eng.html List of examples of plugins and how to use them].
 
 ==Migrating Pages from WET 2.3 to WET 3==
 
