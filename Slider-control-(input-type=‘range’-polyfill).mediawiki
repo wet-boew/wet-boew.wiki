@@ -8,49 +8,24 @@
 The  <code>slider control</code> element allows 
 
 
-to display the progress of a task. Because some browsers do not support this functionality natively, this polyfill emulates the same functionality using generic HTML and WAI-ARIA.
-
 ===Rationale===
-Browsers that do not support the <code>progress</code> element natively ignore the progress bar and therefore, nothing is displayed and its content is not exposed to assistive technologies. This polyfill ensures that the progress is visually conveyed through a progress bar and exposed to assistive technologies by adding ARIA.
+
 
 ==Implementation==
-To use the polyfill, a standard progress element must be used. In cases where browser don't support the progress element, the polyfill is automatically loaded.
+
 
 ===Parameters/Options===
-The progress bar polyfill accepts two parameters: <code>max</code> and <code>value</code>. Neither of these parameters are required. 
+
 
 ====Value Parameter====
-This parameter represent the progress of the task and can be any decimal number between 0 and the <code>max</code> value. If <code>value</code> is omitted, the progress bar is considered to be undeterminate, which means that there is no indication on the actual progress of the task.
 
 ====Max Parameter====
-This parameter represent the maximum progress for the task. When the value parameter is set to the maximum value, the task is considered complete. The <code>max</code> parameter can be any positive decimal number. If the parameter is omitted, the default value of 1.0 is assumed.
 
 ===Example Code===
-The working examples are located [[here | http://wet-boew.github.com/wet-boew/demos/progress/progress-eng.html]]
+The working examples are located [[here | http://wet-boew.github.com/wet-boew/demos/slider/slider-eng.html]]
 
-====Task in Progress====
-<pre>
-<progress value="25" max="100" />
-</pre>
-
-====Completed Task====
-<pre>
-<progress value="50" max="50" />
-</pre>
-
-====Task of Unknown Progress====
-<pre>
-<progress />
-</pre>
-
-or
-
-<pre>
-<progress max="50" />
-</pre>
 
 ==Known Issues==
 There are no known issues at this point in time. 
 
 ==Version History==
-[https://github.com/wet-boew/wet-boew/blob/master/src/js/polyfills/progress.js Progress.js] 
