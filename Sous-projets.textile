@@ -70,7 +70,7 @@ h2. Variantes
 
 h2. Documentation
 
-|_.Activity|_.Chef(s)|_.Description|
+|_.Activité|_.Chef(s)|_.Description|
 |[[Developing for WET]]|"@maddydaigle":https://github.com/maddydaigle||
 |Developing with SASS/SCSS|"@sylus":https://github.com/sylus||
 |[[Implementing WET]]|"@maddydaigle":https://github.com/maddydaigle "@jeresiv":https://github.com/jeresiv ||
@@ -79,11 +79,11 @@ h2. Documentation
 h2. Autres
 
 |_.Sous projet|_.Chef(s)|_.Description|
-|[[Accessibility responsibility breakdown]]|"@dboudreau":https://github.com/dboudreau||
-|GC Style Guide|"@cfarquharson":https://github.com/cfarquharson||
-|[[Language selector]]|"@jeffdavidgordon":https://github.com/jeffdavidgordon||
-|"Optimal content examples":http://wet-boew.github.com/wet-boew/demos/opt-cont/index-eng.html|"@jeffdavidgordon":https://github.com/jeffdavidgordon||
-|Optimal content development tools|"@duboisp":https://github.com/duboisp||
-|[[Web Accessibility Assessment Methodology]]|"@pjackson28":https://github.com/pjackson28||
-|Web Monitoring and Management|"@irwink":https://github.com/irwink|"wet-boew-wpss repository":https://github.com/wet-boew/wet-boew-wpss|
+|[[Répartition des responsabilités d'accessibilité]]|"@dboudreau":https://github.com/dboudreau||
+|Guide de style du GC|"@cfarquharson":https://github.com/cfarquharson||
+|[[Sélecteur de langue]]|"@jeffdavidgordon":https://github.com/jeffdavidgordon||
+|"Exemples optimaux de contenu":http://wet-boew.github.com/wet-boew/demos/opt-cont/index-fra.html|"@jeffdavidgordon":https://github.com/jeffdavidgordon||
+|Outils de développement de contenu optimal|"@duboisp":https://github.com/duboisp||
+|[[Méthodologie d’évaluation sur l’accessibilité des sites Web]]|"@pjackson28":https://github.com/pjackson28||
+|Surveillance et gestion Web|"@irwink":https://github.com/irwink|"wet-boew-wpss repository":https://github.com/wet-boew/wet-boew-wpss|
 |WET feature detection|"@andrewnordlund":https://github.com/andrewnordlund ||
