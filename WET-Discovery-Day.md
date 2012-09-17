@@ -1,4 +1,4 @@
-[Français](Journée de découverte de la Boîte à outils de l’expérience Web (BOEW))
+[Français]()
 
 **Title:** WET Discovery Day - Technical Session  
 **When:** Friday August 17, 2012 12:00pm - 5:00pm (GMT-05:00)  
