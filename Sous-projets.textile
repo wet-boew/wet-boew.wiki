@@ -86,4 +86,4 @@ h2. Autres
 |Outils de développement de contenu optimal|"@duboisp":https://github.com/duboisp||
 |[[Méthodologie d’évaluation sur l’accessibilité des sites Web]]|"@pjackson28":https://github.com/pjackson28||
 |Surveillance et gestion Web|"@irwink":https://github.com/irwink|"wet-boew-wpss repository":https://github.com/wet-boew/wet-boew-wpss|
-|WET feature detection|"@andrewnordlund":https://github.com/andrewnordlund ||
+|Fonctionnalité de détection de la BOEW|"@andrewnordlund":https://github.com/andrewnordlund ||
