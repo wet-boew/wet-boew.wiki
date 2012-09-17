@@ -27,14 +27,14 @@ Rather than automatically including the share button on every page of your site,
 
 '''Global configuration example:'''
 
-<pre><code>var wet_boew_share = {
+<pre>var wet_boew_share = {
    sites : ['del.icio.us', 'digg', 'facebook', 'google', 'linkedin', 'reddit', 'stumbleupon', 'twitter', 'yahoobuzz']
-};</code></pre>
+};</pre>
 [http://wet-boew.github.com/wet-boew/demos/share/share-filtered-eng.html Global configuration example]
 
 '''Page configuration example:'''
 
-<pre><code><div class="wet-boew-share" data-wet-boew="{sites:['digg','facebook','twitter']}"></div></code></pre>
+<pre><div class="wet-boew-share" data-wet-boew="{sites:['digg','facebook','twitter']}"></div></pre>
 
 ===Configuration options===
 
