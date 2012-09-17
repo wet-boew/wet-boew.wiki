@@ -47,7 +47,7 @@ h2. Correctifs HTML5
 |Boîte de dialogue|"@charlesmorin":https://github.com/charlesmorin||
 |Contenu affichable/masquable (correctif pour les éléments details/summary)|"@canasa":https://github.com/canasa||
 |Géociblage (correctif de l"API de Geo-localization)|"@cranepr":https://github.com/cranepr||
-|Affichage de formules mathématiques et scientifiques(correctif MathML)|"@thomasgohard":https://github.com/thomasgohard||
+|[[Affichage de formules mathématiques et scientifiques (correctif MathML)]]|"@thomasgohard":https://github.com/thomasgohard||
 |[[Barre de progression (correctif pour l'élément progress)]]|"@laurentgoderre":https://github.com/laurentgoderre||
 |Commande de barre coulissante (correctif pour l'élément input type='range')|"@sbed":https://github.com/sbed||
 
