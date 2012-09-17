@@ -141,11 +141,11 @@ Events that do not have the <code>calendar-display-onshow</code> class will alwa
 
 ==Development==
 The code for the event calendar is located in several places within the source folder of WET: 
-* [[calendar.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/calendar.js]]
-* [[eventscalendar.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/workers/eventscalendar.js]]
-* [[calendar-base.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/calendar-base.scss]]
-* [[calendar-theme.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/calendar-theme.scss]]
-* [[events-calendar.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/events-calendar.scss]]
+* [[eventscalendar.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/workers/eventscalendar.js]] - JavaScript code for the events calendar
+* [[events-calendar.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/events-calendar.scss]] - CSS for the events calendar
+* [[calendar.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/calendar.js]] - JavaScript code for the calendar library
+* [[calendar-base.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/calendar-base.scss]] - Base CSS for the calendar library
+* [[calendar-theme.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/calendar-theme.scss]] - Theme CSS for the calendar library
 
 ==Known Issues==
 There are no known issues at this point in time. 
@@ -154,7 +154,11 @@ There are no known issues at this point in time.
 Feel free to suggest feature/enhancements in the [[issue tracker | https://github.com/wet-boew/wet-boew/issues]].
 
 ==Version History==
-[[eventscalendar.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/workers/eventscalendar.js]]
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/workers/eventscalendar.js Eventscalendar.js]
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/events-calendar.scss Events-calendar.scss] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/dependencies/calendar.js Calendar.js]
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/calendar-base.scss Calendar-base.scss] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/calendar-theme-ie7.scss Calendar-theme.scss] 
 
 ==Related Pages==
-[[Date picker (input type="date" polyfill, Calendar interface)]]
+* [[Date picker (input type='date' polyfill, Calendar interface)]]
