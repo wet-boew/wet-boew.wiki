@@ -34,7 +34,7 @@ Si vous désirez créer ou modifier de la documentation existante, SVP consultez
 ** [[Using Github for WET]]
 ** [[Implementing WET]]
 ** [[Developing for WET]]
-===Reference===
+===Référence===
 * [[Cadre fondamental]]
 * [[Thèmes]]
 * [[Componsantes]]
