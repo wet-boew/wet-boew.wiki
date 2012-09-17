@@ -1,10 +1,8 @@
 <p align="right">''[[Onglet coulissant | français]]''</p>
-This feature provides
+This component provides a tab at the edge of the content area that can slide out to show content.
 
 ==Background==
 '''Project Lead:''' Stephane Berube ([[@berubs | https://github.com/berubs]])
-
-This feature provides a tab at the edge of the content area that can slide out to show content.
 
 ===Purpose===
 The purpose of this feature is to add a mechanism for providing additional content (such as a table of contents) without wasting valuable space on the page.
@@ -13,7 +11,7 @@ The purpose of this feature is to add a mechanism for providing additional conte
 This feature can be used on any page where using a "Table of Contents" might make sense.
 
 ==Implementation==
-In your content, add a container with the "wet-boew-slideout" class:
+In your content, add a container with the '''wet-boew-slideout''' class:
 
 <pre>
 <div class="wet-boew-slideout">
@@ -59,6 +57,10 @@ Defaults to 'Show table of contents' on English pages and 'Afficher la table des
 Contains the properties of the image used when the slide out panel is opened.
 
 It has the same properties as "imgShow" above.
+
+==Examples==
+* [http://wet-boew.github.com/wet-boew/demos/slideout/slideout-eng.html English example]
+* [http://wet-boew.github.com/wet-boew/demos/slideout/slideout-fra.html French example]
 
 ==Development==
 The code for the slide out tab is located in several places within the source folder of WET: 
