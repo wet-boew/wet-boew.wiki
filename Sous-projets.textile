@@ -8,65 +8,65 @@ h2. Cadre fondamental
 |Intégration Sass integration|"@sylus":https://github.com/sylus, "@devonmitton":https://github.com/devonmitton|
 |Analyseur de tableaux|"@duboisp":https://github.com/duboisp|
 
-h2. Plugiciels and gadgets
+h2. Plugiciels et gadgets
 
 |_.Sous projet|_.Chef(s)|
 |[[Notes de bas de page accessibles]]|"@EricDunsworth":https://github.com/EricDunsworth|
 |[[Représentations graphiques]]|"@duboisp":https://github.com/duboisp|
+|Amélioration de formulaire|"@duboisp":https://github.com/duboisp|
 |Amélioration de liste de case à cocher||
-|Coulisse coda||
-|Interface personnalisable||
+|Amélioration des tableaux|"@jeresiv":https://github.com/jeresiv|
+|[[Barre de menu]]|"@pjackson28":https://github.com/pjackson28|
 |[[Calendrier d'évènements (interface de calendrier)]]|"@berubs":https://github.com/berubs|
-|[[Formulaire de rétroaction]]|"@pjackson28":https://github.com/pjackson28|
-|Filterable content|"@matty-tee":https://github.com/matty-tee|
-|Form enhancement|"@duboisp":https://github.com/duboisp|
-|[[Validation des formulaires]]|"@pjackson28":https://github.com/pjackson28|
-|[[Géocarte]]|"@aleciaf":https://github.com/aleciaf|
-|[[Light Box]]|"@ericpoirier":https://github.com/ericpoirier|
-|[[Varre de menu]]|"@pjackson28":https://github.com/pjackson28|
-|[[Lecteur multimedia]]|"@laurentgoderre":https://github.com/laurentgoderre|
-|Panorama||
-|[[Prettify (code source)]]|"@pjackson28":https://github.com/pjackson28|
+|Contenu filtrable|"@matty-tee":https://github.com/matty-tee|
+|Coulisse coda||
 |Évaluer cette page||
 |[[Expiration de la session]]|"@rlambert27":https://github.com/rlambert27|
+|[[Formulaire de rétroaction]]|"@pjackson28":https://github.com/pjackson28|
 |[[Gadget de partage]] |"@pjackson28":https://github.com/pjackson28|
-|[[Gadget d'onglet coulissant]]|"@berubs":https://github.com/berubs|
-|[[Interface à onglets]|"@berubs":https://github.com/berubs|
-|Amélioration des tableaux|"@jeresiv":https://github.com/jeresiv|
-|[[Texte surligné]]|"@pjackson28":https://github.com/pjackson28|
-|Suivi des modifications|"@thomasgohard":https://github.com/thomasgohard|
 |[[Gadget des fils de syndication]]|"@masterbee":https://github.com/masterbee|
-|[[Zebra striping]]|"@duboisp":https://github.com/duboisp|
+|[[Géocarte]]|"@aleciaf":https://github.com/aleciaf|
+|[[Interface à onglets]]|"@berubs":https://github.com/berubs|
+|Interface personnalisable||
+|[[Lecteur multimedia]]|"@laurentgoderre":https://github.com/laurentgoderre|
+|[[Lightbox]]|"@ericpoirier":https://github.com/ericpoirier|
+|Panorama||
+|[[Mise en surbrillance de texte]]|"@pjackson28":https://github.com/pjackson28|
+|[[Onglet coulissant]]|"@berubs":https://github.com/berubs|
+|[[Prettify (code source)]]|"@pjackson28":https://github.com/pjackson28|
+|[[Rayage du zèbre]]|"@duboisp":https://github.com/duboisp|
+|Suivi des modifications|"@thomasgohard":https://github.com/thomasgohard|
+|[[Validation des formulaires]]|"@pjackson28":https://github.com/pjackson28|
 
 h2. Correctifs HTML5
 
 |_.Sous projet|_.Chef(s)|
+|[[Affichage de formules mathématiques et scientifiques (correctif MathML)]]|"@thomasgohard":https://github.com/thomasgohard|
+|[[Barre de progression (correctif pour l'élément progress)]]|"@laurentgoderre":https://github.com/laurentgoderre|
+|Boîte de dialogue|"@charlesmorin":https://github.com/charlesmorin|
+|Commande de barre coulissante (correctif pour l'élément input type='range')|"@sbed":https://github.com/sbed|
+|Contenu affichable/masquable (correctif pour les éléments details/summary)|"@canasa":https://github.com/canasa|
+|Géociblage (correctif de l"API de Geo-localization)|"@cranepr":https://github.com/cranepr|
 |Remplissage automatique des champs de saisie (correctif pour l'élément input list + datalist)|"@ericpoirier":https://github.com/ericpoirier|
 |[[Sélecteur de date (correctif pour l'élément input type='date', interface de calendrier)]]|"@berubs":https://github.com/berubs|
 |Typographie personnalisée||
-|Boîte de dialogue|"@charlesmorin":https://github.com/charlesmorin|
-|Contenu affichable/masquable (correctif pour les éléments details/summary)|"@canasa":https://github.com/canasa|
-|Géociblage (correctif de l"API de Geo-localization)|"@cranepr":https://github.com/cranepr|
-|[[Affichage de formules mathématiques et scientifiques (correctif MathML)]]|"@thomasgohard":https://github.com/thomasgohard|
-|[[Barre de progression (correctif pour l'élément progress)]]|"@laurentgoderre":https://github.com/laurentgoderre|
-|Commande de barre coulissante (correctif pour l'élément input type='range')|"@sbed":https://github.com/sbed|
 
 h2. Thèmes
 
 |_.Sous projet|_.Chef(s)|
-|[[Thème de la NSI 2.0]]|"@maddydaigle":https://github.com/maddydaigle|
 |[[Thème de la facilité d'emploi du GC]]|"@pjackson28":https://github.com/pjackson28|
-|[[Thème intranet de la facilité d'emploi du GC]]|"@cfarquharson":https://github.com/cfarquharson|
+|[[Thème d'intranet de la facilité d'emploi du GC]]|"@cfarquharson":https://github.com/cfarquharson|
+|[[Thème de la NSI 2.0]]|"@maddydaigle":https://github.com/maddydaigle|
 
 h2. Variantes
 
 |_.Sous projet|_.Chef(s)|_.Repository|
-|Variante .NET|"@MBlondin":https://github.com/mblondin|"wet-boew-dotnet":https://github.com/wet-boew/wet-boew-dotnet|
-|/2."Variante Drupal":https://github.com/wet-boew/wet-boew-drupal/wiki|"@sylus":https://github.com/sylus|/2."wet-boew-drupal":https://github.com/wet-boew/wet-boew-drupal|
+|Variant pour .NET|"@MBlondin":https://github.com/mblondin|"wet-boew-dotnet":https://github.com/wet-boew/wet-boew-dotnet|
+|/2."Variant pour Drupal":https://github.com/wet-boew/wet-boew-drupal/wiki|"@sylus":https://github.com/sylus|/2."wet-boew-drupal":https://github.com/wet-boew/wet-boew-drupal|
 |"@sinkinsona":https://github.com/sinkinsona|
-|[[Variante PHP]]|"@jeffdavidgordon":https://github.com/jeffdavidgordon|"wet-boew-php":https://github.com/wet-boew/wet-boew-php|
-|[[Variante SSI]]|"@jeffdavidgordon":https://github.com/jeffdavidgordon|"wet-boew-ssi":https://github.com/wet-boew/wet-boew-ssi|
-|[[Variante WordPress]]|"@Joberrr":https://github.com/joberrr|"wet-boew-wordpress":https://github.com/wet-boew/wet-boew-wordpress|
+|[[Variant pour PHP]]|"@jeffdavidgordon":https://github.com/jeffdavidgordon|"wet-boew-php":https://github.com/wet-boew/wet-boew-php|
+|[[Variant pour SSI]]|"@jeffdavidgordon":https://github.com/jeffdavidgordon|"wet-boew-ssi":https://github.com/wet-boew/wet-boew-ssi|
+|[[Variant pour WordPress]]|"@Joberrr":https://github.com/joberrr|"wet-boew-wordpress":https://github.com/wet-boew/wet-boew-wordpress|
 
 h2. Documentation
 
@@ -79,11 +79,11 @@ h2. Documentation
 h2. Autres
 
 |_.Sous projet|_.Chef(s)|
-|[[Répartition des responsabilités d'accessibilité]]|"@dboudreau":https://github.com/dboudreau|
-|Guide de style du GC|"@cfarquharson":https://github.com/cfarquharson|
-|[[Sélecteur de langue]]|"@jeffdavidgordon":https://github.com/jeffdavidgordon|
 |"Exemples optimaux de contenu":http://wet-boew.github.com/wet-boew/demos/opt-cont/index-fra.html|"@jeffdavidgordon":https://github.com/jeffdavidgordon|
-|Outils de développement de contenu optimal|"@duboisp":https://github.com/duboisp|
-|[[Méthodologie d’évaluation sur l’accessibilité des sites Web]]|"@pjackson28":https://github.com/pjackson28|
-|"Surveillance et gestion Web":https://github.com/wet-boew/wet-boew-wpss|"@irwink":https://github.com/irwink|
 |Fonctionnalité de détection de la BOEW|"@andrewnordlund":https://github.com/andrewnordlund|
+|Guide de style du GC|"@cfarquharson":https://github.com/cfarquharson|
+|[[Méthodologie d’évaluation sur l’accessibilité des sites Web]]|"@pjackson28":https://github.com/pjackson28|
+|Outils de développement de contenu optimal|"@duboisp":https://github.com/duboisp|
+|[[Répartition des responsabilités d'accessibilité]]|"@dboudreau":https://github.com/dboudreau|
+|[[Sélecteur de langue]]|"@jeffdavidgordon":https://github.com/jeffdavidgordon|
+|"Surveillance et gestion Web":https://github.com/wet-boew/wet-boew-wpss|"@irwink":https://github.com/irwink|
