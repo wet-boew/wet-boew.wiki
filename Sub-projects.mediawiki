@@ -1,0 +1,87 @@
+== Core framework ==
+
+|''.Sub project|''.Lead(s)|_.Description|<br />
+|[[http://wet-boew.github.com/wet-boew/demos/grids/grid-base-eng.html|"@cfarquharson":https://github.com/cfarquharson|CSS Grid System]], [https://github.com/laurentgoderre <tt>markrcmp&quot;:https://github.com/markrcmp ||
+|jQuery integration|&quot;</tt>laurentgoderre], [https://github.com/sylus <tt>masterbee&quot;:https://github.com/masterbee||
+|Sass integration|&quot;</tt>sylus], [[https://github.com/duboisp|Data|<tt>devonmitton&quot;:https://github.com/devonmitton||
+|Table Parser|&quot;</tt>duboisp]] Table utility with custom JQuery selector|
+
+== Plugins and widgets ==
+
+|''.Sub project|''.Lead(s)|_.Description|<br />
+|[[Accessible footnotes]]|[[https://github.com/duboisp|Dynamically|<tt>EricDunsworth&quot;:https://github.com/EricDunsworth|Provides a consistent, accessible way of handling footnotes across websites.|
+|[[Charts and graphs]]|&quot;</tt>duboisp]] generates charts from table data|<br />
+|Checkbox list enhancement||Merging into the core and CSS Grid System|<br />
+|Coda slider||Merging into tabbed interface|<br />
+|Customizable interface|||<br />
+|[[Events calendar (Calendar interface)]]|[[https://github.com/pjackson28|||<tt>berubs&quot;:https://github.com/berubs||
+|[[Feedback form]]|&quot;</tt>pjackson28]]<br />
+|Filterable content|[[https://github.com/duboisp|||<tt>matty-tee&quot;:https://github.com/matty-tee|WET 3.1|
+|Form enhancement|&quot;</tt>duboisp]]<br />
+|[[Form validation]]|[[https://github.com/aleciaf|||<tt>pjackson28&quot;:https://github.com/pjackson28||
+|[[Geomap]]|&quot;</tt>aleciaf]]<br />
+|[[Light Box]]|[[https://github.com/pjackson28|||<tt>ericpoirier&quot;:https://github.com/ericpoirier||
+|[[Menu bar]]|&quot;</tt>pjackson28]]<br />
+|[[Multimedia player]]|[[https://github.com/pjackson28|||<tt>laurentgoderre&quot;:https://github.com/laurentgoderre||
+|Panorama||Merging into tabbed interface|
+|[[Prettify (source code)]]|&quot;</tt>pjackson28]]<br />
+|Rate this page|||<br />
+|[[Session timeout]]|[[https://github.com/pjackson28|||<tt>rlambert27&quot;:https://github.com/rlambert27||
+|[[Share widget]] |&quot;</tt>pjackson28]]<br />
+|[[Slide-out tab]]|[[https://github.com/berubs|||<tt>berubs&quot;:https://github.com/berubs||
+|[[Tabbed interface]]|&quot;</tt>berubs]]<br />
+|Table enhancement|[[https://github.com/pjackson28|||<tt>jeresiv&quot;:https://github.com/jeresiv||
+|[[Text highlighting]]|&quot;</tt>pjackson28]]<br />
+|Tracked changes|[[https://github.com/masterbee|||<tt>thomasgohard&quot;:https://github.com/thomasgohard||
+|[[Web feeds]]|&quot;</tt>masterbee]]<br />
+|[[Zebra striping]]|[[https://github.com/duboisp|||@duboisp]]
+
+== HTML5 polyfills ==
+
+|''.Sub project|''.Lead(s)|_.Description|<br />
+|Auto-complete for text input fields (input list + datalist polyfill)|[[https://github.com/berubs|||<tt>ericpoirier&quot;:https://github.com/ericpoirier||
+|[[Date picker (input type='date' polyfill, Calendar interface)]]|&quot;</tt>berubs]]<br />
+|Custom typography|||<br />
+|Dialog box|[[https://github.com/canasa|||<tt>charlesmorin&quot;:https://github.com/charlesmorin||
+|Expandable/collapsible content (details/summary polyfill)|&quot;</tt>canasa]]<br />
+|Geo-targeting (Geolocation API polyfill)|[[https://github.com/thomasgohard|||<tt>cranepr&quot;:https://github.com/cranepr||
+|Mathematical/Scientific formula display (MathML polyfill)|&quot;</tt>thomasgohard]]<br />
+|[[Progress bar (progress polyfill)]]|[[https://github.com/sbed|||<tt>laurentgoderre&quot;:https://github.com/laurentgoderre||
+|Slider control (input type='range' polyfill)|&quot;</tt>sbed]]
+
+== Themes ==
+
+|''.Sub project|''.Lead(s)|_.Description|<br />
+|[[CLF 2.0 theme]]|[[https://github.com/pjackson28|||<tt>maddydaigle&quot;:https://github.com/maddydaigle||
+|[[GC Web Usability theme]]|&quot;</tt>pjackson28]]<br />
+|[[GC Web Usability Intranet theme]]|[[https://github.com/mblondin|"wet-boew-net":https://github.com/wet-boew/wet-boew-net|||<tt>cfarquharson&quot;:https://github.com/cfarquharson||
+
+h2. Variants
+
+|_.Sub project|_.Lead(s)|_.Repository|_.Description|
+|.NET variant|&quot;</tt>MBlondin]]<br />
+|/2.[[https://github.com/wet-boew/wet-boew-drupal/wiki|"@sylus":https://github.com/sylus|/2."wet-boew-drupal":https://github.com/wet-boew/wet-boew-drupal|/2.||Drupal variant]]<br />
+|[[https://github.com/jeffdavidgordon|"wet-boew-php":https://github.com/wet-boew/wet-boew-wordpress|||<tt>sinkinsona&quot;:https://github.com/sinkinsona|
+|[[PHP variant]]|&quot;</tt>jeffdavidgordon]]<br />
+|[[SSI variant]]|[[https://github.com/joberrr|"wet-boew-wordpress":https://github.com/wet-boew/wet-boew-wordpress|||<tt>jeffdavidgordon&quot;:https://github.com/jeffdavidgordon|&quot;wet-boew-ssi&quot;:https://github.com/wet-boew/wet-boew-wordpress||
+|[[WordPress variant]]|&quot;</tt>Joberrr]]
+
+== Documentation ==
+
+|''.Activity|''.Lead(s)|_.Description|<br />
+|[[Developing for WET]]|[[https://github.com/sylus|||<tt>maddydaigle&quot;:https://github.com/maddydaigle||
+|Developing with SASS/SCSS|&quot;</tt>sylus]]<br />
+|[[Implementing WET]]|[https://github.com/jeresiv <tt>maddydaigle&quot;:https://github.com/maddydaigle &quot;</tt>jeresiv] ||<br />
+|[[Using GitHub for WET]]|[[https://github.com/dboudreau|||<tt>maddydaigle&quot;:https://github.com/maddydaigle||
+
+== Other ==
+
+|_.Sub project|_.Lead(s)|_.Description|
+|[[Accessibility responsibility breakdown]]|&quot;</tt>dboudreau]]<br />
+|GC Style Guide|[[https://github.com/jeffdavidgordon|||<tt>cfarquharson&quot;:https://github.com/cfarquharson||
+|[[Language selector]]|&quot;</tt>jeffdavidgordon]]<br />
+|[[http://wet-boew.github.com/wet-boew/demos/opt-cont/index-eng.html|"@jeffdavidgordon":https://github.com/jeffdavidgordon|||Optimal content examples]]<br />
+|Optimal content development tools|[[https://github.com/pjackson28|||<tt>duboisp&quot;:https://github.com/duboisp||
+|[[Web Accessibility Assessment Methodology]]|&quot;</tt>pjackson28]]<br />
+|Web Monitoring and Management|[https://github.com/andrewnordlund <tt>irwink&quot;:https://github.com/irwink|&quot;wet-boew-wpss repository&quot;:https://github.com/wet-boew/wet-boew-wpss|
+|WET feature detection|&quot;</tt>andrewnordlund] ||
