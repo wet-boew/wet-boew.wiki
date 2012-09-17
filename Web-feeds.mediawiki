@@ -31,12 +31,15 @@ The purpose of this feature is to provides a widget for aggregating and displayi
 * [[jQuery Timers | http://plugins.jquery.com/project/timers]] - [[WTFPL license | http://sam.zoy.org/wtfpl]]
 
 ==Implementation==
+
+===Getting Started===
 # For each feed create a <code><div></code> using the "wet-boew-webwidget" class: <pre><div class="wet-boew-webwidget"></pre> with an inner div with the "widget-container" class
 # Inside the inner div created in the previous step add a <code><section></code> element
 # Inside the <code><section></code> element add a heading (h1-h6) with one of the following class: "widget-title-attention", "widget-title-dark" or "widget-title-attention"
 # Add an unordered list (<code><ul></code>) after the heading with the "widget-content" class.
 # For every feed source to display add a list element containing a link to the feed: <pre><li><a href="http://canada.gc.ca/sample.atom">Sample Atom Feed</a></pre>
 
+===Example Code===
 <pre>
 <div class="wet-boew-webwidget limit-5 span-4"><div class="widget-container">
 	<section>
