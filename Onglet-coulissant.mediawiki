@@ -1,1 +1,82 @@
 <p align="right">''[[Slide-out Tab | english]]''</p>
+
+Ce composant affiche un onglet au bord de la zone de contenu avec la capacité de glisser pour afficher le contenu.
+
+==Vue d'ensemble==
+'''Chef du projet&#160;:''' Stephane Berube ([[@berubs | https://github.com/berubs]])
+
+===But===
+Le but de ce composant est d'ajouter un mécanisme pour afficher de contenu additional (p. ex. une table des matières) sans gaspiller d'espace valable sur la page.
+
+===Rationale===
+Ce composant peut être utilisé sur n'importe quelle page o&ugrave; il fait de bon sens d'afficher une table des matières.
+
+==Mise en oeuvre==
+Dans votre contenu, affichez un élément avec la classe '''wet-boew-slideout'''&#160;:
+
+<pre>
+<div class="wet-boew-slideout">
+    <h2>Table des matières</h2>
+    <ul id="list">
+        <li><a href="#">Contexte</a></li>
+        <li><a href="#">Guide infonaute de technologie &mdash; Le processus</a></li>
+        <li><a href="#">Structure et aperçu d'industrie</a></li>
+        <li><a href="http://alpha.gcwwwtemplates.tbs-sct.ircan.gc.ca/theme-clf2-nsi2/slideout-fra.html">Page actuelle</a></li>
+        <li><a href="#">Partenariats</a></li>
+        <li><a href="#">E-commerce</a></li>
+        <li><a href="#">Commercialisation</a></li>
+        <li><a href="#">Productivité</a></li>
+    </ul>
+</div>
+</pre>
+
+* [[Exemple pratique | http://wet-boew.github.com/wet-boew/demos/slideout/slideout-fra.html]]
+
+===Paramètres/Options===
+To change the images used in the tab, you can use the following parameters in the "data-wet-boew" attribute of the above container.
+
+====imgShow====
+Contains the properties of the image used when the slide out panel is closed.
+
+=====Properties=====
+'''src:''' ''string''<br />
+URI of the image to display when the slide out panel is closed.
+
+'''height:''' ''integer''<br />
+Height (in pixels) of the image referenced with imgShow.path<br />
+Defaults to '147' which is the height of the default image
+
+'''width:''' ''integer''<br />
+Width (in pixels) of the image referenced with imgShow.path<br />
+Defaults to '30' which is the width of the default image
+
+'''alt:''' ''string''<br />
+Text to place in the "alt" attribute of the image called by 'imgShow'.<br />
+Defaults to 'Show table of contents' on English pages and 'Afficher la table des matières' on French pages.
+
+====imgHide====
+Contains the properties of the image used when the slide out panel is opened.
+
+It has the same properties as "imgShow" above.
+
+==Exemples==
+* [http://wet-boew.github.com/wet-boew/demos/slideout/slideout-eng.html Exemple en anglais]
+* [http://wet-boew.github.com/wet-boew/demos/slideout/slideout-fra.html Exemple en français]
+
+==Développement==
+Le code pour l'onglet coulissant se trouve à plusieurs endroits dans le répertoire '''source''' de la BOEW&#160;: 
+
+* [[js/workers/slideout.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/workers/slideout.js]] - contient le code JavaScript de l'onglet coulissant
+* [[js/sass/slideout.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/slideout.scss]] - contient le CSS pour l'onglet coulissant
+* [[js/sass/slideout-ie7.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/slideout-ie7.scss]] - contient le CSS spécifique à IE7 pour l'onglet coulissant
+
+==Problèmes connus==
+Il n’existe actuellement aucun problème connu. 
+
+==À venirFuture==
+[[Soumettre vos suggestions | https://github.com/wet-boew/wet-boew/issues]].
+
+==Historique des versions==
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/workers/slideout.js Slideout.js]
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/slideout.scss Slideout.scss]
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/slideout-ie7.scss Slideout-ie7.scss]
