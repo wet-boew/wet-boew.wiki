@@ -1,10 +1,10 @@
-<p align="right">''[[ Feuille de réponse | français]]''</p>
+<p align="right">''[[ Feuille de réponse | Français]]''</p>
 
 This component allows users to submit feedback for a specific Web page or the Web site in general.
 
 __TOC__
 
-==Background==
+==Overview==
 '''Project Lead:''' Paul Jackson ([[@pjackson28 | https://github.com/pjackson28]])
 
 ===Benefits===
