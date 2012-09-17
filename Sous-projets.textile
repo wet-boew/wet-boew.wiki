@@ -54,8 +54,8 @@ h2. Correctifs HTML5
 h2. Thèmes
 
 |_.Sous projet|_.Chef(s)|
-|[[Thème de la facilité d'emploi du GC]]|"@pjackson28":https://github.com/pjackson28|
-|[[Thème d'intranet de la facilité d'emploi du GC]]|"@cfarquharson":https://github.com/cfarquharson|
+|[[Thème de la facilité d'emploi Web GC]]|"@pjackson28":https://github.com/pjackson28|
+|[[Thème d'intranet de la facilité d'emploi Web GC]]|"@cfarquharson":https://github.com/cfarquharson|
 |[[Thème de la NSI 2.0]]|"@maddydaigle":https://github.com/maddydaigle|
 
 h2. Variantes
