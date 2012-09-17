@@ -32,7 +32,7 @@ In your content, add a container with the '''wet-boew-slideout''' class:
 * [[Working example | http://wet-boew.github.com/wet-boew/demos/slideout/slideout-eng.html]]
 
 ===Parameters/Options===
-To change the images used in the tab, you can use the following parameters in the "data-wet-boew" attribute of the above container.
+To change the images used in the tab, you can use the following parameters in the '''data-wet-boew''' attribute of the above container.
 
 ====imgShow====
 Contains the properties of the image used when the slide out panel is closed.
@@ -42,32 +42,32 @@ Contains the properties of the image used when the slide out panel is closed.
 URI of the image to display when the slide out panel is closed.
 
 '''height:''' ''integer''<br />
-Height (in pixels) of the image referenced with imgShow.path<br />
-Defaults to '147' which is the height of the default image
+Height (in pixels) of the image referenced with '''imgShow.path'''.<br />
+Defaults to '147' which is the height of the default image.
 
 '''width:''' ''integer''<br />
-Width (in pixels) of the image referenced with imgShow.path<br />
-Defaults to '30' which is the width of the default image
+Width (in pixels) of the image referenced with '''imgShow.path'''.<br />
+Defaults to '30' which is the width of the default image.
 
 '''alt:''' ''string''<br />
-Text to place in the "alt" attribute of the image called by 'imgShow'.<br />
-Defaults to 'Show table of contents' on English pages and 'Afficher la table des matières' on French pages.
+Text to place in the '''alt''' attribute of the image called by '''imgShow'''.<br />
+Defaults to '''Show table of contents''' on English pages and '''Afficher la table des matières''' on French pages.
 
 ====imgHide====
 Contains the properties of the image used when the slide out panel is opened.
 
-It has the same properties as "imgShow" above.
+It has the same properties as '''imgShow''' above.
 
 ==Examples==
 * [http://wet-boew.github.com/wet-boew/demos/slideout/slideout-eng.html English example]
 * [http://wet-boew.github.com/wet-boew/demos/slideout/slideout-fra.html French example]
 
 ==Development==
-The code for the slide out tab is located in several places within the source folder of WET: 
+The code for the slide out tab is located in several places within the '''source''' folder of WET: 
 
-* [[js/workers/slideout.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/workers/slideout.js]] - contains the javascript code for the slide out tab
-* [[js/sass/slideout.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/slideout.scss]] - contains the css for the slide out tab
-* [[js/sass/slideout-ie7.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/slideout-ie7.scss]] - contains the ie7 specific css for the slide out tab
+* [[js/workers/slideout.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/workers/slideout.js]] - contains the JavaScript code for the slide out tab
+* [[js/sass/slideout.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/slideout.scss]] - contains the CSS for the slide out tab
+* [[js/sass/slideout-ie7.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/slideout-ie7.scss]] - contains the IE7 specific CSS for the slide out tab
 
 ==Known Issues==
 There are no known issues at this point in time. 
