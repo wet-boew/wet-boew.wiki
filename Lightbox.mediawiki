@@ -1,6 +1,6 @@
 <p align="right">''[[ Light Box | english]]''</p>
 
-Lightbox est un plugin jQuery qui vous aide à construire galerie de photos à partir de photos sur une page Web.
+Lightbox est un plugiciel jQuery qui vous aide à construire galerie de photos à partir de photos sur une page Web.
 
 ==But==
 * Affiche les images et autres contenus en utilisant le plugin ColorBox ([[http://www.jacklmoore.com/colorbox]]).
@@ -94,5 +94,5 @@ Aucun problèmes connus pour le moment.
 * [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/lightbox.scss Lightbox.scss] 
 * [https://github.com/wet-boew/wet-boew/commits/master/src/js/dependencies/colorbox.js Colorbox.js] 
 
-==Reférences==
+==Références==
 * [http://www.jacklmoore.com/colorbox ColorBox]
