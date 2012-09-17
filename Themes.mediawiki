@@ -1,6 +1,6 @@
 <p class="right">''[[| français]]''</p>
 ==Overview==
-There are currently on three themes available in WET.
+There are currently three themes available in WET.
 
 ==Themes==
 * [[GC Web Usability theme]] - The GC Web Usability theme was developed to comply with the Standard on Web Usability and is recommended for use with all Government of Canada websites.
