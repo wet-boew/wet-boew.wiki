@@ -26,7 +26,7 @@ h2. Plugiciels et gadgets
 |[[Géocarte]]|"@aleciaf":https://github.com/aleciaf|
 |[[Interface à onglets]]|"@berubs":https://github.com/berubs|
 |Interface personnalisable||
-|[[Lecteur multimedia]]|"@laurentgoderre":https://github.com/laurentgoderre|
+|[[Lecteur multimédia]]|"@laurentgoderre":https://github.com/laurentgoderre|
 |[[Lightbox]]|"@ericpoirier":https://github.com/ericpoirier|
 |Panorama||
 |[[Mise en surbrillance de texte]]|"@pjackson28":https://github.com/pjackson28|
