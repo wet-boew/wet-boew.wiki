@@ -23,7 +23,9 @@ To implement WET use the '''[https://github.com/wet-boew/wet-boew/tree/master/bu
 '''Note:''' Keep the folder names and heirachy, as the files use relative paths to refer to each other.
 
 ===Header===
-Load the stylesheets:
+WET requires the following stylesheets and jquery be loaded in the header.
+====Stylesheets====
+The stylesheets are seperated into two different sets, one for IE7 and one for all other browsers.
 <pre><head> 
 ...
 <--[if lte IE 8]>
@@ -39,7 +41,8 @@ Load the stylesheets:
 <--<![endif]-->
 ...
 </head></pre>
-Load JQuery:
+====JQuery====
+JQuery is the only javascript file we recommend loading in the header.
 <pre><head> 
 ...
 <script src="../../build/js/jquery.min.js"></script>
@@ -66,7 +69,7 @@ All component calls in WET are done via the class tags using the format: class="
 Here is an example using the Prettify component: <pre><h2 id="examples" class="wet-boew-prettify all-pre" data-load="prettify">Examples</h2></pre>
 In this example the ''component-name'' is "prettify" and there is only one ''parameter'' "all-pre" which is passed.
 
-For more detailed instructions regarding components see the documentation regarding each individual component.
+For more detailed instructions regarding components see the documentation regarding each individual [[Components | component]].
  
 ==Development==
 ''coming soon''
