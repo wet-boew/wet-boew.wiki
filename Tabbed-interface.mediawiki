@@ -1,106 +1,108 @@
-&lt;p align="right"&gt;''[[Interface à onglets | Français]]''&lt;/p&gt;
-This component dynamically transforms multiple sections of content into a tabbed interface.
+<p align="right">''[[Interface à onglets | français]]''</p>
 
-==Overview==
-'''Project Lead:''' Stephane Berube ([[@berubs | https://github.com/berubs]])
+Ce composant convertit de façon dynamique plusieurs sections de contenu en une interface à onglets.
 
-===Benefits===
-* Supports multiple tabs on the same page. 
-* Supports multiple design options. 
-* Supports setting the default tab 
-* Supports automatic tab rotation and allows the rotation speed to be configured 
-* Allows tab panels to be forced to the same height (height of the tallest tab panel) 
-* Compatible with the CSS Grid System 
-* Conforms to WCAG 2.0 AA 
-* Uses WAI-ARIA to enhance accessibility 
-* Progressive enhancement approach
+== Vue d’ensemble ==
+'''Chef du projet&#160;:''' Stephane Berube ([[@berubs | https://github.com/berubs]])
 
-===Recommended usage===
-* On all pages, as appropriate. 
+=== Avantages ===
+* Prise en charge de plusieurs onglets sur une même page.
+* Plusieurs options de mise en forme.
+* Possibilité de régler l’onglet affiché par défaut.
+* Prise en charge du passage automatique d’un onglet au suivant; le délai est réglable.
+* Possibilité d’imposer la même hauteur à tous les onglets (celle du plus long).
+* Compatibilité avec le système de grille CSS.
+* Conformes à WCAG 2.0 AA
+* Recours aux WAI-ARIA pour accroître l’accessibilité
+* Approche d'amélioration progressive
 
-==Implementation==
-* Create a tab container for each set of tabs using '''&lt;div class="wet-boew-tabbed-interface"&gt;&lt;/div&gt;'''. 
-* Add '''&lt;div class="tabs-panel"&gt;''' to each tab container and include '''&lt;div id...&gt;''' for each tab panel. The '''id''' for each tab panel must match the '''href''' for the associated tab (following the "#" symbol). For example: 
-<pre>&lt;div class="wet-boew-tabbed-interface"&gt;
-    &lt;ul class="tabs"&gt;
-        &lt;li&gt;&lt;a href="#tab1"&gt;National events&lt;/a&gt;&lt;/li&gt;
-        &lt;li&gt;&lt;a href="#tab2"&gt;Regional events&lt;/a&gt;&lt;/li&gt;
-        &lt;li&gt;&lt;a href="#tab3"&gt;Local events&lt;/a&gt;&lt;/li&gt;
-    &lt;/ul&gt;
-    &lt;div class="tabs-panel"&gt;
-        &lt;div id="tab1"&gt;
-            &lt;p&gt;tab 1 - Lorem ipsum dolor sit amet, consectetur adipiscing elit.&lt;/p&gt;
-            &lt;p&gt;&lt;a href="#"&gt;fake link&lt;/a&gt;&lt;/p&gt;
-        &lt;/div&gt;
-        &lt;div id="tab2"&gt;
-            &lt;p &gt;tab 2 - Consectetur adipiscing elit. Praesent sit amet felis.&lt;/p&gt;
-            &lt;p&gt;&lt;a href="#"&gt;fake link&lt;/a&gt;&lt;/p&gt;
-        &lt;/div&gt;
-        &lt;div id="tab3"&gt;
-            &lt;p&gt;tab 3 - Praesent sit amet felis. Etiam malesuada.&lt;/p&gt;
-            &lt;p&gt;&lt;a href="#"&gt;fake link&lt;/a&gt;&lt;/p&gt;
-        &lt;/div&gt;
-    &lt;/div&gt;
-&lt;/div&gt;</pre>
-* '''Optional:''' Change the default appearance of a tab set by adding one of the following classes to the tab container: 
-** '''tabs-style-1:''' Stylized horizontal tabs design 
-** '''tabs-style-2:''' Horizontal news scroller design
-** '''tabs-style-3:''' Vertical news scroller design with links on the right 
-** '''tabs-style-4:''' Slideshow design with text-based links below 
-** '''tabs-style-5:''' Slideshow design without text-based links
+===Utilisation recommandée===
+* Toutes les pages appropriées.
 
-'''Note:''' '''tabs-style-2''' and '''tabs-style-3''' have a news scroller design with no inner padding so images can have a full bleed. Paragraphs and other text-based content must be wrapped by '''&lt;div class="tabs-panel"&gt;''' to pad them in. For example:
-<pre>&lt;div class="wet-boew-tabbed-interface tabs-style-3"&gt;
-    &lt;img height="220" width="220" class="float-right" alt="photo of x" src="x.jpg"/&gt; 
-    &lt;div class="tabs-content-pad"&gt;
-        &lt;h2&gt;Top news today&lt;/h2&gt;
-        &lt;p&gt;&lt;a href="#"&gt;X heading&lt;/a&gt; Lorem ipsum dolor sit amet, consectetur adipiscing elit.&lt;/p&gt;
-    &lt;/div&gt;
-&lt;/div
-</pre>
-
-* '''Optional:''' Specify which tab is selected by adding '''class="default"''' to that tab. For example: 
+==Mise en oeuvre==
+* Créez un groupe d’onglets pour chaque ensemble d’onglets à l’aide de '''&lt;div class="wet-boew-tabbed-interface"></div&gt;'''. 
+* Ajoutez '''&lt;div class="tabs-panel"&gt;''' à chaque groupe d'onglets, et les balises '''&lt;div id...&gt;''' à chaque onglet. L'attribute '''id''' pour chaque panneau doit avoir la même valeur que l'attribute '''href''' pour l'onglet associé (après le symbole "#"). Par exemple&#160;: 
 <pre>
-    &lt;ul class="tabs"&gt;
-        &lt;li&gt;&lt;a href="#tab1"&gt;National events&lt;/a&gt;&lt;/li&gt;
-        &lt;li class="default"&gt;&lt;a href="#tab2"&gt;Regional events&lt;/a&gt;&lt;/li&gt;
-        &lt;li&gt;&lt;a href="#tab3"&gt;Local events&lt;/a&gt;&lt;/li&gt;
-    &lt;/ul&gt;
+<div class="wet-boew-tabbed-interface">
+    <ul class="tabs">
+        <li><a href="#tab1">Événements nationaux</a></li>
+        <li><a href="#tab2">Événements régionaux</a></li>
+        <li><a href="#tab3">Événements locaux</a></li>
+    </ul>
+    <div class="tabs-panel">
+        <div id="tab1">
+            <p>onglet 1 - Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            <p><a href="#">lien factice</a></p>
+        </div>
+        <div id="tab2">
+            <p>onglet 2 - Consectetur adipiscing elit. Praesent sit amet felis.</p>
+            <p><a href="#">lien factice</a></p>
+        </div>
+        <div id="tab3">
+            <p>onglet 3 - Praesent sit amet felis. Etiam malesuada.</p>
+            <p><a href="#">lien factice</a></p>
+        </div>
+    </div>
+</div></pre>
+* '''Facultatif :''' Pour modifier l’apparence par défaut d’un ensemble d’onglets, ajoutez l’une des trois classes suivantes au groupe d’onglets&#160;: 
+** '''tabs-style-1:''' onglets horizontaux stylisés 
+** '''tabs-style-2:''' nouvelles déroulantes horizontales
+** '''tabs-style-3:''' nouvelles déroulantes verticales avec les liens à droit 
+** '''tabs-style-4:''' diaporama avec des liens texte en dessous 
+** '''tabs-style-5:''' diaporama sans liens texte 
+
+'''Nota :''' les classes '''tabs-style-2''' et '''tabs-style-3''' ont été conçues sans espacement interne; ainsi, les images peuvent remplir tout l’espace prévu. Vous devez donc utiliser la classe '''&lt;div class="tabs-panel"&gt;''' avec les paragraphes et tout autre contenu textuel afin d’ajouter les marges voulues. Par exemple&#160;:
+<pre><div class="wet-boew-tabbed-interface tabs-style-3">
+    <img height="220" width="220" class="float-right" alt="photo de x" src="x.jpg"/> 
+    <div class="tabs-content-pad">
+        <h2>Nouvelles d'aujourd'hui</h2>
+        <p><a href="#">En-tête X</a> Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+    </div>
+</div
 </pre>
-* '''Optional:''' Add '''class="auto-height-none"''' to the tab container to disable forcing all tab panels to be the same height:
-<pre>&lt;div class="wet-boew-tabbed-interface auto-height-none"&gt;</pre>
-* '''Optional:''' Add '''class="cycle-fast"''', '''class="cycle"''' or '''class="cycle-slow"''' to the tab container to add a "Play"/"Pause" ("Jouer"/"Pause") button for automatically rotating the tabs. The tabs rotate every 6 seconds for '''cycle-fast''', every 10 seconds for '''cycle''' and every 12 seconds for '''cycle-slow'''. The tabs will automatically rotate by default unless '''class="auto-play-none"''' is added to the tab container.
-<pre>&lt;div class="wet-boew-tabbed-interface cycle auto-play-none"&gt;</pre>
-* '''Optional:''' Add '''class="animate-fast"''', '''class="animate"''' or '''class="animate-slow"''' to the tab container for a fast, medium or slow fade effect when transitioning between tab panels.
-<pre>&lt;div class="wet-boew-tabbed-interface animate"&gt;</pre>
-* '''Optional:''' Implement complex layouts within the tab containers. When creating parent/child grids, you must use '''row-start''' and '''row-end'''. There are rare times where this may not be desirable. For example with drag and drop widgets, each grid cell must be the same size so the addition of '''row-start''' or '''row-end''' on some of them may cause layout problems when the box is moved from one column to another. Therefore, you can use the class '''embedded-grid'''. This CSS acts as a container for the tabs and you do not need to put them in a grid cell. It also removes the borders so the full with of the space is available.
 
-==Development==
-The tabbed interface is dependent upon [http://os.alfajango.com/easytabs/ EasyTabs.js] ([[MIT license | http://www.opensource.org/licenses/mit-license.php]], [[GPL license | http://www.gnu.org/licenses/gpl.html]]), [http://filamentgroup.com/lab/setting_equal_heights_with_jquery/ EqualHeights] ([http://www.opensource.org/licenses/gpl-license.php GPL license]) and the [http://archive.plugins.jquery.com/project/metadata jQuery Metadata plugin] ([[MIT license | http://www.opensource.org/licenses/mit-license.php]], [[GPL license | http://www.gnu.org/licenses/gpl.html]]).
+* '''Facultatif :''' Spécifier l'onglet par défault par ajouter '''class="default"''' à l'onglet. Par exemple&#160;: 
+<pre>
+    <ul class="tabs">
+        <li><a href="#tab1">Événements nationaux</a></li>
+        <li class="default"><a href="#tab2">Événements régionaux</a></li>
+        <li><a href="#tab3">Événements locaux</a></li>
+    </ul>
+</pre>
+* '''Facultatif :''' Ajouter '''class="auto-height-none"''' au groupe d'onglets pour annuler la mécanisme qui force le panneaux d'être la même hauteur&#160;:
+<pre><div class="wet-boew-tabbed-interface auto-height-none"></pre>
+* '''Facultatif :''' Ajouter '''class="cycle-fast"''', '''class="cycle"''' ou '''class="cycle-slow"''' au groupe d"onglets pour ajouter les boutons "Jouer"/"Pause" ("Play"/"Pause") pour passer automatiquement d'un onglet à l'autre. Les onglets changent chaque 6 secondes pour ''' cycle-fast''', chaque 10 secondes pour '''cycle''' et chaque 12 secondes pour '''cycle-slow'''. Les onglets passent de l'un à l'autre automatiquement par défault sauf si '''class="auto-play-none"''' est ajouté au groupe d'onglets.
+<pre><div class="wet-boew-tabbed-interface cycle auto-play-none"></pre>
+* '''Facultatif :''' Ajouter '''class="animate-fast"''', '''class="animate"''' ou '''class="animate-slow"''' au groupe d'onglets pour un effet pal&icirc;r rapide, moyenne ou lent en passant d'un onglet à l'autre.
+<pre><div class="wet-boew-tabbed-interface animate"></pre>
+* '''Facultatif :''' Lorsque vous créez des tableaux parents - enfants, vous devez utiliser les éléments '''row-start''' et '''row-end''', sauf dans de rares cas où ça n'est pas souhaitable. Par exemple, si vous utilisez des widgets glisser-déplacer, toutes les cellules du tableau doivent avoir la même taille, car l'ajout de l'élément '''row-start''' ou '''row-end''' dans certaines d'entre elles peut causer quelques problèmes de mise en page lorsque vous déplacez une case d'une colonne à une autre. Dans cette situation, utilisez plutôt la classe '''embedded-grid'''. Cette feuille de style CSS agit comme un conteneur pour les onglets; vous n'avez donc pas à les placer dans une cellule du tableau. De plus, elle fait disparaître les bordures afin que l'espace soit disponible dans toute sa largeur.
 
-The code for the multimedia player is located in several places within the '''source'''folder of WET: 
-* [[js/workers/tabbedinterface.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/workers/tabbedinterface.js]] - contains the JavaScript code for the tabbed interface
-* [[js/sass/tabbedinterface.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/tabbedinterface.scss]] - contains the CSS for the tabbed interface
-* [[js/sass/tabbedinterface-ie7.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/tabbedinterface-ie7.scss]] - contains the IE7 specific CSS for the tabbed interface
-* [[js/sass/tabbedinterface-ie8.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/tabbedinterface-ie8.scss]] - contains the IE8 specific CSS for the tabbed interface
-* [[js/images/tabs/ | https://github.com/wet-boew/wet-boew/blob/master/src/js/images/tabs/]] - contains the images for the tabbed interface
+==Développement==
+L'interface à onglets est dépendent sur [http://os.alfajango.com/easytabs/ EasyTabs.js] ([[licence MIT | http://www.opensource.org/licenses/mit-license.php]], [[licence GPL | http://www.gnu.org/licenses/gpl.html]]), [http://filamentgroup.com/lab/setting_equal_heights_with_jquery/ EqualHeights] ([http://www.opensource.org/licenses/gpl-license.php licence GPL]) et le plugiciel [http://archive.plugins.jquery.com/project/metadata jQuery Metadata] ([[licence MIT | http://www.opensource.org/licenses/mit-license.php]], [[licence GPL | http://www.gnu.org/licenses/gpl.html]]).
 
-==Known Issues==
-* Content that is hidden by default can be missed by users 
-* Extra user effort is required to view all the content 
-* A large page load may initially show all the tab content prior to the feature restyling it. 
-* Tab headings may have accessibility issues if they are not descriptive enough (e.g., using "1", "2", and "3" for the the news slider). Use the '''wn-invisible''' class to make tab headings more descriptive without affecting the appearance. For example: 
-<pre>1&lt;span class="wn-invisible"&gt; Top news today&lt;/span&gt;
-2&lt;span class="wn-invisible"&gt; Did you know?&lt;/span&gt;</pre>
-* Adding transition effects to the tabs (e.g., elegant fade in/out) creates the risk of a user selecting two tabs in a row before the transition effect for the first tab can complete. In such a situation, the second tab will be selected but the first tab panel will be displayed. Because of this risk, this feature does not demonstrate, nor recommend adjusting the animate setting (currently set to "false"). 
+Le code pour l'interface à onglets se trouve à plusieurs endroits dans le répertoire '''source''' de la BOEW&#160;: 
+* [[js/workers/tabbedinterface.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/workers/tabbedinterface.js]] - contient le code JavaScript pour l'interface à onglets
+* [[js/sass/tabbedinterface.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/tabbedinterface.scss]] - contient le CSS pour l'interface à onglets
+* [[js/sass/tabbedinterface-ie7.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/tabbedinterface-ie7.scss]] - contient le CSS spécifique à IE7 pour l'interface à onglets
+* [[js/sass/tabbedinterface-ie8.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/tabbedinterface-ie8.scss]] - contient le CSS spécifique à IE8 pour l'interface à onglets
+* [[js/images/tabs/ | https://github.com/wet-boew/wet-boew/blob/master/src/js/images/tabs/]] - contient les images de l'interface à onglets
 
-==Version History==
+===Problèmes connus===
+* Les utilisateurs risquent de ne pas consulter le contenu caché par défaut.
+* Le fait de consulter tout le contenu exige un effort supplémentaire de la part des utilisateurs.
+* Une page d’envergure peut être publiée intégralement à son chargement avant que cette fonction ne la divise en onglets.
+* L’en-tête des onglets peut entraîner des problèmes d’accessibilité s’il n’est pas assez descriptif (utiliser «&#160;1&#160;», «&#160;2&#160;» et «&#160;3&#160;» pour les actualités par exemple). Utilisez la classe *wb-invisible* pour donner aux onglets des en-têtes plus descriptifs sans en modifier l’apparence. Par exemple&#160;: 
+<pre>1<span class="wb-invisible"> Top news today</span>
+2<span class="wb-invisible"> Did you know?</span></pre>
+* L’ajout d’effets de transition entre les onglets (le fondu, entre autres) risque de permettre à l’utilisateur de sélectionner un deuxième onglet avant que l’effet de transition du premier soit terminé. Dans ce cas, le deuxième onglet sélectionné est mis en évidence, mais le contenu du premier onglet est publié. Vu ce risque, cette composante ne démontre ni ne recommande l’utilisation des fonctions d’animation (qui sont réglées à «&#160;false&#160;»).
+
+==Historique des versions==
 * [https://github.com/wet-boew/wet-boew/commits/master/src/js/workers/tabbedinterface.js Tabbedinterface.js] 
 * [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/tabbedinterface.sass Tabbedinterface.sass] 
 * [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/tabbedinterface-ie7.sass Tabbedinterface-ie7.sass]
 * [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/tabbedinterface-ie8.sass Tabbedinterface-ie8.sass] 
 
-==References==
+==Références==
 * [http://os.alfajango.com/easytabs/ EasyTabs.js]
 * [http://filamentgroup.com/lab/setting_equal_heights_with_jquery/ EqualHeights]
 * [http://archive.plugins.jquery.com/project/metadata jQuery Metadata plugin]
