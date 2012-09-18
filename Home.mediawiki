@@ -1,4 +1,4 @@
-<p class="right">''[[Accueil | Français]]''</p>
+<p align="right">''[[Accueil | français]]''</p>
 Welcome to the Wiki for the Web Experience Toolkit (WET).
 __TOC__
 ==Overview==
