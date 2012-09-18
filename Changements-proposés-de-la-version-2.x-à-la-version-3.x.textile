@@ -97,7 +97,20 @@ h2. Noms de classe et id spécifique au thème de la facilité d'emploi Web GC
 |gcwu-bar|cn-decoration-bar|
 |gcwu-lang|cn-lang-links|
 
-h2. Spécifique à un plugiciel
+h2. Noms de classe et id spécifique à un composant
 
-|_.v3.0|_.v2.3|
-|mb-mega|mb-megamenu|
+|_.Composant|_.v3.0|_.v2.3|
+|Barre de menu - Mégamenu|mb-mega|mb-megamenu|
+|Feuille de réponse|wet-boew-feedback|wet-boew-feedback-form|
+|Gadget de partage|wet-boew-share|sharepartagez|
+|Gadget des fils de syndication|wet-boew-webwidget|wet-boew-web-feeds-widget|
+|Interface à onglets|wet-boew-tabbedinterface|wet-boew-tabbed-interface|
+|Interface du calendrier|wet-boew-eventscalendar|wet-boew-calendar-events|
+|Lecteur multimédia|wet-boew-multimedia|mediaplayer|
+|Mise en surbrillance de texte|wet-boew-texthighlight|wet-boew-termHighlighting|
+|Modèle de page Web archivée|wet-boew-archived|archived|
+|Notes de bas de page accessibles|wet-boew-footnotes|footnotes-container|
+|Onglet coulissant|wet-boew-slideout|slideout|
+|Rayage du zèbre|wet-boew-zebra|zebra|
+|Soutien des graphiques|wet-boew-charts|wet-boew-graph|
+|Validation des formulaires|wet-boew-formvalid|wet-boew-form-validation|
