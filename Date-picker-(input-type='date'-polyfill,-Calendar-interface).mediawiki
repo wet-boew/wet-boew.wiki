@@ -39,9 +39,9 @@ This feature can be used on any page where selecting a date in a form is require
 The date picker is dependent upon native support for the HTML5 '''input type="date"''', the date picker polyfill and the calendar library.
 
 The code for the date picker is located in several places within the source folder of WET:
-* [[js/polyfills/datepicker.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/polyfills/datepicker.js]] - JavaScript code for the date picker
-* [[js/sass/datepicker.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/datepicker.scss]] - CSS for the date picker
-* [[js/images/datepicker/ | https://github.com/wet-boew/wet-boew/blob/master/src/js/images/datepicker/]] - images for the date picker
+* [[js/polyfills/datepicker.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/polyfills/datepicker.js]] - JavaScript code for the date picker polyfill
+* [[js/sass/datepicker.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/datepicker.scss]] - CSS for the date picker polyfill
+* [[js/images/datepicker/ | https://github.com/wet-boew/wet-boew/blob/master/src/js/images/datepicker/]] - images for the date picker polyfill
 * [[js/dependencies/calendar.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/calendar.js]] - script file for the calendar library
 * [[js/sass/calendar-base.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/calendar-base.scss]] - base CSS for the calendar library
 * [[js/sass/calendar-theme.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/calendar-theme.scss]] - theme CSS for the calendar library
