@@ -18,7 +18,7 @@ All components related to WET are available below.
 * [[Session timeout | Session Timeout]] - This component helps Web asset owners to provide session timeout and inactivity timeout functionality.
 * [[Share widget | Share Widget ]] - This component facilitates sharing Web content on social media platforms.
 * [[Slide-out tab | Slide-Out Tab]] - This component provides a tab at the edge of the content area that can slide out to show content.
-* [[Tabbed interface | Tabbed Interface]] - 
+* [[Tabbed interface | Tabbed Interface]] - This component dynamically transforms multiple sections of content into a tabbed interface. 
 * [[Web feeds | Web Feeds]] - This component aggregates and displays entries from one or more web feeds.
 * [[Zebra striping | Zebra striping]] - Adds alternating highlights to rows in lists or tables.
 
