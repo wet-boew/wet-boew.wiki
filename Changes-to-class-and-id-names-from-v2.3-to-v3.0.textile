@@ -1,3 +1,5 @@
+<p align="right">[[français | Changements proposés de la version 2.x à la version 3.x]]</p>
+
 h2. Universal class and id names
 
 |_.v3.0|_.v2.3|
