@@ -1,4 +1,4 @@
-<p class="right">''[[ | français]]''</p>
+<p align="right">''[[Correctifs | français]]''</p>
 ==Overview==
 The poly-fills are javascript components that mimic the behaviour of HTML5 tags in browsers that do not recognized such tags. They provide backwards compatibility for HTML5 in browsers that do not support HTML5.
 
