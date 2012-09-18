@@ -60,7 +60,7 @@ N'hésitez pas à [[suggérer des améliorations | https://github.com/wet-boew/w
 * [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/calendar-theme.scss Calendar-theme.scss] 
 
 ==Pages connexes==
-* [[Events-calendar-(Calendar-interface)]]
+* [[Calendrier d'événements (interface du calendrier)]]
 
 ==Références==
 * [http://www.w3.org/TR/html5/states-of-the-type-attribute.html#date-state-type-date HTML5 - Input element - Date state]
