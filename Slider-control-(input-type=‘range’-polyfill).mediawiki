@@ -38,7 +38,7 @@ The working examples are located [[here | http://wet-boew.github.com/wet-boew/de
 The slider control is dependent upon native support for the HTML5 <code>input type-"range"</code> or the slider polyfill.
 
 The code for the slider control is located in several places within the '''source''' folder of WET:
-* [[js/polyfills/slider.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/slider/slider.js]] - contains the JavaScript code for the slider control polyfill
+* [[js/polyfills/slider.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/polyfills/slider.js]] - contains the JavaScript code for the slider control polyfill
 * [[js/sass/slider.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/slider.scss]] - contains the CSS for the slider control polyfill
 * [[js/images/slider/ | https://github.com/wet-boew/wet-boew/blob/master/src/js/images/slider/]] - contains the images for the slider control polyfill
 
