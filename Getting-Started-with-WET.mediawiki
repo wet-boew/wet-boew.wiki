@@ -1,3 +1,5 @@
+<p align="right">[[Comment démarrer avec la BOEW | français]]</p>
+
 ==Overview==
 The Web Experience Toolkit (WET) includes reusable components for building and maintaining innovative websites that are accessible, usable, and interoperable.  Unlike previous versions, WET allows developers to package and optimize their JavaScript, CSS and plugins. This final build folder can be used by publishers to style and provide functionality to their websites.<br/>
 
