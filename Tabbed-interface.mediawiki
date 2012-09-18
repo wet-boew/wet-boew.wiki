@@ -78,12 +78,15 @@ This component dynamically transforms multiple sections of content into a tabbed
 ==Development==
 The tabbed interface is dependent upon [http://os.alfajango.com/easytabs/ EasyTabs.js] ([[MIT license | http://www.opensource.org/licenses/mit-license.php]], [[GPL license | http://www.gnu.org/licenses/gpl.html]]), [http://filamentgroup.com/lab/setting_equal_heights_with_jquery/ EqualHeights] ([http://www.opensource.org/licenses/gpl-license.php GPL license]) and the [http://archive.plugins.jquery.com/project/metadata jQuery Metadata plugin] ([[MIT license | http://www.opensource.org/licenses/mit-license.php]], [[GPL license | http://www.gnu.org/licenses/gpl.html]]).
 
-The code for the multimedia player is located in several places within the '''source'''folder of WET: 
+The code for the tabbed interface is located in several places within the '''source'''folder of WET: 
 * [[js/workers/tabbedinterface.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/workers/tabbedinterface.js]] - contains the JavaScript code for the tabbed interface
 * [[js/sass/tabbedinterface.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/tabbedinterface.scss]] - contains the CSS for the tabbed interface
 * [[js/sass/tabbedinterface-ie7.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/tabbedinterface-ie7.scss]] - contains the IE7 specific CSS for the tabbed interface
 * [[js/sass/tabbedinterface-ie8.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/tabbedinterface-ie8.scss]] - contains the IE8 specific CSS for the tabbed interface
 * [[js/images/tabs/ | https://github.com/wet-boew/wet-boew/blob/master/src/js/images/tabs/]] - contains the images for the tabbed interface
+* [[js/dependencies/easytabs.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/easytabs.js]] - script file for EasyTabs.js
+* [[js/dependencies/equalheights.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/easytabs.js]] - script file for EqualHeights
+* [[js/dependencies/easytabs.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/metadata.js]] - script file for jQuery Metadata
 
 ==Known Issues==
 * Content that is hidden by default can be missed by users 
@@ -99,6 +102,9 @@ The code for the multimedia player is located in several places within the '''so
 * [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/tabbedinterface.sass Tabbedinterface.sass] 
 * [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/tabbedinterface-ie7.sass Tabbedinterface-ie7.sass]
 * [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/tabbedinterface-ie8.sass Tabbedinterface-ie8.sass] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/dependencies/easytabs.js Easytabs.js] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/dependencies/equalheights.js Equalheights.js]
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/dependencies/metadata.js Metadata.js] 
 
 ==References==
 * [http://os.alfajango.com/easytabs/ EasyTabs.js]
