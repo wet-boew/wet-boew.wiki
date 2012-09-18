@@ -46,8 +46,21 @@ or
 <progress max="50" />
 </pre>
 
+==Examples==
+* [http://wet-boew.github.com/wet-boew/demos/progress/progress-eng.html English examples]
+* [http://wet-boew.github.com/wet-boew/demos/progress/progress-fra.html French examples]
+
+==Development==
+The progress bar is dependent upon native support for the HTML5 progress element or the progress polyfill.
+
+The code for the progress bar is located in several places within the '''source''' folder of WET:
+* [[js/polyfills/progress.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/polyfills/progress.js]] - contains the JavaScript code for the progress polyfill
+* [[js/sass/progress.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/progress.scss]] - contains the CSS for the progress polyfill
+* [[js/images/progress/ | https://github.com/wet-boew/wet-boew/blob/master/src/js/images/progress/]] - contains the images for the progress polyfill
+
 ==Known Issues==
 There are no known issues at this point in time. 
 
 ==Version History==
-[https://github.com/wet-boew/wet-boew/blob/master/src/js/polyfills/progress.js Progress.js] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/polyfills/progress.js Progress.js] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/progress.scss Progress.scss]
