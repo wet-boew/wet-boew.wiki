@@ -1,12 +1,13 @@
 <p class="right">''[[Components | english]]''</p>
 
-==Overview==
+==Vue d'ensemble==
+'''Needs translation'''
 A WET component provides various types of functionality useful to a website and provided by calling the function in the class attribute of an HTML tag.
 
-==Components==
-All components related to WET are available below.
+==Composants==
+Les suivants sont tous les composants reliés à la BOEW.
 
-===Current Components===
+===Composants actuels===
 * [[Barre de menu]] - Fournit une barre de menu avec des sous-menus facultatifs en forme de mégamenus. 
 * [[Calendrier d'événements (interface du calendrier)]] - Permet de produire de façon dynamique une interface de calendrier pour parcourir une liste d'événements 
 * [[Expiration de la session]] - Aide les propriétaires d'actifs Web à configurer leurs actifs avec une fonction « Expiration de la session ». 
@@ -23,14 +24,14 @@ All components related to WET are available below.
 * [[Représentations graphiques]] - Produit de façon dynamique des graphiques à l’aide des données figurant dans un tableau.
 * [[Validation des formulaires]] - Fournit la validation générique et le soutien de message d'erreur générique pour les formulaires Web. 
 
-===Components in Development===
+===Composants en développement===
 * [[Amélioration des formulaires]] - 
 * [[Contenu filtrable]] - Version 3.1 de la BOEW
 * '''&Eacute;valuer cette page''' - 
 * [[Géocarte]] - Ajoute une carte Web à votre page au moyen d’un simple adaptateur.
 * [[Suivi des modifications]] - Version 3.1 de la BOEW
 
-===Components in Previous Versions===
+===Composants dans les versions antérieurs===
 * '''Amélioration de liste de case à cocher''' - Merged into the core and CSS grids system
 * '''Coulisse Coda''' - Merged into tabbed interface
 * '''Interface personnalisable'''
