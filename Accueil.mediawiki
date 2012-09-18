@@ -44,4 +44,4 @@ Si vous désirez créer ou modifier de la documentation existante, SVP consultez
 
 ==Historique==
 * [[Changements proposés de la version 2.x à la version 3.x]]
-* [[Changements aux classes et id de la version 2.x à la version 3.x]]
+* [[Modifications proposées visant la mise à niveau de la version 2.x à la version 3.x]]
