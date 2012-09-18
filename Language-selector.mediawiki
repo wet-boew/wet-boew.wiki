@@ -22,24 +22,5 @@ __TOC__
 * To enable secondary jQuery support, add '''class="wet-boew-langselect"''' to the language link.
 <pre><li id="gcwu-gcnb-lang"><a class="wet-boew-langselect" href="langselect/lang.php" lang="fr">Français</a></li></pre>
 
-==Development==
-* what do developers need to know?
-
 ==Known Issues==
 * Some browsers can be configured to block the '''HTTP_REFERER''' value
-
-==Future==
-* what are the plans for this?
-** proposed changes
-** whats under-development
-** etc...
-
-==Version History==
-* description
-* link to project commit descriptions
-
-==Related Pages==
-* list of other pages inside wiki that are related to this article
-
-==References==
-* list of external links relevant to this article
