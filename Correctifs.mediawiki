@@ -8,7 +8,7 @@ The poly-fills are JavaScript components that mimic the behaviour of HTML5 tags 
 * [[Barre de progression (correctif pour l'élément progress)]] 
 * [[Commande de barre coulissante (correctif pour input type='range')]] 
 * [[Contenu en arborescence affichable/masquable (correctif pour details/summary)]] 
-* [[Remplissage automatique des champs de saisie (correctif pour datalist)]] 
+* [[Remplissage automatique des champs de saisie (correctif pour l'élgment datalist)]] 
 * [[Sélecteur de date (correctif pour input type='date', interface du calendrier)]] - Permet de produire de façon dynamique une interface de calendrier pour sélectionner une date dans un formulaire
 
 ==Correctifs en développement==
