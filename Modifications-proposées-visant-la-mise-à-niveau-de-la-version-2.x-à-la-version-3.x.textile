@@ -1,3 +1,5 @@
+<p align="right">[[english | Changes to class and id names from v2.3 to v3.0]]</p>
+
 * Optimiser en temps réel la navigation dans le contenu des pages Web en fonction de la définition d’écran et des capacités de l’appareil utilisé (approche favorisant les applications mobiles).
 * Dans la mesure du possible, exploiter en premier les caractéristiques propres au langage HTML5 (et prévoir des correctifs (polyfills) pour prendre en charge les navigateurs partiellement compatibles avec HTML5).
 * Compiler les fonctions du langage et en minimiser la taille dans le support de balisage principal (ces fonctions ne seront plus disponibles sous la forme de fichiers JS et CSS distincts).
