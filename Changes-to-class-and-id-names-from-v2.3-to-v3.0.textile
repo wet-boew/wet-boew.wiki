@@ -97,7 +97,20 @@ h2. GC Web usability theme-specific class and id names
 |gcwu-bar|cn-decoration-bar|
 |gcwu-lang|cn-lang-links|
 
-h2. Plugin-specific
+h2. Component-specific class and id names
 
-|_.v3.0|_.v2.3|
-|mb-mega|mb-megamenu|
+|_.Component|_.v3.0|_.v2.3|
+|Accessible footnotes|wet-boew-footnotes|footnotes-container|
+|Archived Web page template|wet-boew-archived|archived|
+|Calendar interface|wet-boew-eventscalendar|wet-boew-calendar-events|
+|Charts and graphs support|wet-boew-charts|wet-boew-graph|
+|Feedback form|wet-boew-feedback|wet-boew-feedback-form|
+|Form validation|wet-boew-formvalid|wet-boew-form-validation|
+|Menu bar - Mega menu|mb-mega|mb-megamenu|
+|Multimedia player|wet-boew-multimedia|mediaplayer|
+|Share widget|wet-boew-share|sharepartagez|
+|Slide out tab|wet-boew-slideout|slideout|
+|Tabbed interface|wet-boew-tabbedinterface|wet-boew-tabbed-interface|
+|Text highlighting|wet-boew-texthighlight|wet-boew-termHighlighting|
+|Web feeds widget|wet-boew-webwidget|wet-boew-web-feeds-widget|
+|Zebra striping|wet-boew-zebra|zebra|
