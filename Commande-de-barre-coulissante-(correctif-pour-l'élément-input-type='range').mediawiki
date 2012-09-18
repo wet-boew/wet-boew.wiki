@@ -13,7 +13,7 @@ Les navigateurs qui ne prennent pas en charge l'élément <code><input type="ran
 Pour utiliser le polyfill, un élément <code>input</code> standard avec l'attribut <code>type="range"</code> doit être utilisé. Dans le cas où le navigateur ne supporte pas le <code>type="range"</code>, le polyfill est automatiquement chargé.
 
 ===Paramètres/Options===
-The slider control polyfill accepts the following parameters: <code>min</code>, <code>max</code>, <code>step</code>, <code>value</code> and <code>data-fd-slider-vertical</code>.
+Le polyfill commande de barre coulissante accepte les paramètres suivants: <code>min</code>, <code>max</code>, <code>étape</code>, <code>valeur</code> et <code>data-fd-slider-vertical</code>.
 
 ====min====
 Specifies the minimum value allowed. Default value is 0.
