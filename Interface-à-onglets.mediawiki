@@ -86,6 +86,9 @@ Le code pour l'interface à onglets se trouve à plusieurs endroits dans le rép
 * [[js/sass/tabbedinterface-ie7.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/tabbedinterface-ie7.scss]] - contient le CSS spécifique à IE7 pour l'interface à onglets
 * [[js/sass/tabbedinterface-ie8.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/tabbedinterface-ie8.scss]] - contient le CSS spécifique à IE8 pour l'interface à onglets
 * [[js/images/tabs/ | https://github.com/wet-boew/wet-boew/blob/master/src/js/images/tabs/]] - contient les images de l'interface à onglets
+* [[js/dependencies/easytabs.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/easytabs.js]] - fichier script pour EasyTabs.js
+* [[js/dependencies/equalheights.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/easytabs.js]] - fichier script pour EqualHeights
+* [[js/dependencies/easytabs.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/metadata.js]] - fichier script pour jQuery Metadata
 
 ===Problèmes connus===
 * Les utilisateurs risquent de ne pas consulter le contenu caché par défaut.
@@ -101,6 +104,9 @@ Le code pour l'interface à onglets se trouve à plusieurs endroits dans le rép
 * [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/tabbedinterface.sass Tabbedinterface.sass] 
 * [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/tabbedinterface-ie7.sass Tabbedinterface-ie7.sass]
 * [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/tabbedinterface-ie8.sass Tabbedinterface-ie8.sass] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/dependencies/easytabs.js Easytabs.js] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/dependencies/equalheights.js Equalheigts.js] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/dependencies/metadata.js Metadata.js] 
 
 ==Références==
 * [http://os.alfajango.com/easytabs/ EasyTabs.js]
