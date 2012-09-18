@@ -53,7 +53,15 @@ Il n’existe actuellement aucun problème connu.
 N'hésitez pas à [[suggérer des améliorations | https://github.com/wet-boew/wet-boew/issues]].
 
 ==Historique des versions==
-* [[datepicker.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/polyfills/datepicker.js]]
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/workers/datepicker.js Datepicker.js] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/datepicker.scss Datepicker.scss] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/dependencies/calendar.js Calendar.js] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/calendar-base.scss Calendar-base.scss] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/calendar-theme.scss Calendar-theme.scss] 
 
 ==Pages connexes==
+* [[Events-calendar-(Calendar-interface)]]
+
+==Références==
+* [http://www.w3.org/TR/html5/states-of-the-type-attribute.html#date-state-type-date HTML5 - Input element - Date state]
 * [[WAI-ARIA 1.0 Authoring Practices | http://www.w3.org/TR/wai-aria-practices/#datepicker]]
