@@ -37,7 +37,7 @@ Si vous désirez créer ou modifier de la documentation existante, SVP consultez
 ===Référence===
 * [[Cadre fondamental]]
 * [[Thèmes]]
-* [[Componsants]]
+* [[Composants]]
 * [[Correctifs]]
 * [[Variantes]]
 * [[Projets externes utilisés par la BOEW]]
