@@ -1,4 +1,4 @@
-<p align="right">''[[ Accessibility responsibility breakdown | English]]''</p>
+<p align="right">''[[ Accessibility responsibility breakdown | english]]''</p>
 
 Ce composant présente une répartition des responsabilités en matière d'accessibilité à chaque étape de la chaîne de production Web en conformité avec WCAG 2.0.
 
@@ -16,12 +16,12 @@ Ce composant présente une répartition des responsabilités en matière d'acces
 ===Utilisation recommandée===
 * Feuille de réponse commune et accessible partout dans le site Web 
 
-===Risques possibles===
-* Certaines chaînes de production Web pourraient utiliser une terminologie différente.
-* Certaines chaînes de production Web pourraient répartir les rôles et responsabilités différemment.
-
-===Logiciels tiers distribués avec cette composante===
-* [http://accessibiliteweb.com/fr/accessibilite/repartitions/wcag-2-0.html Articles de la Coopérative AccessibilitéWeb] - [https://github.com/wet-boew/wet-boew/wiki/R%C3%A9partition-des-responsabilit%C3%A9s-d%27accessibilit%C3%A9---Bo%C3%AEte-%C3%A0-outils-de-l%27exp%C3%A9rience-Web-(BOEW)---Conditions-r%C3%A9gissant-l%27utilisation Licence MIT]
-
 ==Mise en œuvre==
 Faites passer les fichiers .html vers la présentation et la conception du site Web.
+
+==Développement==
+La répartition des responsabilités d'accessibilité est dépendent sur les [http://accessibiliteweb.com/fr/accessibilite/repartitions/wcag-2-0.html articles de la Coopérative AccessibilitéWeb] ([https://github.com/wet-boew/wet-boew/wiki/R%C3%A9partition-des-responsabilit%C3%A9s-d%27accessibilit%C3%A9---Bo%C3%AEte-%C3%A0-outils-de-l%27exp%C3%A9rience-Web-(BOEW)---Conditions-r%C3%A9gissant-l%27utilisation Licence MIT])
+
+===Problèmes connus===
+* Certaines chaînes de production Web pourraient utiliser une terminologie différente.
+* Certaines chaînes de production Web pourraient répartir les rôles et responsabilités différemment.
