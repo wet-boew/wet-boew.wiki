@@ -1,1 +1,42 @@
 <p align="right">''[[ Slider control (input type=‘range’ polyfill) | english]]''</p>
+
+==Contexte==
+'''Project Lead:''' Serge Bédard([[@sbed| https://github.com/sbed]])
+
+===Objectif===
+The  <code><input type="range" /></code> allows to display a slider control bar. Because some browsers do not support this functionality natively, this polyfill emulates the same functionality using generic HTML and WAI-ARIA. 
+
+===Justification===
+Browsers that do not support the <code><input type="range" /></code> natively ignore the type range therefore, a normal text box is displayed and its content is not exposed to assistive technologies. This polyfill ensures that the <code><input type="range" /></code> is visually conveyed through a slider control and exposed to assistive technologies by adding ARIA. 
+
+==Implémentation==
+To use the polyfill, a standard input element with the attribute type set to range must be used <code><input type="range" /></code>. In cases where browser don't support the type range, the polyfill is automatically loaded. 
+
+===Paramètres/Options===
+The slider control polyfill accepts the following parameters: <code>min</code>, <code>max</code>, <code>step</code>, <code>value</code> and <code>data-fd-slider-vertical</code>.
+
+====min====
+Specifies the minimum value allowed. Default value is 0.
+
+====max====
+Specifies the maximum value allowed. Default value is 100.
+
+====step====
+Specifies the legal number intervals. Default value is 1.
+
+====value====
+Specifies the default starting value (required)
+
+====data-fd-slider-vertical====
+Set attribute data-fd-slider-vertical="v-s" to set the slider in vertical position.
+<pre><input type="range" data-fd-slider-vertical="v-s" min="0" max="100" step="1" value="1"/></pre>
+
+===Exemples===
+* [http://wet-boew.github.com/wet-boew/demos/slider/slider-eng.html Exemples en anglais]
+* [http://wet-boew.github.com/wet-boew/demos/slider/slider-fra.html Exemples en français]
+
+==Problèmes connus==
+Il n’existe actuellement aucun problème connu.  
+
+==Historique des versions==
+[https://github.com/wet-boew/wet-boew/blob/master/src/js/polyfills/slider.js slider.js] 
