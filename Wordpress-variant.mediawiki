@@ -7,8 +7,6 @@ __TOC__
 ==Overview==
 '''Project lead:''' Jobe Roberts ([[@Joberrr | https://github.com/joberrr]])
 
-===Rationale===
-
 ===Benefits===
 * Easy to install like any other WordPress theme 
 * Supports English and French in a single WordPress instance 
@@ -19,8 +17,6 @@ __TOC__
 * Applying the WET core framework and the GC Web Usability theme to WordPress 
 
 ==Implementation==
-* how does a user implement this 
-* link to basic working example
 
 === How to implement the required plugins ===
 # [http://wordpress.org/extend/plugins/qtranslate/ qTranslate]: Enables support for multiple languages
@@ -59,39 +55,5 @@ The default layout is a two column layout with the left column used for navigati
 * [http://wordpress.org/extend/plugins/per-page-sidebars/ | Per Page Sidebars]
 * [http://wordpress.org/extend/plugins/contact-form-7/ | Contact Form 7]
 
-===Parameters/Options===
-* one line intro
-
-====First Parameter/Option====
-* description of parameter
-** range of excepted values
-** properties
-** when do we use this parameter
-** etc.
-* link to working example using parameter
-
-====Second Parameter====
-
-====... Parameter====
-
-==Development==
-* what do developers need to know?
-
 ==Known Issues==
-* Enabling only the client-side form field validation can open the door for malicious attacks on the server 
-
-==Future==
-* what are the plans for this?
-** proposed changes
-** whats under-development
-** etc...
-
-==Version History==
-* description
-* link to project commit descriptions
-
-==Related Pages==
-* list of other pages inside wiki that are related to this article
-
-==References==
-* list of external links relevant to this article
+* Any potential security vulnerabilities associated with using PHP or WordPress. 
