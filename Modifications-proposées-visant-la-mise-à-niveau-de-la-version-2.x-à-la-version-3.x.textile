@@ -12,55 +12,59 @@
 h2. Amélioration de l’affichage
 
 |_.Projet|_.Modifications proposées|_.Réduction de la maintenance (estimation)|_.Date cible|_.État|
-|/2.Affichage de formules mathématiques et scientifiques|*DONE:* Returning to active status|/2.95%|/2.WET v3.0|/2.Performance issues need to be addressed.|
+|/2.Affichage de formules mathématiques et scientifiques|*DONE:* Returning to active status|/2.95%|/2.September 10, 2012|/2.In testing|
 |*DONE:* Will use MathJax, relying on MathJax CDN|
-|Barre de progression|Use HTML5 progress element with a 3rd party progress bar polyfill|80%|WET v3.0||
-|/2.Effet Lightbox|*DONE:* Returning to active status|/2.n/a|/2.WET v3.0|/2.|
-|Will use FancyBox|
-|/3.Mise en surbrillance de texte|*DONE:* Cutting out search form and merging highlighting based on query string into the core|/3.75%|/3.May 24, 2012|/3.In testing|
+|Barre de progression|*DONE:* Use HTML5 progress element with a 3rd party progress bar polyfill|80%|August 17, 2012|Released|
+|/2.Effet Lightbox|*DONE:* Returning to active status|/2.n/a|/2.July 26, 2012|/2. Released|
+|*DONE:* Will use ColorBox|
+|/3.Mise en surbrillance de texte|*DONE:* Cutting out search form and merging highlighting based on query string into the core|/3.75%|/3.May 24, 2012|/3.Released|
 |*DONE:* Adding HTML5 mark element on all highlighted words|
 |Investigate how to navigate between highlighted words|
-|/2.Modèle de page Web archivée|Passer à une solution uniquement CSS pour la barre rouge supérieure (top red bar) (c.-à-d. position : fixe).|/2.9 0%|/2.May 24, 2012|/2.À l’essai. Modification proposée pour une solution uniquement CSS es ten cours de révision.|
-|*FAIT :* Formulation (wording) et approche à mettre à jour en fonction du résultat des essais du GTEU.|
-|Prise en charge des graphiques|Use the new table parser|10 %|BOEW v3.0|Development in progress for the new table parser|
-|Rayage du zèbre|Adding table column highlighting|0%|May 11, 2012|In testing. Table column highlighting not implemented yet.|
-|Suivi des modifications|Merge with search term highlighting (continues to use ins and del elements, and leverages navigation feature)|100%|WET v3.0||
-|/2.Système de grille CSS|*DONE:* Move entirely to media queries (no JS)|/2.20%|/2.April 30, 2012|/2.In testing|
+|/2.Modèle de page Web archivée|Change to CSS-only solution for top red bar (e.g., position:fixed)|/2.90%|/2.May 24, 2012|/2.Released. Proposed change to CSS-only solution under review.|
+|*DONE:* Wording and approach to be updated based upon UXWG testing|
+|Prise en charge des graphiques|*DONE:* Use the new table parser|/2.10%|/2.August 3, 2012|/2.Released|
+|*DONE:* Migrate to WET v3.0|
+|Rayage du zèbre|*DONE:* Adding table column highlighting|/2.0%|/2.May 11, 2012|/2.Released|
+|*DONE:* Migrate to WET v3.0|
+|Suivi des modifications|Merge with search term highlighting (continues to use ins and del elements, and leverages navigation feature)|100%|WET v3.1||
+|/3.Système de grille CSS|*DONE:* Move entirely to media queries (no JS)|/3.20%|/3.April 30, 2012|/3.Released|
 |*DONE:* Include mobile viewports|
+|*DONE:* Integrate BootStrap|
 |/2.Typographie personnalisée|Returning to active status|/2.TBD|/2.WET v3.1|/2.|
 |Will use WebFonts|
 
 h2. Interface de formulaire
 
 |_.Projet|_.Modifications proposées|_.Réduction de la maintenance (estimation)|_.Date cible|_.État|
-|Amélioration de formulaire|PPDF (Progresive Form Field Disclosure) first release|TBD|WET v3.0|On hold|
-|/2.Amélioration de liste de case à cocher|Being merged into the core and CSS Grid System|/2.100%|/2.WET v3.0|/2.|
+|Amélioration de formulaire|PPDF (Progressive Form Field Disclosure) first release|TBD|WET v3.1|On hold|
+|/2.Amélioration de liste de case à cocher|Being merged into the core and CSS Grid System|/2.100%|/2.WET v3.1|/2.|
 |Project will be sunset|
-|Commande de barre coulissante|Will use HTML5 input type=”range” with slider polyfill|80%|WET v3.0||
-|/2.Boutons radio désélectionnables|Being merged into the core (need to investigate appropriate HTML5 attributes)|/2.100%|/2.WET v3.0|/2.|
+|Commande de barre coulissante|*DONE:* Will use HTML5 input type=”range” with slider polyfill|80%|August 17, 2012|Released|
+|/2.Boutons radio désélectionnables|*DONE:* Being merged into the core (need to investigate appropriate HTML5 attributes)|/2.100%|/2.June 28, 2012|/2.Released (as part of core framework). Loaded globally through settings.js.|
 |Project will be sunset|
-|/2.Remplissage automatique des champs de saisie|Will use HTML5 input list + datalist with an autocomplete polyfill|/2.90%|/2.WET v3.0|/2.|
+|/2.Remplissage automatique des champs de saisie|*DONE:* Will use HTML5 input list + datalist with an autocomplete polyfill|/2.90%|/2.August 27, 2012|/2.Released|
 |Will investigate dynamic lookups|
-|Validation des formulaires|*DONE:* Add mobile support|10%|June 25, 2012|In testing|
+|Validation des formulaires|*DONE:* Add mobile support|10%|June 25, 2012|Released|
 
 h2. Amélioration d'interface
 
 |_.Projet|_.Modifications proposées|_.Réduction de la maintenance (estimation)|_.Date cible|_.État|
-|Amélioration des tableaux|TBD|TBD|WET v3.0||
-|Bo&icirc;tes de dialogue|Use HTML5 dialog element with dialog polyfill|TBD|WET v3.0||
-|Contenu affichable masquable|Will HTML5 details + summary with an expand/hide polyfill|80%|WET v3.0||
-|Contenu filtrable|No changes necessary|n/a|WET v3.1||
-|/2.Coulisse Coda|Merging into Tabbed interface|/2.100%|/2.WET v3.0|/2.|
+|Amélioration des tableaux|Filterable, sortable and searchable tables|n/a|WET v3.1||
+|Bo&icirc;tes de dialogue|Use HTML5 dialog element with dialog polyfill|TBD|WET v3.1||
+|Contenu affichable masquable|*DONE:* Will use HTML5 details + summary with an expand/hide polyfill|80%|July 18, 2012|Released|
+|Contenu filtrable|Migrate to WET v3.x|n/a|WET v3.1||
+|/2.Coulisse Coda|Merging into Tabbed interface|/2.100%|/2.WET v3.1|/2.|
 |Project will be discontinued|
-|/4.Géocarte|Update to latest version of OpenLayers|/4.TBD|/4.WET v3.0|/4.|
+|/4.Géocarte|Update to latest version of OpenLayers|/4.TBD|/4.WET v3.1|/4.|
 |Reduce dependency on YUI|
 |Need to push fixes to OpenLayers rather than maintaining in plugin|
 |Deal with keyboard navigation (e.g., what about data points)|
-|Interface du calendrier - Calendrier d'événements|No changes necessary|0%|WET v3.0||
-|Interface du calendrier - Sélecteur de date|Using HTML5 input type=”date/datetime/month/week/time/datetime-local” with a datepicker polyfill as well as providing a GUI calendar mechanism|TBD|WET v3.0||
-|/2.Lecteur multimédia|Will use HTM5 video + source + track + menu with Flash fallback|/2.70%|/2.WET v3.0|/2.|
+|Interface du calendrier - Calendrier d'événements|*DONE:* Migrate to WET v3.0|0%|August 7, 2012|Released|
+|/2.Interface du calendrier - Sélecteur de date|*DONE:* Using HTML5 input type=”date/datetime/month/week/time/datetime-local” with a datepicker polyfill as well as providing a GUI calendar mechanism|/2.25%|/2.August 7, 2012|/2.Released|
+|*DONE:* Migrate to WET v3.0|
+|/2.Lecteur multimédia|*DONE:* Will use HTML5 video + source + track + menu with Flash fallback|/2.70%|/2.July 30, 2012|/2.Released|
 |*DONE:* Removing Silverlight support|
-|/2.Panorama|Merging into Tabbed interface|/2.100%|/2.WET v3.0|/2.|
+|/2.Panorama|Merging into Tabbed interface|/2.100%|/2.WET v3.1|/2.|
 |Project will be discontinued|
 
 h2. Amélioration de navigation
