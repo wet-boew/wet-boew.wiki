@@ -1,10 +1,9 @@
 <p align="right">''[[ 
 Date picker (input type='date' polyfill, Calendar interface) | english]]''</p>
-Cette composante permet de produire de façon dynamique une interface de calendrier pour sélectionner une date dans un formulaire.
+Ce composant permet de produire de façon dynamique une interface de calendrier pour sélectionner une date dans un formulaire.
 
 ==Aperçu==
-
-'''Responsable de projet :''' Stephane Berube ([[@berubs | https://github.com/berubs]])
+'''Chef du projet :''' Stephane Berube ([[@berubs | https://github.com/berubs]])
 
 ===Objet===
 Le but de cette fonctionnalité est de fournir une interface pour sélectionner une date dans un formulaire. 
@@ -13,11 +12,11 @@ Le but de cette fonctionnalité est de fournir une interface pour sélectionner 
 Cette fonctionnalité offre un autre moyen de sélectionner une date dans un formulaire
 
 ==Mise en œuvre==
-# Ajouter un champ de saisie de texte pour chaque date qui sera demandée. Chaque champ de saisie de texte doit implémenter le type "date".
-# Facultatif : Modifier la valeur de max pour indiquer la date la plus éloignée que peut sélectionner l’utilisateur.
-# Facultatif : Modifier la valeur de min pour indiquer la date la plus proche que peut sélectionner l’utilisateur. 
+# Ajouter un champ de saisie de texte pour chaque date qui sera demandée. Chaque champ de saisie de texte doit implémenter le type '''date'''.
+# '''Facultatif :''' Modifier la valeur de '''max''' pour indiquer la date la plus éloignée que peut sélectionner l’utilisateur.
+# '''Facultatif :''' Modifier la valeur de '''min''' pour indiquer la date la plus proche que peut sélectionner l’utilisateur. 
 
-Exemple code:
+===Code d'exemple===
 <pre>
 <div>
   <label for="startdate">Date de début (<abbr title="Les quatres chiffres de l'année">AAAA</abbr>-<abbr title="Les deux chiffres du mois">MM</abbr>-<abbr title="Les deux chiffres du jour">JJ</abbr>):</label>
@@ -31,12 +30,21 @@ Exemple code:
 
 * [[Exemple | http://wet-boew.github.com/wet-boew/demos/datepicker/datepicker-fra.html]]
 
+==Exemples==
+* [http://wet-boew.github.com/wet-boew/demos/datepicker/datepicker-eng.html Exemple en anglais]
+* [http://wet-boew.github.com/wet-boew/demos/datepicker/datepicker-fra.html Exemple en français]
+
 ==Développement==
-Le code pour ce lecteur multimédia se trouve à plusieurs endroits dans le répertoire source de la BOEW :
-* [[datepicker.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/polyfills/datepicker.js]]
-* [[datepicker.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/datepicker.scss]]
-* [[calendar-base.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/calendar-base.scss]]
-* [[calendar-theme.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/calendar-theme.scss]]
+Le sélecteur de date est dgpendent sur le soutien natif pour l'élément '''input type="date"''' de HTML5 ou la bibliothèque '''calendar'''.
+
+Le code pour le sélecteur de date se trouve à plusieurs endroits dans le répertoire '''source''' de la BOEW&#160;:
+* [[js/workers/datepicker.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/polyfills/datepicker.js]] - contient le code JavaScript pour le sélecteur de date
+* [[js/sass/datepicker.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/datepicker.scss]] - contient le CSS pour le sélecteur de date
+* [[js/images/datepicker/ | https://github.com/wet-boew/wet-boew/blob/master/src/js/images/datepicker/]] - contient les images CSS pour le sélecteur de date
+* [[js/dependencies/calendar.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/calendar.js]] - le fichier script du bibliothèque '''calendar'''
+* [[js/sass/calendar-base.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/calendar-base.scss]] - le CSS de base du bibliothèque '''calendar'''
+* [[js/sass/calendar-theme.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/calendar-theme.scss]] - le CSS de thème du bibiliothèque '''calendar'''
+* [[js/images/calendar/ | https://github.com/wet-boew/wet-boew/blob/master/src/js/images/calendar/]] - les images du bibiliothèque '''calendar'''
 
 ==Problèmes connus==
 Il n’existe actuellement aucun problème connu.
