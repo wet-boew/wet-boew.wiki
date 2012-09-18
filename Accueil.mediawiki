@@ -39,7 +39,7 @@ Si vous désirez créer ou modifier de la documentation existante, SVP consultez
 * [[Thèmes]]
 * [[Composants]]
 * [[Correctifs]]
-* [[Variantes]]
+* [[Variants (fra)|Variants]]
 * [[Projets externes utilisés par la BOEW]]
 
 ==Historique==
