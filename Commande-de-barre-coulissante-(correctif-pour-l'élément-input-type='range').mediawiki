@@ -33,7 +33,7 @@ Définissez l'attribut data-fd-slider-vertical="v-s" pour placer la barre coulis
 
 ==Développement==
 La barre coulissante est dépendent sur le soutien natif pour l'élément input type="range" de html et le correctif pour l'élément input.
-Le code pour la barre coulissante se trouve à plusieurs endroits dans la répertoire source de la BOEW :
+Le code pour la barre coulissante se trouve à plusieurs endroits dans le répertoire source de BOEW :
 * [[js/polyfills/slider.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/polyfills/slider.js]] - contient le code JavaScript pour le correctif de la commande de barre coulissante.
 * [[js/sass/slider.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/slider.scss]] - contient le CSS pour le correctif de la commande de barre coulissante.
 * [[js/images/slider/ | https://github.com/wet-boew/wet-boew/blob/master/src/js/images/slider/]] - contient les images pour le correctif de la commande de barre coulissante.
