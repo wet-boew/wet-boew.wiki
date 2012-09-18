@@ -56,4 +56,4 @@ The code for text highlighting is located in several places within the '''source
 
 ==Version History==
 * [https://github.com/wet-boew/wet-boew/commits/master/src/js/workers/texthighlight.js Texthighlight.js] 
-* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/texthighlightformvalid.scss Texthighlight.scss] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/texthighlight.scss Texthighlight.scss] 
