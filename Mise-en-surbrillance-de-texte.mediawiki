@@ -20,9 +20,6 @@ Le composant de mise en subrillance de texte met en surbrillance n'importe quel 
 * Mettre en surbrillance des mots clés dans une page Web 
 * Aider l’utilisateur à retrouver toutes les occurrences d’un ou de plusieurs mots dans une page Web 
 
-===Risques possibles===
-* N’aide pas l’utilisateur à accéder aux mots mis en surbrillance évidence 
-
 ==Mise en oeuvre==
 # Définir votre zone de recherche. Ajouter la classe '''wet-boew-texthighlight''' à l'étiquette dont vous voulez chercher.
 # Spécifier les critères de recherche dans la chaîne d'interrogation de l'addresse URL. Ajouter '''texthighlight=<texte_1>+<texte_2>+<texte_3>''' à la chaîne d'interrogation.
@@ -43,3 +40,19 @@ Le composant de mise en subrillance de texte met en surbrillance n'importe quel 
 +À%20titre%20de%20rappel...+À%20de%20rares%20occasions,%20des%20humains%20ont%20été%20infectés%20par%20ce%20virus.</pre>
 
 [http://wet-boew.github.com/wet-boew/demos/texthighlight/texthighlight-fra.html?texthighlight=influenza%20aviaire+monde+suffis+sympt%C3%B4mes%20semblables%20%C3%A0%20ceux%20de%20l%27influenza+%C3%80%20titre%20de%20rappel...+%C3%80%20de%20rares%20occasions,%20des%20humains%20ont%20%C3%A9t%C3%A9%20infect%C3%A9s%20par%20ce%20virus.#exemple Mise en surbrillance le texte qui satisfait les critères de recherche]
+
+==Exemples==
+* [http://wet-boew.github.com/wet-boew/demos/texthighlight/texthighlight-eng.html?texthighlight=avian%20influenza+world+cook+flu-like%20symptoms+Don%27t%20Forget...+causes%20sickness%20in%20birds,%20it%20can%20also%20infect%20people. Exemple en anglais]
+* [http://wet-boew.github.com/wet-boew/demos/texthighlight/texthighlight-fra.html?texthighlight=influenza%20aviaire+monde+suffis+sympt%C3%B4mes%20semblables%20%C3%A0%20ceux%20de%20l%27influenza+%C3%80%20titre%20de%20rappel+%C3%80%20de%20rares%20occasions,%20des%20humains%20ont%20%C3%A9t%C3%A9%20infect%C3%A9s%20par%20ce%20virus. Exemple en français]
+
+==Développement==
+Le code pour la mise en surbrillance de texte se trouve à plusieurs endroits dans le répertoire '''source''' de la BOEW&#160;:
+* [[js/workers/texthighlight.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/workers/texthighlight.js]] - contien le code JavaScript pour la mise en surbrillance de texte
+* [[js/sass/texthighlight.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/texthighlight.scss]] - contient le CSS pour la mise en surbrillance de texte
+
+==Problèmes connus==
+* N’aide pas l’utilisateur à accéder aux mots mis en surbrillance évidence 
+
+==Historique des versions==
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/workers/texthighlight.js Texthighlight.js] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/texthighlightformvalid.scss Texthighlight.scss] 
