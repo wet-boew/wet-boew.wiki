@@ -14,7 +14,5 @@ Ce composant fournit une méthodologie d’évaluation qui aide à mesurer les c
 ===Utilisation recommandée===
 * Mésurer la conformité aux critères de succès de niveau A, AA et AAA des Règles pour l’accessibilité des contenus Web (WCAG) 2.0 
 
-===Risques possibles===
-
 ==Mise en œuvre==
 Faites passer les fichiers .html vers la présentation et la conception du site Web.
