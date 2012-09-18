@@ -36,7 +36,7 @@ This feature can be used on any page where selecting a date in a form is require
 * [http://wet-boew.github.com/wet-boew/demos/datepicker/datepicker-fra.html French example]
 
 ==Development==
-The date picker is dependent upon native support for HTML5 '''input type="date"''' or the calendar library.
+The date picker is dependent upon native support for the HTML5 '''input type="date"''', the date picker polyfill and the calendar library.
 
 The code for the date picker is located in several places within the source folder of WET:
 * [[js/polyfills/datepicker.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/polyfills/datepicker.js]] - JavaScript code for the date picker
