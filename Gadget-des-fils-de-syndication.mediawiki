@@ -1,6 +1,6 @@
 <p align="right">''[[Web Feeds | english]]''</p>
 
-Ce composant est un gadget logiciel permettant de regrouper et d’afficher des données d'un ou plusieurs fils de syndication. Les formats soutenus sont Atom, RSS et Media RSS.
+Ce composant est un gadget logiciel permettant de regrouper et d’afficher des données d'un ou plusieurs fils de syndication. Les formats soutenus sont Atom, RSS et Media RSS. Ce composant aussi permet d'affiché des fils de syndication de Twitter et le météo d'Environnement Canada. 
 
 == Vue d’ensemble ==
 '''Chef du projet&#160;:''' Mario Bonito ([[@masterbee | https://github.com/masterbee]])
@@ -16,10 +16,51 @@ Ce composant est un gadget logiciel permettant de regrouper et d’afficher des 
 ===Utilisation recommandée===
 * Promotion et partage de données provenant de fils de syndication dans une page Web 
 
-===Risques possibles===
+==Mettre en oeuvre==
+# Ajouter un élément '''div;''' avec '''class="wet-boew-webwidget" '''dans la page Web. &Agrave; l'intérieur de cet élément '''div''', ajouter un autre élément '''div''' avec '''class="widget-container"'''
+# &Agrave; l'intérieur de l'élément '''div''' avec '''class="widget-container"''', ajouter un élément '''section'''
+# &Agrave; l'intérieur de l'élément '''section''', ajouter un élément d'en-tête (h1-h6) avec une des classes suivantes&#160;: '''widget-title-attention''', '''widget-title-dark''' ou '''widget-title-attention'''
+# Ajouter une liste non ordonnée ('''ul''') après l'élément d'en-tête de l'étape suivante.
+# Pour chaque fil de syndication, ajouter un élément de liste avec un lien au fil de syndication&#160;: <pre><li><a href="http://canada.gc.ca/exemple.atom">Exemple d'un fils d'Atom</a></pre>
+
+===Code d'exemple===
+<pre>
+<div class="wet-boew-webwidget limit-5 span-4"><div class="widget-container">
+	<section>
+	<h3 class="widget-title-dark">Fil de RSS</h3>
+		<ul class="widget-content">
+			<li>"http://www.tc.gc.ca/medias/rss/routier.xml">Communiqués de presse routière (Tous)</a></li>
+			<li><a href="http://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/Search/Rss-Search.aspx?lang=fra">Rappels de la Sécurité Routière</a></li>
+		</ul>
+	</section>
+</div></div>
+</pre>
+
+===Paramètres/Options===
+Le gadget des fils de syndication soutien le paramètre suivant&#160;: '''limit'''
+
+====Paramètre/Option - Limit====
+Chaque gadget des fils de syndication peut limité les éléments à afficher. Utiliser ce paramètre en ajoutant un classe limite a l'élément supérieur (l'élément '''div''' avec '''class="wet-boew-webwidget"'''). La classe doit commencé avec '''limit''', puis un trait d'union et finalement le nombre d'éléments de limite. Pour une limite de 5 éléments, utiliser la class '''limit-5'''. Il n'y aura pas une limite si une classe limite n'est pas utilisée.
+
+==Exemples==
+* [http://wet-boew.github.com/wet-boew/demos/webfeeds/webfeeds-eng.html Exemples en anglais]
+* [http://wet-boew.github.com/wet-boew/demos/webfeeds/webfeeds-fra.html Exemples en français]
+
+==Développement==
+Le gadget des fils de syndication est dépendent sur [[Google Feed API | http://code.google.com/apis/feed/]] ([[Conditions de service | http://code.google.com/apis/feed/terms.html]]).
+
+Le code pour le gadget des fils de syndication se trouve à plusieurs endroits dans le répertoire '''source''' de la BOEW&#160;:
+* [[js/workers/webwidget.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/workers/webwidget.js]] - contient le code JavaScript pour le gadget des fils de syndication
+* [[js/sass/webwidget.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/webwidget.scss]] - contient le CSS pour le gadget des fils de syndication
+* [[js/images/webfeeds/ | https://github.com/wet-boew/wet-boew/blob/master/src/js/images/webfeeds/]] - contient les images pour le gadget des fils de syndication
+
+==Problèmes connus==
 * Par défaut, les données sont actualisées toutes les cinq minutes, ce qui risque de créer un délai notable avant que le gadget ne publie la mise à jour d’un fil de syndication. 
 * Il y a un risque de ralentissement lorsque le trafic sur le serveur est important. 
 
-===Logiciel tiers distribué avec cette composante===
-* [[Google Feed API | http://code.google.com/apis/feed/]] - [[Terms of Service | http://code.google.com/apis/feed/terms.html]]
-* [[jQuery Timers | http://plugins.jquery.com/project/timers]] - [[Licence WTFPL | http://sam.zoy.org/wtfpl]]
+==Historique des versions==
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/workers/webwidget.js Webwidget.js] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/webwidget.scss Webwidget.scss] 
+
+==Références==
+* [[Google Feed API | http://code.google.com/apis/feed/]]
