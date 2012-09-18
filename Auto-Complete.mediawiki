@@ -1,3 +1,0 @@
-<p class="right">''[[ | français]]''</p>
-==Overview==
-'''Project Lead:''' Eric Poirier ([[@ericpoirier | https://github.com/ericpoirier]])

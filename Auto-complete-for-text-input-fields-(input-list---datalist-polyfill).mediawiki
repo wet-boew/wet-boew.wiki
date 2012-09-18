@@ -1,0 +1,3 @@
+<p align="right">''[[Remplissage automatique des champs de saisie (correctif pour l’élément input list + datalist) | français]]''</p>
+==Overview==
+'''Project Lead:''' Eric Poirier ([[@ericpoirier | https://github.com/ericpoirier]])
