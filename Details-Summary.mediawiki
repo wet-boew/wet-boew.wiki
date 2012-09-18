@@ -1,3 +1,0 @@
-<p class="right">''[[ | français]]''</p>
-==Overview==
-'''Project Lead:''' ([[@canasa| https://github.com/canasa]])
