@@ -16,19 +16,19 @@ Pour utiliser le polyfill, un élément <code>input</code> standard avec l'attri
 Le polyfill commande de barre coulissante accepte les paramètres suivants: <code>min</code>, <code>max</code>, <code>étape</code>, <code>valeur</code> et <code>data-fd-slider-vertical</code>.
 
 ====min====
-Specifies the minimum value allowed. Default value is 0.
+Spécifie la valeur minimale autorisée. La valeur par défaut est 0.
 
 ====max====
-Specifies the maximum value allowed. Default value is 100.
+Spécifie la valeur maximale autorisée. La valeur par défaut est 0.
 
 ====step====
-Specifies the legal number intervals. Default value is 1.
+Spécifie le nombre pour l'intervalle. La valeur par défaut est 1.
 
 ====value====
-Specifies the default starting value (required)
+Spécifie la valeur par défaut de départ (obligatoire)
 
 ====data-fd-slider-vertical====
-Set attribute data-fd-slider-vertical="v-s" to set the slider in vertical position.
+Définissez l'attribut data-fd-slider-vertical="v-s" pour placer la barre coulissante en position verticale.
 <pre><input type="range" data-fd-slider-vertical="v-s" min="0" max="100" step="1" value="1"/></pre>
 
 ===Exemples===
