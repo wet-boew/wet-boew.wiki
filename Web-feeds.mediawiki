@@ -25,11 +25,11 @@ The purpose of this feature is to provides a widget for aggregating and displayi
 ==Implementation==
 
 ===Getting Started===
-# For each feed create a <code><div></code> using the "wet-boew-webwidget" class: <pre><div class="wet-boew-webwidget"></pre> with an inner div with the "widget-container" class
-# Inside the inner div created in the previous step add a <code><section></code> element
-# Inside the <code><section></code> element add a heading (h1-h6) with one of the following class: "widget-title-attention", "widget-title-dark" or "widget-title-attention"
-# Add an unordered list (<code><ul></code>) after the heading with the "widget-content" class.
-# For every feed source to display add a list element containing a link to the feed: <pre><li><a href="http://canada.gc.ca/sample.atom">Sample Atom Feed</a></pre>
+# For each Web feed, create a '''div''' element with 'class="wet-boew-webwidget' with an inner '''div''' element with '''class="widget-container"'''
+# Inside the inner '''div''' created in the previous step add a '''section''' element
+# Inside the '''section''' element add a heading (h1-h6) with one of the following classes: '''widget-title-attention''', '''widget-title-dark''' or '''widget-title-attention'''
+# Add an unordered list ('''ul''') after the heading with the '''widget-content''' class.
+# For every Web feed source to display add a list element containing a link to the feed: <pre><li><a href="http://canada.gc.ca/sample.atom">Sample Atom Feed</a></pre>
 
 ===Example Code===
 <pre>
@@ -45,10 +45,10 @@ The purpose of this feature is to provides a widget for aggregating and displayi
 </pre>
 
 ===Parameters/Options===
-The web feeds widget accept the following parameter: limit
+The web feeds widget accept the following parameter: '''limit'''
 
 ====Limit Parameter/Option====
-Each feed widget can specify a limit of element to display. To use this parameter add a class to the parent element (the div with the "wet-boew-webwidget" class) that start with "limit" followed by a dash then followed by the number of elements to limit the feed too. For a 5 items limit, use the following class : <code>class="limit-5"</code>. If no class is provided then no limit is set.
+Each feed widget can specify a limit of element to display. To use this parameter add a class to the parent element (the div with the '''wet-boew-webwidget''' class) that start with "limit" followed by a dash then followed by the number of elements to limit the feed too. For a 5 items limit, use the following class: '''class="limit-5"'''. If no class is provided then no limit is set.
 
 ==Examples==
 * [http://wet-boew.github.com/wet-boew/demos/webfeeds/webfeeds-eng.html English examples]
