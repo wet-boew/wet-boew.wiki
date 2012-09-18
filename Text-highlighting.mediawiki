@@ -7,9 +7,7 @@ __TOC__
 ==Overview==
 '''Project lead:''' Paul Jackson ([[@pjackson28 | https://github.com/pjackson28]])
 
-The Text highlighting sub project highlights any text within a pre-defined area that matches case-insensitive search criteria specified through the URL's query string. Supports multi-word strings, including spaces and basic punctuation.
-
-===Rationale===
+The text highlighting component highlights any text within a pre-defined area that matches case-insensitive search criteria specified through the URL's query string. Supports multi-word strings, including spaces and basic punctuation.
 
 ===Benefits===
 * Helps users to find certain words on a Web page
@@ -44,24 +42,21 @@ The Text highlighting sub project highlights any text within a pre-defined area 
 
 [http://wet-boew.github.com/wet-boew/demos/texthighlight/texthighlight-eng.html?texthighlight=avian%20influenza+world+cook+flu-like%20symptoms+Don%27t%20Forget...+causes%20sickness%20in%20birds,%20it%20can%20also%20infect%20people.#example Highlight example text that meets the search criteria]
 
+==Examples==
+* [http://wet-boew.github.com/wet-boew/demos/texthighlight/texthighlight-eng.html?texthighlight=avian%20influenza+world+cook+flu-like%20symptoms+Don%27t%20Forget...+causes%20sickness%20in%20birds,%20it%20can%20also%20infect%20people. English example]
+* [http://wet-boew.github.com/wet-boew/demos/texthighlight/texthighlight-fra.html?texthighlight=influenza%20aviaire+monde+suffis+sympt%C3%B4mes%20semblables%20%C3%A0%20ceux%20de%20l%27influenza+%C3%80%20titre%20de%20rappel+%C3%80%20de%20rares%20occasions,%20des%20humains%20ont%20%C3%A9t%C3%A9%20infect%C3%A9s%20par%20ce%20virus. French example]
+
 ==Development==
-* what do developers need to know?
+The code for text highlighting is located in several places within the '''source''' folder of WET:
+* [[js/workers/texthighlight.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/workers/texthighlight.js]] - contains the JavaScript for text highlighting
+* [[js/sass/texthighlight.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/texthighlight.scss]] - contains the css for text highlighting
+* [[js/dependencies/validate.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/validate.js]] - main jQuery Validation plugin script file
+* [[js/dependencies/validateAdditional.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/validateAdditional.js]] - additional validation methods for jQuery Validation
+* [[js/i18n/formvalid/ | https://github.com/wet-boew/wet-boew/tree/master/src/js/i18n/formvalid]] - internationalization files for jQuery Validation]]
 
 ==Known Issues==
 * Does not help the user to reach the highlighted words
 
-==Future==
-* what are the plans for this?
-** proposed changes
-** whats under-development
-** etc...
-
 ==Version History==
-* description
-* link to project commit descriptions
-
-==Related Pages==
-* list of other pages inside wiki that are related to this article
-
-==References==
-* list of external links relevant to this article
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/workers/texthighlight.js Texthighlight.js] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/texthighlightformvalid.scss Texthighlight.scss] 
