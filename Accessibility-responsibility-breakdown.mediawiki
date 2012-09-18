@@ -1,4 +1,4 @@
-<p align="right">''[[ Répartition des responsabilités d'accessibilité | Français]]''</p>
+<p align="right">''[[ Répartition des responsabilités d'accessibilité | français]]''</p>
 
 Provides a breakdown of WCAG 2.0 accessibility responsibilities throughout the Web production chain.
 
