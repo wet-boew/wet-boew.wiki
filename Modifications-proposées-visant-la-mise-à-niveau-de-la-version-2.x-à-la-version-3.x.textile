@@ -70,63 +70,66 @@ h2. Amélioration d'interface
 h2. Amélioration de navigation
 
 |_.Projet|_.Modifications proposées|_.Réduction de la maintenance (estimation)|_.Date cible|_.État|
-|Barre d'outils flottante|No changes necessary|0%|WET v3.0||
-|/2.Barre de menu|*DONE:* Adding mobile support.|/2.50%|/2.May 11, 2012|/2.In testing. HTML5 elements not implemented yet (may not be needed).|
+|Barre d'outils flottante|*DONE:* Project will be discontinued|0%|n/a||
+|/2.Barre de menu|*DONE:* Adding mobile support.|/2.50%|/2.May 11, 2012|/2.Released. HTML5 elements not implemented yet (may not be needed).|
 |*DONE:* Support for Horizontal sub-menu dropped|
-|/2.Interface à onglets|*DONE:* Adding mobile support.|/2.0%|/2.May 11, 2012|/2.In testing. Coda slider and Panorama not merged in yet.|
+|/2.Interface à onglets|*DONE:* Adding mobile support.|/2.0%|/2.May 11, 2012|/2.Released. Coda slider and Panorama not merged in yet.|
 |Merging in Coda slider and Panorama|
-|Notes de bas de page accessibles|Adding smart return links (returns to point of origin in multiple reference footnotes)|0%|WET v3.0||
-|Nouveau fenêtre/onglet|Project will be discontinued|100%|WET v3.0||
-|Onglet coulissant|No changes necessary|0%|WET v3.0||
+|/2.Notes de bas de page accessibles|*DONE:* Migrate to WET v3.0|/2.0%|/2.August 15, 2012|/2.Released|
+|*DONE:* Adding smart return links (returns to point of origin in multiple reference footnotes)|
+|Nouveau fenêtre/onglet|*DONE:* Project will be discontinued|100%|n/a||
+|Onglet coulissant|*DONE:* Migrate to WET v3.0 framework|0%|July 26, 2012|Released|
 
 h2. Gestion Web
 
 |_.Projet|_.Modifications proposées|_.Réduction de la maintenance (estimation)|_.Date cible|_.État|
-|Guide de style du GC|No changes necessary|0%|WET v3.0||
-|Méthodologie d’évaluation sur l’accessibilité des sites Web|No changes necessary|0%|WET v3.0||
-|Répartition des responsabilités d'accessibilité|0%|Updating with new content|WET v3.0||
+|Guide de style du GC|No changes necessary|0%|WET v3.1||
+|Méthodologie d’évaluation sur l’accessibilité des sites Web|*DONE:* Migrate to WET v3.0|0%|July 30, 2012|Released|
+|Répartition des responsabilités d'accessibilité|*DONE:* Migrate to WET v3.0|/2.0%|/2.WET v3.0|/2.Released|
+|Updating with new content|
 
 h2. Mise en commun de l'information
 
 |_.Projet|_.Modifications proposées|_.Réduction de la maintenance (estimation)|_.Date cible|_.État|
-|&Eacute;valuer cette page|Likely to return to active status|n/a|WET v3.0||
-|Feuille de réponse |*DONE:* Add mobile support|n/a|June 25, 2012|In testing|
-|Gadget de partage|*DONE:* Addressing outstanding issues|0%|June 4, 2012|In testing|
-|Gadget des fils de syndication|*DONE:* Enhance with Twitter support and EC weather support|0%|May 11, 2012|In testing|
+|&Eacute;valuer cette page|Likely to return to active status|n/a|WET v3.1||
+|Feuille de réponse |*DONE:* Add mobile support|n/a|June 25, 2012|Released|
+|Gadget de partage|*DONE:* Addressing outstanding issues|0%|June 4, 2012|Released|
+|Gadget des fils de syndication|*DONE:* Enhance with Twitter support and EC weather support|0%|May 11, 2012|Released|
 
 h2. Personnalisation
 
 |_.Projet|_.Modifications proposées|_.Réduction de la maintenance (estimation)|_.Date cible|_.État|
-|/2.Customizable interface|Returning to active status|/2.40%|/2.WET v3.1|/2.|
+|Géociblage|Will use HTML5 Geolocation API with geolocation polyfill|80%|WET v3.1||
+|/2.Interface personnalisable|Returning to active status|/2.40%|/2.WET v3.1|/2.|
 |Will use HTML5 draggable and dropzone with drag and drop polyfill|
-|Geo-targeting|Will use HTML5 Geolocation API with geolocation polyfill|80%|WET v3.0||
-|/2.Style switcher|Merging into Customizable interface|/2.100%|/2.WET v3.1|/2.|
+|/2.Sélecteur de style|Merging into Customizable interface|/2.100%|/2.WET v3.1|/2.|
 |Project will be discontinued|
 
 h2. Utilité
 
 |_.Projet|_.Modifications proposées|_.Réduction de la maintenance (estimation)|_.Date cible|_.État|
-|Exemples optimaux de contenu|Will add more examples|0%|WET v3.0||
-|Expiration de la session|No changes necessary|0%|WET v3.0||
-|Outils de développement de contenu optimal|Automated tool for complex table validity|n/a|WET v3.0|On hold until the release of the table parser|
-|Sélecteur de langue|No changes necessary|0%|WET v3.0||
+|Exemples optimaux de contenu|*DONE:* Will add more examples|0%|August 23, 2012|Released|
+|Expiration de la session|*DONE:* Migrate to WET v3.0|0%|August 29, 2012|Released|
+|Outils de développement de contenu optimal|*DONE:* Automated tool for complex table validity|n/a|WET v3.1||
+|Sélecteur de langue|*DONE:* Migrate to v3.0 framework|0%|July 19, 2012|Released|
 
 h2. Thèmes de la BOEW
 
 |_.Projet|_.Modifications proposées|_.Réduction de la maintenance (estimation)|_.Date cible|_.État|
-|Thème de la facilité d'emploi Web GC|*DONE:* Adding mobile-specific layout and design|0%|May 11, 2012|In testing|
-|Thème d'intranet de la facilité d'emploi Web GC|*DONE:* Adding mobile-specific layout and design|0%|June 26, 2012||
-|Thème de la NSI 2.0||0%|||
+|Thème de la facilité d'emploi Web GC|*DONE:* Adding mobile-specific layout and design|0%|May 11, 2012|Released|
+|Thème d'intranet de la facilité d'emploi Web GC|*DONE:* Adding mobile-specific layout and design|0%|June 26, 2012|Released|
+|Thème de la NSI 2.0|*DONE:* Create CLF 2.0 theme to smooth transition to the GC Web Usability theme|0%|August 29, 2012|Released|
 
 h2. Variants
 
 |_.Projet|_.Modifications proposées|_.Réduction de la maintenance (estimation)|_.Date cible|_.État|
-|Variant pour .NET|Adding mobile-specific layout and design|0%|WET v3.0||
-|Variant pour Drupal|*DONE:* Migrate to new framework.|0%|July 3, 2012||
-|/2.Variants pour les appareils mobiles|*DONE:* Merging into the core (due to mobile-first approach)|/2.100%|/2.May 11, 2012|/2.In testing|
-|*DONE:* Project will be discontinued|
-|Variant pour PHP|No changes necessary|0%|WET v3.0||
-|Variant pour SSI|No changes necessary|0%|WET v3.0||
+|Variant pour .NET|Adding mobile-specific layout and design|0%|WET v3.1||
+|Variant pour Drupal|*DONE:* Migrate to WET v3.0|0%|August 24, 2012|Released|
+|/2.Variants pour les appareils mobiles|*DONE:* Merging into the core (due to mobile-first approach)|/2.100%|/2.May 11, 2012|/2.Released|
+|*DONE:* Project will be discontinued (since no longer separate project)|
+|Variant pour PHP|*DONE:* Migrate to WET v3.0|0%|2012-08-23|Released|
+|Variant pour SSI|*DONE:* Migrate to WET v3.0|0%|2012-08-23|Released|
+|Variant pour WordPress|*DONE:* Migrate to WET v3.0|0%|August 10, 2012|Released|
 
 h2. To be decided
 
@@ -134,7 +137,6 @@ h2. To be decided
 * Accessible CAPTCHA
 * Active link indicator
 * ASP variant
-* CLF 2.0 theme
 * CodeIgniter variant
 * Dot Net Nuke variant
 * General theme
