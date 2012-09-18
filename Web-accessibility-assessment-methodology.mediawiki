@@ -6,9 +6,6 @@ __TOC__
 
 ==Background==
 '''Project Lead:''' Paul Jackson ([[@pjackson28 | https://github.com/pjackson28]])
-* multi-line/paragraph description.
-
-===Rationale===
 
 ===Benefits===
 * Provides a common way for users to provide feedback 
@@ -24,23 +21,5 @@ __TOC__
 ==Implementation==
 Migrate the *.html files to the Web site's layout and design.
 
-==Development==
-* what do developers need to know?
-
 ==Known Issues==
-
-==Future==
-* what are the plans for this?
-** proposed changes
-** whats under-development
-** etc...
-
-==Version History==
-* description
-* link to project commit descriptions
-
-==Related Pages==
-* list of other pages inside wiki that are related to this article
-
-==References==
-* list of external links relevant to this article
+There are no known issues at this point in time.
