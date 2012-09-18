@@ -1,3 +1,5 @@
+<p align="right">[[français | Modifications proposées visant la mise à niveau de la version 2.x à la version 3.x]]</p>
+
 * Dynamically optimizing navigation and content of Web pages based upon screen size and device capabilities (mobile-first approach)
 * Leveraging native HTML5 features first wherever possible (with polyfill solutions to support browsers with insufficient HTML5 support)
 * All features will be compiled and minified in the core (no longer available as separate JS and CSS files)
