@@ -12,78 +12,85 @@
 h2. Amélioration de l’affichage
 
 |_.Projet|_.Modifications proposées|_.Réduction de la maintenance (estimation)|_.Date cible|_.État|
+|/2.Affichage de formules mathématiques et scientifiques|*DONE:* Returning to active status|/2.95%|/2.WET v3.0|/2.Performance issues need to be addressed.|
+|*DONE:* Will use MathJax, relying on MathJax CDN|
+|Barre de progression|Use HTML5 progress element with a 3rd party progress bar polyfill|80%|WET v3.0||
+|/2.Effet Lightbox|*DONE:* Returning to active status|/2.n/a|/2.WET v3.0|/2.|
+|Will use FancyBox|
+|/3.Mise en surbrillance de texte|*DONE:* Cutting out search form and merging highlighting based on query string into the core|/3.75%|/3.May 24, 2012|/3.In testing|
+|*DONE:* Adding HTML5 mark element on all highlighted words|
+|Investigate how to navigate between highlighted words|
 |/2.Modèle de page Web archivée|Passer à une solution uniquement CSS pour la barre rouge supérieure (top red bar) (c.-à-d. position : fixe).|/2.9 0%|/2.May 24, 2012|/2.À l’essai. Modification proposée pour une solution uniquement CSS es ten cours de révision.|
 |*FAIT :* Formulation (wording) et approche à mettre à jour en fonction du résultat des essais du GTEU.|
 |Prise en charge des graphiques|Use the new table parser|10 %|BOEW v3.0|Development in progress for the new table parser|
-|/2.Custom typography|Returning to active status|/2.TBD|/2.WET v3.1|/2.|
-|Will use WebFonts|
-|/2.CSS Grid System|*DONE:* Move entirely to media queries (no JS)|/2.20%|/2.April 30, 2012|/2.In testing|
+|Rayage du zèbre|Adding table column highlighting|0%|May 11, 2012|In testing. Table column highlighting not implemented yet.|
+|Suivi des modifications|Merge with search term highlighting (continues to use ins and del elements, and leverages navigation feature)|100%|WET v3.0||
+|/2.Système de grille CSS|*DONE:* Move entirely to media queries (no JS)|/2.20%|/2.April 30, 2012|/2.In testing|
 |*DONE:* Include mobile viewports|
-|/2.Lightbox effect|*DONE:* Returning to active status|/2.n/a|/2.WET v3.0|/2.|
-|Will use FancyBox|
-|/2.Mathematical/scientific formula display|*DONE:* Returning to active status|/2.95%|/2.WET v3.0|/2.Performance issues need to be addressed.|
-|*DONE:* Will use MathJax, relying on MathJax CDN|
-|Progress bar|Use HTML5 progress element with a 3rd party progress bar polyfill|80%|WET v3.0||
-|/3.Text highlighting|*DONE:* Cutting out search form and merging highlighting based on query string into the core|/3.75%|/3.May 24, 2012|/3.In testing|
-|*DONE:* Adding HTML5 mark element on all highlighted words|
-|Investigate how to navigate between highlighted words|
-|Tracked changes|Merge with search term highlighting (continues to use ins and del elements, and leverages navigation feature)|100%|WET v3.0||
-|Zebra striping|Adding table column highlighting|0%|May 11, 2012|In testing. Table column highlighting not implemented yet.|
+|/2.Typographie personnalisée|Returning to active status|/2.TBD|/2.WET v3.1|/2.|
+|Will use WebFonts|
 
-h2. Form interface features
+h2. Interface de formulaire
 
 |_.Projet|_.Modifications proposées|_.Réduction de la maintenance (estimation)|_.Date cible|_.État|
-|/2.Auto-complete for text input fields|Will use HTML5 input list + datalist with an autocomplete polyfill|/2.90%|/2.WET v3.0|/2.|
+|Amélioration de formulaire|PPDF (Progresive Form Field Disclosure) first release|TBD|WET v3.0|On hold|
+|/2.Amélioration de liste de case à cocher|Being merged into the core and CSS Grid System|/2.100%|/2.WET v3.0|/2.|
+|Project will be sunset|
+|Commande de barre coulissante|Will use HTML5 input type=”range” with slider polyfill|80%|WET v3.0||
+|/2.Boutons radio désélectionnables|Being merged into the core (need to investigate appropriate HTML5 attributes)|/2.100%|/2.WET v3.0|/2.|
+|Project will be sunset|
+|/2.Remplissage automatique des champs de saisie|Will use HTML5 input list + datalist with an autocomplete polyfill|/2.90%|/2.WET v3.0|/2.|
 |Will investigate dynamic lookups|
-|/2.Checkbox list enhancement|Being merged into the core and CSS Grid System|/2.100%|/2.WET v3.0|/2.|
-|Project will be sunset|
-|/2.Deselectable radio buttons|Being merged into the core (need to investigate appropriate HTML5 attributes)|/2.100%|/2.WET v3.0|/2.|
-|Project will be sunset|
-|Form enhancement|PPDF (Progresive Form Field Disclosure) first release|TBD|WET v3.0|On hold|
-|Form validation|*DONE:* Add mobile support|10%|June 25, 2012|In testing|
-|Slider control|Will use HTML5 input type=”range” with slider polyfill|80%|WET v3.0||
+|Validation des formulaires|*DONE:* Add mobile support|10%|June 25, 2012|In testing|
 
-h2. Information sharing
+h2. Amélioration d'interface
 
 |_.Projet|_.Modifications proposées|_.Réduction de la maintenance (estimation)|_.Date cible|_.État|
-|Feedback form |*DONE:* Add mobile support|n/a|June 25, 2012|In testing|
-|Rate this page project|Likely to return to active status|n/a|WET v3.0||
-|Share widget |*DONE:* Addressing outstanding issues|0%|June 4, 2012|In testing|
-|Web feeds widget |*DONE:* Enhance with Twitter support and EC weather support|0%|May 11, 2012|In testing|
-
-h2. Interface enhancement
-
-|_.Projet|_.Modifications proposées|_.Réduction de la maintenance (estimation)|_.Date cible|_.État|
-|Calendar interface - Date picker|Using HTML5 input type=”date/datetime/month/week/time/datetime-local” with a datepicker polyfill as well as providing a GUI calendar mechanism|TBD|WET v3.0||
-|Calendar interface - Events calendar|No changes necessary|0%|WET v3.0||
-|/2.Coda slider|Merging into Tabbed interface|/2.100%|/2.WET v3.0|/2.|
+|Amélioration des tableaux|TBD|TBD|WET v3.0||
+|Bo&icirc;tes de dialogue|Use HTML5 dialog element with dialog polyfill|TBD|WET v3.0||
+|Contenu affichable masquable|Will HTML5 details + summary with an expand/hide polyfill|80%|WET v3.0||
+|Contenu filtrable|No changes necessary|n/a|WET v3.1||
+|/2.Coulisse Coda|Merging into Tabbed interface|/2.100%|/2.WET v3.0|/2.|
 |Project will be discontinued|
-|Dialog box enhancement|Use HTML5 dialog element with dialog polyfill|TBD|WET v3.0||
-|Expandable/collapsible content|Will HTML5 details + summary with an expand/hide polyfill|80%|WET v3.0||
-|Filterable content|No changes necessary|n/a|WET v3.1||
-|/4.Geomap|Update to latest version of OpenLayers|/4.TBD|/4.WET v3.0|/4.|
+|/4.Géocarte|Update to latest version of OpenLayers|/4.TBD|/4.WET v3.0|/4.|
 |Reduce dependency on YUI|
 |Need to push fixes to OpenLayers rather than maintaining in plugin|
 |Deal with keyboard navigation (e.g., what about data points)|
-|/2.Multimedia player|Will use HTM5 video + source + track + menu with Flash fallback|/2.70%|/2.WET v3.0|/2.|
+|Interface du calendrier - Calendrier d'événements|No changes necessary|0%|WET v3.0||
+|Interface du calendrier - Sélecteur de date|Using HTML5 input type=”date/datetime/month/week/time/datetime-local” with a datepicker polyfill as well as providing a GUI calendar mechanism|TBD|WET v3.0||
+|/2.Lecteur multimédia|Will use HTM5 video + source + track + menu with Flash fallback|/2.70%|/2.WET v3.0|/2.|
 |*DONE:* Removing Silverlight support|
 |/2.Panorama|Merging into Tabbed interface|/2.100%|/2.WET v3.0|/2.|
 |Project will be discontinued|
-|Table enhancement|TBD|TBD|WET v3.0||
 
-h2. Navigation enhancement
+h2. Amélioration de navigation
 
 |_.Projet|_.Modifications proposées|_.Réduction de la maintenance (estimation)|_.Date cible|_.État|
-|Accessible footnotes |Adding smart return links (returns to point of origin in multiple reference footnotes)|0%|WET v3.0||
-|Floating toolbar|No changes necessary|0%|WET v3.0||
-|/2.Menu bar|*DONE:* Adding mobile support.|/2.50%|/2.May 11, 2012|/2.In testing. HTML5 elements not implemented yet (may not be needed).|
+|Barre d'outils flottante|No changes necessary|0%|WET v3.0||
+|/2.Barre de menu|*DONE:* Adding mobile support.|/2.50%|/2.May 11, 2012|/2.In testing. HTML5 elements not implemented yet (may not be needed).|
 |*DONE:* Support for Horizontal sub-menu dropped|
-|Open new window/tab|Project will be discontinued|100%|WET v3.0||
-|Slide out tab widget|No changes necessary|0%|WET v3.0||
-|/2.Tabbed interface|*DONE:* Adding mobile support.|/2.0%|/2.May 11, 2012|/2.In testing. Coda slider and Panorama not merged in yet.|
+|/2.Interface à onglets|*DONE:* Adding mobile support.|/2.0%|/2.May 11, 2012|/2.In testing. Coda slider and Panorama not merged in yet.|
 |Merging in Coda slider and Panorama|
+|Notes de bas de page accessibles|Adding smart return links (returns to point of origin in multiple reference footnotes)|0%|WET v3.0||
+|Nouveau fenêtre/onglet|Project will be discontinued|100%|WET v3.0||
+|Onglet coulissant|No changes necessary|0%|WET v3.0||
 
-h2. Personalisation
+h2. Gestion Web
+
+|_.Projet|_.Modifications proposées|_.Réduction de la maintenance (estimation)|_.Date cible|_.État|
+|Guide de style du GC|No changes necessary|0%|WET v3.0||
+|Méthodologie d’évaluation sur l’accessibilité des sites Web|No changes necessary|0%|WET v3.0||
+|Répartition des responsabilités d'accessibilité|0%|Updating with new content|WET v3.0||
+
+h2. Mise en commun de l'information
+
+|_.Projet|_.Modifications proposées|_.Réduction de la maintenance (estimation)|_.Date cible|_.État|
+|&Eacute;valuer cette page|Likely to return to active status|n/a|WET v3.0||
+|Feuille de réponse |*DONE:* Add mobile support|n/a|June 25, 2012|In testing|
+|Gadget de partage|*DONE:* Addressing outstanding issues|0%|June 4, 2012|In testing|
+|Gadget des fils de syndication|*DONE:* Enhance with Twitter support and EC weather support|0%|May 11, 2012|In testing|
+
+h2. Personnalisation
 
 |_.Projet|_.Modifications proposées|_.Réduction de la maintenance (estimation)|_.Date cible|_.État|
 |/2.Customizable interface|Returning to active status|/2.40%|/2.WET v3.1|/2.|
@@ -92,36 +99,30 @@ h2. Personalisation
 |/2.Style switcher|Merging into Customizable interface|/2.100%|/2.WET v3.1|/2.|
 |Project will be discontinued|
 
-h2. Utility
+h2. Utilité
 
 |_.Projet|_.Modifications proposées|_.Réduction de la maintenance (estimation)|_.Date cible|_.État|
-|Language selector project|No changes necessary|0%|WET v3.0||
-|Optimal content examples|Will add more examples|0%|WET v3.0||
-|Optimal content development tools|Automated tool for complex table validity|n/a|WET v3.0|On hold until the release of the table parser|
-|Session timeout|No changes necessary|0%|WET v3.0||
+|Exemples optimaux de contenu|Will add more examples|0%|WET v3.0||
+|Expiration de la session|No changes necessary|0%|WET v3.0||
+|Outils de développement de contenu optimal|Automated tool for complex table validity|n/a|WET v3.0|On hold until the release of the table parser|
+|Sélecteur de langue|No changes necessary|0%|WET v3.0||
 
-h2. Web management
-
-|_.Projet|_.Modifications proposées|_.Réduction de la maintenance (estimation)|_.Date cible|_.État|
-|Accessibility responsibility breakdown|0%|Updating with new content|WET v3.0||
-|GC style guide|No changes necessary|0%|WET v3.0||
-|Web accessibility assessment methodology|No changes necessary|0%|WET v3.0||
-
-h2. WET themes
+h2. Thèmes de la BOEW
 
 |_.Projet|_.Modifications proposées|_.Réduction de la maintenance (estimation)|_.Date cible|_.État|
-|GC intranet theme|*DONE:* Adding mobile-specific layout and design|0%|June 26, 2012||
-|GC Web Usability theme|*DONE:* Adding mobile-specific layout and design|0%|May 11, 2012|In testing|
+|Thème de la facilité d'emploi Web GC|*DONE:* Adding mobile-specific layout and design|0%|May 11, 2012|In testing|
+|Thème d'intranet de la facilité d'emploi Web GC|*DONE:* Adding mobile-specific layout and design|0%|June 26, 2012||
+|Thème de la NSI 2.0||0%|||
 
-h2. Framework variants
+h2. Variants
 
 |_.Projet|_.Modifications proposées|_.Réduction de la maintenance (estimation)|_.Date cible|_.État|
-|.NET variant|Adding mobile-specific layout and design|0%|WET v3.0||
-|Drupal variant|*DONE:* Migrate to new framework.|0%|July 3, 2012||
-|/2.Mobile device variant|*DONE:* Merging into the core (due to mobile-first approach)|/2.100%|/2.May 11, 2012|/2.In testing|
+|Variant pour .NET|Adding mobile-specific layout and design|0%|WET v3.0||
+|Variant pour Drupal|*DONE:* Migrate to new framework.|0%|July 3, 2012||
+|/2.Variants pour les appareils mobiles|*DONE:* Merging into the core (due to mobile-first approach)|/2.100%|/2.May 11, 2012|/2.In testing|
 |*DONE:* Project will be discontinued|
-|PHP variant|No changes necessary|0%|WET v3.0||
-|SSI variant|No changes necessary|0%|WET v3.0||
+|Variant pour PHP|No changes necessary|0%|WET v3.0||
+|Variant pour SSI|No changes necessary|0%|WET v3.0||
 
 h2. To be decided
 
