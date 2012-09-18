@@ -3,10 +3,6 @@
 ==Background==
 '''Project Lead:''' Mario Bonito ([[@masterbee | https://github.com/masterbee]])
 
-<pre style="color:red">
-Some content from [[here | http://wet-boew.github.com/wet-boew/demos/webfeeds/webfeeds-eng.html ]] put below.  Please review and edit and include examples below.
-</pre>
-
 ===Purpose===
 The purpose of this feature is to provides a widget for aggregating and displaying the entries from one or more Web feeds on a Web page. Supported Web feed formats are Atom, RSS, and Media RSS. The widget can also display Twitter feeds as well as weather information from Environment Canada.
 
@@ -26,10 +22,6 @@ The purpose of this feature is to provides a widget for aggregating and displayi
 ===Recommended usage===
 * Promoting and sharing information from Web feeds on a Web page 
 
-=== 3rd party software used by this component ===
-* [[Google Feed API | http://code.google.com/apis/feed/]] - [[Terms of Service | http://code.google.com/apis/feed/terms.html]]
-* [[jQuery Timers | http://plugins.jquery.com/project/timers]] - [[WTFPL license | http://sam.zoy.org/wtfpl]]
-
 ==Implementation==
 
 ===Getting Started===
@@ -40,9 +32,6 @@ The purpose of this feature is to provides a widget for aggregating and displayi
 # For every feed source to display add a list element containing a link to the feed: <pre><li><a href="http://canada.gc.ca/sample.atom">Sample Atom Feed</a></pre>
 
 ===Example Code===
-
-The working examples are located [[here | http://wet-boew.github.com/wet-boew/demos/webfeeds/webfeeds-eng.html]].
-
 <pre>
 <div class="wet-boew-webwidget limit-5 span-4"><div class="widget-container">
 	<section>
@@ -61,25 +50,25 @@ The web feeds widget accept the following parameter: limit
 ====Limit Parameter/Option====
 Each feed widget can specify a limit of element to display. To use this parameter add a class to the parent element (the div with the "wet-boew-webwidget" class) that start with "limit" followed by a dash then followed by the number of elements to limit the feed too. For a 5 items limit, use the following class : <code>class="limit-5"</code>. If no class is provided then no limit is set.
 
+==Examples==
+* [http://wet-boew.github.com/wet-boew/demos/webfeeds/webfeeds-eng.html English examples]
+* [http://wet-boew.github.com/wet-boew/demos/webfeeds/webfeeds-fra.html French examples]
+
 ==Development==
-* what do developers need to know?
+The Web feeds widget is dependent upon [[Google Feed API | http://code.google.com/apis/feed/]] ([[Terms of Service | http://code.google.com/apis/feed/terms.html]]).
+
+The code for the Web feeds widget is located in several places within the '''source''' folder of WET:
+* [[js/workers/webwidget.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/workers/webwidget.js]] - contains the JavaScript code for the Web feeds widget
+* [[js/sass/webwidget.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/webwidget.scss]] - contains the CSS for the Web feeds widget
+* [[js/images/webfeeds/ | https://github.com/wet-boew/wet-boew/blob/master/src/js/images/webfeeds/]] - contains the images for the Web feeds widget
 
 ==Known Issues==
 * Default refresh period is set to 5 minutes which could create a noticeable delay before the widget posts a Web feed update 
 * Potential for slowdowns when there is a lot of traffic on the server 
 
-==Future==
-* what are the plans for this?
-** proposed changes
-** whats under-development
-** etc...
-
 ==Version History==
-* description
-* link to project commit descriptions
-
-==Related Pages==
-* list of other pages inside wiki that are related to this article
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/workers/webwidget.js Webwidget.js] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/webwidget.scss Webwidget.scss] 
 
 ==References==
-* list of external links relevant to this article
+* [[Google Feed API | http://code.google.com/apis/feed/]]
