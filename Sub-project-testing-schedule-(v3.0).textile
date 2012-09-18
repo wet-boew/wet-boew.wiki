@@ -1,3 +1,5 @@
+<p align="right">[[français | Calendrier d'essai des sous projets (v3.0)]]</p>
+
 p. Starting dates for core working group testing of the WET v3.0 sub-projects.
 
 |_.Date|_.Projects|
