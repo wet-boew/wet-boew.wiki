@@ -3,7 +3,6 @@
 These are the various variants of WET.
 
 ==Current variants==
-* .NET variant
 * [https://github.com/wet-boew/wet-boew-drupal/wiki Drupal variant]
 * [[PHP variant]]
 * [[SSI variant]]
