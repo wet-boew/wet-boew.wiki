@@ -48,11 +48,8 @@ The text highlighting component highlights any text within a pre-defined area th
 
 ==Development==
 The code for text highlighting is located in several places within the '''source''' folder of WET:
-* [[js/workers/texthighlight.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/workers/texthighlight.js]] - contains the JavaScript for text highlighting
-* [[js/sass/texthighlight.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/texthighlight.scss]] - contains the css for text highlighting
-* [[js/dependencies/validate.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/validate.js]] - main jQuery Validation plugin script file
-* [[js/dependencies/validateAdditional.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/validateAdditional.js]] - additional validation methods for jQuery Validation
-* [[js/i18n/formvalid/ | https://github.com/wet-boew/wet-boew/tree/master/src/js/i18n/formvalid]] - internationalization files for jQuery Validation]]
+* [[js/workers/texthighlight.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/workers/texthighlight.js]] - contains the JavaScript code for text highlighting
+* [[js/sass/texthighlight.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/texthighlight.scss]] - contains the CSS for text highlighting
 
 ==Known Issues==
 * Does not help the user to reach the highlighted words
