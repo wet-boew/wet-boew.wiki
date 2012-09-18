@@ -1,4 +1,4 @@
-<p align="right">[[français | Projets d'externe qui sont utilisés dans la BOEW]]</p>
+<p align="right">[[français | Projets externes utilisés par la BOEW]]</p>
 
 ##Build
 - [Ant](http://ant.apache.org)
