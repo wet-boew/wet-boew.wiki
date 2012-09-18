@@ -10,9 +10,7 @@ All components related to WET are available below.
 * [[Charts and graphs | Charts and Graphs]] - Dynamically generates charts from table data
 * [[Events calendar (Calendar interface) | Calendar/Events Interface]] - This feature dynamically generates a calendar interface for navigating a list of events
 * [[Feedback form | Feedback Form]] - This component allows users to submit feedback for a specific Web page or the Web site in general.
-* [[Form Enhancement]] - 
 * [[Form validation | Form Validation]] - This component provides generic validation and error message handling for Web forms.
-* [[Geomap]] - This feature adds a Web map to your page through a simple wrapper.
 * [[Light Box]] - Light box helps you build a photo gallery on a web page.
 * [[Menu bar | Menu Bar]] - This component provides an interactive menu bar with optional mega menu sub-menus.
 * [[Multimedia Player]] - This feature provides a multimedia player for embedding accessible video and audio into web pages.
@@ -26,6 +24,8 @@ All components related to WET are available below.
 
 ===Components in Development===
 * [[Filterable Content]] - Coming in WET 3.1
+* [[Form Enhancement]] - 
+* [[Geomap]] - This feature adds a Web map to your page through a simple wrapper.
 * '''Rate This Page''' - 
 * [[Tracked Changes]] - Coming soon
 
