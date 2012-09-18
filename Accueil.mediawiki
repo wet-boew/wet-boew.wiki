@@ -1,4 +1,4 @@
-<p class="right">''[[Home | English]]''</p>
+<p align="right">''[[Home | english]]''</p>
 Bienvenue au Wiki de la Boîte à outils de l'expérience Web (BOEW).
 __TOC__
 ==Aperçu==
@@ -37,7 +37,7 @@ Si vous désirez créer ou modifier de la documentation existante, SVP consultez
 ===Référence===
 * [[Cadre fondamental]]
 * [[Thèmes]]
-* [[Componsantes]]
+* [[Componsants]]
 * [[Correctifs]]
 * [[Variantes]]
 * [[Projets externes utilisés par la BOEW]]
