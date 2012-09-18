@@ -1,4 +1,4 @@
-<p class="right">''[[Sous-projets | français]]''</p>
+<p class="right">''[[Composants | français]]''</p>
 ==Overview==
 A WET component provides various types of functionality useful to a website and provided by calling the function in the class attribute of an HTML tag.
 
