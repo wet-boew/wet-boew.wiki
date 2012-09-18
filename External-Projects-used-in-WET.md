@@ -1,3 +1,5 @@
+<p align="right">[[français | Projets d'externe qui sont utilisés dans la BOEW]]</p>
+
 ##Build
 - [Ant](http://ant.apache.org)
 - [Ant Contrib](https://github.com/srstclair/ant-contrib)
