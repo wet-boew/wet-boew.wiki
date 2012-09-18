@@ -1,0 +1,37 @@
+<p class="right">''[[Components | english]]''</p>
+
+==Overview==
+A WET component provides various types of functionality useful to a website and provided by calling the function in the class attribute of an HTML tag.
+
+==Components==
+All components related to WET are available below.
+
+===Current Components===
+* [[Barre de menu]] - Fournit une barre de menu avec des sous-menus facultatifs en forme de mégamenus. 
+* [[Calendrier d'événements (interface du calendrier)]] - Permet de produire de façon dynamique une interface de calendrier pour parcourir une liste d'événements 
+* [[Expiration de la session]] - Aide les propriétaires d'actifs Web à configurer leurs actifs avec une fonction « Expiration de la session ». 
+* [[Feuille de réponse]] - Permet aux utilisateurs de présenter leurs commentaires relativement à une page Web en particulier ou au site Web en général. 
+* [[Gadget de partage]] - Aide à partager le contenu Web dans divers résaux sociaux. 
+* [[Gadget des fils de syndication]] - Regroupe et affiche des données d'un ou plusieurs fils de syndication. 
+* [[Interface à onglets]] - Convertit de façon dynamique plusieurs sections de contenu en une interface à onglets.  
+* [[Lecteur multimédia]] - Offre un lecteur multimédia qui permet d’intégrer dans des pages Web des fichiers vidéo et audio accessibles.
+* [[Lightbox]] - Aide à construire galerie de photos à partir de photos sur une page Web.
+* [[Notes de bas de page accessibles]] - Met en place une méthode cohérente et facile d’accès pour répertorier les notes de bas de page dans l’ensemble des sites Web.
+* [[Onglet coulissant]] - Affiche un onglet au bord de la zone de contenu avec la capacité de glisser pour afficher le contenu. 
+* [[Prettify (code source)]] - Mise en surbrillance de syntaxe des extraits de code source dans une page html en utilisant google-code-prettify.
+* [[Rayage du zèbre]] - Permet l’ajout du rayage du zèbre aux listes et aux tableaux en colorant un élément de liste et une rangée de tableau sur deux.
+* [[Représentations graphiques]] - Produit de façon dynamique des graphiques à l’aide des données figurant dans un tableau.
+* [[Validation des formulaires]] - Fournit la validation générique et le soutien de message d'erreur générique pour les formulaires Web. 
+
+===Components in Development===
+* [[Amélioration des formulaires]] - 
+* [[Contenu filtrable]] - Version 3.1 de la BOEW
+* '''&Eacute;valuer cette page''' - 
+* [[Géocarte]] - Ajoute une carte Web à votre page au moyen d’un simple adaptateur.
+* [[Suivi des modifications]] - Version 3.1 de la BOEW
+
+===Components in Previous Versions===
+* '''Amélioration de liste de case à cocher''' - Merged into the core and CSS grids system
+* '''Coulisse Coda''' - Merged into tabbed interface
+* '''Interface personnalisable'''
+* '''Panorama''' - Merged into tabbed interface
