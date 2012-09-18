@@ -1,5 +1,7 @@
 <p align="right">[[Core framework | english]]</p>
 
+'''Needs translation'''
+
 The Core Framework binds the themes, components and other functionalities together into a seamless tool-kit  that promotes <br/>accessibility, usability and a mobile concious design.
 
 ==Overview==
