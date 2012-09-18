@@ -12,7 +12,7 @@
 h2. Amélioration de l’affichage
 
 |_.Projet|_.Modifications proposées|_.Réduction de la maintenance (estimation)|_.Date cible|_.État|
-|/2.Affichage de formules mathématiques et scientifiques|*DONE:* Returning to active status|/2.95%|/2.September 10, 2012|/2.In testing|
+|/2.Affichage de formules mathématiques et scientifiques|*DONE:* Returning to active status|/2.95%|/2.September 10, 2012|/2.Released|
 |*DONE:* Will use MathJax, relying on MathJax CDN|
 |Barre de progression|*DONE:* Use HTML5 progress element with a 3rd party progress bar polyfill|80%|August 17, 2012|Released|
 |/2.Effet Lightbox|*DONE:* Returning to active status|/2.n/a|/2.July 26, 2012|/2. Released|
