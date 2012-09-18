@@ -1,4 +1,4 @@
-<p class="right">''[[Variants| english]]''</p>
+<p align="right">''[[Variants| english]]''</p>
 ==Vue d'ensemble==
 Voice les variants divers de la BOEW.
 
