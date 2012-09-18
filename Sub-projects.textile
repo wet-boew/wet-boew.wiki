@@ -40,11 +40,11 @@ h2. Plugins and widgets
 h2. HTML5 polyfills
 
 |_.Sub project|_.Lead(s)|
-|Auto-complete for text input fields (input list + datalist polyfill)|"@ericpoirier":https://github.com/ericpoirier|
+|[[Auto-complete for text input fields (input list + datalist polyfill)]]|"@ericpoirier":https://github.com/ericpoirier|
 |[[Date picker (input type='date' polyfill, Calendar interface)]]|"@berubs":https://github.com/berubs|
 |[[Custom typography]]||
 |[[Dialog box]]|"@charlesmorin":https://github.com/charlesmorin|
-|Expandable/collapsible content (details/summary polyfill)|"@canasa":https://github.com/canasa|
+|[[Expandable/collapsible content (details/summary polyfill)]]|"@canasa":https://github.com/canasa|
 |[[Geo-targeting (Geolocation API polyfill)]]|"@cranepr":https://github.com/cranepr|
 |[[Mathematical/Scientific formula display (MathML polyfill)]]|"@thomasgohard":https://github.com/thomasgohard|
 |[[Progress bar (progress polyfill)]]|"@laurentgoderre":https://github.com/laurentgoderre|
