@@ -1,4 +1,4 @@
-<p class="right">''[[| français]]''</p>
+<p class="right">''[[Thèmes| français]]''</p>
 ==Overview==
 There are currently three themes available in WET.
 
