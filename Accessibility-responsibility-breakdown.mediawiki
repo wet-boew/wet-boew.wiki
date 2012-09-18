@@ -8,8 +8,6 @@ __TOC__
 '''Project Lead:''' Denis Boudreau ([[@dboudreau | https://github.com/dboudreau]])
 * multi-line/paragraph description.
 
-===Rationale===
-
 ===Benefits===
 * Helps to identify the accessibility responsibilities for each role in the Web production chain
 * Provides a tabbed-based interface for quickly focusing on the relevant role in the Web production chain
@@ -20,31 +18,12 @@ __TOC__
 ===Recommended usage===
 * Identifying the accessibility responsibilities for each part of the Web production chain 
 
-===3rd party software distributed with this feature===
-* [http://accessibiliteweb.com/fr/accessibilite/repartitions/wcag-2-0.html Coopérative AccessibilitéWeb articles] - [https://github.com/wet-boew/wet-boew/wiki/Accessibility-Responsibility-Breakdown---Web-Experience-Toolkit-(WET)---Terms-and-Conditions-of-Use MIT license]
-
 ==Implementation==
 Migrate the *.html files to the Web site's layout and design.
 
 ==Development==
-* what do developers need to know?
+Accessibility responsibility breakdown is dependent upon [http://accessibiliteweb.com/fr/accessibilite/repartitions/wcag-2-0.html Coopérative AccessibilitéWeb articles] ([https://github.com/wet-boew/wet-boew/wiki/Accessibility-Responsibility-Breakdown---Web-Experience-Toolkit-(WET)---Terms-and-Conditions-of-Use MIT license]).
 
 ==Known Issues==
 * Certain Web production chains may use different terminology
 * Certain Web production chains may divide up roles and responsibilities differently
-
-==Future==
-* what are the plans for this?
-** proposed changes
-** whats under-development
-** etc...
-
-==Version History==
-* description
-* link to project commit descriptions
-
-==Related Pages==
-* list of other pages inside wiki that are related to this article
-
-==References==
-* list of external links relevant to this article
