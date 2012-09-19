@@ -33,7 +33,7 @@ Si vous désirez créer ou modifier de la documentation existante, SVP consultez
 * [[Comment démarrer avec la BOEW]]
 ** [[Using Github for WET]]
 ** [[Implementing WET]]
-** [[Developing for WET]]
+** [[Développer pour la BOEW]]
 ===Référence===
 * [[Cadre fondamental]]
 * [[Thèmes]]
