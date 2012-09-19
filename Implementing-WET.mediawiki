@@ -131,6 +131,6 @@ WET 3.0 uses polyfills, which are essentially a way to automatically properly di
 WET v3.0 requires .inc to be mapped to the text/html MIME type in the server configuration for some servers to be able to support AJAXing in the the mega menu (which is done by default with WET v3.0). For example,  IIS 5 renders the MegaMenu correctly (drop-downs, down-arrow image, etc.), while IIS 7.5 does not.
 
 ==Related Pages==
-*[[Getting Started with WET | https://github.com/wet-boew/wet-boew/wiki/Getting-Started-with-WET]]<br/>
-*[[Developing for WET | https://github.com/wet-boew/wet-boew/wiki/Developing-for-WET]]<br/>
-*[[Using Github for WET | https://github.com/wet-boew/wet-boew/wiki/Using-Github-for-WET]]<br/>
+*[[Getting Started with WET]]
+*[[Developing for WET]]
+*[[Using Github for WET]]
