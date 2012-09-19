@@ -1,6 +1,6 @@
 <p align="right">[Developing for WET | english]</p>
 
-## Lignes directrices pour les contributeurs - Boîte à outils de l’expérience Web (BOEW) 
+==Lignes directrices pour les contributeurs - Boîte à outils de l’expérience Web (BOEW)==
 
 * Les demandes de retrait sont les bienvenues. Assurez-vous d'apporter les changements dans la dernière version du code et de limiter le champ de validation (commit range) seulement aux fichiers que vous aviez l’intention de modifier (pour éviter les conflits).
 * Les nouvelles composantes devraient être ajoutées dans un branchement de type feature-* (p. ex., feature-lightbox). 
