@@ -20,6 +20,8 @@
 * Fureteurs pris en charge (cet élément devrait faire l’objet d’une vérification)&#160;:
 ** [http://yuilibrary.com/yui/docs/tutorials/gbs/ Browser test baseline - YUI Graded Browser Support] (sauf Internet Explorer 6)
 
+'''Needs translation'''
+
 ==Folders Structure==
 '''root''' - The most important file to note in the root is the build.xml file.  This is what you will run to build the project. See [Building WET](#buildwet).
 
@@ -254,5 +256,5 @@ At this point, your theme folder should have the following files and folders in 
 
 ==Pages connexes==
 *[[Comment démarrer avec la BOEW]]
-*[[Using Github for WET | https://github.com/wet-boew/wet-boew/wiki/Using-Github-for-WET]]<br/>
-*[[Implementing WET | https://github.com/wet-boew/wet-boew/wiki/Implementing-WET]]<br/>
+*[[Using Github for WET]]
+*[[Implementing WET]]
