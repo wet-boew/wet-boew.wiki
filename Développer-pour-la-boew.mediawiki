@@ -1,4 +1,4 @@
-<p align="right">[Developing for WET | english]</p>
+<p align="right">[[Developing for WET | english]]</p>
 
 ==Lignes directrices pour les contributeurs - Boîte à outils de l’expérience Web (BOEW)==
 
