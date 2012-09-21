@@ -90,5 +90,5 @@ Footnote 1 - Nielsen, Jakob. Alertbox: Mega dropdown menus. Useit.com, Jakob Nie
 
 ===Related documentation===
 
-[[GC-Web-Usability-theme | GC Web Usability theme]]
-[[ Vertical-menu | Vertical menu ]]
+* [[GC-Web-Usability-theme | GC Web Usability theme]]
+* [[ Vertical-menu | Vertical menu ]]
