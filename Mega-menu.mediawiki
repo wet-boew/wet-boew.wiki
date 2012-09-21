@@ -10,6 +10,8 @@ The GC Web Usability theme was developed to comply with the Standard on Web Usab
 
 Mega menus are usually displayed as large panels divided into groups of navigation options structured through layout, typography, and (sometimes) images. All options are visible at once without scrolling. Secondary navigation is presented in large, structured menus that are triggered by users in relation to primary menu items. 
 
+[http://wet-boew.github.com/wet-boew/demos/menubar/megamenu-eng.html Working example of the mega menu]
+
 ===Benefits===
 * Allows users to develop a complete mental model of a site very quickly.
 * Allows users to navigate throughout the site without requiring multiple page loads. 
@@ -21,9 +23,6 @@ Mega menus are usually displayed as large panels divided into groups of navigati
 * Groups most of the navigation after the content area 
 * Validates to HTML5 and is XML conformant
 
-===Known Issues===
-* CSS styling will not be entirely consistent across all browsers since many of them will interpret CSS syntax differently. 
-
 ===Use When===
 *You can represent the scope of content that is in each section in a single menu. 
 *Users need to be able to quickly review the full breadth of content available on a site. 
@@ -32,6 +31,9 @@ Mega menus are usually displayed as large panels divided into groups of navigati
 
 ====Do Not Use When====
 * Don't use a mega menu for sites unless they have sufficient content to warrant one.  
+
+===Known Issues===
+* CSS styling will not be entirely consistent across all browsers since many of them will interpret CSS syntax differently. 
 
 ===Recommended usage===
 If used, mega menus must supplement existing navigation options. A mega menu shouldn’t provide different information or functionality from what is available on the landing page associated with the menu item that triggered it. This is necessary because mega menus may not be available to users using some technologies (such as touch-based interfaces). Even in a pointer-based interface, users may select menu items without waiting for the menu to appear (or even knowing that a menu might appear).
