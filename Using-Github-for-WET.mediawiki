@@ -2,7 +2,7 @@
 
 In order to contribute to the WET project, you will have to use Git to commit your changes.  The following is a explanation on using Git for this purpose.  The image below is an illustration of the process you will take when contributing to wet-boew.
 
-[[https://github.com/MaddyDaigle/Wiki_Images/raw/master/git_explain.JPG|right|frame|alt=Commiting your work to the wet-boew repository.]]
+[[https://github.com/MaddyDaigle/Wiki_Images/raw/master/git_explain.JPG|right|frame|alt=In order to add your work to the wet-boew/wet-boew repository, there are a set of steps to follow. Step 1: Fork from the original repository. Step 2: Clone your forked repository to your local machine. Step 3: Create a branch. Step 4: Update your files. Step 5: Merge your changes with your master branch. Step 6: Add and commit your changes. Step 7: Push your changes onto your forked repository on GitHub. Step 8: Send a pull request to wet-boew/wet-boew. Step 9: The pull request is accepted.]]
 
 ==Software Requirements==
 
