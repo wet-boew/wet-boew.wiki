@@ -8,9 +8,7 @@ __TOC__
 ===Description===
 The GC Web Usability theme was developed to comply with the Standard on Web Usability. The Mega menu is included by default in this theme.
 
-Mega menus are usually displayed as large panels divided into groups of navigation options structured through layout, typography, and (sometimes) images. All options are visible at once without scrolling.
-
-Secondary navigation is presented in large, structured menus that are triggered by users in relation to primary menu items. 
+Mega menus are usually displayed as large panels divided into groups of navigation options structured through layout, typography, and (sometimes) images. All options are visible at once without scrolling. Secondary navigation is presented in large, structured menus that are triggered by users in relation to primary menu items. 
 
 ===Benefits===
 * Allows users to develop a complete mental model of a site very quickly.
