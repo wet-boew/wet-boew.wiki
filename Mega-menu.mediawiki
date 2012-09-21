@@ -21,10 +21,10 @@ Mega menus are usually displayed as large panels divided into groups of navigati
 * Groups most of the navigation after the content area 
 * Validates to HTML5 and is XML conformant
 
-==Known Issues==
+===Known Issues===
 * CSS styling will not be entirely consistent across all browsers since many of them will interpret CSS syntax differently. 
 
-====Use When====
+===Use When===
 *You can represent the scope of content that is in each section in a single menu. 
 *Users need to be able to quickly review the full breadth of content available on a site. 
 *Top tasks are two or three (or more) levels deep in the site's hierarchy. 
