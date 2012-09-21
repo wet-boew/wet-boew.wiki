@@ -1,0 +1,54 @@
+<p align="right">''[[ archivee | français]]''</p>
+
+__TOC__
+
+==Overview==
+'''Project lead:''' Paul Jackson ([[@pjackson28 | https://github.com/pjackson28]])
+
+The Standard on Web Usability requires an archived content notice to clearly inform users that the Web page has been archived on the Web.
+
+===Description===
+The archiving approach helps users identify Web pages that have been archived online. 
+
+[http://wet-boew.github.com/wet-boew/demos/archived/archived-eng.html Working example of an archived Web page]
+
+===Benefits===
+* This approach has been usability tested with users. 
+* Complies to Section 6.1.5 of the Standard on Web Usability.
+* Helps users identify identify that content is archived when coming to the site from a search engine by including the the word "ARCHIVED" in the page title (the H1 and <title> element); 
+* Broader use of this pattern across the Government of Canada will allow users to learn to identify archived content on any Government of Canada site. 
+* Provides a link to the content that replaces this content, if there is any.
+* Helps users identify identify that content is archived when they arrive at an anchored link and not at the top of the page by including a progressive enhancement that indicates that the Web page is archived when the user scrolls the page. 
+
+
+===Use When===
+This approach is mandatory for Government of Canada Web pages that have been archived online. 
+
+A Web page can be archived online if it is:
+** maintained for reference, research or recordkeeping purposes; 
+** will not be altered or updated after the date of archiving; and 
+**stored in a digital repository. 
+
+Examples include; a new policy that has replaced an old policy, older versions of reports, events that have happened in the past (such as conferences).
+
+===Do Not Use When===
+* The Web page includes current content. 
+* In place of removing redundant, outdated and trivial content (ROT). 
+* As an excuse not to make Web pages compliant to the new Standard on Web Accessibility (WCAG 2.0). 
+
+===Known Issues===
+* The solution described in the [http://www.tbs-sct.gc.ca/ws-nw/wa-aw/wa-aw-guid-eng.asp Guidance on Implementing the Standard on Web Accessibility] has not been updated with the tested approach.
+
+===Recommended usage===
+
+For archived non-HTML pages, (e.g. PDFs), include the following:
+* An interstitial page that indicates the document that you are about to view has been archived. 
+* If you can modify the non-HTML document, also include the following: 
+* Archived notification box; 
+* "ARCHIVED" in the title; and, 
+* ARCHIVED in the link. 
+
+===Related documentation===
+
+* [[GC-Web-Usability-theme | GC Web Usability theme]]
+
