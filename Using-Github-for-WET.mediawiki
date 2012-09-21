@@ -29,7 +29,7 @@ Forking is copying an existing repository to another repository under your user 
 * Click on the "Fork" button on the top right. 
 ** This will create a copy of the repository on the Git website. This repository is under your user name and does not modify the original wet-boew repository if changes are made to it.
 ** Notice how the repository you forked was called wet-boew/wet-boew? Your repository is called "yourusername"/wet-boew. The following image shows an example.
-[[https://github.com/MaddyDaigle/Wiki_Images/raw/master/git-forkrepo.JPG|right|frame|alt=Your repository will mention where it is forked from.]]
+[[https://github.com/MaddyDaigle/Wiki_Images/raw/master/git-forkrepo.JPG|right|frame|alt=Your repository on Git Hub will mention where it is forked from at the top of the page.]]
 * Clone the project on your local machine to work on the project.  This will copy all the files folders to your local machine.
 
 <code>$ git clone https://github.com/"yourusername"/wet-boew.git</code>
@@ -48,7 +48,7 @@ It is important to point back to the original wet-boew repository by adding a ne
 
 <code>$ git remote add upstream git://github.com/wet-boew/wet-boew.git</code>
 
-[[https://github.com/MaddyDaigle/Wiki_Images/raw/master/git-remotes.JPG|right|frame|alt=A remote is a pointer to a repository on GitHub.]]
+[[https://github.com/MaddyDaigle/Wiki_Images/raw/master/git-remotes.JPG|right|frame|alt=A remote is a pointer to a repository on GitHub. In this case, you will have a remote to your forked repository and a remote to the original wet-boew repository.]]
 
 Get all of the changes to the WET repository and add them to your local machine using fetch and merge.  The pull command does just that; it fetches the files and folders in the original wet-boew repository and attempts to merge it with the copy on your computer.  You may have to fix any merge conflicts if they appear.
 
@@ -112,7 +112,7 @@ Remember that this push will update your fork of the original repository on GitH
 In order to contribute back to the original repository (in this case wet-boew/wet-boew), you have to request that someone with read-write access to wet-boew/wet-boew take what you have in your fork and add it to their repository.  This means that they will be performing a '''PULL''' (fetch and merge) of your forked repository.
 In order to inform the wet-boew/wet-boew group to add your files from the fork, you can send the original author a pull request.  A pull request is simply a notice asking them to pull from your fork.
 
-[[https://github.com/MaddyDaigle/Wiki_Images/raw/master/git-pullrequest.JPG|right|frame|alt=The pull request process.]]
+[[https://github.com/MaddyDaigle/Wiki_Images/raw/master/git-pullrequest.JPG|right|frame|alt=The pull request process involves asking the owners of the wet-boew/wet-boew repository to take your changes. If your changes are expected, wet-boew will pull the files off your fork.]]
 
 * Navigate to your fork of the original repository on GitHub ("your user name"/wet-boew)
 * Make sure that it is updated with all the content you'd like to add to the original repository. 
