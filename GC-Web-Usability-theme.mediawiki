@@ -43,6 +43,7 @@ The GC Web Usability theme was developed to comply with the Standard on Web Usab
 
 * [[ Mega-menu | Mega menu ]]
 * [[ Vertical-menu | Vertical menu ]]
+* [[ Archiving-content | Archiving content ]]
 
 
 
