@@ -1,6 +1,6 @@
 <p align="right">''[[ Thème de la facilité d'emploi Web GC | français]]''</p>
 
-The GC Web Usability theme was developed to comply with the Standard on Web Usability.
+
 
 __TOC__
 
@@ -8,6 +8,8 @@ __TOC__
 '''Project lead:''' Paul Jackson ([[@pjackson28 | https://github.com/pjackson28]])
 
 ===Description===
+The GC Web Usability theme was developed to comply with the Standard on Web Usability.
+
 Mega menus are usually displayed as large panels divided into groups of navigation options structured through layout, typography, and (sometimes) images. All options are visible at once without scrolling.
 
 Secondary navigation is presented in large, structured menus that are triggered by users in relation to primary menu items. 
