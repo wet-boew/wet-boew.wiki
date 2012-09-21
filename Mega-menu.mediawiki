@@ -87,3 +87,8 @@ Dismiss the menu no sooner than 0.5 seconds after the pointer is no longer hover
 
 ===Footnotes===
 Footnote 1 - Nielsen, Jakob. Alertbox: Mega dropdown menus. Useit.com, Jakob Nielsen’s Website. Nielsen Norman Group, March 23, 2009. Wed. 23 Nov. 2011.
+
+===Related documentation===
+
+[[GC-Web-Usability-theme | GC Web Usability theme]]
+[[ Vertical-menu | Vertical menu ]]
