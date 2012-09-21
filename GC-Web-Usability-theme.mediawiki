@@ -36,7 +36,7 @@ The GC Web Usability theme was developed to comply with the Standard on Web Usab
 
 ===Related Documentation===
 
-https://github.com/wet-boew/wet-boew/wiki/Mega-menu
+[[ Mega-menu | Mega menu ]]
 
 
 
