@@ -49,7 +49,7 @@ These additional ant build files in the src folder do a variety of different thi
 
 These build files shouldn't have to be changed unless new functionality is added or new directories are included in src folder.  For example, new themes need their own ant scripts as they are seperate entities with many different components.  However, changes to the build are not needed when adding a new jQuery plugin or modifying existing functionality.
 
-[[https://github.com/MaddyDaigle/Wiki_Images/raw/master/wet_files.JPG|right|frame|alt=This image illustrates the folder structure and the location of the build files. The build.xml file is the main build script and sits on the root.  Build is the final build folder, demos includes sample web pages and the src folder are the initial source files. The build folder also includes some other build components, including ruby scripts which are responsible for SASS to CSS conversion.  The src folder includes a series of sub folders with their own build scripts.]]
+[[https://github.com/MaddyDaigle/Wiki_Images/raw/master/wet_files.JPG|right|frame|alt=The "build.xml" file is the main build script and sits on the root.  "Build" is the final build folder, "demos" includes sample web pages and the "src" folder has the initial source files. The "build" folder also includes some other build components, including ruby scripts which are responsible for SASS to CSS conversion.  The "src" folder includes a series of sub folders with their own build scripts.]]
 
 ===Running Ant script on the command line===
 ====Software Requirements====
