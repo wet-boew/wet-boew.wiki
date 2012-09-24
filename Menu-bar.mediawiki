@@ -23,15 +23,15 @@ Primary site navigation implemented as links in a horizontal menu bar. The menu 
 ===Use When===
 * This menu must be used on Government of Canada websites.
 
-==Implementation==
-# Create a '''div''' element with the '''wet-boew-menubar''' class
-# '''Optional:''' If creating mega menus add the '''mb-mega''' class to the div created earlier.
-
 ==Examples==
 * [http://wet-boew.github.com/wet-boew/demos/menubar/hsitenavbar-eng.html English example - Horizontal site menu bar]
 * [http://wet-boew.github.com/wet-boew/demos/menubar/hsitenavbar-fra.html French example - Horizontal site menu bar]
 * [http://wet-boew.github.com/wet-boew/demos/menubar/megamenu-eng.html English example with a Mega menu]
 * [http://wet-boew.github.com/wet-boew/demos/menubar/megamenu-fra.html French example with a Mega menu]
+
+==Implementation==
+# Create a '''div''' element with the '''wet-boew-menubar''' class
+# '''Optional:''' If creating mega menus add the '''mb-mega''' class to the div created earlier.
 
 ==Development==
 Menu bar is dependent upon the following 3rd party plugins:
@@ -48,7 +48,6 @@ The code for the menu bar is located in several places within the '''source''' f
 * [[js/dependencies/equalheights.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/equalheights.js]] - script file for jQuery Equal Heights
 * [[js/dependencies/hoverintent.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/hoverintent.js]] - script file for hoverIntent
 * [[js/dependencies/outside.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/outside.js]] - script file for jQuery outside events
-
 
 ==Recommended usage==
 Primary navigation for a website that appears on every page of a website.
@@ -82,7 +81,7 @@ All menu elements should link within the site. The horizontal menu bar should no
 * Horizontal Navigation Menus: Trends, Patterns and Best Practices. Smashing Magazine, Sept. 7, 2009. Mon. 21 Nov. 2011. 
 * Outing, Steve and Laura Ruel. The Best Eyetrack III: What We Saw When We Looked Through Their Eyes. Eyetrack !!!, 2004. Mon. 21 Nov. 2011. 
 * Ross, Tom. Tabbed Navigation — How To Do It Right. PSDFan.com, Oct. 13, 2010. Mon. 21 Nov. 2011. 
-van Welie, Martijn. Double Tab Navigation. Welie.com, 2008. Mon. 21 Nov. 2011. 
+* van Welie, Martijn. Double Tab Navigation. Welie.com, 2008. Mon. 21 Nov. 2011. 
 * Main Navigation. Welie.com, 2008. Mon. 21 Nov. 2011. 
 * Wroblewski, Luke. The History of Amazon’s Tab Navigation. Lukew.com, May 7, 2005. Mon. 21 Nov. 2011. 
 * Yahoo! Inc. Navigation Tabs. Yahoo! Developer Network, July 15, 2009. Mon. 21 Nov. 2011. 
