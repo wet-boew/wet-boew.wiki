@@ -37,7 +37,8 @@ The GC Web Usability theme was developed to comply with the Standard on Web Usab
 
 ====Behaviour====
 
-=====Content=====
+====Content====
+Content should focus on users' top tasks. Users tend to navigate through the content area first and then to the menus. They are looking for keywords that will help them meet their information need. Write in active voice and use verbs. Users will often scan the information looking for things that stand out - like links. Each link must be descriptive and representative of the content to which it leads. This is especially pronounced when users are accessing the site via a mobile device. 
 
 ===Related Documentation===
 
