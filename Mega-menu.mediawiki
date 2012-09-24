@@ -65,7 +65,7 @@ It is not necessary to include all links within a given category, rather, the me
 
 Since the primary navigation elements are no longer clickable to facilitate their use on a variety of devices and users - touch screens, keyboard users and screen readers - a link to the top level page can be added within the menu using "[category name] - Main page".
 
-Category headings within a mega menu should be linked to landing pages for those categories. Landing pages should facilitate access to further information within that section. Landing pages that contain lists of links should be avoided. Lists of links are difficult to accurately select on a small touch screen interface such as a mobile device. Additional context and descriptive text links should always be provided to help the user know what they would get if they select the link. 
+Category headings within a mega menu should be linked to landing pages for those categories. Landing pages should facilitate access to further information within that section. Links must be descriptive and should have enough space to accurately select them on a small touch screen interface such as a mobile device. 
 
 
 =====Timing=====
