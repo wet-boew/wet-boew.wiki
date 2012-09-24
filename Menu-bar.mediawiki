@@ -60,21 +60,17 @@ On the home page, every item in the navigation bar has the same appearance. Item
 
 On pages other than the home page, the item selected is visually indicated by the background colour.
 
-View the technical specifications for the horizontal site navigation bar prescribed by the Federal Identity Program.
+Read the [http://www.tbs-sct.gc.ca/fip-pcim/ts-st-eng.asp technical specifications for the horizontal site navigation bar prescribed by the Federal Identity Program].
 
 ===Behaviour===
-Each menu item in the horizontal bar is linked to a Web page. The whole area of the link button or tab can be selected, not just the text.
-
 The menu item for the currently active item is not linked when selected. That is, don't link the item when it would lead to the page the user is currently on. Exception - if the horizontal navigation menu has secondary navigation, it is triggered even on the target page of the menu item.
 
 ===Content===
 The horizontal site navigation bar items describe the scope of what is available on the site. The horizontal bar can accommodate between three and twelve items, depending on the length of the text of each item. Menu items should have short, clear labels that effectively convey the scope of what is available in that section.
 
-Designing an effective information architecture (IA) is critical to implementing effective navigation menus. Information organization exercises such as card sorting can help in choosing and verifying labels for the sections of a site. These exercises should be carried out in both official languages - the term that describes a section in one language may not be a direct translation of the term used in the other language. Usability testing should be done on proposed labels and Information Architecture before implementing.
+Designing an effective Information Architecture (IA) is critical to implementing effective navigation menus. Information organization exercises such as card sorting can help in choosing and verifying labels for the sections of a site. These exercises should be carried out in both official languages - the term that describes a section in one language may not be a direct translation of the term used in the other language. Usability testing should be done on proposed labels and Information Architecture before implementing them on your site. Testing should include various platforms and devices, including mobile devices and touchscreen interfaces.
 
-Unlike vertical navigation, horizontal navigation must be visible to users in its entirety at all times (since users will not expect to have to scroll to the right).
-
-Unlike vertical navigation, horizontal navigation cannot be easily expanded if more menu items are needed. For that reason, choose carefully what items should appear in the menu.
+Unlike vertical navigation, horizontal navigation must be visible to users in its entirety at all times (since users will not expect to have to scroll to the right). Unlike vertical navigation, horizontal navigation cannot be easily expanded if more menu items are needed. For that reason, choose carefully what items should appear in the menu. 
 
 Plan both official language versions of the horizontal site navigation bar at the same time, to avoid issues with longer-than-expected translations.
 
