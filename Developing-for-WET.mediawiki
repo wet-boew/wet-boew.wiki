@@ -58,7 +58,7 @@ These build files shouldn't have to be changed unless new functionality is added
 
 In order to run Ant from within any directory on the command line, you need to set up your environment variables. They can be found under My Computer > Properties > Advanced > Environment Variables. Create two new system variables and call them ANT_HOME and JAVA_HOME. ANT_HOME should point to the directory where ant is located and JAVA_HOME should point to the location of your Java directory.  Append %ANT_HOME %/bin and %JAVA_HOME%/bin to the end of the existing PATH variable.  You can test if ant and java are running properly by typing <code>ant -version</code> and <code>java -version</code> into the command line.  If you get a version number as the output then it has been installed correctly. 
 
-[[https://github.com/MaddyDaigle/Wiki_Images/raw/master/antfun.JPG|right|frame|alt=The window where the ANT_Home environment variable is being set.]]
+[[https://github.com/MaddyDaigle/Wiki_Images/raw/master/antfun.JPG|right|frame|alt=The "Environment Variables" window where the ANT_Home environment variable is set.  ]]
 
 Run build.xml from the root by navigating to your wet-boew folder and run: > build.cmd.  This will run a series of different ant scripts depending upon what is included in the main build.xml file.   Notice that there are a series of paths in the root build.xml which point to different build.xml files in other nested folders.  These build.xml files are located under each sub-folder in the src folder.
 
@@ -72,7 +72,7 @@ If you’d prefer to use an IDE to run your scripts and view your files, downloa
 
 Open up eclipse and create a new general project. Right click on your project folder in the project explorer window and select "Import". Select General > File System and navigate to the WET folder.  Once imported, you should see all the directories and files the wet project on the left hand side.  Run the build.xml file by right clicking on it and selecting Run As > Ant Build.
 
-[[https://github.com/MaddyDaigle/Wiki_Images/raw/master/eclipsefun.JPG|right|frame|alt=Ant script being run from Eclipse.]]
+[[https://github.com/MaddyDaigle/Wiki_Images/raw/master/eclipsefun.JPG|right|frame|alt=The ant script being run using Eclipse.]]
 
 You can see the progress of the build below your code view in the Console window.  If you cannot see it, select Window > Show View > Console.  This view allows you to debug errors in the build.
 
