@@ -1,4 +1,4 @@
-<p class="right">''[[Plugins | english]]''</p>
+<p align="right">''[[Plugins | english]]''</p>
 
 ==Vue d'ensemble==
 '''Needs translation'''
