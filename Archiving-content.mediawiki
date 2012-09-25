@@ -1,9 +1,9 @@
-<p align="right">''[[ archivee | français]]''</p>
+<p align="right">''[[ Contenu archivé | français]]''</p>
 
 __TOC__
 
 ==Overview==
-'''Project lead:''' Paul Jackson ([[@pjackson28 | https://github.com/pjackson28]])
+'''Project lead:''' Stephane Berube ([[@berubs | https://github.com/pjackson28]])
 
 The Standard on Web Usability requires an archived content notice to clearly inform users that the Web page has been archived on the Web.
 
