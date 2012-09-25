@@ -1,4 +1,4 @@
-<p align="right">"anglais":https://github.com/wet-boew/wet-boew/wiki/Sub-projects</p>
+<p align="right">"english":https://github.com/wet-boew/wet-boew/wiki/Sub-projects</p>
 
 h2. Cadre fondamental
 
