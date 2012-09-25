@@ -22,10 +22,10 @@ This parameter represent the state of the expansion/collapse of the '''details''
 
 ====Expanded details element====
 <pre>
-&lt;details open="open"&gt;
-&lt;summary&gt;View source code&lt;/summary&gt;
+<details open="open">
+<summary>View source code</summary>
 ... Source code ...
-&lt;/details&gt;
+</details>
 </pre>
 
 ====Collapsed details element====
