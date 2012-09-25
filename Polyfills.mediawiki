@@ -6,7 +6,7 @@ The poly-fills are javascript components that mimic the behaviour of HTML5 tags 
 * [[Auto-Complete]] 
 * [[Date picker (input type='date' polyfill, Calendar interface)]] - This feature dynamically generates a calendar interface for selecting a date in a form.
 * [[Expandable/collapsible content (details/summary polyfill)]] 
-* [[Mathematical/Scientific Formula Display]] 
+* [[Mathematical Scientific formula display (MathML polyfill)]] 
 * [[Progress bar (progress polyfill)]] 
 * [[Slider control (input type=‘range’ polyfill) | Slider Control]] 
 
