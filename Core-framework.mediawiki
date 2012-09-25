@@ -14,8 +14,8 @@ There are many benefits to using WET, some of which include:
 
 ==Implementation==
 To implement WET use the '''[https://github.com/wet-boew/wet-boew/tree/master/build build]''' folder. The only necessary sub-folders are:
-* [https://github.com/wet-boew/wet-boew/tree/master/build/grids grids] - the css grid system folder
-* [https://github.com/wet-boew/wet-boew/tree/master/build/js js] - the javascript folder
+* [https://github.com/wet-boew/wet-boew/tree/master/build/grids grids] - the CSS grid system folder
+* [https://github.com/wet-boew/wet-boew/tree/master/build/js js] - the JavaScript folder
 * and an appropriate '''theme''' folder (optional):
 ** [https://github.com/wet-boew/wet-boew/tree/master/build/theme-gcwu-fegc theme-gcwu-fegc] - The Government of Canada Web Usability theme
 ** [https://github.com/wet-boew/wet-boew/tree/master/build/theme-gcwu-intranet theme-gcwu-intranet] - The Government of Canada Web Usability Intranet theme
@@ -23,9 +23,9 @@ To implement WET use the '''[https://github.com/wet-boew/wet-boew/tree/master/bu
 '''Note:''' Keep the folder names and hierarchy, as the files use relative paths to refer to each other. The other folders and files are created during the build process and are unnecessary to implementation.
 
 ===Header===
-WET requires the following stylesheets and JQuery be loaded in the header.
-====Stylesheets====
-The stylesheets are separated into two different sets, one for IE7 and another for all other browsers.
+WET requires the following style sheets and jQuery be loaded in the header.
+====Style sheets====
+The style sheets are separated into two different sets, one for IE7 and another for all other browsers.
 <pre><head> 
 ...
 <--[if lte IE 8]>
@@ -39,9 +39,10 @@ The stylesheets are separated into two different sets, one for IE7 and another f
 <link rel="stylesheet" href="../../build/js/css/pe-ap-min.css">
 <link rel="stylesheet" href="../../build/theme-gcwu-fegc/css/theme-min.css">
 <--<![endif]-->
+<noscript><link rel="stylesheet" href="../../build/theme-gcwu-fegc/css/theme-ns-min.css"></noscript>
 ...
 </head></pre>
-====JQuery====
+====jQuery====
 JQuery is the only JavaScript file we recommend loading in the header.
 <pre><head> 
 ...
@@ -69,4 +70,4 @@ All plugin calls in WET are done via the class tags using the format: class="wet
 Here is an example using the Prettify plugin: <pre><h2 id="examples" class="wet-boew-prettify all-pre" data-load="prettify">Examples</h2></pre>
 In this example the ''plugin-name'' is "prettify" and there is only one ''parameter'' "all-pre" which is passed.
 
-For more detailed instructions regarding components see the documentation regarding each individual [[Plugins | plugin]].
+For more detailed instructions regarding plugins see the documentation regarding each individual [[Plugins | plugin]].
