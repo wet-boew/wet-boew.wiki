@@ -16,7 +16,7 @@ To use the polyfill, the standard '''input list''' attribute and '''datalist''' 
 <pre><label for="city">City</label>
 <input type="text" id="city" name="city" list="suggestions" />
 <datalist id="suggestions">
-	<!--[if lte IE 9]><select><![endif]-->
+	< !--[if lte IE 9]><select><![endif]-->
 	<option label="" value="Calgary"></option>
 	<option label="" value="Edmonton"></option>
 	<option label="" value="Iqualuit"></option>
@@ -29,7 +29,7 @@ To use the polyfill, the standard '''input list''' attribute and '''datalist''' 
 	<option label="" value="Whitehorse"></option>
 	<option label="" value="Winnipeg"></option>
 	<option label="" value="Yellowknife"></option>
-	<!--[if lte IE 9]></select><![endif]-->
+	< !--[if lte IE 9]></select><![endif]-->
 </datalist></pre>
 
 [[Working example | http://wet-boew.github.com/wet-boew/demos/datalist/datalist-eng.html]]
