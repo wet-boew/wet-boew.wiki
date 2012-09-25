@@ -42,6 +42,7 @@ Examples include; a new policy that has replaced an old policy, older versions o
 # Add the following code right after the content area h1 element (correcting the image path and grids classes as needed and replacing the opening message with text that is more relevant to the archived page):
 
 '''English pages:'''
+
 <pre><p><img src="../../build/js/images/archived/warning.gif" alt="Warning" title="Warning" class="margin-bottom-none" />The <a href="http://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=24227">Standard on Web Usability</a> replaces this content. This content is archived because Common Look and Feel 2.0 Standards have been rescinded.</p>
 
 <div id="archived" class="wet-boew-archived span-8"><section>
@@ -50,6 +51,7 @@ Examples include; a new policy that has replaced an old policy, older versions o
 </section></div></pre>
 
 '''French pages:'''
+
 <pre><p><img src="../../build/js/images/archived/warning.gif" alt="Avertissement" title="Avertissement" class="margin-bottom-none" />La <a href="http://www.tbs-sct.gc.ca/pol/doc-fra.aspx?id=24227">Norme sur la facilité d'emploi des sites Web</a> remplace ce contenu. Cette page Web a été archivée parce que les Normes sur la normalisation des sites Internet 2.0 ont étés annulées.</p>
 
 <div id="archived" class="wet-boew-archived span-8"><section>
