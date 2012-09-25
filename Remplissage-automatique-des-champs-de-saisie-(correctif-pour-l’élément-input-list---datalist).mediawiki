@@ -1,7 +1,7 @@
 <p align="right">''[[Auto complete for text input fields (input list + datalist polyfill) | english]]''</p>
 
 ==Overview==
-'''Chef du projt :''' Eric Poirier ([[@ericpoirier | https://github.com/ericpoirier]])
+'''Chef du projet :''' Eric Poirier ([[@ericpoirier | https://github.com/ericpoirier]])
 
 '''Needs translation'''
 
@@ -16,15 +16,15 @@ To use the polyfill, the standard '''input list''' attribute and '''datalist''' 
 
 ===Example Code===
 '''Note:''' Remove space in "&lt; !--"
-<pre><label for="city">City</label>
-<input type="text" id="city" name="city" list="suggestions" />
+<pre><label for="ville">Ville</label>
+<input type="text" id="ville" name="ville" list="suggestions" />
 <datalist id="suggestions">
 	< !--[if lte IE 9]><select><![endif]-->
 	<option label="" value="Calgary"></option>
 	<option label="" value="Edmonton"></option>
 	<option label="" value="Iqualuit"></option>
 	<option label="" value="Ottawa"></option>
-	<option label="" value="Montreal"></option>
+	<option label="" value="Montréal"></option>
 	<option label="" value="St. John"></option>
 	<option label="" value="St. John's"></option>
 	<option label="" value="Toronto"></option>
@@ -35,7 +35,7 @@ To use the polyfill, the standard '''input list''' attribute and '''datalist''' 
 	<!- -[if lte IE 9]></select><![endif]-->
 </datalist></pre>
 
-[[Working example | http://wet-boew.github.com/wet-boew/demos/datalist/datalist-eng.html]]
+[[Exemple pratique | http://wet-boew.github.com/wet-boew/demos/datalist/datalist-fra.html]]
 
 ==Exemples==
 * [http://wet-boew.github.com/wet-boew/demos/datalist/datalist-eng.html Exemple en anglais]
