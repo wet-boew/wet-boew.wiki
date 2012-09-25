@@ -1,4 +1,4 @@
-<p class="right">''[[Autres composants | français]]''</p>
+<p align="right">''[[Autres composants | français]]''</p>
 ==Overview==
 These WET components provide various types of information and functionality that is useful to developing and managing websites.
 
