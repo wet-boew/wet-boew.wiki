@@ -1,5 +1,5 @@
 <p align="right">''[[Cadre fondamental| français]]''</p>
-The Core Framework binds the themes, components and other functionalities together into a seamless tool-kit  that promotes <br/>accessibility, usability and a mobile concious design.
+The Core Framework binds the themes, plugins, polyfills and other components together into a seamless tool-kit  that promotes <br/>accessibility, usability and a mobile conscious design.
 
 ==Overview==
 The Web Experience Toolkit (WET) emerged out of CLF (Common Look and Feel), but its current incarnation is focused on promoting accessible and usable solutions for web sites, by using best practices, meeting [http://www.w3.org/TR/WCAG/ WCAG]  requirements and following [http://www.w3.org/TR/wai-aria/ WAI-ARIA] guidelines set by the [http://www.w3.org W3C]. 
@@ -20,12 +20,12 @@ To implement WET use the '''[https://github.com/wet-boew/wet-boew/tree/master/bu
 ** [https://github.com/wet-boew/wet-boew/tree/master/build/theme-gcwu-fegc theme-gcwu-fegc] - The Government of Canada Web Usability theme
 ** [https://github.com/wet-boew/wet-boew/tree/master/build/theme-gcwu-intranet theme-gcwu-intranet] - The Government of Canada Web Usability Intranet theme
 ** [https://github.com/wet-boew/wet-boew/tree/master/build/theme-clf2-nsi2 theme-clf2-nsi2] - The CLF 2 theme
-'''Note:''' Keep the folder names and heirachy, as the files use relative paths to refer to each other. The other folders and files are created during the build process and are unnecessary to implementation.
+'''Note:''' Keep the folder names and hierarchy, as the files use relative paths to refer to each other. The other folders and files are created during the build process and are unnecessary to implementation.
 
 ===Header===
 WET requires the following stylesheets and JQuery be loaded in the header.
 ====Stylesheets====
-The stylesheets are seperated into two different sets, one for IE7 and another for all other browsers.
+The stylesheets are separated into two different sets, one for IE7 and another for all other browsers.
 <pre><head> 
 ...
 <--[if lte IE 8]>
@@ -42,16 +42,16 @@ The stylesheets are seperated into two different sets, one for IE7 and another f
 ...
 </head></pre>
 ====JQuery====
-JQuery is the only javascript file we recommend loading in the header.
+JQuery is the only JavaScript file we recommend loading in the header.
 <pre><head> 
 ...
 <script src="../../build/js/jquery.min.js"></script>
 ...
 </head></pre>
-'''Note:''' We recommend you use the jquery file included in WET and not from a public CDN as this is the version used within the toolkit.
+'''Note:''' We recommend you use the jQuery file included in WET and not from a public CDN as this is the version used within the toolkit.
 
 ===Body===
-We load the rest of the javascript files in the body to decrease the load time of the page. This way the browser will load the content and run the javascript enhancements simunlateouly.
+We load the rest of the JavaScript files in the body to decrease the load time of the page. This way the browser will load the content and run the JavaScript enhancements simultaneously.
 
 Load the following files at the bottom of the body:
 <pre><body>
@@ -64,9 +64,9 @@ Load the following files at the bottom of the body:
 </body></pre>
 
 ===Plugins===
-All plugin calls in WET are done via the class tags using the format: class="wet-boew-''component-name'' ''parameter1'' ''parameter2'' ''etc''"
+All plugin calls in WET are done via the class tags using the format: class="wet-boew-''plugin-name'' ''parameter1'' ''parameter2'' ''etc''"
 
-Here is an example using the Prettify component: <pre><h2 id="examples" class="wet-boew-prettify all-pre" data-load="prettify">Examples</h2></pre>
-In this example the ''component-name'' is "prettify" and there is only one ''parameter'' "all-pre" which is passed.
+Here is an example using the Prettify plugin: <pre><h2 id="examples" class="wet-boew-prettify all-pre" data-load="prettify">Examples</h2></pre>
+In this example the ''plugin-name'' is "prettify" and there is only one ''parameter'' "all-pre" which is passed.
 
 For more detailed instructions regarding components see the documentation regarding each individual [[Plugins | plugin]].
