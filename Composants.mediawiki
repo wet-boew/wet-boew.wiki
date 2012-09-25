@@ -8,7 +8,8 @@ A WET component provides various types of functionality useful to a website and 
 Les suivants sont tous les composants reliés à la BOEW.
 
 ===Composants actuels===
-* [[Barre de menu]] - Fournit une barre de menu avec des sous-menus facultatifs en forme de mégamenus. 
+* [[Barre de menu]] - Fournit une barre de menu avec des sous-menus facultatifs en forme de mégamenus.
+* [[Contenue archivé]] -
 * [[Calendrier d'événements (interface du calendrier)]] - Permet de produire de façon dynamique une interface de calendrier pour parcourir une liste d'événements 
 * [[Expiration de la session]] - Aide les propriétaires d'actifs Web à configurer leurs actifs avec une fonction « Expiration de la session ». 
 * [[Feuille de réponse]] - Permet aux utilisateurs de présenter leurs commentaires relativement à une page Web en particulier ou au site Web en général. 
@@ -22,6 +23,7 @@ Les suivants sont tous les composants reliés à la BOEW.
 * [[Prettify (code source)]] - Mise en surbrillance de syntaxe des extraits de code source dans une page html en utilisant google-code-prettify.
 * [[Rayage du zèbre]] - Permet l’ajout du rayage du zèbre aux listes et aux tableaux en colorant un élément de liste et une rangée de tableau sur deux.
 * [[Représentations graphiques]] - Produit de façon dynamique des graphiques à l’aide des données figurant dans un tableau.
+* [[Sélecteur de langue]] - Permet d’établir des liens de façon automatique vers différentes versions linguistiques de la même page, dans les méthodes de conception ASP, Javascript, Perl et PHP. 
 * [[Validation des formulaires]] - Fournit la validation générique et le soutien de message d'erreur générique pour les formulaires Web. 
 
 ===Composants en développement===
