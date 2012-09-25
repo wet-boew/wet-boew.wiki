@@ -47,3 +47,4 @@ for (i = 0, len = myArray.length; i < len; i += 1) {
 * '''Remove the '''type''' attribute from '''style''' elements.''' In HTML5, '''type="text/css"''' is no longer required on style elements. Only use the '''type''' attribute on '''style''' elements for non-CSS scenarios.
 
 ==Web server optimization==
+* Enable Gzip compression on your Web server. Gzip compression can reduce file transfer sizes by up to 70%. ''Note:''' Gzip compression does not reduce the impact on end user cache sizes (cached uncompressed) so files sizes should be reduced as much as possible before Gzip compression.
