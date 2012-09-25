@@ -1,3 +1,61 @@
 <p align="right">''[[Remplissage automatique des champs de saisie (correctif pour l’élément input list + datalist) | français]]''</p>
 ==Overview==
 '''Project lead:''' Alexander Canas ([[@canasa| https://github.com/canasa]])
+
+===Purpose===
+The HTML5 '''details''' and '''summary''' elements allows content to be expanded and collapsed. Because some browsers do not support this functionality natively, this polyfill emulates the same functionality using generic HTML and WAI-ARIA.
+
+===Rationale===
+Browsers that do not support the '''details''' and '''summary''' elements natively ignore the expand/collapse functionality and therefore, content is displayed in full. This polyfill ensures that content can be expanded/collapsed and the necessary information is exposed to assistive technologies by adding ARIA.
+
+==Implementation==
+To use the polyfill, standard '''details''' and '''summary''' elements must be used. In cases where browser don't support these elements, the polyfill is automatically loaded.
+
+===Parameters/Options===
+The expandable/collapsible content polyfill accepts one parameter: '''open'''. This parameter is automatically added/removed when . 
+
+====Open Parameter====
+This parameter represent the state of the expansion/collapse of the '''details''' element. If the '''open''' parameter is present, the content of '''details''' is expanded. If the '''open''' parameter is absent, the content of '''details''' is collapsed.
+
+===Example Code===
+[[Working examples | http://wet-boew.github.com/wet-boew/demos/details/details-eng.html]]
+
+====Expanded details element====
+<pre>
+&lt;details open="open"&gt;
+&lt;summary&gt;View source code&lt;/summary&gt;
+... Source code ...
+&lt;/details&gt;
+</pre>
+
+====Collapsed details element====
+<pre>
+&lt;details&gt;
+&lt;summary&gt;View source code&lt;/summary&gt;
+... Source code ...
+&lt;/details&gt;
+</pre>
+
+==Examples==
+* [http://wet-boew.github.com/wet-boew/demos/details/details-eng.html English examples]
+* [http://wet-boew.github.com/wet-boew/demos/details/details-fra.html French examples]
+
+==Development==
+Expandable/collapsible content is dependent upon native support for the HTML5 '''details''' and '''summary''' elements or the expandable/collapsible content polyfill.
+
+The code for the expandable/collapsible content is located in several places within the '''source''' folder of WET:
+* [[js/polyfills/details.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/polyfills/details.js]] - contains the JavaScript code for the expandable/collapsible content polyfill
+* [[js/sass/details.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/progress.scss]] - contains the CSS for the expandable/collapsible content polyfill
+* [[js/sass/details-ie7.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/details-ie7.scss]] - contains the IE7-specific CSS for the expandable/collapsible content polyfill
+
+==Known Issues==
+There are no known issues at this point in time. 
+
+==Version History==
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/polyfills/details.js Details.js] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/details.scss Details.scss]
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/details-ie7.scss Details-ie7.scss]
+
+==References==
+* [http://www.w3.org/TR/2011/WD-html5-20110525/interactive-elements.html#the-details-element HTML5 details element]
+* [http://www.w3.org/TR/2011/WD-html5-20110525/interactive-elements.html#the-summary-element HTML5 summary element]
