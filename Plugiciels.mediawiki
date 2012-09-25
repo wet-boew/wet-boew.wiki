@@ -9,7 +9,7 @@ Les suivants sont tous les plugiciels reliés à la BOEW.
 
 ===Plugiciels actuels===
 * [[Barre de menu]] - Fournit une barre de menu avec des sous-menus facultatifs en forme de mégamenus.
-* [[Contenue archivé]] -
+* [[Contenue archivé]] - Fournit un avis « archivé » pour votre contenu archivé. L’avis apparaît au haut de la fenêtre du navigateur lorsque l’utilisateur fait défiler vers le bas de la page.
 * [[Calendrier d'événements (interface du calendrier)]] - Permet de produire de façon dynamique une interface de calendrier pour parcourir une liste d'événements 
 * [[Expiration de la session]] - Aide les propriétaires d'actifs Web à configurer leurs actifs avec une fonction « Expiration de la session ». 
 * [[Feuille de réponse]] - Permet aux utilisateurs de présenter leurs commentaires relativement à une page Web en particulier ou au site Web en général. 
@@ -18,6 +18,7 @@ Les suivants sont tous les plugiciels reliés à la BOEW.
 * [[Interface à onglets]] - Convertit de façon dynamique plusieurs sections de contenu en une interface à onglets.  
 * [[Lecteur multimédia]] - Offre un lecteur multimédia qui permet d’intégrer dans des pages Web des fichiers vidéo et audio accessibles.
 * [[Lightbox]] - Aide à construire galerie de photos à partir de photos sur une page Web.
+* [[Mise en surbrillance de texte]] - Met automatiquement en surbrillance certains mots dans une page Web. La nature des mots ainsi mis en évidence peut être déterminée au moyen de la chaîne d'interrogation. 
 * [[Notes de bas de page accessibles]] - Met en place une méthode cohérente et facile d’accès pour répertorier les notes de bas de page dans l’ensemble des sites Web.
 * [[Onglet coulissant]] - Affiche un onglet au bord de la zone de contenu avec la capacité de glisser pour afficher le contenu. 
 * [[Prettify (code source)]] - Mise en surbrillance de syntaxe des extraits de code source dans une page html en utilisant google-code-prettify.
