@@ -46,8 +46,8 @@ Le code pour la barre coulissante se trouve à plusieurs endroits dans le réper
 Il n’existe actuellement aucun problème connu.  
 
 ==Historique des versions==
-[https://github.com/wet-boew/wet-boew/blob/master/src/js/polyfills/slider.js Slider.js] 
-[https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/slider.scss Slider.scss] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/polyfills/slider.js slider.js] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/slider.scss Slider.scss] 
 
 ==Références==
-[http://www.w3.org/TR/html5/states-of-the-type-attribute.html#range-state-type-range &Eacute;lément input type="range" - HTML5]
+* [http://www.w3.org/TR/html5/states-of-the-type-attribute.html#range-state-type-range &Eacute;lément input type="range" - HTML5]
