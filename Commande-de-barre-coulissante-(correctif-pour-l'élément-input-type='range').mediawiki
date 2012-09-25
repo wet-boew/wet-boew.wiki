@@ -47,3 +47,6 @@ Il n’existe actuellement aucun problème connu.
 
 ==Historique des versions==
 [https://github.com/wet-boew/wet-boew/blob/master/src/js/polyfills/slider.js slider.js] 
+
+==Références==
+[http://www.w3.org/TR/html5/states-of-the-type-attribute.html#range-state-type-range &Eacute;lément input type="range" - HTML5]
