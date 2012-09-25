@@ -14,6 +14,7 @@
 ** '''Extensions Propriétaires&#160;:''' Avertissements
 * [http://www.jshint.com Valider votre code JavaScript] en apportant le changement suivant aux paramètres par défaut&#160;:
 ** '''Warn - When code is not in strict mode:''' false
+* [[Optimiser votre code JavaScript, CSS et HTML]]
 * Recommandations quant au formatage&#160;:
 ** Ajouter les tabulations en utilisant le [http://fr.wikipedia.org/wiki/Style_d%27indentation#Style_K.26R style d'indentation K&amp;R]
 ** Utiliser les guillemets simples pour les chaînes de caractères en JavaScript (de façon à ce que les guillemets doubles non échappés (unescaped) puissent être utilisés pour les attributs dans les données de sortie HTML)
