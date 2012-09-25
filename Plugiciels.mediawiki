@@ -1,13 +1,13 @@
-<p class="right">''[[Components | english]]''</p>
+<p class="right">''[[Plugins | english]]''</p>
 
 ==Vue d'ensemble==
 '''Needs translation'''
-A WET component provides various types of functionality useful to a website and provided by calling the function in the class attribute of an HTML tag.
+A WET plugin provides various types of functionality useful to a website and provided by calling the function in the class attribute of an HTML tag.
 
-==Composants==
-Les suivants sont tous les composants reliés à la BOEW.
+==Plugiciels==
+Les suivants sont tous les plugiciels reliés à la BOEW.
 
-===Composants actuels===
+===Plugiciels actuels===
 * [[Barre de menu]] - Fournit une barre de menu avec des sous-menus facultatifs en forme de mégamenus.
 * [[Contenue archivé]] -
 * [[Calendrier d'événements (interface du calendrier)]] - Permet de produire de façon dynamique une interface de calendrier pour parcourir une liste d'événements 
@@ -26,14 +26,14 @@ Les suivants sont tous les composants reliés à la BOEW.
 * [[Sélecteur de langue]] - Permet d’établir des liens de façon automatique vers différentes versions linguistiques de la même page, dans les méthodes de conception ASP, Javascript, Perl et PHP. 
 * [[Validation des formulaires]] - Fournit la validation générique et le soutien de message d'erreur générique pour les formulaires Web. 
 
-===Composants en développement===
+===Plugiciels en développement===
 * [[Amélioration des formulaires]] - 
 * [[Contenu filtrable]] - Version 3.1 de la BOEW
 * '''&Eacute;valuer cette page''' - 
 * [[Géocarte]] - Ajoute une carte Web à votre page au moyen d’un simple adaptateur.
 * [[Suivi des modifications]] - Version 3.1 de la BOEW
 
-===Composants dans les versions antérieurs===
+===Plugiciels dans les versions antérieurs===
 * '''Amélioration de liste de case à cocher''' - Merged into the core and CSS grids system
 * '''Coulisse Coda''' - Merged into tabbed interface
 * '''Interface personnalisable'''
