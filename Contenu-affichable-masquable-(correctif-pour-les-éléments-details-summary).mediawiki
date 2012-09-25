@@ -63,5 +63,5 @@ Il n’existe actuellement aucun problème connu.
 * [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/details-ie7.scss Details-ie7.scss]
 
 ==Références==
-* [http://www.w3.org/TR/html5/interactive-elements.html#the-details-element HTML5 details element]
-* [http://www.w3.org/TR/html5/interactive-elements.html#the-summary-element HTML5 summary element]
+* [http://www.w3.org/TR/html5/interactive-elements.html#the-details-element Élément details de HTML5]
+* [http://www.w3.org/TR/html5/interactive-elements.html#the-summary-element Élément summary de HTML5]
