@@ -65,4 +65,4 @@ Il n’existe actuellement aucun problème connu.
 * [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/progress.scss Progress.scss]
 
 ==Références==
-* [http://www.w3.org/TR/html5/the-progress-element.html#the-progress-element &Eacute;lément progrss - HTML5]
+* [http://www.w3.org/TR/html5/the-progress-element.html#the-progress-element &Eacute;lément progress - HTML5]
