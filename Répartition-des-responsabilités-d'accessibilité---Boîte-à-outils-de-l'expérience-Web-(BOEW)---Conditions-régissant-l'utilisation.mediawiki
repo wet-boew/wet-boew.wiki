@@ -4,7 +4,7 @@ Le logo «&#160;Coopérative AccessibilitéWeb&#160;» et les éléments graphiq
 
 La propriété du droit d'auteur de tout logiciel tiers distribué avec la Répartition des responsabilités d'accessibilité est conservée par les détenteurs du droit d'auteur mentionnés dans ces fichiers. Nous demandons aux utilisateurs de lire les licences des tiers indiqués à titre de référence dans ces logiciels.
 
-## Licence MIT
+== Licence MIT ==
 
 (c) Droit d'auteur – Coopérative AccessibilitéWeb, 2011
 
