@@ -27,7 +27,8 @@ for (i = 0, len = myArray.length; i < len; i += 1) {
 }
 </pre>
 
-* '''Use if/else if/else instead of switch/case." Browsers tend to be faster at executing '''if/else if/else''' statements in comparison to '''switch/case''' statements so avoid using '''switch/case''' where possible.
+* '''Use if/else if/else instead of switch/case.''' Browsers tend to be faster at executing '''if/else if/else''' statements in comparison to '''switch/case''' statements so avoid using '''switch/case''' where possible.
+* '''Cache DOM elements, jQuery objects and object/array values.''' There is a lot of overhead to performing DOM searches, creating jQuery objects, and retrieving object/array values. Minimize the impact by caching the results where those results will be used more than once. It is best to store those results in local variables and reuse those variables.
 
 ==CSS code optimization==
 
