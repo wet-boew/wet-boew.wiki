@@ -35,9 +35,10 @@ If you wish to create or edit the existing documentation please follow the [[Cre
 ===Reference===
 * [[Core Framework]]
 * [[Themes]]
-* [[Components]]
+* [[Plugins]]
 * [[Polyfills]]
 * [[Variants]]
+* [[Other components]]
 * [[External Projects used in WET]]
 
 ==History==
