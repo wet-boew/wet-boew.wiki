@@ -1,4 +1,4 @@
-<p class="right">''[[Plugiciels | français]]''</p>
+<p align="right">''[[Plugiciels | français]]''</p>
 ==Overview==
 A WET plugin provides various types of functionality useful to a website and provided by calling the function in the class attribute of an HTML tag.
 
