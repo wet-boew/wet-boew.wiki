@@ -4,7 +4,7 @@ The Coopérative AccessibilitéWeb logo and related graphics associated with thi
 
 Copyright title to all 3rd party software distributed with the Accessibility responsibility breakdown is held by the respective copyright holders as noted in those files. Users are asked to read the 3rd Party Licenses referenced with those assets.
 
-## MIT License
+== MIT License ==
 
 Copyright (c) 2011 Coopérative AccessibilitéWeb.
 
