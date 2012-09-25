@@ -13,10 +13,11 @@ Browsers that do not support the '''input list''' attribute and the '''datalist'
 To use the polyfill, the standard '''input list''' attribute and '''datalist''' element must be used. In cases where browser don't support the attribute and element, the polyfill is automatically loaded.
 
 ===Example Code===
+'''Note:''' Remove space in "&lt; !--"
 <pre><label for="city">City</label>
 <input type="text" id="city" name="city" list="suggestions" />
 <datalist id="suggestions">
-	<!- -[if lte IE 9]><select><![endif]-->
+	< !--[if lte IE 9]><select><![endif]-->
 	<option label="" value="Calgary"></option>
 	<option label="" value="Edmonton"></option>
 	<option label="" value="Iqualuit"></option>
