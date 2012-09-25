@@ -1,3 +1,59 @@
 <p align="right">''[[Remplissage automatique des champs de saisie (correctif pour l’élément input list + datalist) | français]]''</p>
+
 ==Overview==
-'''Project Lead:''' Eric Poirier ([[@ericpoirier | https://github.com/ericpoirier]])
+'''Project lead:''' Eric Poirier ([[@ericpoirier | https://github.com/ericpoirier]])
+
+===Purpose===
+The HTML5 '''input list''' attribute and the '''datalist''' element add auto-complete functionality to specific text input fields by dynamically displaying a list of words that match the user’s input. Because some browsers do not support this functionality natively, this polyfill emulates the same functionality using generic HTML and WAI-ARIA.
+
+===Rationale===
+Browsers that do not support the '''input list''' attribute and the '''datalist''' element natively ignore the auto-complete functionality and therefore, the text input field behaves like it normally does. This polyfill ensures that the auto-complete functionality is added to the text input field and the necessary information is exposed to assistive technologies by adding WAI-ARIA.
+
+==Implementation==
+To use the polyfill, the standard '''input list''' attribute and '''datalist''' element must be used. In cases where browser don't support the attribute and element, the polyfill is automatically loaded.
+
+===Example Code===
+<pre>&lt;label for="city"&gt;City&lt;/label&gt;
+&lt;input type="text" id="city" name="city" list="suggestions" /&gt;
+&lt;datalist id="suggestions"&gt;
+	&lt;!--[if lte IE 9]&gt;&lt;select&gt;&lt;![endif]--&gt;
+	&lt;option label="" value="Calgary"&gt;&lt;/option&gt;
+	&lt;option label="" value="Edmonton"&gt;&lt;/option&gt;
+	&lt;option label="" value="Iqualuit"&gt;&lt;/option&gt;
+	&lt;option label="" value="Ottawa"&gt;&lt;/option&gt;
+	&lt;option label="" value="Montreal"&gt;&lt;/option&gt;
+	&lt;option label="" value="St. John"&gt;&lt;/option&gt;
+	&lt;option label="" value="St. John's"&gt;&lt;/option&gt;
+	&lt;option label="" value="Toronto"&gt;&lt;/option&gt;
+	&lt;option label="" value="Vancouver"&gt;&lt;/option&gt;
+	&lt;option label="" value="Whitehorse"&gt;&lt;/option&gt;
+	&lt;option label="" value="Winnipeg"&gt;&lt;/option&gt;
+	&lt;option label="" value="Yellowknife"&gt;&lt;/option&gt;
+	&lt;!--[if lte IE 9]&gt;&lt;/select&gt;&lt;![endif]--&gt;
+&lt;/datalist&gt;</pre>
+
+[[Working example | http://wet-boew.github.com/wet-boew/demos/datalist/datalist-eng.html]]
+
+==Examples==
+* [http://wet-boew.github.com/wet-boew/demos/datalist/datalist-eng.html English example]
+* [http://wet-boew.github.com/wet-boew/demos/datalist/datalist-fra.html French example]
+
+==Development==
+Auto-complete functionality is dependent upon native support for the HTML5 '''input list''' attribute and the '''datalist''' element or the auto-complete for text input fields polyfill.
+
+The code for the auto-complete for text input fields is located in several places within the '''source''' folder of WET:
+* [[js/polyfills/datalist.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/polyfills/datalist.js]] - contains the JavaScript code for the auto-complete for text input fields polyfill
+* [[js/sass/datalist.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/datalist.scss]] - contains the CSS for the auto-complete for text input fields polyfill
+* [[js/sass/datalist-ie7.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/datalist-ie7.scss]] - contains the IE7-specific CSS for the auto-complete for text input fields polyfill
+
+==Known Issues==
+There are no known issues at this point in time. 
+
+==Version History==
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/polyfills/details.js Datalist.js] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/details.scss Datalist.scss]
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/details-ie7.scss Datalist-ie7.scss]
+
+==References==
+* [http://www.w3.org/TR/html5/common-input-element-attributes.html#the-list-attribute HTML5 input list attribute]
+* [http://www.w3.org/TR/html5/the-button-element.html#the-datalist-element HTML5 datalist element]
