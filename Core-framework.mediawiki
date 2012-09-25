@@ -63,10 +63,10 @@ Load the following files at the bottom of the body:
 <-- ScriptsEnd -->
 </body></pre>
 
-===Components===
-All component calls in WET are done via the class tags using the format: class="wet-boew-''component-name'' ''parameter1'' ''parameter2'' ''etc''"
+===Plugins===
+All plugin calls in WET are done via the class tags using the format: class="wet-boew-''component-name'' ''parameter1'' ''parameter2'' ''etc''"
 
 Here is an example using the Prettify component: <pre><h2 id="examples" class="wet-boew-prettify all-pre" data-load="prettify">Examples</h2></pre>
 In this example the ''component-name'' is "prettify" and there is only one ''parameter'' "all-pre" which is passed.
 
-For more detailed instructions regarding components see the documentation regarding each individual [[Components | component]].
+For more detailed instructions regarding components see the documentation regarding each individual [[Plugins | plugin]].
