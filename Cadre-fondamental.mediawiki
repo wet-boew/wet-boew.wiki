@@ -42,6 +42,7 @@ The style sheets are separated into two different sets, one for IE7 and another 
 <link rel="stylesheet" href="../../build/js/css/pe-ap-min.css">
 <link rel="stylesheet" href="../../build/theme-gcwu-fegc/css/theme-min.css">
 <--<![endif]-->
+<noscript><link rel="stylesheet" href="../../build/theme-gcwu-fegc/css/theme-ns-min.css"></noscript>
 ...
 </head></pre>
 ====jQuery====
