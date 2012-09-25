@@ -30,10 +30,10 @@ This parameter represent the state of the expansion/collapse of the '''details''
 
 ====Collapsed details element====
 <pre>
-&lt;details&gt;
-&lt;summary&gt;View source code&lt;/summary&gt;
+<details>
+<summary>View source code</summary>
 ... Source code ...
-&lt;/details&gt;
+</details>
 </pre>
 
 ==Examples==
@@ -57,5 +57,5 @@ There are no known issues at this point in time.
 * [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/details-ie7.scss Details-ie7.scss]
 
 ==References==
-* [http://www.w3.org/TR/2011/WD-html5-20110525/interactive-elements.html#the-details-element HTML5 details element]
-* [http://www.w3.org/TR/2011/WD-html5-20110525/interactive-elements.html#the-summary-element HTML5 summary element]
+* [http://www.w3.org/TR/html5/interactive-elements.html#the-details-element HTML5 details element]
+* [http://www.w3.org/TR/html5/interactive-elements.html#the-summary-element HTML5 summary element]
