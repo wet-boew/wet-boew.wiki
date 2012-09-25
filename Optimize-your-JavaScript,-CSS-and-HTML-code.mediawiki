@@ -8,15 +8,35 @@ Code optimization is now an important task with the Web Experience Toolkit takin
 The WET v3.0 framework is already heavily optimized using code minification, consolidation and Base64 encoding. All of these result in significant performance increases but can still be bogged down by bloated and sluggish code. This page provides many tips for ensuring your code is as efficient as possible
 
 ==JavaScript code optimization==
+* '''Minimize the use of jQuery.''' jQuery can be a big help with DOM traversal and complex scripting scenarios but can be sluggish when dealing with simple and straight forward coding scenarios. There is a performance cost to each jQuery object created and jQuery wrapper methods for native JavaScript operations. Avoid creating jQuery objects wherever possible, especially in loops.
+* '''Optimize your loops.''' The fastest loops in JavaScript are reverse while loops and cached for loops. Avoid using jQuery loops (e.g., each()) wherever possible as there is a lot of overhead. In the case of jQuery objects, use .get() to get an array of DOM objects upon which reverse while and cached for loops can be used.
+
+'''Reverse while:'''
+<pre>
+var len = myArray.length, myArrayItem;
+while (len---) {
+	myArrayItem = myArray[len];
+}
+</pre>
+
+'''Cached for loop:'''
+<pre>
+var i, len;
+for (i = 0, len = myArray.length; i < len; i += 1) {
+	myArrayItem = myArray[i];
+}
+</pre>
+
+* '''Use if/else if/else instead of switch/case." Browsers tend to be faster at executing '''if/else if/else''' statements in comparison to '''switch/case''' statements so avoid using '''switch/case''' where possible.
 
 ==CSS code optimization==
 
 ==HTML code optimization==
-# '''Minimize the use of HTML comments.''' Every kilobyte counts when it comes to mobile devices so avoid unnecessarily bloating your code with HTML comments. Keep comments to the bare minimum by eliminating unnecessary comments and shortening the rest.
-# '''Remove commented out code.''' Commented out code should not be left in production Web pages. Commented out code can easily add many unnecessary kilobytes to downloads. Keep unused code separate from production Web pages.
-# '''Use tabs instead of spaces to indent code.''' It can take an average of 5 space characters to equal the indent of 1 tab character. Significant file size savings can be achieved by using tabs instead of spaces. Many editing tools provide the ability to quickly switch to indenting with tabs.
-# '''Minimize indenting.''' Indenting is helpful for code clarity but can quickly add to the HTML file size. Find a good balance between code clarity and file size to minimize the impact on the end user.
-# '''Remove the '''type''' attribute from '''script''' elements.''' In HTML5, '''type="text/javascript"''' is no longer required on '''script''' elements. Only use the '''type''' attribute on '''script''' elements for non-JavaScript scenarios.
-# '''Remove the '''type''' attribute from '''style''' elements.''' In HTML5, '''type="text/css"''' is no longer required on style elements. Only use the '''type''' attribute on '''style''' elements for non-CSS scenarios.
+* '''Minimize the use of HTML comments.''' Every kilobyte counts when it comes to mobile devices so avoid unnecessarily bloating your code with HTML comments. Keep comments to the bare minimum by eliminating unnecessary comments and shortening the rest.
+* '''Remove commented out code.''' Commented out code should not be left in production Web pages. Commented out code can easily add many unnecessary kilobytes to downloads. Keep unused code separate from production Web pages.
+* '''Use tabs instead of spaces to indent code.''' It can take an average of 5 space characters to equal the indent of 1 tab character. Significant file size savings can be achieved by using tabs instead of spaces. Many editing tools provide the ability to quickly switch to indenting with tabs.
+* '''Minimize indenting.''' Indenting is helpful for code clarity but can quickly add to the HTML file size. Find a good balance between code clarity and file size to minimize the impact on the end user.
+* '''Remove the '''type''' attribute from '''script''' elements.''' In HTML5, '''type="text/javascript"''' is no longer required on '''script''' elements. Only use the '''type''' attribute on '''script''' elements for non-JavaScript scenarios.
+* '''Remove the '''type''' attribute from '''style''' elements.''' In HTML5, '''type="text/css"''' is no longer required on style elements. Only use the '''type''' attribute on '''style''' elements for non-CSS scenarios.
 
 ==Web server optimization==
