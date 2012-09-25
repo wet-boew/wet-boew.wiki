@@ -1,0 +1,12 @@
+<p align="right">''[[Optimiser votre code JavaScript, CSS et HTML | français]]''</p>
+How to optimize you JavaScript, CSS and HTML code.
+__TOC__
+
+==Overview==
+
+==JavaScript code optimization==
+
+==CSS code optimization==
+
+==HTML code optimization==
+
