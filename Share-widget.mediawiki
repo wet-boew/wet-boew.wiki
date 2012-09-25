@@ -1,4 +1,4 @@
-<p align="right">''[[Gadget de partage | Français]]''</p>
+<p align="right">''[[Gadget de partage | français]]''</p>
 
 This component facilitates sharing Web content on social media platforms.
 
@@ -21,7 +21,7 @@ Rather than automatically including the share button on every page of your site,
 * Automatically on every page. 
 
 ==Implementation==
-# '''<div class="wet-boew-share"></div>''' to the Web page.
+# '''&lt;div class="wet-boew-share"&gt;&lt;/div&gt;''' to the Web page.
 # Specify a width for the widget (e.g., '''class="span-5 margin-bottom-none"''')
 # Configure the options either globally or on a page-by-page basis. Options are configured globally by adding '''var wet_boew_share = { ... options ...};''' to '''settings.js''' or on a page-by-page by applying configuration classes or '''data_wet_boew_share="{... options ...}"''' to the widget element.
 
