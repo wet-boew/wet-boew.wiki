@@ -13,6 +13,7 @@
 ** '''Vendor extensions:''' Warnings
 * [http://www.jshint.com Validate your JavaScript code] with the following change to the default settings:
 ** '''Warn - When code is not in strict mode:''' false
+* [[Optimize your JavaScript, CSS and HTML code]]
 * Formatting recommendations:
 ** Indent with tabs using the [http://en.wikipedia.org/wiki/Indent_style#K.26R_style K&R indenting style]
 ** Use single quotes for strings in JavaScript (so unescaped double quotes can be used for attributes in HTML output)
