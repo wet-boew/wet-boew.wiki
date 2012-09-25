@@ -47,4 +47,8 @@ The code for the slider control is located in several places within the '''sourc
 There are no known issues at this point in time. 
 
 ==Version History==
-[https://github.com/wet-boew/wet-boew/blob/master/src/js/polyfills/slider.js slider.js] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/polyfills/slider.js slider.js] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/slider.scss Slider.scss] 
+
+==References==
+* [http://www.w3.org/TR/html5/states-of-the-type-attribute.html#range-state-type-range HTML5 input type="range"]
