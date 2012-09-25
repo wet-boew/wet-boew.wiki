@@ -1,0 +1,67 @@
+<p align="right">''[[Expandable collapsible content (details summary polyfill) | english]]''</p>
+
+==Vue d'ensemble==
+'''Chef du projet :''' Alexander Canas ([[@canasa| https://github.com/canasa]])
+
+'''Needs translation'''
+
+===Purpose===
+The HTML5 '''details''' and '''summary''' elements allows content to be expanded and collapsed. Because some browsers do not support this functionality natively, this polyfill emulates the same functionality using generic HTML and WAI-ARIA.
+
+===Rationale===
+Browsers that do not support the '''details''' and '''summary''' elements natively ignore the expand/collapse functionality and therefore, content is displayed in full. This polyfill ensures that content can be expanded/collapsed and the necessary information is exposed to assistive technologies by adding ARIA.
+
+==Implementation==
+To use the polyfill, standard '''details''' and '''summary''' elements must be used. In cases where browser don't support these elements, the polyfill is automatically loaded.
+
+===Parameters/Options===
+The expandable/collapsible content polyfill accepts one parameter: '''open'''. This parameter is automatically added/removed when . 
+
+====Open Parameter====
+This parameter represent the state of the expansion/collapse of the '''details''' element. If the '''open''' parameter is present, the content of '''details''' is expanded. If the '''open''' parameter is absent, the content of '''details''' is collapsed.
+
+===Example Code===
+
+
+[[Working examples | http://wet-boew.github.com/wet-boew/demos/details/details-eng.html]]
+
+====Expanded details element====
+<pre>
+&lt;details open="open"&gt;
+&lt;summary&gt;View source code&lt;/summary&gt;
+... Source code ...
+&lt;/details&gt;
+</pre>
+
+====Collapsed details element====
+<pre>
+&lt;details&gt;
+&lt;summary&gt;View source code&lt;/summary&gt;
+... Source code ...
+&lt;/details&gt;
+</pre>
+
+==Exemples==
+* [http://wet-boew.github.com/wet-boew/demos/details/details-eng.html Exemples en anglais]
+* [http://wet-boew.github.com/wet-boew/demos/details/details-fra.html Exemples en français]
+
+==Développement==
+Le contenu affichable/masquable est dépendent sur le soutien natif pour les éléments '''details'' et '''summary''' de HTML5 et le correctif pour le contenu affichable/masquable.
+
+Le code pour le contenu affichable/masquable se trouve à plusieurs endroits dans la répertoire source de la BOEW&#160;: 
+
+* [[js/polyfills/details.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/polyfills/details.js]] - contient le code JavaScript pour le correctif pour le contenu affichable/masquable
+* [[js/sass/details.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/progress.scss]] - contient le CSS pour le correctif pour le contenu affichable/masquable
+* [[js/sass/details-ie7.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/details-ie7.scss]] - contient le CSS spécifique à IE7 pour le correctif pour le contenu affichable/masquable
+
+==Problèmes connus==
+Il n’existe actuellement aucun problème connu.
+
+==Historique des versions==
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/polyfills/details.js Details.js] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/details.scss Details.scss]
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/details-ie7.scss Details-ie7.scss]
+
+==Références==
+* [http://www.w3.org/TR/2011/WD-html5-20110525/interactive-elements.html#the-details-element HTML5 details element]
+* [http://www.w3.org/TR/2011/WD-html5-20110525/interactive-elements.html#the-summary-element HTML5 summary element]
