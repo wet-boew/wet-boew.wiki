@@ -50,7 +50,7 @@ or
 * [http://wet-boew.github.com/wet-boew/demos/progress/progress-fra.html Exemples en français]
 
 ==Développement==
-La barre de progression es dépendent sur le soutien natif pour l'élément '''progress''' de html et le correctif pour l'élément '''progress'''.
+La barre de progression est dépendent sur le soutien natif pour l'élément '''progress''' de html et le correctif pour l'élément '''progress'''.
 
 Le code pour la barre de progression se trouve à plusieurs endroits dans la répertoire '''source''' de la BOEW&#160;:
 * [[js/polyfills/progress.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/polyfills/progress.js]] - contient le code JavaScript pour le correctif pour l'élément '''progress'''
