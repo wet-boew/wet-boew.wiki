@@ -1,0 +1,32 @@
+A major goal of the WxT CodeFest is to enable and encourage collaboration on various activities involving the Web Experience Toolkit. As part of that goal, we want to help people to actively participate in those activities. Please let us know who you are by registering your name, GitHub and Twitter handles as well as your department/company and location below. If you are participating remotely, please sign up on the [https://github.com/wet-boew/wet-boew/wiki/WxT-CodeFest-remote-participant-registration remote participant registration].
+
+'''Recommended format:'''
+
+'''Name''' (GitHub: [https://github.com/GitHubhandle GitHub handle], Twitter: [http://twitter.com/#!/Twitterhandle Twitter handle]) - Department/Company (Location)
+
+----
+
+# '''Paul Jackson''' (GitHub: [https://github.com/pjackson28 @pjackson28], Twitter: [http://twitter.com/#!/pjackson28 @pjackson28]) - Treasury Board Secretariat (Ottawa, Ontario)
+# '''Laurent Goderre''' (GitHub: [https://github.com/LaurentGoderre @LaurentGoderre], Twitter: [http://twitter.com/#!/LaurentGoderre @LaurentGoderre]) - Treasury Board Secretariat (Ottawa, Ontario)
+# '''Laura Wesley''' (GitHub: [https://github.com/laurawesley @laurawesley](, Twitter: [http://twitter.com/#!/resultsjunkie @resultsjunkie]) - Treasury Board Secretariat (Ottawa, Ontario)
+# '''Laila Martin''' (GitHub: [https://github.com/LailaMartin @LailaMartin], Twitter: [http://twitter.com/#!/lai_leb @lai_leb]) - Treasury Board Secretariat (Ottawa, Ontario)
+# '''Mary Beth Baker''' (GitHub: [https://github.com/MaryBethBaker @MaryBethBaker], Twitter: [http://twitter.com/#!/bethmaru @bethmaru]) - Citizenship and Immigration Canada (Ottawa, Ontario)
+# '''Pirth Singh''' (GitHub: [https://github.com/pirth @pirth], Twitter: [http://twitter.com/#!/pirth @pirth]) - Treasury Board Secretariat (Ottawa, Ontario)
+# '''Jeff Gordon''' (GitHub: [https://github.com/jeffdavidgordon @jeffdavidgordon], Twitter: [http://twitter.com/#!/jeffdavidgordon @jeffdavidgordon]) - Royal Canadian Mounted Police (Ottawa, Ontario)
+# '''Thomas Gohard''' (GitHub: [https://github.com/thomasgohard @thomasgohard](, Twitter: [http://twitter.com/#!/thomasgohard @thomasgohard]) - Industry Canada (Ottawa, Ontario)
+# '''Stephane Berube''' (GitHub: [https://github.com/berubs @berubs], Twitter: [http://twitter.com/#!/stephaneberube @stephaneberube]) - Industry Canada (Ottawa, Ontario)
+# '''Roch Lambert''' (GitHub: [https://github.com/rlambert27 @rlambert27], Twitter: [http://twitter.com/#!/rlambert27 @rlambert27]) - Human Resources and Skills Development Canada (Gatineau, Québec)
+# '''William Hearn''' (GitHub: [https://github.com/sylus @sylus], Twitter: [http://twitter.com/#!/william_hearn @william_hearn]) - Statistics Canada (Ottawa, Ontario)
+# '''Andrew Sinkinson''' (GitHub: [https://github.com/sinkinsona @sinkinsona], Twitter: [http://twitter.com/#!/sinkinsona @sinkinsona]) - Statistics Canada (Ottawa, Ontario)
+# **Mike Gifford''' (GitHub: [https://github.com/mgifford @mgifford], Twitter: [http://twitter.com/#!/mgifford @mgifford]) - [http://openconcept.ca OpenConcept Consulting Inc.] (Ottawa, Ontario)
+# '''Ross Thompson''' (GitHub [https://github.com/thriuin @thriuin], Twitter: [http://twitter.com/#!/rossthompson07 @rossthompson07]) - Statistics Canada (Ottawa, Ontario)
+# '''Martha McLean''' (Twitter: [http://twitter.com/#!/mjmclean @mjmclean]) - Foreign Affairs and International Trade Canada (Ottawa, Ontario)
+# '''Steve Hume''' (GitHub [https://github.com/steve-h @steve-h], Twitter: [http://twitter.com/#!/stevehume @stevehume]) - Steve Hume, consultant (Ottawa, Ontario)
+# '''Calvin Rodo''' (GitHub: [https://github.com/CalvinRodo @CalvinRodo], Twitter: [http://twitter.com/#!/calvinr @CalvinR]) - Human Resources and Skills Development Canada (Ottawa, Ontario)
+# '''Yuri Natchetoi''' (GitHub: [https://github.com/Natchetoi @Natchetoi], Twitter: [http://twitter.com/#!/yurinatchetoi @YuriNatchetoi]) - Bank of Canada (Ottawa, Ontario)
+# '''Thomas Craig''' (GitHub: [https://github.com/thomascraig @thomascraig], Twitter: [http://twitter.com/#!/thomascraig @thomascraig]) - Veterans Affairs Canada (Charlottetown, PE)
+# '''David Berman''' (GitHub: [https://github.com/davidberman @davidberman], Twitter: [http://twitter.com/#!/davidberman @davidberman]) - [http://www.davidberman.com David Berman Communications] (Ottawa, ON)
+# '''Eric Leclerc''' (GitHub: [https://github.com/eleclerc @eleclerc](, Twitter: [http://twitter.com/#!/danceric @danceric]) - Canadian Transportation Agency (Gatineau, Québec)
+# '''Robin Galipeau''' (GitHub: [https://github.com/openplus @openplus], Twitter: [http://twitter.com/#!/openplussoft@openplussoft]) - [http://openplus.caOpenPlus.ca Enterprise Open Source] (Ottawa, Ontario)
+# '''Natasha Zabchuk''' (GitHub: [https://github.com/naptash @naptash], Twitter: [http://twitter.com/naptash @naptash] - Department of National Defence, [http://www.crs-csex.forces.gc.ca/index-eng.aspx Chief Review Services] (Ottawa, Ontario)
+# '''Mina Riad''' (GitHub: [https://github.com/minariad @minariad], Twitter: [http://twitter.com/minariad @minariad]) - Department of Human Resources and Skills Development Canada, [http://www.workingincanada.gc.ca/ Working in Canada] (Gatineau, Québec)
