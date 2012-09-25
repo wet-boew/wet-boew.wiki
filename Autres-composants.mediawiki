@@ -1,0 +1,15 @@
+<p align="right">''[[Other components | english]]''</p>
+==Vue d'ensemble==
+'''Needs translation'''
+These WET components provide various types of information and functionality that is useful to developing and managing websites.
+
+===Composants actuels===
+* [http://wet-boew.github.com/wet-boew/demos/opt-cont/index-fra.html Exemples optimaux de contenu] - Provides examples and explanations for how Web pages should be coded.
+* [[Méthodologie d’évaluation sur l’accessibilité des sites Web]] - Fournit une méthodologie d’évaluation qui aide à mesurer les critères de succès de niveau A, AA et AAA des Règles pour l’accessibilité des contenus Web (WCAG) 2.0. 
+* [https://github.com/wet-boew/wet-boew-wpss Surveillance et gestion Web]
+* [[Répartition des responsabilités d'accessibilité]] - Présente une répartition des responsabilités en matière d'accessibilité à chaque étape de la chaîne de production Web en conformité avec WCAG 2.0. 
+
+===Composants en développement===
+* Fonctionnalité de détection de la BOEW
+* Guide de style du GC
+* Outils de développement de contenu optimal
