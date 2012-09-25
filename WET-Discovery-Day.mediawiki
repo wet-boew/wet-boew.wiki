@@ -1,0 +1,30 @@
+[https://github.com/wet-boew/wet-boew/wiki/Journ%C3%A9e-de-d%C3%A9couverte-de-la-Bo%C3%AEte-%C3%A0-outils-de-l%E2%80%99exp%C3%A9rience-Web-%28BOEW%29 Français]
+
+'''Title:''' WET Discovery Day - Technical Session<br />
+'''When:''' Friday August 17, 2012 12:00pm - 5:00pm (GMT-05:00)<br />
+'''Where:''' Natural Sciences and Engineering Research Council, 360 Albert Street, 2nd Floor, Room 2-450<br />
+'''Overflow:''' Citizenship and Immigration Canada, 365 Laurier Ave W, 1st Floor, Guy Belise Room
+
+== Description ==
+This event is an opportunity to start or further your development ability and knowledge of WET. During [https://github.com/wet-boew/wet-boew/wiki/WxT-CodeFest CodeFest], the most common feedback we received was that many participants did not know how to start developing with WET, but wanted to. In response to this issue, we have created the WET Discovery Day. It will be a 1 day, 5 hour event, in which developers will learn about the tools necessary to contribute to the project themselves.
+
+== Requirements ==
+As a pre-requisite, you will be required to:  
+
+# Create an account on [https://github.com/signup/free Github].
+# Bring a laptop, which you can develop with ([https://github.com/wet-boew/wet-boew/wiki/How-to-prepare-your-computer-or-mobile-device-for-WxT-CodeFest#wiki-Laptopdesktop_computers recommended software]) and is Wi-Fi capable.
+# Have some understanding of Web development, knowledge of Javascript and JQuery in particular will be very helpful.
+
+== Agenda ==
+1. '''<nowiki>[12:00pm – 12:15pm]</nowiki>''' Welcome<br />
+2. '''<nowiki>[12:15pm – 01:00pm]</nowiki>''' Working with Github – Presenter: Jeremy ([https://github.com/jeresiv @jeresiv]) TBS
+* Topics covered include forking, pushing, pulling, and submitting issues to WET on Github. This will benefit those who have not setup or used Github before.
+* '''Materials:'''
+*: [https://help.github.com/articles/fork-a-repo Git Client Commands]
+*: [https://raw.github.com/jeresiv/wet-boew/feature-enhancedtables/misc/Submit%20Issue.jpg Submit Issue Process]
+3. '''<nowiki>[01:00pm – 02:30pm]</nowiki>''' Introduction to the Web Experience Toolkit (WET) – Presenter: Madeleine ([https://github.com/MaddyDaigle @MaddyDaigle]) RCMP
+* This will be an overview of the various components of WET, where they are located, how they work, and how to use them. This will be very useful to those who have yet to implement WET 3.0.
+* Download the repository as a zip to follow along with the demo: https://github.com/MaddyDaigle/wet-discoveryday-example
+4. '''<nowiki>[02:30pm – 03:00pm]</nowiki>''' Break<br />
+5. '''<nowiki>[03:00pm – 05:00pm]</nowiki>''' How to Start/Add a Plug-in to WET – Presenter: Mario ([https://github.com/masterbee @masterbee]) Transport Canada
+* This will be a hands-on tutorial, in which we will create and add a new, simple, example plug-in to WET. This will be very helpful to those who wish to add additional functionality to WET, either to meet internal needs or to benefit all branches of the government.
