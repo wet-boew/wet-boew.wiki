@@ -64,5 +64,5 @@ Feel free to suggest feature/enhancements in the [[issue tracker | https://githu
 * [[Events calendar (Calendar interface)]]
 
 ==References==
-* [http://www.w3.org/TR/html5/states-of-the-type-attribute.html#date-state-type-date HTML5 - Input element - Date state]
+* [http://www.w3.org/TR/html5/states-of-the-type-attribute.html#date-state-type-date Élément input type="date" de HTML5]
 * [[WAI-ARIA 1.0 Authoring Practices | http://www.w3.org/TR/wai-aria-practices/#datepicker]]
