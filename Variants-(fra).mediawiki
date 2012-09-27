@@ -10,4 +10,4 @@ Voice les variants divers de la BOEW.
 
 ==Variants en développement==
 * Variant pour .NET
-* Java/Maven variant
+* Variant pour Java/Maven
