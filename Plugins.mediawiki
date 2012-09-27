@@ -12,7 +12,7 @@ All plugins related to WET are available below.
 * [[Events calendar (Calendar interface) | Calendar/Events Interface]] - Dynamically generates a calendar interface for navigating a list of events.
 * [[Feedback form | Feedback Form]] - Allows users to submit feedback for a specific Web page or the Web site in general.
 * [[Form validation | Form Validation]] - Provides generic validation and error message handling for Web forms.
-* [[Language selector]] Provides ASP, Javascript, Perl, and PHP approaches for automatically linking to different language versions of the current page.
+* [[Language selector]] - Provides ASP, Javascript, Perl, and PHP approaches for automatically linking to different language versions of the current page.
 * [[Light Box]] - Helps you build a photo gallery on a web page.
 * [[Menu bar | Menu Bar]] - Provides an interactive menu bar with optional mega menu sub-menus.
 * [[Multimedia Player]] - Provides a multimedia player for embedding accessible video and audio into web pages.
