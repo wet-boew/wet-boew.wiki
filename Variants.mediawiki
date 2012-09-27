@@ -10,3 +10,4 @@ These are the various variants of WET.
 
 ==Variants in development==
 * .NET variant
+* Java/Maven variant
