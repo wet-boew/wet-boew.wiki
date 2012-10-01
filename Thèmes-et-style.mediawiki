@@ -1,4 +1,4 @@
-<p class="right">''[[Themes and Style| english]]''</p>
+<p align="right">''[[Themes and Style| english]]''</p>
 ==Vue d'ensemble==
 Il y a actuellement trois thèmes disponibles dans la BOEW. 
 
