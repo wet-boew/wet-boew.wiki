@@ -20,8 +20,6 @@ Primary site navigation implemented as links in a horizontal menu bar. The menu 
 * Users will not necessarily come to the home page when they first visit a site (for example, when they follow a link from a search engine results page). A user’s first visit may be to a page deep within the site. For this reason, persistent navigation that always shows what is available on the site can help orient users.
 * A horizontal menu is practical for persistent navigation elements, because it takes up very little space that could otherwise be used for site content.
 
-===Use When===
-* This menu must be used on Government of Canada websites.
 
 ==Examples==
 * [http://wet-boew.github.com/wet-boew/demos/menubar/hsitenavbar-eng.html English example - Horizontal site menu bar]
@@ -51,6 +49,9 @@ The code for the menu bar is located in several places within the '''source''' f
 
 ==Recommended usage==
 Primary navigation for a website that appears on every page of a website.
+
+===Use When===
+* This menu must be used on Government of Canada websites.
 
 ===Appearance===
 The horizontal site navigation bar appears as a single row of items above the site content. The text links used in the horizontal site navigation bar cannot wrap to two lines.
@@ -87,7 +88,8 @@ All menu elements should link within the site. The horizontal menu bar should no
 * Yahoo! Inc. Navigation Tabs. Yahoo! Developer Network, July 15, 2009. Mon. 21 Nov. 2011. 
 
 ==Known Issues==
-There are no known issues at this point in time.
+* There are no known technical issues at this point in time.
+* Menu structures should be usability tested before they are implemented. Techniques such as card sorting can help create usable menus.
 
 ==Future==
 * Using native HTML5 elements where possible
