@@ -45,7 +45,7 @@ For very small sites, the horizontal site navigation bar may be sufficient to al
 * There is not enough content within a section to warrant its own navigation items. 
 * There is not enough space in your content area to include a vertical menu. 
 
-=====Appearance=====
+====Appearance====
 The vertical menu appears at the far left of the content area of a page. The list is formatted to ensure that it appears distinct from page content.
 
 Vertical menus can include section headings if this can help organize content within the section. Headings must be clearly distinct from the other items in the menu. Headings must be linked to an appropriate landing page. [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-fegc/cont-secnav2-eng.html Working example with a sub-site header in the vertical menu].
@@ -58,7 +58,7 @@ If navigation items change when viewing different pages (either by displaying su
 
 Do not use styles (for example, alternating row background color banding) unless they convey meaning.
 
-=====Content=====
+====Content====
 Items in a secondary menu are related to the content page currently selected. Avoid including navigation items that are not relevant to the current page. The horizontal site navigation bar provides access to higher level content, so it is not necessary to include these items in your vertical menu. A vertical menu should not provide the exact same options as a mega menu, otherwise, one of them is redundant.
 
 If necessary, sub-items can be displayed below menu items. It can be difficult for users to visually distinguish between heading levels, so if possible use no more than three levels of sub-items in one menu.
