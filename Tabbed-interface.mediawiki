@@ -1,8 +1,11 @@
 <p align="right">''[[Interface à onglets | français]]''</p>
-This component dynamically transforms multiple sections of content into a tabbed interface.
+This component displays multiple pieces of content into a tabbed interface.
 
 ==Overview==
 '''Project Lead:''' Stephane Berube ([[@berubs | https://github.com/berubs]])
+
+===Description===
+The tabbed interface can be modified to suit different sizes and displays
 
 ===Benefits===
 * Supports multiple tabs on the same page. 
@@ -16,7 +19,23 @@ This component dynamically transforms multiple sections of content into a tabbed
 * Progressive enhancement approach
 
 ===Recommended usage===
-* On all pages, as appropriate. 
+
+====Use When====
+* To display multiple pieces of content with the same format. 
+* The tabbed interface can be used as a slideshow to display images.
+
+====Appearance====
+When using this feature to display images, corresponding numbers should be displayed that indicate which image is currently being displayed, as in [http://canadiancrown.gc.ca/eng/1332788662861/1332788724918 this example on the Canadian Crown website].
+
+====Behaviour====
+When using the tabbed interface to display text (as in [http://canada.gc.ca/home.html this example on Canada.gc.ca]), the transition speed must allow enough time for the user to read the text displayed.
+
+When used to promote web content, selecting text or an image should take the user to a new page.
+
+Users must be able to pause (or re-start) rotating tabs.
+
+====Content====
+* When used to promote web content, selecting text or an image should take the user to a new page.
 
 ==Implementation==
 * Create a tab container for each set of tabs using '''&lt;div class="wet-boew-tabbed-interface"&gt;&lt;/div&gt;'''. 
@@ -96,6 +115,7 @@ The code for the tabbed interface is located in several places within the '''sou
 <pre>1<span class="wn-invisible"> Top news today</span>
 2<span class="wn-invisible"> Did you know?</span></pre>
 * Adding transition effects to the tabs (e.g., elegant fade in/out) creates the risk of a user selecting two tabs in a row before the transition effect for the first tab can complete. In such a situation, the second tab will be selected but the first tab panel will be displayed. Because of this risk, this feature does not demonstrate, nor recommend adjusting the animate setting (currently set to "false"). 
+* Usability testing revealed critical issues with the tabbed interface when used with text. Users expect that when they select text, they will be taken to a new page. 
 
 ==Version History==
 * [https://github.com/wet-boew/wet-boew/commits/master/src/js/workers/tabbedinterface.js Tabbedinterface.js] 
