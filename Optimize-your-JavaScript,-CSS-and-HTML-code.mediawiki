@@ -34,7 +34,7 @@ for (i = 0, len = myArray.length; i < len; i += 1) {
 ** Detach an element from the DOM, make the changes to it, then reattach it to the DOM.
 * '''Avoid global DOM searches.''' The performance cost is much greater when searching the whole DOM rather than searching only a small part of it. If you already have a cached search, then take advantage of it and search from that point rather than searching the whole DOM again. For instance if you already have the search for the '''.button''' class already cached in the variable $buttons, then do $buttons.find('a.mybutton') to find the a elements versus $('a.mybutton'). Where possible, use native JavaScript for searching such as '''getElementById''' and '''getElementByTagName'''.
 * '''Optimized DOM searches first, filtering later.''' The fastest DOM searches in JavaScript are by id and tag name because of the native JavaScript function '''getElementById''' and '''getElementByTagName'''. Take advantage of this performance by doing optimized searches first then filtering later. For instance, instead of '''.find('a[href=*"url_fragment"]')''' do '''.find('a').filter('[href=*"url_fragment"])'''.
-===Testing your optimizations==
+===Testing your optimizations===
 To test you optimization changes, wrap a block of code with the following two lines of code.
 <pre>
 var test=(new Date()).getTime();
