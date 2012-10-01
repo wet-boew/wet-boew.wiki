@@ -1,3 +1,5 @@
+<p align="right">[[  | français]]</p>
+
 ==Overview==
 '''Project lead:''' Thomas Gohard ([[@thomasgohard | https://github.com/thomasgohard]])
 
