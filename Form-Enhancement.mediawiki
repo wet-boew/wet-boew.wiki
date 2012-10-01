@@ -1,2 +1,4 @@
+<p align="right">[[  | français]]</p>
+
 ==Overview==
 '''Project Lead:''' Pierre Dubois ([[@duboisp | https://github.com/duboisp]])
