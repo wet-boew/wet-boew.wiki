@@ -105,7 +105,7 @@ The code for the share widget is located in several places within the '''source'
 * [[js/dependencies/bookmark.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/bookmark.js]] - main jQuery Bookmark script file
 
 ==Known Issues==
-There are no known technical issues at this point in time. 
+There are no known technical issues at this point in time. If you find one, please contribute by filing an issue.
 
 The [http://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=24227 Standard on Web Usability] has not yet been updated to include the mandatory disclaimer.
 
