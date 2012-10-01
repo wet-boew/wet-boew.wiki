@@ -54,7 +54,7 @@ Content should focus on users' top tasks. Users tend to navigate through the con
 # Replace the metadata values 
 # Correct the '''Terms and conditions/Avis''' link(s) 
 
-=== Content page-specific instructions ('''cont&#42;.html''') ===
+=== Content page-specific instructions (cont&#42;.html) ===
 # Correct the menu bar links
 # Correct the mega menu links or [http://wet-boew.github.com/wet-boew/demos/menubar/hsitenavbar-eng.html remove the mega menus]
 # '''Optional:''' Implement either [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-fegc/cont-secnav1-eng.html secondary navigation version 1] or [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-fegc/cont-secnav2-eng.html secondary navigation version 2]
