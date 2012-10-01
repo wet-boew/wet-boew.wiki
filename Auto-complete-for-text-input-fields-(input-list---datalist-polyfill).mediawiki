@@ -3,14 +3,15 @@
 ==Overview==
 '''Project lead:''' Eric Poirier ([[@ericpoirier | https://github.com/ericpoirier]])
 
-===Purpose===
-The HTML5 '''input list''' attribute and the '''datalist''' element add auto-complete functionality to specific text input fields by dynamically displaying a list of words that match the user’s input. Because some browsers do not support this functionality natively, this polyfill emulates the same functionality using generic HTML and WAI-ARIA.
+===Description===
+The HTML5 '''input list''' attribute and the '''datalist''' element add auto-complete functionality to specific text input fields by dynamically displaying a list of words that match the user’s input. Because some browsers do not support this functionality natively, this polyfill emulates the same functionality using generic HTML and WAI-ARIA. Browsers that do not support the '''input list''' attribute and the '''datalist''' element natively ignore the auto-complete functionality and therefore, the text input field behaves like it normally does. 
 
-===Rationale===
-Browsers that do not support the '''input list''' attribute and the '''datalist''' element natively ignore the auto-complete functionality and therefore, the text input field behaves like it normally does. This polyfill ensures that the auto-complete functionality is added to the text input field and the necessary information is exposed to assistive technologies by adding WAI-ARIA.
+===Benefits===
+* In cases where browser don't support the attribute and element, the polyfill is automatically loaded.
+* This polyfill ensures that the auto-complete functionality is added to the text input field and the necessary information is exposed to assistive technologies by adding WAI-ARIA.
 
-==Implementation==
-To use the polyfill, the standard '''input list''' attribute and '''datalist''' element must be used. In cases where browser don't support the attribute and element, the polyfill is automatically loaded.
+===Recommended usage===
+To use the polyfill, the standard '''input list''' attribute and '''datalist''' element must be used.
 
 ===Example Code===
 '''Note:''' Remove space in "&lt; !--"
