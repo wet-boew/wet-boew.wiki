@@ -1,4 +1,4 @@
-<p align="right">''[[Onglet coulissant | Français]]''</p>
+<p align="right">''[[Onglet coulissant | français]]''</p>
 This component provides a tab at the edge of the content area that can slide out to show content.
 
 ==Overview==
