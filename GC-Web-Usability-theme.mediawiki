@@ -22,8 +22,9 @@ The GC Web Usability theme was developed to comply with the Standard on Web Usab
 * Groups most of the navigation after the content area 
 * Validates to HTML5 and is XML conformant
 
-==Known Issues==
+===Known Issues===
 * CSS styling will not be entirely consistent across all browsers since many of them will interpret CSS syntax differently. 
+* Usability testing is required on the [http://wet-boew.github.com/wet-boew/demos/grids/grid-base-eng.html styles in the CSS grid system].
 
 ====Use When====
 *This theme must be used on Government of Canada websites (including web applications).
@@ -34,18 +35,23 @@ The GC Web Usability theme was developed to comply with the Standard on Web Usab
 ===Recommended usage===
 
 ====Appearance====
+The theme prescribes the look of the template for content pages, splash pages and server error pages. Content layout, including that of the home page, is not prescribed, except for the Priorities section that is right-aligned somewhere below the breadcrumbs.
 
 ====Behaviour====
+The [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-fegc/application-eng.html application template] demonstrates a number of exceptions in the Standard on Web Usability. It opens many links in a new window to help prevent user error that may be caused by leaving a session during a transactional process.
 
 ====Content====
 Content should focus on users' top tasks. Users tend to navigate through the content area first and then to the menus. They are looking for keywords that will help them meet their information need. Write in active voice and use verbs. Users will often scan the information looking for things that stand out - like links. Each link must be descriptive and representative of the content to which it leads. This is especially pronounced when users are accessing the site via a mobile device. 
 
 ===Related Documentation===
-
 * [[ Menu-bar | Menu bar]]
 * [[ Mega-menu | Mega menu ]]
 * [[ Vertical-menu | Vertical menu ]]
 * [[ Archiving-content | Archiving content ]]
 
-
+===Future Development===
+Work is underway for the following scenarios:
+* Mulilingual Sites - those available in languages in addition to English and French
+* Sign-in / Sign-out feature in applications
+* Mobile view - the default treatment of menus, splash pages and server error messages when sites are viewed on screens that are less than 700 pixels wide.
 
