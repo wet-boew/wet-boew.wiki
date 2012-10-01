@@ -70,7 +70,7 @@ Content should focus on users' top tasks. Users tend to navigate through the con
 # Correct the English and French language links
 # '''Optional:''' [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-fegc/sp-pe-mult-eng-fra.html Include language links for other languages]
 
-=== Server message page-specific instructions (serv#42;.html) ===
+=== Server message page-specific instructions (serv&#42;.html) ===
 
 # Replace the English and/or French messages.
 # '''Optional:''' [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-fegc/serv-mult-eng-fra.html Include messages for other languages]
