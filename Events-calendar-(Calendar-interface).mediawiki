@@ -4,10 +4,10 @@ This feature dynamically generates a calendar interface for navigating a list of
 ==Overview==
 '''Project Lead:''' Stephane Berube ([[@berubs | https://github.com/berubs]])
 
-===Purpose===
-The purpose of this feature is to provide an interface for navigating a chronological list of events.
+===Description===
+This feature provides an interface for navigating a chronological list of events.
 
-===Rationale===
+====Use When====
 This feature can be used on any page where displaying a list of events in a calendar format is needed.
 
 ==Implementation==
@@ -152,7 +152,9 @@ The code for the event calendar is located in several places within the source f
 * [[js/images/calendar/ | https://github.com/wet-boew/wet-boew/blob/master/src/js/images/calendar/]] - Images for the calendar library
 
 ==Known Issues==
-There are no known issues at this point in time. 
+There are no known technical issues at this point in time. 
+
+Business rules need to be documented that reflect the appropriate scenarios of use.
 
 ==Future==
 Feel free to suggest feature/enhancements in the [[issue tracker | https://github.com/wet-boew/wet-boew/issues]].
