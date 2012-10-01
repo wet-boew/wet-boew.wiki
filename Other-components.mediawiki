@@ -8,6 +8,5 @@ These WET components provide various types of information and functionality that
 * [https://github.com/wet-boew/wet-boew-wpss Web Monitoring and Management]
 
 ===Components in development===
-* GC style guide
 * Optimal content development tools
 * WET feature detection
