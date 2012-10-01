@@ -69,7 +69,7 @@ The code for the multimedia player is located in several places within the '''so
 * [[js/bin/multimedia.swf | https://github.com/wet-boew/wet-boew/tree/feature-multimedia-player/src/js/bin]] - contains the fallback flash player for when the browser does not natively support the video.<br/> '''Note:''' the code for the flash player fallback can be found in the [[wet-boew-multimedia-fallback | https://github.com/wet-boew/wet-boew-multimedia-fallback]] repository.
 
 ==Known Issues==
-There are no known issues at this point in time.
+There are no known issues at this point in time. If you find one, please contribute by filing an issue.
 
 ==Future==
 Requested features and options that will be added in future patches:
