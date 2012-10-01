@@ -1,12 +1,10 @@
 <p align="right">''[[ menu vertical | français]]''</p>
+Menu items for the content section appear in a formatted list down the left-hand edge of the page. 
 
 __TOC__
 
 ==Overview==
 '''Project lead:''' Paul Jackson ([[@pjackson28 | https://github.com/pjackson28]])
-
-Menu items for the content section appear in a formatted list down the left-hand edge of the page. 
-
 
 ===Description===
 Secondary navigation that helps users navigate to associated content within a section. The vertical menu can be used as secondary navigation on its own, or combined with a mega menu.
@@ -23,22 +21,7 @@ Variation (Contextual Vertical Menu): The menu can change depending on the conte
 * Many menu items can be displayed.
 * The hierarchy of menu items can be displayed.
 
-===Use When===
-* Part of the site requires navigation across a set of related pages that are distinct and unrelated to other sub-sections. 
-* There is sufficient space in the content area to include a vertical menu. 
-* Menu items have labels of a length which would be difficult or impossible to include in a horizontal menu. 
-* There are too many sub-pages within that section. 
-* You would like to have flexibility in how many items will be included in your secondary navigation; that is, more menu items may be needed in the future. 
-* You must provide users with navigation within a complex document or process. 
-
-===Do Not Use When===
-* There is not enough content within a section to warrant its own navigation items. 
-* There is not enough space in your content area to include a vertical menu. 
-
-===Recommended usage===
-For very small sites, the horizontal site navigation bar may be sufficient to allow users to navigate through the content. However, in most cases secondary navigation will be required to provide access to associated content.
-
-====Solution====
+====Options====
 There are three options that can be used with a vertical menu:
 
 A static menu that expands to show contextual navigation as sub-items within the menu where appropriate. In this case, consideration must be made as to the level of the content displayed. Menus cannot reasonably show more than three levels of content simultaneously. 
@@ -46,6 +29,21 @@ A static menu that expands to show contextual navigation as sub-items within the
 A static menu that does not change throughout the entire section. This is the simplest menu to implement, and is suitable for smaller sections where all navigation items for the section can fit into a single menu. 
 
 A contextual menu that changes depending on the content. In this case, it is not necessary to display different levels of items within the menu. Instead, the menu need only show the current level and one level above. This provides only the navigation items that are actually relevant to the user at the time. Another advantage of this approach is that the site’s organization is not limited to an arbitrary number of levels (that can be reasonably represented in the menu). Instead, the menu can display appropriate navigation items for any page within the site. Note: This behaviour is not yet available in the Web Experience Toolkit. 
+
+===Recommended usage===
+For very small sites, the horizontal site navigation bar may be sufficient to allow users to navigate through the content. However, in some cases secondary navigation will be required to provide access to associated content.
+
+====Use When====
+* Part of the site requires navigation across a set of related pages that are distinct and unrelated to other sub-sections. 
+* There is sufficient space in the content area to include a vertical menu. 
+* Menu items have labels of a length which would be difficult or impossible to include in a horizontal menu. 
+* There are too many sub-pages within that section. 
+* You would like to have flexibility in how many items will be included in your secondary navigation; that is, more menu items may be needed in the future. 
+* You must provide users with navigation within a complex document or process. 
+
+====Do Not Use When====
+* There is not enough content within a section to warrant its own navigation items. 
+* There is not enough space in your content area to include a vertical menu. 
 
 =====Appearance=====
 The vertical menu appears at the far left of the content area of a page. The list is formatted to ensure that it appears distinct from page content.
@@ -68,6 +66,13 @@ If necessary, sub-items can be displayed below menu items. It can be difficult f
 If possible, consider changing the menu dynamically to display only the navigation items relevant to the current page, rather than trying to display the entire hierarchy of the page in one menu. To allow users to navigate up the site’s hierarchy, it may be necessary to include menu items for higher levels in the menu. Breadcrumbs may serve this purpose as well—testing should be used to ensure that users can navigate the site effectively. Note: This behaviour is not yet available in the Web Experience Toolkit.
 
 Put relevant links in the content area of a Web page as well as in the vertical menu. Users will generally look in the content area of a page before looking in the vertical menu. (Footnote 1) If links to content are only in the vertical menu, then users may not immediately locate them.
+
+===Known Issues===
+* There are no known technical issues.
+* Menu structures should be usability tested before they are implemented. Techniques such as card sorting can help create usable menus.
+
+===Future Development===
+* It would be nice to add a contextual menu that changes as the user goes deeper into the content. 
 
 ===References===
 * Costello Wachs, Maggie. jQuery Menu: Dropdown, iPod Drilldown, and flyout styles with ARIA Support and ThemeRoller Ready. Filament group.com, April 2, 2009. Mon. Nov. 21, 2011. 
