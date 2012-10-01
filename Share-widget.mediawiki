@@ -6,19 +6,7 @@ This component facilitates sharing Web content on social media platforms.
 '''Project lead:''' Paul Jackson ([[@pjackson28 | https://github.com/pjackson28]])
 
 ==Description==
-
-===Rationale===
 Having a share widget on your site enables users to quickly share content with their networks, hence increasing the reach of your website. This increase in reach comes at very minimal cost as all it requires is the inclusion of a share widget somewhere on your page.
-
-====Use when====
-Use on specific content that you want users to share or that users would find useful to share with others via their social media outlets. Use the filtered version if you want to target certain platforms, for example, if your research indicates that your target audience tends to use one or a few platforms over others.
-
-Rather than automatically including the share button on every page of your site, think about users and when and where they may want to take a call to action to digg, share, tweet or follow. A well designed site will facilitate a 'frictionless' experience for the user where they would otherwise have to copy and paste. (Source).
-
-====Do not use when====
-* The page does not contain useful content (e.g., splash pages)
-* The page does not have a unique URL. Sharing the page would send people to a different page if users clicked on the shared link.
-* Automatically on every page. 
 
 ==Implementation==
 # '''&lt;div class="wet-boew-share"&gt;&lt;/div&gt;''' to the Web page.
@@ -117,7 +105,24 @@ The code for the share widget is located in several places within the '''source'
 * [[js/dependencies/bookmark.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/bookmark.js]] - main jQuery Bookmark script file
 
 ==Known Issues==
-There are no known issues at this point in time. 
+There are no known technical issues at this point in time. 
+
+The [http://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=24227 Standard on Web Usability] has not yet been updated to include the mandatory disclaimer.
+
+==Recommended usage==
+
+===Use when===
+Use on specific content that you want users to share or that users would find useful to share with others via their social media outlets. Use the filtered version if you want to target certain platforms, for example, if your research indicates that your target audience tends to use one or a few platforms over others.
+
+====Content====
+Rather than automatically including the share button on every page of your site, think about users and when and where they may want to take a call to action to digg, share, tweet or follow. A well designed site will facilitate a 'frictionless' experience for the user where they would otherwise have to copy and paste. (Source).
+
+A disclaimer must be included that states no endorsement is implied through use of social media icons.
+
+===Do not use when===
+* The page does not contain useful content (e.g., splash pages)
+* The page does not have a unique URL. Sharing the page would send people to a different page if users clicked on the shared link.
+* Automatically on every page. 
 
 ==Version History==
 * [https://github.com/wet-boew/wet-boew/commits/master/src/js/workers/share.js Share.js] 
