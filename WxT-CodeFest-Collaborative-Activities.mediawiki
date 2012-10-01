@@ -1,3 +1,5 @@
+<p align="right">[[  | français]]</p>
+
 Here are the current [http://wet-codefest-boew.eventbrite.com/?ref=enivtefor&invite=MjEyMjI3Mi93cy1ud0B0YnMtc2N0LmdjLmNhLzA%3D&utm_source=eb_email&utm_medium=email&utm_campaign=inviteformal&utm_term=attend WxT CodeFest] collaboration activities. Please join one of the existing activities listed below or add your own using the following format. For help on how to lead a collaboration activity, please consult the [https://github.com/wet-boew/wet-boew/wiki/WxT-CodeFest-Collaboration-Activity-best-practices collaboration best practices].
 
 == WxT activity 1 (example format) ==
