@@ -68,7 +68,7 @@ If possible, consider changing the menu dynamically to display only the navigati
 Put relevant links in the content area of a Web page as well as in the vertical menu. Users will generally look in the content area of a page before looking in the vertical menu. (Footnote 1) If links to content are only in the vertical menu, then users may not immediately locate them.
 
 ===Known Issues===
-* There are no known technical issues.
+* There are no known technical issues.If you find one, please contribute by filing an issue.
 * Menu structures should be usability tested before they are implemented. Techniques such as card sorting can help create usable menus.
 
 ===Future Development===
