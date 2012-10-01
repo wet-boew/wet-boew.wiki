@@ -34,6 +34,7 @@ Mega menus are usually displayed as large panels divided into groups of navigati
 
 ===Known Issues===
 * CSS styling will not be entirely consistent across all browsers since many of them will interpret CSS syntax differently. 
+* Menu structures should be usability tested before they are implemented. Techniques such as card sorting can help create usable menus.
 
 ===Recommended usage===
 If used, mega menus must supplement existing navigation options. A mega menu shouldn’t provide different information or functionality from what is available on the landing page associated with the menu item that triggered it. This is necessary because mega menus may not be available to users using some technologies (such as touch-based interfaces). Even in a pointer-based interface, users may select menu items without waiting for the menu to appear (or even knowing that a menu might appear).
@@ -56,7 +57,14 @@ When users follow the primary horizontal menu item that triggers the mega menu, 
 
 When users make a selection within the mega menu, the relevant page loads. When the new page loads, the mega menu closes. 
 
-When the landing page of the menu item is active, the mega menu continues to function (allowing users to continue to use the mega menu for navigation within that section). 
+When the landing page of the menu item is active, the mega menu continues to function (allowing users to continue to use the mega menu for navigation within that section).  
+
+=====Timing=====
+Actions are instantaneous. Once triggered, the menu appears almost instantaneously (within 0.1 seconds) so the user is not left waiting while it appears. It may be necessary to adjust the contents of the menu to ensure that it can load instantly on even low-end systems or over slow transmission speeds.
+
+Aim for a delay sufficient to allow a user to move the mouse across the screen without inadvertently triggering a menu, but fast enough to not force the user to wait for the menu once they choose it.
+
+Dismiss the menu no sooner than 0.5 seconds after the pointer is no longer hovering over it. If possible, the 0.5 seconds should not begin to be counted if the pointer is on a path to the menu. However, immediately hide the menu when the pointer is hovering over another menu item. (Note that if your menu is sufficiently large, there should be no empty space between the menu item that triggered it and the menu itself.) (Footnote 1)
 
 =====Content=====
 The contents of the mega menu are related to the primary menu item from which they are triggered. The links in the menu must be planned carefully, as part of the development of the Information Architecture of a website. Usability testing on the proposed Information Architecture and navigation labels is highly recommended.
@@ -65,15 +73,7 @@ It is not necessary to include all links within a given category, rather, the me
 
 Since the primary navigation elements are no longer clickable to facilitate their use on a variety of devices and users - touch screens, keyboard users and screen readers - a link to the top level page can be added within the menu using "[category name] - Main page".
 
-Category headings within a mega menu should be linked to landing pages for those categories. Landing pages should facilitate access to further information within that section. Links must be descriptive and should have enough space to accurately select them on a small touch screen interface such as a mobile device. 
-
-
-=====Timing=====
-Actions are instantaneous. Once triggered, the menu appears almost instantaneously (within 0.1 seconds) so the user is not left waiting while it appears. It may be necessary to adjust the contents of the menu to ensure that it can load instantly on even low-end systems or over slow transmission speeds.
-
-Aim for a delay sufficient to allow a user to move the mouse across the screen without inadvertently triggering a menu, but fast enough to not force the user to wait for the menu once they choose it.
-
-Dismiss the menu no sooner than 0.5 seconds after the pointer is no longer hovering over it. If possible, the 0.5 seconds should not begin to be counted if the pointer is on a path to the menu. However, immediately hide the menu when the pointer is hovering over another menu item. (Note that if your menu is sufficiently large, there should be no empty space between the menu item that triggered it and the menu itself.) (Footnote 1)
+Category headings within a mega menu should be linked to landing pages for those categories. Landing pages should facilitate access to further information within that section. Links must be descriptive and should have enough space to accurately select them on a small touch screen interface such as a mobile device.
 
 
 ===References===
