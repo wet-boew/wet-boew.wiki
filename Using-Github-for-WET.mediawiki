@@ -1,3 +1,5 @@
+<p align="right">[[  | français]]</p>
+
 ==Contributing in Git==
 
 In order to contribute to the WET project, you will have to use Git to commit your changes.  The following is a explanation on using Git for this purpose.  The image below is an illustration of the process you will take when contributing to wet-boew.
