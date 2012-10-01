@@ -1,4 +1,4 @@
-<p align="right">''[[ Lightbox | Français]]''</p>
+<p align="right">''[[ Lightbox | français]]''</p>
 
 ==Overview==
 '''Project Lead:''' Eric Poirier ([[@ericpoirier| https://github.com/ericpoirier]])
