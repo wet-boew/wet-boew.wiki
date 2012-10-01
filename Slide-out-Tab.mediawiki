@@ -73,6 +73,8 @@ The code for the slide out tab is located in several places within the '''source
 * [[js/sass/slideout-ie7.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/slideout-ie7.scss]] - contains the IE7 specific CSS for the slide out tab
 
 ==Known Issues==
+There are no known technical issues.
+
 Usability testing on this feature has not yet been conducted. 
 
 ==Future Development==
