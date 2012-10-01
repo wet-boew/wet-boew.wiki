@@ -22,24 +22,24 @@ Mega menus are usually displayed as large panels divided into groups of navigati
 * Uses HTML5 semantic elements and WAI-ARIA to enhance accessibility
 * Groups most of the navigation after the content area 
 * Validates to HTML5 and is XML conformant
-
-===Use When===
-*You can represent the scope of content that is in each section in a single menu. 
-*Users need to be able to quickly review the full breadth of content available on a site. 
-*Top tasks are two or three (or more) levels deep in the site's hierarchy. 
-*There is sufficient content to populate a secondary menu.
-
-====Do Not Use When====
-* Don't use a mega menu for sites unless they have sufficient content to warrant one.  
+ 
 
 ===Known Issues===
 * CSS styling will not be entirely consistent across all browsers since many of them will interpret CSS syntax differently. 
 * Menu structures should be usability tested before they are implemented. Techniques such as card sorting can help create usable menus.
 
 ===Recommended usage===
-If used, mega menus must supplement existing navigation options. A mega menu shouldn’t provide different information or functionality from what is available on the landing page associated with the menu item that triggered it. This is necessary because mega menus may not be available to users using some technologies (such as touch-based interfaces). Even in a pointer-based interface, users may select menu items without waiting for the menu to appear (or even knowing that a menu might appear).
 
 Mega menus can be used in combination with a vertical menu (e.g. left nav).
+
+====Use When====
+*You can represent the scope of content that is in each section in a single menu. 
+*Users need to be able to quickly review the full breadth of content available on a site. 
+*Top tasks are two or three (or more) levels deep in the site's hierarchy. 
+*There is sufficient content to populate a secondary menu.
+
+====Do Not Use When====
+* Don't use a mega menu for sites unless they have sufficient content to warrant one. 
 
 ====Appearance====
 Mega menus appear in relation to navigation items on the primary horizontal site menu. It must be clear that the mega menu is associated with the menu item that triggered it. This can be accomplished by making them appear to be one element.
@@ -75,6 +75,7 @@ Since the primary navigation elements are no longer clickable to facilitate thei
 
 Category headings within a mega menu should be linked to landing pages for those categories. Landing pages should facilitate access to further information within that section. Links must be descriptive and should have enough space to accurately select them on a small touch screen interface such as a mobile device.
 
+If used, mega menus must supplement existing navigation options. A mega menu shouldn’t provide different information or functionality from what is available on the landing page associated with the menu item that triggered it. 
 
 ===References===
 * Apple Computer, Inc. Technical Note TN2262: Preparing Your Web Content for iPad. Safari Developer Library, May 10, 2010. Wed. 23 Nov. 2011. 
