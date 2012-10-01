@@ -75,6 +75,10 @@ Content should focus on users' top tasks. Users tend to navigate through the con
 # Replace the English and/or French messages.
 # '''Optional:''' [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-fegc/serv-mult-eng-fra.html Include messages for other languages]
 
+==Examples==
+* [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-fegc/index-eng.html English working examples]
+* [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-fegc/index-fra.html French working examples]
+
 ==Development==
 The code for the GC Web Usability theme is located in several places within the '''source''' folder of WET:
 * [[theme-gcwu-fegc/js/theme.js | https://github.com/wet-boew/wet-boew/blob/master/src/theme-gcwu-fegc/js/theme.js]] - contains the JavaScript code for the GC Web Usability theme
