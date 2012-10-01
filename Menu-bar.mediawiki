@@ -76,7 +76,7 @@ Plan both official language versions of the horizontal site navigation bar at th
 
 All menu elements should link within the site. The horizontal menu bar should not contain links that are not part of the current site.
 
-==References==
+===References===
 * Gube, Jacon. Module Tabs in Web Design: Best Practices and Solutions. Smashing Magazine, June 24, 2009. Mon. 21 Nov. 2011. 
 * Lazaris, Louis. The Case Against Vertical Navigation. Smashing Magazine, Jan. 11, 2010. Mon. 21 Nov. 2011. 
 * Horizontal Navigation Menus: Trends, Patterns and Best Practices. Smashing Magazine, Sept. 7, 2009. Mon. 21 Nov. 2011. 
