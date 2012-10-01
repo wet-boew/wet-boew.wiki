@@ -50,16 +50,16 @@ Content should focus on users' top tasks. Users tend to navigate through the con
 </pre>
 # Correct all '''&#42;.css''', '''&#42;.js''', and '''&#42;.gif''' file paths referenced in the installed '''&#42;.html''' files
 # Replace the page title (in between '''&lt;title&gt;''' and '''&lt;/title&gt;,'''), the site title, and the content title (in between '''&lt;h1 id="wb-cont"&gt;''' and '''&lt;/h1&gt;''') 
-# Replace the metadata values 
+# Correct the metadata values 
 # Correct the '''Terms and conditions/Avis''' link(s) 
 # [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-intranet/index-eng.html Additional instructions]
 
 === Content page-specific instructions (cont&#42;.html) ===
 # Correct the menu bar links or [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-intranet/cont-eng.html remove the mega menu]
 # Correct the mega menu links or [http://wet-boew.github.com/wet-boew/demos/menubar/hsitenavbar-eng.html remove the mega menus]
+# Correct the '''English/français''' link
 # '''Optional:''' [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-intranet/cont-subsite-eng.html Implement the sub-site design]
 # '''Optional:''' Implement either [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-intranet/cont-secnav1-eng.html secondary navigation version 1] or [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-intranet/cont-secnav2-eng.html secondary navigation version 2]
-# Correct the metadata values
 # Correct the site title
 # Correct the search field
 # Correct the breadcrumb
