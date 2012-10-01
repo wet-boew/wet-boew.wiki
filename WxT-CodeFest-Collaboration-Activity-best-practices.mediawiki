@@ -1,3 +1,5 @@
+<p align="right">[[  | français]]</p>
+
 The following are the recommended best practices for leading a collaborative activity at WxT CodeFest. These best practices were suggested by the leads of the various collaborative activities. Please feel free to add more best practices.
 
 == Best practices ==
