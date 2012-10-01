@@ -86,7 +86,7 @@ The code for Lightbox is located in several places within the '''source''' folde
 * [[js/dependencies/colorbox.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/colorbox.scss]] - script file for ColorBox
 
 ==Known Issues==
-There are no known issues at this point in time.
+There are no known technical issues. If you find one, please contribute by filing an issue.
 
 ==Version History==
 * [https://github.com/wet-boew/wet-boew/commits/master/src/js/workers/lightbox.js Lightbox.js] 
