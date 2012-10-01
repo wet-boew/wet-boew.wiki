@@ -6,8 +6,6 @@ __TOC__
 '''Project lead:''' Paul Jackson ([[@pjackson28 | https://github.com/pjackson28]])
 
 ===Description===
-The GC Web Usability theme was developed to comply with the Standard on Web Usability. The Mega menu is included by default in this theme.
-
 Mega menus are usually displayed as large panels divided into groups of navigation options structured through layout, typography, and (sometimes) images. All options are visible at once without scrolling. Secondary navigation is presented in large, structured menus that are triggered by users in relation to primary menu items. 
 
 [http://wet-boew.github.com/wet-boew/demos/menubar/megamenu-eng.html Working example of the mega menu]
@@ -30,7 +28,7 @@ Mega menus are usually displayed as large panels divided into groups of navigati
 
 ===Recommended usage===
 
-Mega menus can be used in combination with a vertical menu (e.g. left nav).
+Mega menus can be used on their own or in combination with a vertical menu (e.g. left nav).
 
 ====Use When====
 *You can represent the scope of content that is in each section in a single menu. 
