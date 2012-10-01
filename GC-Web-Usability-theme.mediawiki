@@ -26,13 +26,13 @@ The GC Web Usability theme was developed to comply with the Standard on Web Usab
 * CSS styling will not be entirely consistent across all browsers since many of them will interpret CSS syntax differently. 
 * Usability testing is required on the [http://wet-boew.github.com/wet-boew/demos/grids/grid-base-eng.html styles in the CSS grid system].
 
+===Recommended usage===
+
 ====Use When====
 *This theme must be used on Government of Canada websites (including web applications).
 
 ====Do Not Use When====
 * This theme can only be used on Government of Canada websites.
-
-===Recommended usage===
 
 ====Appearance====
 The theme prescribes the look of the template for content pages, splash pages and server error pages. Content layout, including that of the home page, is not prescribed, except for the Priorities section that is right-aligned somewhere below the breadcrumbs.
