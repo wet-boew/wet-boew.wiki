@@ -1,4 +1,4 @@
-<p class="right">''[[Themes| english]]''</p>
+<p class="right">''[[Themes and Styles| english]]''</p>
 ==Vue d'ensemble==
 Il y a actuellement trois thèmes disponibles dans la BOEW. 
 
@@ -6,3 +6,7 @@ Il y a actuellement trois thèmes disponibles dans la BOEW.
 * [[Thème de la facilité d'emploi Web GC]] - Le thème de la facilité d'emploi Web GC a été créé pour assurer la conformité à la Norme sur la facilité d'emploi des sites Web.
 * [[Thème d'intranet de la facilité d'emploi Web GC]] - Le thème d'intranet de la facilité d'emploi Web GC modifie la thème de la facilité d'employ Web GC pour les sites d'intranet.
 * [[Thème de la NSI 2.0]] - Le thème de la NSI 2.0 a été créé pour assurer la conformité à la NSI 2.0.
+
+==Style==
+* [http://wet-boew.github.com/wet-boew/demos/opt-cont/index-eng.html Exemples optimaux de contenu] - Provides examples and explanations for how Web pages should be coded.
+* Guide de style du GC
