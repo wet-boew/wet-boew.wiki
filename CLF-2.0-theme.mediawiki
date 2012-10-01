@@ -1,0 +1,84 @@
+<p align="right">''[[ Thème de la NSI 2.0 | français]]''</p>
+
+The CLF 2.0 theme was developed to comply with CLF 2.0.
+
+__TOC__
+
+==Overview==
+'''Project lead:''' Madeleine Daigle ([[@maddydaigle | https://github.com/maddydaigle]])
+
+===Benefits===
+* Top tasks have been tested with users: contact us, search, return to home page, learn about us, stay connected through social media, navigate the site, read the terms and conditions, and toggling to the users official language of choice.
+* Conforms to the Standard on Web Accessibility and CLF 2.0
+* Conforms to WCAG 2.0 AA 
+* Uses HTML5 semantic elements and WAI-ARIA to enhance accessibility
+* Groups most of the navigation after the content area 
+* Validates to HTML5 and is XML conformant
+
+===Recommended usage===
+
+====Use When====
+* Transitioning to the latest version of the Web Experience Toolkit before moving to the GC Web Usability theme. Where possible, departments should move to the GC Web Usability theme at the same time as upgrading to the latest version of the Web Experience Toolkit in order to reduce costs.
+
+====Do Not Use When====
+* This theme can only be used on Government of Canada websites.
+
+====Content====
+Content should focus on users' top tasks. Users tend to navigate through the content area first and then to the menus. They are looking for keywords that will help them meet their information need. Write in active voice and use verbs. Users will often scan the information looking for things that stand out - like links. Each link must be descriptive and representative of the content to which it leads. This is especially pronounced when users are accessing the site via a mobile device. 
+
+==Implementation==
+=== General instructions ===
+# Use the '''\theme-clf2-nsi2\&#42;.html''' files to create your Web pages.
+# '''Optional:''' Create and install one or more new CSS files (will be used for custom CSS)
+# '''Optional:''' Create link(s) to the new CSS file(s) in between the following comments:
+<pre>
+< !-- CustomScriptsCSSStart -->
+< !-- CustomScriptsCSSEnd -->
+</pre>
+# Correct all '''&#42;.css''', '''&#42;.js''', and '''&#42;.gif''' file paths referenced in the installed '''&#42;.html''' files
+# Replace the page title (in between '''&lt;title&gt;''' and '''&lt;/title&gt;,''') and the content title (in between '''&lt;h1 id="wb-cont"&gt;''' and '''&lt;/h1&gt;''') 
+# Correct the metadata values 
+# Correct the footer links 
+
+=== Content page-specific instructions (cont&#42;.html) ===
+# Correct the menu bar links
+# Correct the FIP signature
+# Correct the site title
+# Correct the breadcrumb
+# Correct the side menu links (if any)
+# Correct the '''Date modified/Date de modification'''
+
+=== Welcome page-specific instructions (wp-pa&#42;.html) ===
+# Correct the English and French language links
+
+=== Server message page-specific instructions (serv&#42;.html) ===
+# Replace the English and/or French messages.
+
+==Examples==
+* [http://wet-boew.github.com/wet-boew/demos/theme-clf2-nsi2/index-eng.html English working examples]
+* [http://wet-boew.github.com/wet-boew/demos/theme-clf2-nsi2/index-fra.html French working examples]
+
+==Development==
+The code for the CLF 2.0 theme is located in several places within the '''source''' folder of WET:
+* [[theme-clf2-nsi2/js/theme.js | https://github.com/wet-boew/wet-boew/blob/master/src/theme-clf2-nsi2/js/theme.js]] - contains the JavaScript code for the CLF 2.0 theme
+* [[theme-clf2-nsi2/sass/theme.scss | https://github.com/wet-boew/wet-boew/blob/master/src/theme-clf2-nsi2/sass/theme.scss]] - contains the CSS for the CLF 2.0 theme content pages
+* [[theme-clf2-nsi2/sass/theme-ie.scss | https://github.com/wet-boew/wet-boew/blob/master/src/theme-clf2-nsi2/sass/theme-ie.scss]] - contains the IE7/8-specific CSS for the CLF 2.0 theme content pages
+* [[theme-clf2-nsi2/sass/theme-serv.scss | https://github.com/wet-boew/wet-boew/blob/master/src/theme-clf2-nsi2/sass/theme-serv.scss]] - contains the CSS for the CLF 2.0 theme server message pages
+* [[theme-clf2-nsi2/sass/theme-serv-ie.scss | https://github.com/wet-boew/wet-boew/blob/master/src/theme-clf2-nsi2/sass/theme-serv-ie.scss]] - contains the IE7/8-specific CSS for the CLF 2.0 theme server message pages
+* [[theme-clf2-nsi2/sass/theme-sp-pe.scss | https://github.com/wet-boew/wet-boew/blob/master/src/theme-clf2-nsi2/sass/theme-sp-pe.scss]] - contains the CSS for the CLF 2.0 theme splash pages
+* [[theme-clf2-nsi2/sass/theme-sp-pe-ie.scss | https://github.com/wet-boew/wet-boew/blob/master/src/theme-clf2-nsi2/sass/theme-sp-pe-ie.scss]] - contains the IE7/8-specific CSS for the CLF 2.0 theme splash pages
+* [[theme-clf2-nsi2/sass/includes/ | https://github.com/wet-boew/wet-boew/blob/master/src/theme-clf2-nsi2/sass/includes/]] - contains the include files for building the CSS files for the CLF 2.0 theme
+* [[theme-clf2-nsi2/images/ | https://github.com/wet-boew/wet-boew/blob/master/src/theme-gcwu-fegc/images/]] - contains the images for the CLF 2.0 theme
+
+==Known Issues==
+* CSS styling will not be entirely consistent across all browsers since many of them will interpret CSS syntax differently. 
+* Usability testing is required on the [http://wet-boew.github.com/wet-boew/demos/grids/grid-base-eng.html styles in the CSS grid system].
+
+==Version History==
+* [https://github.com/wet-boew/wet-boew/commits/master/src/theme-clf2-nsi2/js/theme.js Theme.js] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/theme-clf2-nsi2/sass/theme.scss Theme.scss] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/theme-clf2-nsi2/sass/theme-ie.scss Theme-ie.scss] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/theme-clf2-nsi2/sass/theme-serv.scss Theme-serv.scss] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/theme-clf2-nsi2/sass/theme-serv-ie.scss Theme-serv-ie.scss] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/theme-clf2-nsi2/sass/theme-sp-pe.scss Theme-sp-pe.scss] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/theme-clf2-nsi2/sass/theme-sp-pe-ie.scss Theme-sp-pe-ie.scss] 
