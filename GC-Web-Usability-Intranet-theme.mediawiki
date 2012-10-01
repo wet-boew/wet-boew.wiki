@@ -7,17 +7,115 @@ __TOC__
 ==Overview==
 '''Project lead:''' Chad Farquharson ([[@cfarquharson | https://github.com/cfarquharson]])
 
+===Description===
+The GC Web Usability Intranet theme was developed to meet the principles of the Standard on Web Usability.
+
+* [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-intranet/index-eng.html All working examples]
+* [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-intranet/cont-sitemenu-eng.html Working example with mega menu]
+* [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-intranet/cont-secnav1s-sitemenu-eng.html Working example with mega menu and optional vertical menu (secondary navigation version 1)]
+* [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-intranet/cont-secnav2-sitemenu-eng.html Working example with mega menu and optional vertical menu (secondary navigation version 2)]
+* [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-intranet/cont-subsite-eng.html Working example with a sub-site]
+
 ===Benefits===
-* Conforms to the Standard on Web Accessibility and Standard on Web Usability 
+* Top tasks have been tested with users: contact us, search, return to home page, learn about us, stay connected through social media, navigate the site, read the terms and conditions, and toggling to the users official language of choice.
+* Conforms to the Standard on Web Accessibility and meets the principles of the Standard on Web Usability 
 * Conforms to WCAG 2.0 AA 
 * Responsive design that includes both mobile and desktop views
-* Additional design elements for sub-sites
 * Uses HTML5 semantic elements and WAI-ARIA to enhance accessibility
 * Groups most of the navigation after the content area 
 * Validates to HTML5 and is XML conformant
 
 ===Recommended usage===
-* Implementing the presentation layer for Web pages 
+
+====Use When====
+*This theme can be used on Government of Canada intranet sites (including web applications).
+
+====Do Not Use When====
+* This theme can only be used on Government of Canada intranet sites.
+
+====Appearance====
+The theme adapts the appearance of the GC Web Usability theme for intranet sites.
+
+====Content====
+Content should focus on users' top tasks. Users tend to navigate through the content area first and then to the menus. They are looking for keywords that will help them meet their information need. Write in active voice and use verbs. Users will often scan the information looking for things that stand out - like links. Each link must be descriptive and representative of the content to which it leads. This is especially pronounced when users are accessing the site via a mobile device. 
+
+==Implementation==
+=== General instructions ===
+# Use the '''\theme-gcwu-intranet\&#42;.html''' files to create your Web pages.
+# '''Optional:''' Create and install one or more new CSS files (will be used for custom CSS)
+# '''Optional:''' Create link(s) to the new CSS file(s) in between the following comments:
+<pre>
+< !-- CustomScriptsCSSStart -->
+< !-- CustomScriptsCSSEnd -->
+</pre>
+# Correct all '''&#42;.css''', '''&#42;.js''', and '''&#42;.gif''' file paths referenced in the installed '''&#42;.html''' files
+# Replace the page title (in between '''&lt;title&gt;''' and '''&lt;/title&gt;,'''), the site title, and the content title (in between '''&lt;h1 id="wb-cont"&gt;''' and '''&lt;/h1&gt;''') 
+# Replace the metadata values 
+# Correct the '''Terms and conditions/Avis''' link(s) 
+# [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-intranet/index-eng.html Additional instructions]
+
+=== Content page-specific instructions (cont&#42;.html) ===
+# Correct the menu bar links or [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-intranet/cont-eng.html remove the mega menu]
+# Correct the mega menu links or [http://wet-boew.github.com/wet-boew/demos/menubar/hsitenavbar-eng.html remove the mega menus]
+# '''Optional:''' [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-intranet/cont-subsite-eng.html Implement the sub-site design]
+# '''Optional:''' Implement either [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-intranet/cont-secnav1-eng.html secondary navigation version 1] or [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-intranet/cont-secnav2-eng.html secondary navigation version 2]
+# Correct the metadata values
+# Correct the site title
+# Correct the search field
+# Correct the breadcrumb
+# Correct the '''Transparency/Transparence''' link
+# Correct the site footer links
+# Correct the '''Date modified/Date de modification'''
+
+=== Welcome page-specific instructions (sp-pe&#42;.html) ===
+# Correct the English and French language links
+# '''Optional:''' [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-intranet/sp-pe-mult-eng-fra.html Include language links for other languages]
+
+=== Server message page-specific instructions (serv&#42;.html) ===
+
+# Replace the English and/or French messages.
+# '''Optional:''' [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-intranet/serv-mult-eng-fra.html Include messages for other languages]
+
+==Examples==
+* [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-intranet/index-eng.html English working examples]
+* [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-intranet/index-fra.html French working examples]
+
+==Development==
+The code for the GC Web Usability Intranet theme is located in several places within the '''source''' folder of WET:
+* [[theme-gcwu-intranet/js/theme.js | https://github.com/wet-boew/wet-boew/blob/master/src/theme-gcwu-intranet/js/theme.js]] - contains the JavaScript code for the GC Web Usability Intranet theme
+* [[theme-gcwu-intranet/sass/theme.scss | https://github.com/wet-boew/wet-boew/blob/master/src/theme-gcwu-intranet/sass/theme.scss]] - contains the CSS for the GC Web Usability Intranet theme content pages
+* [[theme-gcwu-intranet/sass/theme-ie.scss | https://github.com/wet-boew/wet-boew/blob/master/src/theme-gcwu-intranet/sass/theme-ie.scss]] - contains the IE7/8-specific CSS for the GC Web Usability Intranet theme content pages
+* [[theme-gcwu-intranet/sass/theme-serv.scss | https://github.com/wet-boew/wet-boew/blob/master/src/theme-gcwu-intranet/sass/theme-serv.scss]] - contains the CSS for the GC Web Usability Intranet theme server message pages
+* [[theme-gcwu-intranet/sass/theme-serv-ie.scss | https://github.com/wet-boew/wet-boew/blob/master/src/theme-gcwu-intranet/sass/theme-serv-ie.scss]] - contains the IE7/8-specific CSS for the GC Web Usability Intranet theme server message pages
+* [[theme-gcwu-intranet/sass/theme-sp-pe.scss | https://github.com/wet-boew/wet-boew/blob/master/src/theme-gcwu-intranet/sass/theme-sp-pe.scss]] - contains the CSS for the GC Web Usability Intranet theme splash pages
+* [[theme-gcwu-intranet/sass/theme-sp-pe-ie.scss | https://github.com/wet-boew/wet-boew/blob/master/src/theme-gcwu-intranet/sass/theme-sp-pe-ie.scss]] - contains the IE7/8-specific CSS for the GC Web Usability Intranet theme splash pages
+* [[theme-gcwu-intranet/sass/includes/ | https://github.com/wet-boew/wet-boew/blob/master/src/theme-gcwu-intranet/sass/includes/]] - contains the include files for building the CSS files for the GC Web Usability Intranet theme
+* [[theme-gcwu-intranet/jquery.mobile/jquery.mobile.theme.css | https://github.com/wet-boew/wet-boew/blob/master/src/theme-gcwu-intranet/jquery.mobile/jquery.mobile.theme.css]] - contains the jQuery Mobile specific CSS for the GC Web Usability Intranet theme
+* [[theme-gcwu-intranet/images/ | https://github.com/wet-boew/wet-boew/blob/master/src/theme-gcwu-intranet/images/]] - contains the images for the GC Web Usability Intranet theme
+* [[theme-gcwu-intranet/jquery.mobile/images/ | https://github.com/wet-boew/wet-boew/blob/master/src/theme-gcwu-intranet/jquery.mobile/images/]] - contains the jQuery Mobile specific images for the GC Web Usability Intranet theme
 
 ==Known Issues==
-* CSS styling will not be entirely consistent across all browsers since many of them will interpret CSS syntax differently.
+* CSS styling will not be entirely consistent across all browsers since many of them will interpret CSS syntax differently. 
+* Usability testing is required on the [http://wet-boew.github.com/wet-boew/demos/grids/grid-base-eng.html styles in the CSS grid system].
+
+==Future==
+Work is underway for the following scenarios:
+* Multilingual Sites - those available in languages in addition to English and French
+* Sign-in / Sign-out feature in applications
+* Mobile view - the default treatment of menus, splash pages and server error messages when sites are viewed on screens that are less than 700 pixels wide.
+
+==Version History==
+* [https://github.com/wet-boew/wet-boew/commits/master/src/theme-gcwu-intranet/js/theme.js Theme.js] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/theme-gcwu-intranet/sass/theme.scss Theme.scss] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/theme-gcwu-intranet/sass/theme-ie.scss Theme-ie.scss] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/theme-gcwu-intranet/sass/theme-serv.scss Theme-serv.scss] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/theme-gcwu-intranet/sass/theme-serv-ie.scss Theme-serv-ie.scss] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/theme-gcwu-intranet/sass/theme-sp-pe.scss Theme-sp-pe.scss] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/theme-gcwu-intranet/sass/theme-sp-pe-ie.scss Theme-sp-pe-ie.scss] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/theme-gcwu-intranet/jquery.mobile/jquery.mobile.theme.css Jquery.mobile.theme.css] 
+
+===Related Documentation===
+* [[ Menu-bar | Menu bar]]
+* [[ Mega-menu | Mega menu ]]
+* [[ Vertical-menu | Vertical menu ]]
+* [[ Archiving-content | Archiving content ]]
