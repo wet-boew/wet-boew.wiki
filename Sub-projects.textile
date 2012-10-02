@@ -64,7 +64,7 @@ h2. Variants
 |.NET variant|"@MBlondin":https://github.com/mblondin|"wet-boew-dotnet":https://github.com/wet-boew/wet-boew-dotnet|
 |/2."Drupal variant":https://github.com/wet-boew/wet-boew-drupal/wiki|"@sylus":https://github.com/sylus|/2."wet-boew-drupal":https://github.com/wet-boew/wet-boew-drupal|
 |"@sinkinsona":https://github.com/sinkinsona|
-|[[Java/Maven variant]]|"@eehret":https://github.com/eehret||
+|[[Java/Maven variant]]|"@eehret":https://github.com/eehret|"Maven repository":http://mvnrepository.com/artifact/ca.gc.tbs-sct.wet-boew|
 |[[PHP variant]]|"@jeffdavidgordon":https://github.com/jeffdavidgordon|"wet-boew-php":https://github.com/wet-boew/wet-boew-wordpress|
 |[[SSI variant]]|"@jeffdavidgordon":https://github.com/jeffdavidgordon|"wet-boew-ssi":https://github.com/wet-boew/wet-boew-wordpress|
 |[[WordPress variant]]|"@Joberrr":https://github.com/joberrr|"wet-boew-wordpress":https://github.com/wet-boew/wet-boew-wordpress|
