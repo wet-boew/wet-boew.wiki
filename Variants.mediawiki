@@ -10,4 +10,4 @@ These are the various variants of WET.
 
 ==Variants in development==
 * .NET variant
-* Java/Maven variant
+* [http://mvnrepository.com/artifact/ca.gc.tbs-sct.wet-boew/wet-parent Java/Maven variant]
