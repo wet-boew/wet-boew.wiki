@@ -65,7 +65,7 @@ h2. Variantes
 |Variant pour .NET|"@MBlondin":https://github.com/mblondin|"wet-boew-dotnet":https://github.com/wet-boew/wet-boew-dotnet|
 |/2."Variant pour Drupal":https://github.com/wet-boew/wet-boew-drupal/wiki|"@sylus":https://github.com/sylus|/2."wet-boew-drupal":https://github.com/wet-boew/wet-boew-drupal|
 |"@sinkinsona":https://github.com/sinkinsona|
-|[[Variant pour Java/Maven]]|"@eehret":https://github.com/eehret||
+|[[Variant pour Java/Maven]]|"@eehret":https://github.com/eehret|"Répertoire Maven":http://mvnrepository.com/artifact/ca.gc.tbs-sct.wet-boew|
 |[[Variant pour PHP]]|"@jeffdavidgordon":https://github.com/jeffdavidgordon|"wet-boew-php":https://github.com/wet-boew/wet-boew-php|
 |[[Variant pour SSI]]|"@jeffdavidgordon":https://github.com/jeffdavidgordon|"wet-boew-ssi":https://github.com/wet-boew/wet-boew-ssi|
 |[[Variant pour WordPress]]|"@Joberrr":https://github.com/joberrr|"wet-boew-wordpress":https://github.com/wet-boew/wet-boew-wordpress|
