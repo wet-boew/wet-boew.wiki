@@ -4,10 +4,10 @@ Voice les variants divers de la BOEW.
 
 ==Variants actuels==
 * [https://github.com/wet-boew/wet-boew-drupal/wiki Variant pour Drupal]
+* [http://mvnrepository.com/artifact/ca.gc.tbs-sct.wet-boew/wet-parent Variant pour Java/Maven]
 * [[Variant pour PHP]]
 * [[Variant pour SSI]]
 * [[Variant pour Wordpress]]
 
 ==Variants en développement==
 * Variant pour .NET
-* Variant pour Java/Maven
