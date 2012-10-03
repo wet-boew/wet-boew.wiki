@@ -126,6 +126,8 @@ Although there isn't any code to change in the HTML for mobile support (what I'v
 
 '''Note:''' A great tool for testing Web pages for mobile is in the "test" folder included with WET.  It is also located here: http://wet-boew.github.com/wet-boew/test/responsive-emulator.html
 
+'''Additional Note:''' The period in the folder for jquery.mobile may cause an issue, this can be alleviated by simply renaming the folder and adjusting the reference to that folder in build/js/pe-ap.min.js 
+
 ===Browser Support===
 WET 3.0 uses polyfills, which are essentially a way to automatically properly display pages using any browser.  It provides functionality that isn't natively available in a Web browser.  For example, polyfills will solve the issue of HTML5 tags that don't work natively on some browsers by loading JavaScript to mimic that functionality.  This means that when coding a page, you don't have to worry about certain tags not working on different browsers.
 
