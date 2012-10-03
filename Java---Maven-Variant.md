@@ -2,6 +2,7 @@
 
 ## Background on Maven
 For those unfamiliar with Maven, it is a tool similar to Ant in some respects, but with many other capabilities that help developers with things like dependency management, project structure consistency, quality control, and code modularity and reuse.
+
 With Maven, a project is described by metadata, contained within a Project Object Model (POM) file.  This metadata provides lots of useful information about the project, both technical and non-technical, including:
 * Project description
 * Main contact information
@@ -11,8 +12,7 @@ With Maven, a project is described by metadata, contained within a Project Objec
 * Dependencies required to build the project
 * and more...
 
-Maven integrates with many different tools and technologies, and can provide powerful benefits in terms of configuration management of a project.  With Maven, you can specify exactly which versions of different Java libraries your project depends on.  
-Since this metadata is typically captured within your VCS, and tagged along with your releases, you will have the confidence of being able to rebuild your project any time with the correct libraries that you used at that point in time.
+Maven integrates with many different tools and technologies, and can provide powerful benefits in terms of configuration management of a project.  With Maven, you can specify exactly which versions of different Java libraries your project depends on.  Since this metadata is typically captured within your VCS, and tagged along with your releases, you will have the confidence of being able to rebuild your project any time with the correct libraries that you used at that point in time.
 
 A lot of projects use Maven, and just about any Java open source component can be found online in the Maven Central repository.
 Maven is increasing in popularity, as indicated by [Google Trends](www.google.com/trends/?q=java+ant,+java+maven).
