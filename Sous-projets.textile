@@ -18,7 +18,7 @@ h2. Plugiciels et gadgets
 |[[Calendrier d'événements (interface du calendrier)]]|"@berubs":https://github.com/berubs|
 |[[Contenu archivé]]|"@berubs":https://github.com/berubs|
 |Contenu filtrable|"@matty-tee":https://github.com/matty-tee|
-|Coulisse coda||
+|Coulisse coda|"@patheard":https://github.com/patheard|
 |Évaluer cette page||
 |[[Expiration de la session]]|"@rlambert27":https://github.com/rlambert27|
 |[[Feuille de réponse]]|"@pjackson28":https://github.com/pjackson28|
