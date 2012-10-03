@@ -42,28 +42,30 @@ If you use Maven, this means that you can include WET as a Maven dependency simp
 In this case we've specified the GC Web Usability Intranet theme from WET as a dependency.  That's fine, but doing this alone will not affect the WEB-INF folder of your Java web application.
 What you probably want to do is "overlay" this dependency onto your project, hence the term 'WAR overlay'. What you can do is tell Maven to take the WET theme overlay you've specified as a dependency, extract it, and combine it with the code from your own project.  This is done like so:
 
-`<build>
+```
+<build>
 ... 
-	<pluginManagement>
-		<plugins>
-			<!-- Configure WAR overlay(s) that will be combined with the output of this project -->
-			<plugin> 
-				<groupId>org.apache.maven.plugins</groupId>
-				<artifactId>maven-war-plugin</artifactId>
-				<configuration>
-					<overlays>
-						<overlay>
-							<groupId>ca.gc.tbs-sct.wet-boew</groupId>
-							<artifactId>wet-gcwu-intranet-theme-overlay</artifactId>
-							<targetPath>static/WET</targetPath>
-						</overlay>
-					</overlays>
-				</configuration> 
-			</plugin>
-		</plugins>
-	</pluginManagement>
+    <pluginManagement>
+        <plugins>
+        <!-- Configure WAR overlay(s) that will be combined with the output of this project -->
+            <plugin> 
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-war-plugin</artifactId>
+                <configuration>
+                    <overlays>
+                        <overlay>
+                            <groupId>ca.gc.tbs-sct.wet-boew</groupId>
+                            <artifactId>wet-gcwu-intranet-theme-overlay</artifactId>
+                            <targetPath>static/WET</targetPath>
+                        </overlay>
+                    </overlays>
+                </configuration> 
+            </plugin>
+        </plugins>
+    </pluginManagement>
 ...
-</build>`
+</build>
+```
 
 Notice above that within the <overlay> section, a <targetPath> is specified.  If a <targetPath> is specified, then instead of the WAR contents being extracted under WEB-INF, they will be extracted under WEB-INF/<targetPath>.
 This is recommended so that you can maintain a clean separation between your own code and WET.  Furthermore, having a dedicated folder under WEB-INF for static content will allow you to configure a caching strategy very easily, enhancing the performance of your application.
