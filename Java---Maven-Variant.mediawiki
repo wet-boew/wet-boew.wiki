@@ -1,8 +1,6 @@
-<p align="right" >''[[français | Variante Java + Maven]]''</p>
-
-# Java + Maven Variant
-
-## Background on Maven
+<p align="right">''[[Variante Java + Maven | français]]''</p>
+__TOC__
+==Background on Maven==
 For those unfamiliar with Maven, it is a tool similar to Ant in some respects, but with many other capabilities that help developers with things like dependency management, project structure consistency, quality control, and code modularity and reuse.
 
 With Maven, a project is described by metadata, contained within a Project Object Model (POM) file.  This metadata provides lots of useful information about the project, both technical and non-technical, including:
@@ -17,11 +15,11 @@ With Maven, a project is described by metadata, contained within a Project Objec
 Maven integrates with many different tools and technologies, and can provide powerful benefits in terms of configuration management of a project.  With Maven, you can specify exactly which versions of different Java libraries your project depends on.  Since this metadata is typically captured within your VCS, and tagged along with your releases, you will have the confidence of being able to rebuild your project any time with the correct libraries that you used at that point in time.
 
 A lot of projects use Maven, and just about any Java open source component can be found online in the Maven Central repository.
-Maven is increasing in popularity, as indicated by [Google Trends](www.google.com/trends/?q=java+ant,+java+maven).
+Maven is increasing in popularity, as indicated by [http://www.google.com/trends/?q=java+ant,+java+maven Google Trends].
 
-For more information about Maven, please see the official site, located at [maven.apache.org](maven.apache.org).
+For more information about Maven, please see the official site, located at [http://maven.apache.org maven.apache.org].
 
-## Overview
+==Overview==
 The Java + Maven variant is essentially a bundling of WET as a Maven module called a 'WAR overlay'.  There is a WAR overlay for each available WET theme.
 
 Providing WET for Java Web applications in this fashion provides the following main benefits:
@@ -29,7 +27,7 @@ Providing WET for Java Web applications in this fashion provides the following m
 * Specific version of WET can be clearly identified in your project metadata
 * Updates to WET are made easier; in some cases if the changes are minor it may be as simple as incrementing the version number and rebuilding your application
 
-## How to use it
+==How to use it==
 If you use Maven, this means that you can include WET as a Maven dependency simply by providing the appropriate dependency information in the `<dependencies>` section of your POM file, like so:
 ```
 <dependency>
@@ -76,5 +74,4 @@ When you build your application, you should now find the folder indicated by `<t
 
 Be aware that if you happen to have some other content in your project, in the same location as the content from WET (e.g.`/static/WET`), by default the content from your project will override the content from the overlay.  When the WET overlay is applied, those files will be skipped.  This default behaviour can be changed, but requires additional configuration of the maven-war-plugin, which is beyond the scope of these instructions.
 
-For more information about overlays, please start here:
-[http://maven.apache.org/plugins/maven-war-plugin/overlays.html](http://maven.apache.org/plugins/maven-war-plugin/overlays.html)
+For more information about overlays, please [http://maven.apache.org/plugins/maven-war-plugin/overlays.html start here].
