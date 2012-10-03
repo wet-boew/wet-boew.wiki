@@ -14,7 +14,7 @@ h2. Plugins and widgets
 |[[Accessible footnotes]]|"@EricDunsworth":https://github.com/EricDunsworth|
 |[[Archiving content]]|"@berubs":https://github.com/berubs|
 |[[Charts and graphs]]|"@duboisp":https://github.com/duboisp|
-|Coda slider||
+|Coda slider|"@patheard":https://github.com/patheard|
 |Customizable interface||
 |[[Events calendar (Calendar interface)]]|"@berubs":https://github.com/berubs|
 |[[Feedback form]]|"@pjackson28":https://github.com/pjackson28|
