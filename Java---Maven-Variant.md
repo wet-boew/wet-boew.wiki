@@ -1,3 +1,5 @@
+<p align="right" >''[[Accueil | français]]''</p>
+
 # Java + Maven Variant
 
 ## Background on Maven
