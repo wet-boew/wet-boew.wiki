@@ -72,6 +72,6 @@ This is recommended so that you can maintain a clean separation between your own
 
 When you build your application, you should now find the folder indicated by <code><targetPath></code> in your WAR file, containing WET.
 
-Be aware that if you happen to have some other content in your project, in the same location as the content from WET (e.g. </code>/static/WET</code> ), by default the content from your project will override the content from the overlay.  When the WET overlay is applied, those files will be skipped.  This default behaviour can be changed, but requires additional configuration of the maven-war-plugin, which is beyond the scope of these instructions.
+Be aware that if you happen to have some other content in your project, in the same location as the content from WET (e.g. <code>/static/WET</code>), by default the content from your project will override the content from the overlay.  When the WET overlay is applied, those files will be skipped.  This default behaviour can be changed, but requires additional configuration of the maven-war-plugin, which is beyond the scope of these instructions.
 
 For more information about overlays, please [http://maven.apache.org/plugins/maven-war-plugin/overlays.html start here].
