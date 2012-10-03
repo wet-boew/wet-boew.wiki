@@ -28,7 +28,7 @@ Providing WET for Java Web applications in this fashion provides the following m
 * Updates to WET are made easier; in some cases if the changes are minor it may be as simple as incrementing the version number and rebuilding your application
 
 ## How to use it
-If you use Maven, this means that you can include WET as a Maven dependency simply by providing the appropriate dependency information in the <dependencies> section of your POM file, like so:
+If you use Maven, this means that you can include WET as a Maven dependency simply by providing the appropriate dependency information in the `<dependencies>` section of your POM file, like so:
 ```
 <dependency>
     <groupId>ca.gc.tbs-sct.wet-boew</groupId>
@@ -67,12 +67,12 @@ What you probably want to do is "overlay" this dependency onto your project, hen
 </build>
 ```
 
-Notice above that within the <overlay> section, a <targetPath> is specified.  If a <targetPath> is specified, then instead of the WAR contents being extracted under WEB-INF, they will be extracted under WEB-INF/<targetPath>.
-This is recommended so that you can maintain a clean separation between your own code and WET.  Furthermore, having a dedicated folder under WEB-INF for static content will allow you to configure a caching strategy very easily, enhancing the performance of your application.
+Notice above that within the `<overlay>` section, a `<targetPath>` is specified.  If a `<targetPath>` is specified, then instead of the WAR contents being extracted under `WEB-INF`, they will be extracted under `WEB-INF/<targetPath>`.
+This is recommended so that you can maintain a clean separation between your own code and WET.  Furthermore, having a dedicated folder under `WEB-INF` for static content will allow you to configure a caching strategy very easily, enhancing the performance of your application.
 
-When you build your application, you should now find the folder indicated by <targetPath> in your WAR file, containing WET.
+When you build your application, you should now find the folder indicated by `<targetPath>` in your WAR file, containing WET.
 
-Be aware that if you happen to have some other content in your project, in the same location as the content from WET (e.g./static/WET), by default the content from your project will override the content from the overlay.  When the WET overlay is applied, those files will be skipped.  This default behaviour can be changed, but requires additional configuration of the maven-war-plugin, which is beyond the scope of these instructions.
+Be aware that if you happen to have some other content in your project, in the same location as the content from WET (e.g.`/static/WET`), by default the content from your project will override the content from the overlay.  When the WET overlay is applied, those files will be skipped.  This default behaviour can be changed, but requires additional configuration of the maven-war-plugin, which is beyond the scope of these instructions.
 
 For more information about overlays, please start here:
 [http://maven.apache.org/plugins/maven-war-plugin/overlays.html](http://maven.apache.org/plugins/maven-war-plugin/overlays.html)
