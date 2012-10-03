@@ -1,4 +1,4 @@
-<p align="right" >''[[Accueil | français]]''</p>
+<p align="right" >''[[Variante Java %2B Maven | français]]''</p>
 
 # Java + Maven Variant
 
