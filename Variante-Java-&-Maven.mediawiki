@@ -1,3 +1,5 @@
+<p align="right">''[[Java & Maven Variant | english]]''</p>
+__TOC__
 ==Renseignements de base sur Maven==
 Pour ceux qui ne connaissent pas Maven, il s’agit d’un outil semblable à Ant à certains égards, mais qui intègre de nombreuses autres capacités qui aident les développeurs avec certaines choses, dont la gestion des dépendances, la cohérence de la structure des projets, le contrôle de la qualité ainsi que la modularité et la réutilisation du code.
 
