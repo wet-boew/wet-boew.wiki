@@ -30,11 +30,11 @@ Providing WET for Java Web applications in this fashion provides the following m
 ## How to use it
 If you use Maven, this means that you can include WET as a Maven dependency simply by providing the appropriate dependency information in the <dependencies> section of your POM file, like so:
 `<dependency>
-	<groupId>ca.gc.tbs-sct.wet-boew</groupId>
-	<artifactId>wet-gcwu-intranet-theme-overlay</artifactId>
-	<version>3.0</version>
-	<type>war</type>
-	<scope>runtime</scope>
+    <groupId>ca.gc.tbs-sct.wet-boew</groupId>
+    <artifactId>wet-gcwu-intranet-theme-overlay</artifactId>
+    <version>3.0</version>
+    <type>war</type>
+    <scope>runtime</scope>
 </dependency>`
 
 In this case we've specified the GC Web Usability Intranet theme from WET as a dependency.  That's fine, but doing this alone will not affect the WEB-INF folder of your Java web application.
