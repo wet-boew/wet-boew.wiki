@@ -20,7 +20,7 @@ Maven is increasing in popularity, as indicated by [http://www.google.com/trends
 For more information about Maven, please see the official site, located at [http://maven.apache.org maven.apache.org].
 
 ==Overview==
-The Java + Maven variant is essentially a bundling of WET as a Maven module called a 'WAR overlay'.  There is a WAR overlay for each available WET theme.
+The Java & Maven variant is essentially a bundling of WET as a Maven module called a 'WAR overlay'.  There is a WAR overlay for each available WET theme.
 
 Providing WET for Java Web applications in this fashion provides the following main benefits:
 * Makes adoption of WET simpler, for anyone already using Maven
