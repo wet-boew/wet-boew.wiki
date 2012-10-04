@@ -78,3 +78,13 @@ Sachez que si vous vous trouvez à avoir un autre contenu dans votre projet qui 
 
 Pour obtenir de plus amples renseignements sur les overlays, commencez par visiter le site suivant :
 [http://maven.apache.org/plugins/maven-war-plugin/overlays.html http://maven.apache.org/plugins/maven-war-plugin/overlays.html]
+
+
+==Les artefacts sur Maven Central==
+
+===Overlays===
+* [http://search.maven.org/#search%7Cga%7C1%7Ca%3A%22wet-clf2-theme-overlay%22 wet-clf2-theme-overlay]
+* [http://search.maven.org/#search%7Cga%7C1%7Ca%3A%22wet-gcwu-theme-overlay%22 wet-gcwu-theme-overlay]
+* [http://search.maven.org/#search%7Cga%7C1%7Ca%3A%22wet-gcwu-intranet-theme-overlay%22 wet-gcwu-intranet-theme-overlay]
+<br/>
+Plus d'objets peuvent être à venir...
