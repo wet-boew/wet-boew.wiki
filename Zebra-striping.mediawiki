@@ -107,7 +107,12 @@ WCAG 2.0 Technique
 * Revise the zebra styling for complex multi-level table 
 
 ==Version History==
+* WET 3.0.1
+** Better performance on simple table
+** Removed the option justgroup, as that is the default for complex table styling
+** Added the option complextableparsing and vectorstripe
 * WET 3.0 2012-09-17
+** Column Highlight Support
 ** Complex Table Support
 ** Definition List Support
 * 1.2 	2012-02-06 	
