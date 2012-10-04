@@ -4,7 +4,7 @@ These are the various variants of WET.
 
 ==Current variants==
 * [https://github.com/wet-boew/wet-boew-drupal/wiki Drupal variant]
-* [http://mvnrepository.com/artifact/ca.gc.tbs-sct.wet-boew/wet-parent Java/Maven variant]
+* [[Java & Maven Variant]]
 * [[PHP variant]]
 * [[SSI variant]]
 * [[Wordpress variant]]
