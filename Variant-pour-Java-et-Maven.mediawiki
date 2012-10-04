@@ -80,7 +80,7 @@ Pour obtenir de plus amples renseignements sur les overlays, commencez par visit
 [http://maven.apache.org/plugins/maven-war-plugin/overlays.html http://maven.apache.org/plugins/maven-war-plugin/overlays.html]
 
 
-==Les artefacts sur Maven Central==
+==Les artefacts dans le Répertoire Central de Maven==
 
 ===Overlays===
 * [http://search.maven.org/#search%7Cga%7C1%7Ca%3A%22wet-clf2-theme-overlay%22 wet-clf2-theme-overlay]
