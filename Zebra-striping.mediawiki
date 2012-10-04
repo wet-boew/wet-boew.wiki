@@ -53,8 +53,11 @@ Remove the row cell header highlight on data cell mouse hover.
 ====nocolheaderhighlight class====
 Remove the column cell header highlight on data cell mouse hover.
 
-====justgroup class====
-Disable the alternate white and blue striping. But keep the grouping stripping and styling.
+====complextableparsing class====
+Force the simple table to be analyzed with the table usability parser. This would enable the header cell highlight on simple table. To have the alternate row styling, blue and white, use also the vectorstripe option.
+
+====vectorstripe class====
+Force the alternate row styling, blue and white, even on complex table
 
 ==Development==
 The zebra stripping for table use an advance table parser to auto detect the data cell relationship. The cell (th, td) relationship is determined base on their placement, the size and on which group (colgroup, col, thead, tbody, tfoot) they belong too.
