@@ -1,4 +1,4 @@
-<p align="right">''[[Variante Java & Maven | français]]''</p>
+<p align="right">''[[Variant pour Java & Maven | français]]''</p>
 __TOC__
 ==Background on Maven==
 For those unfamiliar with Maven, it is a tool similar to Ant in some respects, but with many other capabilities that help developers with things like dependency management, project structure consistency, quality control, and code modularity and reuse.
