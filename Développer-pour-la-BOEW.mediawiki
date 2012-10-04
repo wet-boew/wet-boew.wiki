@@ -198,6 +198,16 @@ $(document).on('my-event-name', function () {
 wb_load: function ({'datepicker', "my-event-name");
 </pre>
 
+
+Pour charger un library dépendante, vous pouvez faire ce qui suit:
+
+<pre>
+$(document).on('my-event-name', function () {
+... votre code ici ...
+});
+_pe.wb_load({'dep': ['parserTable']}, 'my-event-name');
+</pre>
+
 ===Adding SASS/SCSS===
 ====SASS Overview====
 SASS is an extension to the CSS format that adds extra feature like variables, nested rules, math, mixins, etc.  SASS needs to be converted into CSS when used on the web, so part of the build process involves converting your SASS into CSS usable in your web project.  In WET, there are different SASS files which style the website depending upon how it is being viewed.  (ex: base-print.scss is for print view while base-ie7.scss includes internet explorer 7 specific styling.)
