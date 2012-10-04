@@ -21,7 +21,7 @@ La popularité de Maven augmente, comme l’indique [http://www.google.com/trend
 Pour obtenir de plus amples renseignements sur Maven, visitez le site Web officiel, à [http://maven.apache.org maven.apache.org].
 
 ==Aperçu==
-La variante Java + Maven est essentiellement un regroupement d’éléments de la Boîte à outils de l’expérience Web (BOEW, en anglais « WET ») dans un module Maven, appelé un « WAR overlay » (segment de recouvrement WAR). Il y a un WAR overlay pour chaque thème de la BOEW disponible.
+La variante pour Java et Maven est essentiellement un regroupement d’éléments de la Boîte à outils de l’expérience Web (BOEW, en anglais « WET ») dans un module Maven, appelé un « WAR overlay » (segment de recouvrement WAR). Il y a un WAR overlay pour chaque thème de la BOEW disponible.
 
 Le fait de rendre disponibles de cette manière les éléments de la BOEW pour les applications Web en Java comporte les principaux avantages suivants :
 * L’adoption de la BOEW est rendue plus simple pour toute personne qui utilise déjà Maven.
