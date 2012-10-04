@@ -75,3 +75,12 @@ When you build your application, you should now find the folder indicated by <co
 Be aware that if you happen to have some other content in your project, in the same location as the content from WET (e.g. <code>/static/WET</code>), by default the content from your project will override the content from the overlay.  When the WET overlay is applied, those files will be skipped.  This default behaviour can be changed, but requires additional configuration of the maven-war-plugin, which is beyond the scope of these instructions.
 
 For more information about overlays, please [http://maven.apache.org/plugins/maven-war-plugin/overlays.html start here].
+
+==Artifacts at Maven Central==
+
+===Overlays===
+* [http://search.maven.org/#search%7Cga%7C1%7Ca%3A%22wet-clf2-theme-overlay%22 wet-clf2-theme-overlay]
+* [http://search.maven.org/#search%7Cga%7C1%7Ca%3A%22wet-gcwu-theme-overlay%22 wet-gcwu-theme-overlay]
+* [http://search.maven.org/#search%7Cga%7C1%7Ca%3A%22wet-gcwu-intranet-theme-overlay%22 wet-gcwu-intranet-theme-overlay]
+
+Other artifacts may be coming soon...
