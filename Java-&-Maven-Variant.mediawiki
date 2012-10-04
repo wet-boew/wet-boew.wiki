@@ -76,7 +76,7 @@ Be aware that if you happen to have some other content in your project, in the s
 
 For more information about overlays, please [http://maven.apache.org/plugins/maven-war-plugin/overlays.html start here].
 
-==Artifacts at Maven Central==
+==Artifacts at the Maven Central Repository==
 
 ===Overlays===
 * [http://search.maven.org/#search%7Cga%7C1%7Ca%3A%22wet-clf2-theme-overlay%22 wet-clf2-theme-overlay]
