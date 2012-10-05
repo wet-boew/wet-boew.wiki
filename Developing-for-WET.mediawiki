@@ -221,7 +221,7 @@ $(document).on('my-event-name', function () {
 _pe.wb_load({'dep': ['parserTable']}, 'my-event-name');
 </pre>
 
-The rule is simple, make sure that your make **only one call to load the dependency**. So the previous code snippet would do the work as long it's not included in a loop.
+The rule is simple, make sure that your make '''only one call to load the dependency'''. So the previous code snippet would do the work as long it's not included in a loop.
 
 You wont be noticed of any error until you have two or more call to the "_exec" function in the plugins. 
 
