@@ -59,6 +59,24 @@ Contient les propriétés de l'image quand le panneau de l'onglet coulissant est
 
 Il a les mêmes propriétés que '''imgShow''' auparavant.
 
+=== Exemple ===
+
+<pre>
+<div class="wet-boew-slideout" data-wet-boew="{imgShow: {src: 'images/show-afficher.png', height: 62, width: 17, alt: 'Afficher la table des matières'}, imgHide: {src: 'images/hide-cacher.png', height: 62, width: 17, alt: 'Cacher la table des matières'} }">
+    <h2>Table of Contents</h2>
+    <ul id="list">
+        <li><a href="#">Context</a></li>
+        <li><a href="#">Technology Roadmapping &mdash; The Process</a></li>
+        <li><a href="#">Industry Structure and Overview</a></li>
+        <li><a href="http://alpha.gcwwwtemplates.tbs-sct.ircan.gc.ca/theme-clf2-nsi2/slideout-eng.html">Current page</a></li>
+        <li><a href="#">Partnerships</a></li>
+        <li><a href="#">E-commerce</a></li>
+        <li><a href="#">Marketing</a></li>
+        <li><a href="#">Productivity</a></li>
+    </ul>
+</div>
+</pre>
+
 ==Exemples==
 * [http://wet-boew.github.com/wet-boew/demos/slideout/slideout-eng.html Exemple en anglais]
 * [http://wet-boew.github.com/wet-boew/demos/slideout/slideout-fra.html Exemple en français]
