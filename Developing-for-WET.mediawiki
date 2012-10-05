@@ -204,6 +204,124 @@ $(document).on('my-event-name', function () {
 _pe.wb_load({'dep': ['parserTable']}, 'my-event-name');
 </pre>
 
+
+
+
+
+====Loading dependency only on request.====
+
+'''Target Audience:''' Intermediate and Advance WET developer
+
+Well, as previously described in the section "Executing Plugins on Unenhanced Content" you would just do this to load a dependency:
+
+<pre>
+$(document).on('my-event-name', function () {
+... do something ...
+});
+_pe.wb_load({'dep': ['parserTable']}, 'my-event-name');
+</pre>
+
+The rule is simple, make sure that your make **only one call to load the dependency**. So the previous code snippet would do the work as long it's not included in a loop.
+
+You wont be noticed of any error until you have two or more call to the "_exec" function in the plugins. 
+
+For example, the zebra stripping applied on a complex table require the dependency "parserTable" to complete the styling. If there is only one complex table on the web page, that are not causing any issue, but if there is more than one complex table that required the zebra stripping can break the rule of make only one call. For reference you can take a look at the [https://github.com/wet-boew/wet-boew/issues/518 issue #508]
+
+Please note, this proposed solution may not work if there are two different plugin that load the same dependency directly from the _pe.wb_load() method.
+
+This proposed solution is about stacking any subsequent plugin call to "_exec" for a delayed execution only after the required dependencies are loaded.
+
+<pre>
+// 1. Function that would be executed once the dependency is loaded
+// 2. Check the dependency requirement
+// 3. Check if your dependency is already loaded, if yes just call it
+// 4. Check if your already defined a plugin execution stack, if yes just stack it and return
+// 5. Stack initialization and insertion of the first item
+// 6. Function Event triggered once the dependency is loaded
+// 7. Load your dependency
+</pre>
+
+1. Function that would be executed once the dependency is loaded
+
+Create your function at the same level of your "._exec" declaration, but before the "_exec" method.
+
+<pre>
+	_pe.fn.yourPluginName = {
+		type: 'plugin',
+		fnExecutedOnDependencyLoad: function (elem) {
+			
+		},
+		_exec: function (elem) {
+			
+		}
+	};
+</pre>
+
+
+2. Check the dependency requirement
+
+<pre>
+	_pe.fn.yourPluginName = {
+		type: 'plugin',
+		fnExecutedOnDependencyLoad: function (elem) {
+			
+		},
+		_exec: function (elem) {
+			[...] Put your logic here about if the dependency is required [...]
+		}
+	};
+</pre>
+
+3. Check if your dependency is already loaded, if yes just call it
+
+Before to stack each plugin execution call, let check if the dependency is already loaded. 
+
+<pre>
+	if (_pe.fn.parsertable) {
+		_pe.fn.yourPluginName.fnExecutedOnDependencyLoad(elem);
+		return;
+	}
+</pre>
+
+Replace the "_pe.fn.parsertable" by the function name from the dependency that you would attempts to use later.
+
+4. Check if your already defined a plugin execution stack, if yes just stack it and return
+
+<pre>
+	if (_pe.fn.yourPluginName.execStack) {
+		_pe.fn.yourPluginName.execStack.push(elem);
+		return;
+	}
+</pre>
+
+5. Stack initialization and insertion of the first item
+
+<pre>
+	_pe.fn.yourPluginName.execStack = [];
+	_pe.fn.yourPluginName.execStack.push(elem);
+</pre>
+
+
+6. Function Event triggered once the dependency is loaded
+
+It is here where your stack would be processed one at the time.
+<pre>
+	$(document).on('my-event-name', function () {
+		while (_pe.fn.yourPluginName.execStack.length > 0) {
+			__pe.fn.yourPluginName.fnExecutedOnDependencyLoad(_pe.fn.yourPluginName.execStack.shift());
+		}
+	});
+</pre>
+
+7. Load your dependency
+
+<pre>
+	pe.wb_load({'dep': ['parserTable']}, 'my-event-name');
+</pre>
+
+The [https://github.com/wet-boew/wet-boew/blob/master/src/js/workers/zebra.js#L357 Zebra Stripping plugin] have implanted this method
+
+
 ===Adding SASS/SCSS===
 ====SASS Overview====
 SASS is an extension to the CSS format that adds extra feature like variables, nested rules, math, mixins, etc.  SASS needs to be converted into CSS when used on the web, so part of the build process involves converting your SASS into CSS usable in your web project.  In WET, there are different SASS files which style the website depending upon how it is being viewed.  (ex: base-print.scss is for print view while base-ie7.scss includes internet explorer 7 specific styling.)
