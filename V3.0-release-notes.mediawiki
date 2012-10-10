@@ -1508,4 +1508,4 @@
 * [https://github.com/wet-boew/wet-boew/commit/c32e7c07372c77b7d36a96adb37d68178b24dff5 Update README.md]
 * [https://github.com/wet-boew/wet-boew/commit/6f2de3e8d241fe9ee500f3a8d27a0145cdaa83d2 Corrected links in README.md]
 * [https://github.com/wet-boew/wet-boew/commit/cec28ae0640b6fdcb04a1cbac19fb514d246b3b5 Corrected repository structure]
-* [https://github.com/wet-boew/wet-boew/commit/829660926af138dfac78062a5b5d47f8772d7842 Initial commit of project files.
+* [https://github.com/wet-boew/wet-boew/commit/829660926af138dfac78062a5b5d47f8772d7842 Initial commit of project files.]
