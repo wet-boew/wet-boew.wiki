@@ -168,7 +168,7 @@ When the plugin is finished, and the project has been built, your plugin will be
 
 ====Executing Plugins on Unenhanced Content====
 
-The wb_load function (<code>wb_load: function (options, finished_event)</code>) allows you to execute plugins on unenhanced content (e.g., content that was added to the page after the initial page load). It's useful to developers who want to dynamically add a tabbed interface or a multimedia player after the page has already loaded.
+The wb_load function (<code>pe.wb_load(options, finished_event)</code>) allows you to execute plugins on unenhanced content (e.g., content that was added to the page after the initial page load). It's useful to developers who want to dynamically add a tabbed interface or a multimedia player after the page has already loaded.
 
 The first parameter is an object with all the options and the second is the event name to use for the event handler (used to determine when loading has finished).
 
@@ -186,7 +186,7 @@ For example, if you just want to load the tabbed interface plugin on $('.target'
 $(document).on('my-event-name', function () {
 ... do something ...
 });
-wb_load: function ({"plugins": {["tabbedinterface": $(".target")]}}, "my-event-name");
+pe.wb_load({"plugins": {["tabbedinterface": $(".target")]}}, "my-event-name");
 </pre>
 
 To load a polyfill, you would just do this:
@@ -195,7 +195,7 @@ To load a polyfill, you would just do this:
 $(document).on('my-event-name', function () {
 ... do something ...
 });
-wb_load: function ({'datepicker', "my-event-name");
+pe.wb_load({'datepicker', "my-event-name");
 </pre>
 
 
@@ -205,14 +205,14 @@ Pour charger un library dépendante, vous pouvez faire ce qui suit:
 $(document).on('my-event-name', function () {
 ... votre code ici ...
 });
-_pe.wb_load({'dep': ['parserTable']}, 'my-event-name');
+pe.wb_load({'dep': ['parserTable']}, 'my-event-name');
 </pre>
 
 
 
 ====Loading dependency only on request.====
 
-'''Target Audience:''' Intermediate and Advance WET developper
+'''Target Audience:''' Intermediate and Advance WET developer
 
 Well, as previously described in the section "Executing Plugins on Unenhanced Content" you would just do this to load a dependency:
 
@@ -220,7 +220,7 @@ Well, as previously described in the section "Executing Plugins on Unenhanced Co
 $(document).on('my-event-name', function () {
 ... do something ...
 });
-_pe.wb_load({'dep': ['parserTable']}, 'my-event-name');
+pe.wb_load({'dep': ['parserTable']}, 'my-event-name');
 </pre>
 
 The rule is simple, make sure that your make '''only one call to load the dependency'''. So the previous code snippet would do the work as long it's not included in a loop.
@@ -229,16 +229,12 @@ You wont be noticed of any error until you have two or more call to the "_exec" 
 
 For example, the zebra stripping applied on a complex table require the dependency "parserTable" to complete the styling. If there is only one complex table on the webpage, that are not causing any issue, but if there is more than one complex table that required the zebra stripping can break the rule of make only one call. For reference you can take a look at the [https://github.com/wet-boew/wet-boew/issues/518 issue #508]
 
-Please note, this proposed solution may not work if there are two different plugin that load the same dependency directly from the _pe.wb_load() method.
-
-This proposed solution is about stacking any subsequent plugin call to "_exec" for a delayed execution only after the required dependencies are loaded.
-
 <pre>
 // 1. Function that would be executed once the dependency is loaded
 // 2. Check the dependency requirement
 // 3. Check if your dependency is already loaded, if yes just call it
 // 4. Check if your already defined a plugin execution stack, if yes just stack it and return
-// 5. Stack initialisation and insertion of the first item
+// 5. Stack initialization and insertion of the first item
 // 6. Function Event triggered once the dependency is loaded
 // 7. Load your dependency
 </pre>
