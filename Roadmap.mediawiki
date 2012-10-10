@@ -15,7 +15,7 @@
 |v3.1 released
 |-
 |February 2013
-|v3.0.4 released
+|v3.0.5 released
 |-
 |January 2013
 |v3.0.4 released
@@ -54,9 +54,6 @@
 |-
 |2012-07-03
 |v3.0b1 (Beta 1) released
-|-
-|2012-05-24
-|Archived Web page template
 |-
 |2012-05-11
 |WET project moved to GitHub
