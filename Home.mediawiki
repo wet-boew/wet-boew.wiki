@@ -31,6 +31,7 @@ If you wish to [[Creating Documentation | create or edit the existing documentat
 ** [[Implementing WET]]
 ** [[Developing for WET]]
 ===Reference===
+* [[Roadmap]]
 * [[Core Framework]]
 * [[Themes and Style]]
 * [[Plugins]]
