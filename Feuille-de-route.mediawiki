@@ -6,7 +6,7 @@
 ! Jalons
 |-
 |Automne 2013
-|Soutien pour IE8 est terminé
+|Termination du soutien pour IE8
 |-
 |Septembre 2013
 |Lancement de v3.2
@@ -26,7 +26,7 @@
 |rowspan="2"|Novembre 2012
 |Lancement de v3.0.2
 |-
-|Soutien pour IE7 est terminé
+|Termination du soutien pour IE7
 |}
 
 ==Jalons passés==
@@ -35,10 +35,10 @@
 ! Jalon
 |-
 |2012-10-09
-|Lancement de v3.0.1
+|[[v3.0.1 release notes|Lancement de v3.0.1]]
 |-
 |2012-09-17
-|Lancement de v3.0
+|[[v3.0 release notes|Lancement de v3.0]]
 |-
 |2012-09-12
 |Lancement de v3.0rc1 (version candidate 1)
@@ -61,7 +61,7 @@
 |rowspan="2"|2012-02-09
 |Lancement de v2.3
 |-
-|Soutien pour IE6 et XHTML 1.0 Strict est terminé
+|Termination du soutien pour IE6 et XHTML 1.0 Strict
 |-
 |2011-08-08
 |Lancement de v2.2
