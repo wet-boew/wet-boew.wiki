@@ -1,3 +1,11 @@
+* '''Release date:''' 2012-10-09
+* '''Number of commits:''' 163
+** [https://github.com/pjackson28 @pjackson28]: 110 commits
+** [https://github.com/duboisp @duboisp]: 33 commits
+** [https://github.com/LaurentGoderre @LaurentGoderre]: 16 commits
+** [https://github.com/EricDunsworth @EricDunsworth]: 2 commits
+** [https://github.com/cfarquharson @cfarquharson]: 1 commit
+** [https://github.com/berubs @berubs]: 1 commit
 
 ==Changes from v3.0 to v3.0.1==
 * [https://github.com/wet-boew/wet-boew/commit/467944721c160b5dfc05a435c2df12e17fd36da7 v3.0.1 build]
@@ -122,7 +130,7 @@
 * [https://github.com/wet-boew/wet-boew/commit/8e4b6be11e52b4529300866396777cc8e06a79a5 Replaced references to IRCan since the WET project no longer uses IRCan.]
 * [https://github.com/wet-boew/wet-boew/commit/e0c53f94fe4e58d49a6d30f7c77574a037bf451a Merged in broken link fixes from pull request #476.]
 * [https://github.com/wet-boew/wet-boew/commit/8fea0819318f82329eb4ca72372e313aeaddf110 Corrected French typos]
-* [https://github.com/wet-boew/wet-boew/commit/* [https://github.com/wet-boew/wet-boew/commit/1f940ae6d3b9a82a3589652bf7abbd0013452cf3 Reduced pixel density requirement from 2 to 1.5 for loading of high-res custom jQuery Mobile icons.]
+* [https://github.com/wet-boew/wet-boew/commit/1f940ae6d3b9a82a3589652bf7abbd0013452cf3 Reduced pixel density requirement from 2 to 1.5 for loading of high-res custom jQuery Mobile icons.]
 * [https://github.com/wet-boew/wet-boew/commit/0e55465746ea7542b1f23ec332c535761fb8e90c Updated to jQuery 1.8.2]
 * [https://github.com/wet-boew/wet-boew/commit/c9b5c18555e7dcc112d4a55dac66b86b0a638be9 Optimized Share widget a bit (saved around 8 - 10ms). Added workaround for share links to enable them to work in certan touchscreen devices that do not trigger the normal behaviour of the links.]
 * [https://github.com/wet-boew/wet-boew/commit/cc3d1820288ca8369ad76b6fec4bbbaeb66fdc30 Fixed JSHint issues.]
