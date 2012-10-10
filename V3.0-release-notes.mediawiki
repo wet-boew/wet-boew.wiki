@@ -20,6 +20,7 @@
 ** [https://github.com/mankev @mankev]: 1
 ** [https://github.com/phildurocher @phildurocher]: 1
 ** [https://github.com/thomasgohard @thomasgohard]: 1
+* [https://github.com/wet-boew/wet-boew/downloads Download]
 
 ==Changes in v3.0==
 * [https://github.com/wet-boew/wet-boew/commit/8f64b98adf46aa388a47bcc7fefcff662f6e8759 Corrected robot metadata values.]
