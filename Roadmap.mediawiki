@@ -1,0 +1,27 @@
+==Future milestones==
+|_.Date (estimated)|_.Milestone|
+|Fall 2013|IE8 support dropped|
+|September 2013|v3.2 released|
+|March 2013|v3.1 released|
+|February 2013|v3.0.4 released|
+|January 2013|v3.0.4 released|
+|December 2012|v3.0.3 released|
+|/2.November 2012|v3.0.2 released|
+|IE7 support dropped|
+
+==Past milestones==
+|_.Date|_.Milestone|
+|2012-10-10|v3.0.1 released|
+|2012-09-17|v3.0 released|
+|2012-09-12|v3.0rc1 (Release candidate 1) released|
+|2012-09-03|v3.0b4 (Beta 4) released|
+|2012-08-14|v3.0b3 (Beta 3) released|
+|2012-08-02|v3.0b2 (Beta 2) released|
+|2012-07-03|v3.0b1 (Beta 1) released|
+|2012-05-24|Archived Web page template|
+|2012-05-11|WET project moved to GitHub|
+|/2.2012-02-09|v2.3 released|
+|End of support for IE6 and XHTML 1.0 Strict|
+|2011-08-08|v2.2 released|
+|2011-02-07|v2.1 released|
+|2010-08-09|v2.0 released|
