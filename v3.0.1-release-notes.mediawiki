@@ -6,6 +6,7 @@
 ** [https://github.com/EricDunsworth @EricDunsworth]: 2 commits
 ** [https://github.com/cfarquharson @cfarquharson]: 1 commit
 ** [https://github.com/berubs @berubs]: 1 commit
+* [https://github.com/wet-boew/wet-boew/downloads Download]
 
 ==Changes from v3.0 to v3.0.1==
 * [https://github.com/wet-boew/wet-boew/commit/467944721c160b5dfc05a435c2df12e17fd36da7 v3.0.1 build]
