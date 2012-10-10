@@ -40,5 +40,6 @@ If you wish to [[Creating Documentation | create or edit the existing documentat
 * [[External Projects used in WET]]
 
 ==History==
+* [[v3.0.1 release notes]]
 * [[Changes to class and id names from v2.3 to v3.0 ]]
 * [[Proposed changes from v2.x to v3.x ]]
