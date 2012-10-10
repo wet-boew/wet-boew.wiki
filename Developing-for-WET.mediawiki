@@ -165,7 +165,7 @@ When the plugin is finished, and the project has been built, your plugin will be
 
 ====Executing Plugins on Unenhanced Content====
 
-The wb_load function (<code>wb_load: function (options, finished_event)</code>) allows you to execute plugins on unenhanced content (e.g., content that was added to the page after the initial page load). It's useful to developers who want to dynamically add a tabbed interface or a multimedia player after the page has already loaded.
+The wb_load function (<code>pe.wb_load(options, finished_event)</code>) allows you to execute plugins on unenhanced content (e.g., content that was added to the page after the initial page load). It's useful to developers who want to dynamically add a tabbed interface or a multimedia player after the page has already loaded.
 
 The first parameter is an object with all the options and the second is the event name to use for the event handler (used to determine when loading has finished).
 
@@ -183,7 +183,7 @@ For example, if you just want to load the tabbed interface plugin on $('.target'
 $(document).on('my-event-name', function () {
 ... do something ...
 });
-wb_load: function ({"plugins": {["tabbedinterface": $(".target")]}}, "my-event-name");
+pe.wb_load({"plugins": {["tabbedinterface": $(".target")]}}, "my-event-name");
 </pre>
 
 To load a polyfill, you would just do this:
@@ -192,7 +192,7 @@ To load a polyfill, you would just do this:
 $(document).on('my-event-name', function () {
 ... do something ...
 });
-wb_load: function ({'datepicker', "my-event-name");
+pe.wb_load({'datepicker', "my-event-name");
 </pre>
 
 To load a dependency, you would just do this:
@@ -201,7 +201,7 @@ To load a dependency, you would just do this:
 $(document).on('my-event-name', function () {
 ... do something ...
 });
-_pe.wb_load({'dep': ['parserTable']}, 'my-event-name');
+pe.wb_load({'dep': ['parserTable']}, 'my-event-name');
 </pre>
 
 
@@ -218,7 +218,7 @@ Well, as previously described in the section "Executing Plugins on Unenhanced Co
 $(document).on('my-event-name', function () {
 ... do something ...
 });
-_pe.wb_load({'dep': ['parserTable']}, 'my-event-name');
+pe.wb_load({'dep': ['parserTable']}, 'my-event-name');
 </pre>
 
 The rule is simple, make sure that your make '''only one call to load the dependency'''. So the previous code snippet would do the work as long it's not included in a loop.
