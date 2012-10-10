@@ -227,10 +227,6 @@ You wont be noticed of any error until you have two or more call to the "_exec" 
 
 For example, the zebra stripping applied on a complex table require the dependency "parserTable" to complete the styling. If there is only one complex table on the web page, that are not causing any issue, but if there is more than one complex table that required the zebra stripping can break the rule of make only one call. For reference you can take a look at the [https://github.com/wet-boew/wet-boew/issues/518 issue #508]
 
-Please note, this proposed solution may not work if there are two different plugin that load the same dependency directly from the _pe.wb_load() method.
-
-This proposed solution is about stacking any subsequent plugin call to "_exec" for a delayed execution only after the required dependencies are loaded.
-
 <pre>
 // 1. Function that would be executed once the dependency is loaded
 // 2. Check the dependency requirement
