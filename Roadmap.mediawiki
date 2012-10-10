@@ -9,22 +9,22 @@
 |End of support for IE8
 |-
 |September 2013
-|v3.2 released
+|v3.2 release
 |-
 |March 2013
-|v3.1 released
+|v3.1 release
 |-
 |February 2013
-|v3.0.5 released
+|v3.0.5 release
 |-
 |January 2013
-|v3.0.4 released
+|v3.0.4 release
 |-
 |December 2012
-|v3.0.3 released
+|v3.0.3 release
 |-
 |rowspan="2"|November 2012
-|v3.0.2 released
+|v3.0.2 release
 |-
 |End of support for IE7
 |}
