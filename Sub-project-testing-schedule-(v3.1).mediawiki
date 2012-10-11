@@ -7,7 +7,9 @@ Starting dates for core working group testing of the WET v3.1 sub-projects.
 ! Projects
 |-
 |rowspan="3"|October 11, 2012
-|Base theme|
+|Base theme
+|-
 |Session storage (sessionStorage polyfill, Web Storage (HTML5))
+|-
 |Persistent storage (localStorage polyfill, Web Storage (HTML5)) (new demo for v3.0 component)
 |}
