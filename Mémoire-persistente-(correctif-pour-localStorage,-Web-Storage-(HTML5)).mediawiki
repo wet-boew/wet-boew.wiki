@@ -7,7 +7,6 @@
 L'objet HTML5 localStorage est utilisé pour maintenir les données avec persistance (sans date d'expiration). Ce composant ajoute le soutien pour ces éléments dans les navigateurs qui n'ont pas déjà la prise en charge native.
 
 ===Avantages===
-* In cases where browser don't support '''localStorage''', the polyfill is automatically loaded.
 * Le correctif est lancé automatiquement dans les navigateurs ne supportant pas l'objet '''localStorage'''. 
 
 ===Recommended usage===
@@ -33,7 +32,7 @@ Le code pour le correctif pour '''localStorage''' se trouve dans la répertoire 
 Il n’existe actuellement aucun problème connu. 
 
 ==Historique des versions==
-* [https://github.com/wet-boew/wet-boew/commits/master/src/js/polyfills/progress.js Localstorage.js] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/polyfills/localstorage.js Localstorage.js] 
 
 ==Références==
 * [http://www.w3.org/TR/webstorage/#the-localstorage-attribute HTML5 Web Storage localStorage attribute]
