@@ -35,4 +35,4 @@ There are no known issues at this point in time.
 * [https://github.com/wet-boew/wet-boew/commits/master/src/js/polyfills/localstorage.js Localstorage.js] 
 
 ==References==
-* [http://www.w3.org/TR/webstorage/#the-sessionstorage-attribute HTML5 Web Storage attribute]
+* [http://www.w3.org/TR/webstorage/#the-localstorage-attribute HTML5 Web Storage localStorage attribute]
