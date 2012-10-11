@@ -35,4 +35,4 @@ This polyfill is dependent upon cookies so will not work where cookies can't be 
 * [https://github.com/wet-boew/wet-boew/commits/master/src/js/polyfills/sessionstorage.js Sessionstorage.js] 
 
 ==References==
-* [http://www.w3.org/TR/webstorage/#the-sessionstorage-attribute HTML5 Web Storage attribute]
+* [http://www.w3.org/TR/webstorage/#the-sessionstorage-attribute HTML5 Web Storage sessionStorage attribute]
