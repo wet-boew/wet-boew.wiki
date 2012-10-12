@@ -14,7 +14,7 @@ The WET v3.0 framework is already heavily optimized using code minification, con
 '''Reverse while:'''
 <pre>
 var len = myArray.length, myArrayItem;
-while (len---) {
+while (len--) {
 	myArrayItem = myArray[len];
 }
 </pre>
