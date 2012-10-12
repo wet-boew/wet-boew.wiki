@@ -38,9 +38,9 @@ Users must be able to pause (or re-start) rotating tabs.
 * When used to promote web content, selecting text or an image should take the user to a new page.
 
 ==Implementation==
-* Create a tab container for each set of tabs using '''&lt;div class="wet-boew-tabbed-interface"&gt;&lt;/div&gt;'''. 
+* Create a tab container for each set of tabs using '''&lt;div class="wet-boew-tabbedinterface"&gt;&lt;/div&gt;'''. 
 * Add '''&lt;div class="tabs-panel"&gt;''' to each tab container and include '''&lt;div id...&gt;''' for each tab panel. The '''id''' for each tab panel must match the '''href''' for the associated tab (following the "#" symbol). For example: 
-<pre><div class="wet-boew-tabbed-interface">
+<pre><div class="wet-boew-tabbedinterface">
     <ul class="tabs">
         <li><a href="#tab1">National events</a></li>
         <li><a href="#tab2">Regional events</a></li>
@@ -69,7 +69,7 @@ Users must be able to pause (or re-start) rotating tabs.
 ** '''tabs-style-5:''' Slideshow design without text-based links
 
 '''Note:''' '''tabs-style-2''' and '''tabs-style-3''' have a news scroller design with no inner padding so images can have a full bleed. Paragraphs and other text-based content must be wrapped by '''&lt;div class="tabs-panel"&gt;''' to pad them in. For example:
-<pre><div class="wet-boew-tabbed-interface tabs-style-3">
+<pre><div class="wet-boew-tabbedinterface tabs-style-3">
     <img height="220" width="220" class="float-right" alt="photo of x" src="x.jpg"/> 
     <div class="tabs-content-pad">
         <h2>Top news today</h2>
@@ -87,11 +87,11 @@ Users must be able to pause (or re-start) rotating tabs.
     </ul>
 </pre>
 * '''Optional:''' Add '''class="auto-height-none"''' to the tab container to disable forcing all tab panels to be the same height:
-<pre><div class="wet-boew-tabbed-interface auto-height-none"></pre>
+<pre><div class="wet-boew-tabbedinterface auto-height-none"></pre>
 * '''Optional:''' Add '''class="cycle-fast"''', '''class="cycle"''' or '''class="cycle-slow"''' to the tab container to add a "Play"/"Pause" ("Jouer"/"Pause") button for automatically rotating the tabs. The tabs rotate every 6 seconds for '''cycle-fast''', every 10 seconds for '''cycle''' and every 12 seconds for '''cycle-slow'''. The tabs will automatically rotate by default unless '''class="auto-play-none"''' is added to the tab container.
-<pre><div class="wet-boew-tabbed-interface cycle auto-play-none"></pre>
+<pre><div class="wet-boew-tabbedinterface cycle auto-play-none"></pre>
 * '''Optional:''' Add '''class="animate-fast"''', '''class="animate"''' or '''class="animate-slow"''' to the tab container for a fast, medium or slow fade effect when transitioning between tab panels.
-<pre><div class="wet-boew-tabbed-interface animate"></pre>
+<pre><div class="wet-boew-tabbedinterface animate"></pre>
 * '''Optional:''' Implement complex layouts within the tab containers. When creating parent/child grids, you must use '''row-start''' and '''row-end'''. There are rare times where this may not be desirable. For example with drag and drop widgets, each grid cell must be the same size so the addition of '''row-start''' or '''row-end''' on some of them may cause layout problems when the box is moved from one column to another. Therefore, you can use the class '''embedded-grid'''. This CSS acts as a container for the tabs and you do not need to put them in a grid cell. It also removes the borders so the full with of the space is available.
 
 ==Development==
