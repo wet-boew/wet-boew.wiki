@@ -20,10 +20,10 @@ Ce composant convertit de façon dynamique plusieurs sections de contenu en une 
 * Toutes les pages appropriées.
 
 ==Mise en oeuvre==
-* Créez un groupe d’onglets pour chaque ensemble d’onglets à l’aide de '''&lt;div class="wet-boew-tabbed-interface"></div&gt;'''. 
+* Créez un groupe d’onglets pour chaque ensemble d’onglets à l’aide de '''&lt;div class="wet-boew-tabbedinterface"></div&gt;'''. 
 * Ajoutez '''&lt;div class="tabs-panel"&gt;''' à chaque groupe d'onglets, et les balises '''&lt;div id...&gt;''' à chaque onglet. L'attribute '''id''' pour chaque panneau doit avoir la même valeur que l'attribute '''href''' pour l'onglet associé (après le symbole "#"). Par exemple&#160;: 
 <pre>
-<div class="wet-boew-tabbed-interface">
+<div class="wet-boew-tabbedinterface">
     <ul class="tabs">
         <li><a href="#tab1">Événements nationaux</a></li>
         <li><a href="#tab2">Événements régionaux</a></li>
@@ -52,7 +52,7 @@ Ce composant convertit de façon dynamique plusieurs sections de contenu en une 
 ** '''tabs-style-5:''' diaporama sans liens texte 
 
 '''Nota :''' les classes '''tabs-style-2''' et '''tabs-style-3''' ont été conçues sans espacement interne; ainsi, les images peuvent remplir tout l’espace prévu. Vous devez donc utiliser la classe '''&lt;div class="tabs-panel"&gt;''' avec les paragraphes et tout autre contenu textuel afin d’ajouter les marges voulues. Par exemple&#160;:
-<pre><div class="wet-boew-tabbed-interface tabs-style-3">
+<pre><div class="wet-boew-tabbedinterface tabs-style-3">
     <img height="220" width="220" class="float-right" alt="photo de x" src="x.jpg"/> 
     <div class="tabs-content-pad">
         <h2>Nouvelles d'aujourd'hui</h2>
@@ -70,11 +70,11 @@ Ce composant convertit de façon dynamique plusieurs sections de contenu en une 
     </ul>
 </pre>
 * '''Facultatif :''' Ajouter '''class="auto-height-none"''' au groupe d'onglets pour annuler la mécanisme qui force le panneaux d'être la même hauteur&#160;:
-<pre><div class="wet-boew-tabbed-interface auto-height-none"></pre>
+<pre><div class="wet-boew-tabbedinterface auto-height-none"></pre>
 * '''Facultatif :''' Ajouter '''class="cycle-fast"''', '''class="cycle"''' ou '''class="cycle-slow"''' au groupe d"onglets pour ajouter les boutons "Jouer"/"Pause" ("Play"/"Pause") pour passer automatiquement d'un onglet à l'autre. Les onglets changent chaque 6 secondes pour ''' cycle-fast''', chaque 10 secondes pour '''cycle''' et chaque 12 secondes pour '''cycle-slow'''. Les onglets passent de l'un à l'autre automatiquement par défault sauf si '''class="auto-play-none"''' est ajouté au groupe d'onglets.
-<pre><div class="wet-boew-tabbed-interface cycle auto-play-none"></pre>
+<pre><div class="wet-boew-tabbedinterface cycle auto-play-none"></pre>
 * '''Facultatif :''' Ajouter '''class="animate-fast"''', '''class="animate"''' ou '''class="animate-slow"''' au groupe d'onglets pour un effet pal&icirc;r rapide, moyenne ou lent en passant d'un onglet à l'autre.
-<pre><div class="wet-boew-tabbed-interface animate"></pre>
+<pre><div class="wet-boew-tabbedinterface animate"></pre>
 * '''Facultatif :''' Lorsque vous créez des tableaux parents - enfants, vous devez utiliser les éléments '''row-start''' et '''row-end''', sauf dans de rares cas où ça n'est pas souhaitable. Par exemple, si vous utilisez des widgets glisser-déplacer, toutes les cellules du tableau doivent avoir la même taille, car l'ajout de l'élément '''row-start''' ou '''row-end''' dans certaines d'entre elles peut causer quelques problèmes de mise en page lorsque vous déplacez une case d'une colonne à une autre. Dans cette situation, utilisez plutôt la classe '''embedded-grid'''. Cette feuille de style CSS agit comme un conteneur pour les onglets; vous n'avez donc pas à les placer dans une cellule du tableau. De plus, elle fait disparaître les bordures afin que l'espace soit disponible dans toute sa largeur.
 
 ==Développement==
