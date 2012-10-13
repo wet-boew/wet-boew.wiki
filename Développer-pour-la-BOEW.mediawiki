@@ -189,7 +189,22 @@ $(document).on('my-event-name', function () {
 pe.wb_load({"plugins": {["tabbedinterface": $(".target")]}}, "my-event-name");
 </pre>
 
-To load a polyfill, you would just do this:
+
+To load a polyfill when it's already '''declared in your plugin,''' you would just do this:
+
+<pre>
+pe.polyfills.enhance('polyfill_name', objs);
+</pre>
+
+Where '''polyfill_name''' is the key in pe.polyfills.polyfill and '''objs''' is either a DOM object (preferred) or a jQuery object. For example:
+
+<pre>
+pe.polyfills.enhance('detailssummary', document.getElementsByTagName('details'));
+[or]
+pe.polyfills.enhance('detailssummary', tblSrcContainer); // where tblSrcContainer is already a jQuery object
+</pre>
+
+Otherwise, to load a polyfill only on request, you would just do this:
 
 <pre>
 $(document).on('my-event-name', function () {
