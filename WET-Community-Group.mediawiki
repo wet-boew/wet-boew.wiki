@@ -13,6 +13,27 @@ We have scheduled a kick-off meeting on Thursday October 18 to discuss community
 * '''Where:''' Ottawa City Hall - Colonel By Room - 2nd Floor near Lisgar Entrance
 * '''Teleconference:''' Toll Free: 1-866-500-7930, Local: 613-244-1308, Meeting Number: 7058654
 
+===Agenda===
+{|
+!Time
+!Activity
+|-
+|10:00 - 10:10
+|Introduction/welcome
+|-
+|10:10 - 10:30
+|Discussion about scope and expectations for the group
+|-
+|10:30 - 10:45
+|Identify work items for the group
+|-
+|10:45 - 11:15
+|Breakout sessions to focus on identified work items
+|-
+|11:15 - 11:30
+|Wrap up
+|}
+
 ==Signup list==
 To ensure we have enough space, please add your name to the list below if you plan on attending:
 # Paul Jackson
