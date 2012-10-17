@@ -95,7 +95,7 @@ You will need to set your proxy information in the ANT_OPTS environmental variab
 ** fssm - http://production.cf.rubygems.org/gems/fssm-0.2.9.gem)
 ** Compass - http://production.cf.rubygems.org/gems/compass-0.12.1.gem
 
-===Adding new Functionality===
+==Adding new Functionality==
 In order to add new functionality, such as a JQuery plugin, you will want to develop within the appropriate src folder and build the finished code with an ant script.
 
 ===jQuery Plugins===
