@@ -33,3 +33,4 @@ To ensure we have enough space, please add your name to the list below if you pl
 # William Hearn (telecon)
 # Brad Souster
 # Danielle Ritchot (telecon)
+# Chris Power (telecon)
