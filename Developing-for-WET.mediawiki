@@ -82,8 +82,8 @@ You can see the progress of the build below your code view in the Console window
 The build will download several files during the first build so those behind restrictive firewalls may encounter issues. See the Ant Proxy manual http://ant.apache.org/manual/proxy.html for further information.
 
 ====Autoproxy flag====
-The first way to get Ant to work through the proxy is by using the "autoproxy" flag at the command line:
->ant -autoproxy
+The first way to get Ant to work through the proxy is by using the "autoproxy" flag at the command line 
+<code>ant -autoproxy</code>
 
 ====Passing values through ANT_OPTS====
 If the "autoproxy" flag doesn't work, you should try manually setting your proxy information in the ANT_OPTS environmental variable.
