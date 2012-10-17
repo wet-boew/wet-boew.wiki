@@ -79,13 +79,19 @@ You can see the progress of the build below your code view in the Console window
 
 ===Proxy Issues===
 
-The build will download several files during the first build so those behind restrictive firewalls may encounter issues.
+The build will download several files during the first build so those behind restrictive firewalls may encounter issues. See the Ant Proxy manual http://ant.apache.org/manual/proxy.html for further information.
 
-You will need to set your proxy information in the ANT_OPTS environmental variable. See the Ant Proxy manual http://ant.apache.org/manual/proxy.html for further information.
+====Autoproxy flag====
+The first way to get Ant to work through the proxy is by using the "autoproxy" flag at the command line:
+>ant -autoproxy
+
+====Passing values through ANT_OPTS====
+If the "autoproxy" flag doesn't work, you should try manually setting your proxy information in the ANT_OPTS environmental variable.
 
 * On Windows you can use the build.cmd to set the ANT_OPTS variable: 
 <code>build.cmd -Dhttp.proxyHost=PROXY -Dhttp.proxyPort=PORT</code>
 
+====Manually download through the browser====
 * If issues are still encountered, you may manually download the required files to their expected location before running Ant. Note that the below versions may change, you may verify the versions required in https://github.com/wet-boew/wet-boew/blob/master/build/build-tasks.properties
 1. Download http://jruby.org.s3.amazonaws.com/downloads/1.6.7.2/jruby-complete-1.6.7.2.jar to build/lib
 
