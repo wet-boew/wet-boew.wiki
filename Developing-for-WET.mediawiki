@@ -67,7 +67,7 @@ Run build.xml from the root by navigating to your wet-boew folder and run: > bui
 
 If you’d prefer to use an IDE to run your scripts and view your files, download the "Eclipse IDE for Java EE Developers" as it will have everything you need to run your project. 
 
-===Software Requirements===
+====Software Requirements====
 
 '''Eclipse''' - Eclipse IDE for Java EE Developers Download: http://www.eclipse.org/downloads/ 
 
