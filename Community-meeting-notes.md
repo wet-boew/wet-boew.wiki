@@ -31,3 +31,7 @@
 
 ==Future==
 Community Governance and Strategic Meeting for Early to Mid November at Systemscope
+
+==Resources==
+*Pattern library and a pretty excellent use of github: http://bradfrost.github.com/this-is-responsive/index.html
+*Yahoo pattern library is a great example of the Pattern>Problem the pattern solves>When to use it>why it works>etc... templates: http://developer.yahoo.com/ypatterns/navigation/bar/leftnav.html
