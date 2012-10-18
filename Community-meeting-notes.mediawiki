@@ -13,3 +13,9 @@
 * Crowdsouring Website:
 ** Post ideas
 ** Community can vote up/down ideas
+
+Groups:
+* Tracking Features with Analytics
+* Communications Strategy
+* Community Website
+* Organizing WET Events
