@@ -18,5 +18,6 @@
 ==Groups==
 * Tracking Features with Analytics
 * Communications Strategy
-* Community Website
+** Community Website
+** Documentation
 * Organizing WET Events
