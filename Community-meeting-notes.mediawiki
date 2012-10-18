@@ -10,9 +10,11 @@
 *** github extensions: confluence and other atlassian products
 *** pattern library
 *** examples card sorting and usability testing
+
 * Crowdsouring Website:
 ** Post ideas
 ** Community can vote up/down ideas
+
 * Growing/Expanding Community
 
 ==Groups==
