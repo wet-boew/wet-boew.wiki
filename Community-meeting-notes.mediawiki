@@ -2,6 +2,7 @@
 * Consult Trainers already working and teaching with WET
 * Monthly Events/Meetings
 * Growing/Expanding Community
+* Tracking Features with Analytics
 * Structure/Goverance
 ** Communication Strategy Necessary
 * Crowdsouring Website:
@@ -17,8 +18,7 @@
 *** pattern library
 *** examples card sorting and usability testing
 
-==Groups==
-* Tracking Features with Analytics
+==Major Topics==
 * Communications Strategy
 ** Community Website
 ** Documentation
