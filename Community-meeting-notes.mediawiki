@@ -11,6 +11,7 @@
 * Documentation
 ** Better Examples / Showcase
 ** More templates: private enterprise, municipal
+** Change working examples from federal government theme to neutral organization
 ** Confusing Structure
 *** docs directory, demos and working examples, wiki
 *** github has limitations to visualizing WET
