@@ -1,6 +1,10 @@
 ==Brainstorm==
 * Consult Trainers already working and teaching with WET
 * Monthly Events/Meetings
+* Growing/Expanding Community
+* Crowdsouring Website:
+** Post ideas
+** Community can vote up/down ideas
 * Documentation
 ** Better Examples / Showcase
 ** Confusing Structure
@@ -10,12 +14,6 @@
 *** github extensions: confluence and other atlassian products
 *** pattern library
 *** examples card sorting and usability testing
-
-* Crowdsouring Website:
-** Post ideas
-** Community can vote up/down ideas
-
-* Growing/Expanding Community
 
 ==Groups==
 * Tracking Features with Analytics
