@@ -13,6 +13,7 @@
 * Crowdsouring Website:
 ** Post ideas
 ** Community can vote up/down ideas
+* Growing/Expanding Community
 
 ==Groups==
 * Tracking Features with Analytics
