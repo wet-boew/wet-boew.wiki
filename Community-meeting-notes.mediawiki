@@ -21,6 +21,8 @@
 
 ==Major Topics==
 * Community Governance/Structure
+** Expand nucleus of control to community
+** Establish a Board
 * Communications Strategy
 * Organizing WET Events
 * Future Development Direction
