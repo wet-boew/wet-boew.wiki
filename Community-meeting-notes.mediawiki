@@ -2,6 +2,8 @@
 * Consult Trainers already working and teaching with WET
 * Monthly Events/Meetings
 * Growing/Expanding Community
+* Structure/Goverance
+** Communication Strategy Necessary
 * Crowdsouring Website:
 ** Post ideas
 ** Community can vote up/down ideas
