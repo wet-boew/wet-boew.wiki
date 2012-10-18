@@ -3,6 +3,8 @@
 * Monthly Events/Meetings
 * Documentation:
 ** Better Examples / Showcase
+** Confusing Structure
+*** docs directory, demos and working examples, wiki
 * Crowdsouring Website:
 ** Post ideas
 ** Community can vote up/down ideas
