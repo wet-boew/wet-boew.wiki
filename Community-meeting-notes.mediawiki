@@ -5,7 +5,7 @@
 * Tracking Features with Analytics
 * Structure/Goverance
 ** Communication Strategy Necessary
-* Crowdsouring Website:
+* Crowdsourcing Website:
 ** Post ideas
 ** Community can vote up/down ideas
 * Documentation
