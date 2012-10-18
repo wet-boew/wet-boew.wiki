@@ -14,7 +14,7 @@
 ** Post ideas
 ** Community can vote up/down ideas
 
-Groups:
+==Groups==
 * Tracking Features with Analytics
 * Communications Strategy
 * Community Website
