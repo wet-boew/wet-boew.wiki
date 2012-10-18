@@ -1,7 +1,7 @@
 ==Brainstorm==
 * Consult Trainers already working and teaching with WET
 * Monthly Events/Meetings
-* Documentation:
+* Documentation
 ** Better Examples / Showcase
 ** Confusing Structure
 *** docs directory, demos and working examples, wiki
