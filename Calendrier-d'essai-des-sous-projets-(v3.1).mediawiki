@@ -12,4 +12,9 @@ Dates de début pour les examens des sous-projets de la BOEW v3.1 par des pairs 
 |Mémoire de session (correctif pour sessionStorage, Web Storage (HTML5))
 |-
 |Mémoire persistente (correctif pour localStorage, Web Storage (HTML5)) (nouvelle démo pour un composant de v3.0)
+|-
+|rowspan="2"|18 octobre, 2012
+|&#171;&#160;HTML table validator&#160;&#187; (Outils optimaux de contenu)
+|-
+|Interface à onglets (tabs-style-6)
 |}
