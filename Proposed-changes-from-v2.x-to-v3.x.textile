@@ -61,8 +61,8 @@ h2. Interface enhancement
 |/2.Calendar interface - Date picker|*DONE:* Using HTML5 input type=”date/datetime/month/week/time/datetime-local” with a datepicker polyfill as well as providing a GUI calendar mechanism|/2.25%|/2.August 7, 2012|/2.Released|
 |*DONE:* Migrate to WET v3.0|
 |Calendar interface - Events calendar|*DONE:* Migrate to WET v3.0|0%|August 7, 2012|Released|
-|/2.Coda slider|Merging into Tabbed interface|/2.100%|/2.WET v3.1|/2.|
-|Project will be discontinued|
+|/2.Coda slider|*DONE:* Merging into Tabbed interface|/2.100%|/2.WET v3.1|/2.|
+|*DONE:* Project will be discontinued|
 |Dialog box enhancement|Use HTML5 dialog element with dialog polyfill|TBD|WET v3.1||
 |Expandable/collapsible content|*DONE:* Will use HTML5 details + summary with an expand/hide polyfill|80%|July 18, 2012|Released|
 |Filterable content|Migrate to WET v3.x|n/a|WET v3.1||
@@ -86,8 +86,9 @@ h2. Navigation enhancement
 |*DONE:* Support for Horizontal sub-menu dropped|
 |Open new window/tab|*DONE:* Project will be discontinued|100%|n/a||
 |Slide out tab widget|*DONE:* Migrate to WET v3.0 framework|0%|July 26, 2012|Released|
-|/2.Tabbed interface|*DONE:* Adding mobile support.|/2.0%|/2.May 11, 2012|/2.Released. Coda slider and Panorama not merged in yet.|
-|Merging in Coda slider and Panorama|
+|/3.Tabbed interface|*DONE:* Adding mobile support.|/3.0%|/3.May 11, 2012|/3.Released. Coda slider (tabs-style-6) in testing. Panorama not merged in yet.|
+|*DONE:* Merging in Coda slider (tabs-style-6)|
+|Merging in Panorama|
 
 h2. Personalisation
 
