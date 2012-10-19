@@ -12,4 +12,9 @@ Starting dates for core working group testing of the WET v3.1 sub-projects.
 |Session storage (sessionStorage polyfill, Web Storage (HTML5))
 |-
 |Persistent storage (localStorage polyfill, Web Storage (HTML5)) (new demo for v3.0 component)
+|-
+|rowspan="2"|October 18, 2012
+|HTML table validator (Optimal content development tools)
+|-
+|Tabbed interface (tabs-style-6)
 |}
