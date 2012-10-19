@@ -6,7 +6,32 @@
 Adds zebra stripes to ordered list, unordered list, definition list, table rows, table columns and provide visual support for the complex data table relationship.
 
 ===Note: Zebra stipping for tables===
+Their is '''three''' kinds of zebra stipping for tables.
+* Zebra Stripping for '''simple''' table
+** Generate zebra stippe white and blue aternated
+* Zebra Stripping for '''complex''' table
+** Generate larger border between data group
+** Support styling for key cell and description cell
+* Zebra Stripping for '''complex''' table with the option "'''hassum'''"
+** Generate larger border between two or more consecutive data or summary group
+** Change the background color for cell that is location in a summary group
 
+'''See the difference between ...'''
+* A simple table and a complex table
+** [http://wet-boew.github.com/wet-boew/demos/zebra/simple.html Simple Table]
+** [http://wet-boew.github.com/wet-boew/demos/zebra/simplegrouping.html Simple Grouping Table]
+* A complex table and a complex table with the option "hassum" 
+** [http://wet-boew.github.com/wet-boew/demos/zebra/invoice.html Invoice Table]
+
+'''Simple Table definition'''
+* Zero or one row used to define column headers. That row is located at the top of the table.
+* Zero or one column used to define row headers. The row headers is the first cell for each row, excluding the first table row if it used for columns headers.
+* One data column group 
+* Zero summary column group
+* One data row group,
+* Zero summary row group defined with a ''tbody'' element. 
+* Zero or one summary row group defined with the ''tfoot'' element
+* If there is no table columns summaries (summary row group defined with a ''tfoot'' element), the row grouping elements ''thead'', ''tbody'' can be omited.
 
 ==Implementation==
 To implement this feature, add the class "wet-boew-zebra" to the top <code>ul</code>, <code>ol</code>, <code>dl</code> or <code>table</code> element.
@@ -48,7 +73,8 @@ Remove the default left margin on list object
 ===Parameters/Options for table object===
 
 ====hassum class====
-This is a table parser option not related to the zebra stipping. But this option may change the default zebra stilling on complex table.
+This is a '''table parser option''' not related to the zebra stipping. But this option may change the default zebra stilling on complex table.
+
 
 That option is to let the table parser know if the table can contains summary group, by default each group is know as a data group. An example that show this new option is the [http://wet-boew.github.com/wet-boew/demos/zebra/invoice.html Invoice Table Working Examples]. Please read the [http://wet-boew.github.com/wet-boew/demos/tableparser/index-eng.html HTML Table techniques issued from the WET Toolbox 3.0] documentation for more details.
 
@@ -109,15 +135,16 @@ WCAG 2.0 Technique
 
 
 ==Known Issues==
-* There are no know issue currently. If you find one, please contribute by filing an issue.
+* There are no know issue currently. If you find one, please contribute by [https://github.com/wet-boew/wet-boew/issues/new filing an new issue].
 
 ==Future==
 * Revise the zebra styling for complex multi-level table 
 
 ==Version History==
 * WET 3.0.2
-** This update is about the *table parser*, but may have repercusion on the zebra stripping for complex table.
+** This update is about the '''table parser''', but may have repercusion on the zebra stripping for complex table.
 *** Disabled the default behaviour regarding to detect summary group, that feature now require the option "hassum" to be set on the table element
+
 * WET 3.0.1
 ** Better performance on simple table
 ** Removed the option justgroup, as that is the default for complex table styling
