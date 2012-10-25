@@ -46,5 +46,6 @@ If you plan on attending this meeting, please add your name to the list.
 # Laura Wesley >> laura.wesley (at) tbs-sct.gc.ca 
 # Pierre Dubois
 # Samantha Lovelace
+# Steven Leconte
 
 If you need more details, or to be contacted about future sessions, please contact Laura at the email addresses above.
