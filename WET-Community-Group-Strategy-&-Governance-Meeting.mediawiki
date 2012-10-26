@@ -1,4 +1,4 @@
-<p align="right">''[[WET Community Group | français]]''</p>
+<p align="right">''[[Réunion de stratégie et de gouvernance du groupe de la collectivité de la boew | français]]''</p>
 
 As a follow-up to our inaugural [https://github.com/wet-boew/wet-boew/wiki/WET-Community-Group WET Community Group meeting], Systemscope will host our first planning session focused on the overarching strategy and specifically, a governance model for managing WET across sectors. 
 
