@@ -258,9 +258,9 @@ console.log((new Date()).getTime() - test);
 |}
 
 Component execution times averaged over two runs (in brackets mean multiple calls in the same run)
-'''Note 1:''' All run locally using Firefox 16
-'''Note 2:''' Excludes loading of dependencies (or any theme-based preparatory work)
-'''Note 3:''' Used following code to determine timing:
+* '''Note 1:''' All run locally using Firefox 16
+* '''Note 2:''' Excludes loading of dependencies (or any theme-based preparatory work)
+* '''Note 3:''' Used following code to determine timing:
 <pre>
 var test = (new Date()).getTime();
 console.log((new Date()).getTime() - test);
