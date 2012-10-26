@@ -59,3 +59,4 @@ To ensure we have enough space, please add your name to the list below if you pl
 # Samantha Lovelace
 
 [[Community Meeting Notes]]
+[[WET Community Group Strategy & Governance Meeting|Next Meeting: November 14th on Strategy & Governance]]
