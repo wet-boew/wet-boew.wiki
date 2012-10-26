@@ -70,7 +70,7 @@ console.log((new Date()).getTime() - test);
 
 ==Optimization status of WET components==
 {|
-! rowspan="2" | Component
+! rowspan="3" | Component
 ! colspan="5" | Average execution time (ms)
 |-
 ! rowspan="2" | August 26, 2012
@@ -172,34 +172,96 @@ console.log((new Date()).getTime() - test);
 |-16.8%
 |+6.9%
 |-
-Multimedia player	85.5
-(27, 18.5, 40)	81
-(34, 18, 29)	89
- (35, 23, 31)	+9.9%	+4.1%
-Prettify	24.5	124	124	0%	+120.7%
-Progress (IE9)	2
-(1, 1, 0)	2
-(1, 1, 0)	2
-(1, 1, 0)	0%	0%
-Session timeout	n/a	4	4	0%	0%
-Share widget	46.5	29	27	-6.9%	-41.9%
-Slide out tab	15.5	19.5	9	-53.8%	-41.9%
-Slider (4 sliders)	10.5	21	21	0%	+100%
-Tabs	219
- (26, 20, 36, 34, 30, 25, 15, 33)	219
- (26, 20, 36, 34, 30, 25, 15, 33)	244
-(24, 19, 36, 34, 29, 23, 33, 16, 30)	+11.4% (new example added)	+11.4%  (new example added)
-Tabs (mobile)	338
-(49, 42, 36.5, 37.5, 49, 48.5, 37.5, 38)	48
-(10, 7, 6, 6, 5, 5, 3, 6)
-	45
-(6, 6, 5, 6, 4, 4, 5, 3, 6)	-6.25% (new example added)	-86.7% (new example added)
-Text highlighting	4	4	4	0%	0%
-Web feeds widget	13
-(4.5, 4.5, 4)	13
-(5, 4, 4)	13
-(5, 4, 4)	0%	0%
-Zebra striping	51
-(1, 15, 1, 9, 6.5, 7.5, 2, 1.5, 2, 1, 4.5)	56
-(19, 10, 9, 8, 2, 2, 1, 1, 4)	35
-(10, 5, 5, 4, 1, 2, 2, 1, 5)	-37.5%	-31.4%
+|Multimedia player
+|85.5 (27, 18.5, 40)
+|81 (34, 18, 29)
+|89 (35, 23, 31)
+|+9.9%
+|+4.1%
+|-
+|Prettify
+|24.5
+|124
+|124
+|0%
+|+120.7%
+|-
+|Progress (IE9)
+|2 (1, 1, 0)
+|2 (1, 1, 0)
+|2 (1, 1, 0)
+|0%
+|0%
+|-
+|Session timeout
+|n/a
+|4
+|4
+|0%
+|0%
+|-
+|Share widget
+|46.5
+|29
+|27
+|-6.9%
+|-41.9%
+|-
+|Slide out tab
+|15.5
+|19.5
+|9
+|-53.8%
+|-41.9%
+|-
+|Slider (4 sliders)
+|10.5
+|21
+|21
+|0%
+|+100%
+|-
+|Tabs
+|219 (26, 20, 36, 34, 30, 25, 15, 33)
+|219 (26, 20, 36, 34, 30, 25, 15, 33)
+|244 (24, 19, 36, 34, 29, 23, 33, 16, 30)
+|+11.4% (new example added)
+|+11.4%  (new example added)
+|-
+|Tabs (mobile)
+|338 (49, 42, 36.5, 37.5, 49, 48.5, 37.5, 38)
+|48 (10, 7, 6, 6, 5, 5, 3, 6)
+|45 (6, 6, 5, 6, 4, 4, 5, 3, 6)
+|-6.25% (new example added)
+|-86.7% (new example added)
+|-
+|Text highlighting
+|4
+|4
+|4
+|0%
+|0%
+|-
+|Web feeds widget
+|13 (4.5, 4.5, 4)
+|13 (5, 4, 4)
+|13 (5, 4, 4)
+|0%
+|0%
+|-
+|Zebra striping
+|51 (1, 15, 1, 9, 6.5, 7.5, 2, 1.5, 2, 1, 4.5)
+|56 (19, 10, 9, 8, 2, 2, 1, 1, 4)
+|35 (10, 5, 5, 4, 1, 2, 2, 1, 5)
+|-37.5%
+|-31.4%
+|}
+
+Component execution times averaged over two runs (in brackets mean multiple calls in the same run)
+'''Note 1:''' All run locally using Firefox 16
+'''Note 2:''' Excludes loading of dependencies (or any theme-based preparatory work)
+'''Note 3:''' Used following code to determine timing:
+<pre>
+var test = (new Date()).getTime();
+console.log((new Date()).getTime() - test);
+</pre>
