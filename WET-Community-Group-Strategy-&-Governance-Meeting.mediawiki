@@ -1,3 +1,5 @@
+<p align="right">''[[WET Community Group | français]]''</p>
+
 As a follow-up to our inaugural [https://github.com/wet-boew/wet-boew/wiki/WET-Community-Group WET Community Group meeting], Systemscope will host our first planning session focused on the overarching strategy and specifically, a governance model for managing WET across sectors. 
 
 Remote participation is also possible - an outline for a governance approach will be available here before and after the meeting for discussion. So, if you can't make this meeting, rest assured: you can still influence the outcome.
@@ -48,4 +50,4 @@ If you plan on attending this meeting, please add your name to the list.
 # Samantha Lovelace
 # Steven Leconte
 
-If you need more details, or to be contacted about future sessions, please contact Laura at the email addresses above.
+If you need more details, or to be contacted about future sessions, please contact Laura at the email address above (especially if she doesn't already have your email address!).
