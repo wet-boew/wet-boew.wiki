@@ -1,6 +1,6 @@
 == Application sign-in/sign-out ==
 
-'''Scope:'''<br />
+'''Scope:'''
 * Testing of two positions for the sign-in/sign-out, to the right of the breadcrumb and in the Government of Canada navigation bar.
 * Testing of how the sign-in/sign-out would integrate with the breadcrumb when the breadcrumb is long.
 * Testing of the workflow from sign-in to sign-out.
@@ -34,3 +34,10 @@
 '''Test plan:''' [[Application sign-in/sign-out test plan]]
 
 '''Test results:''' [[Application sign-in/sign-out test results]]
+
+== Tabbed interface style-4 ==
+
+'''Scope:'''
+
+'''Related issues:'''
+* [https://github.com/wet-boew/wet-boew/issues/557 #557 Usability problem with tabs-style-4]
