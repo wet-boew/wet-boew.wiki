@@ -8,6 +8,20 @@
 '''Related issues:'''
 * [https://github.com/wet-boew/wet-boew/issues/338 #338 Application Sign In/Out Link]
 
+'''Tasks:'''
+{|
+|-
+! Name
+! Description
+! Assigned to
+! Status
+|-
+| Test plan
+| Develop test plan.
+| 
+| Not started
+|}
+
 '''Test plan:'''
 
 '''Test results:'''
