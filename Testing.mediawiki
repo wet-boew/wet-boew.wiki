@@ -7,3 +7,7 @@
 
 '''Related issues:'''
 * [https://github.com/wet-boew/wet-boew/issues/338 #338 Application Sign In/Out Link]
+
+'''Test plan:'''
+
+'''Test results:'''
