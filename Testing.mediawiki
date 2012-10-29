@@ -24,4 +24,11 @@
 
 '''Test plan:'''
 
+Mockups:
+*Sign-out option when user is signed in: http://fullahead.org/work/wet-boew/3.0/sign-out_v1b.png 
+*Sign-out option when user is signed in (with long breadcrumb path): http://fullahead.org/work/wet-boew/3.0/sign-out-long-crumb_v1b.png 
+*When logged in, with link to change user preference settings: http://fullahead.org/work/wet-boew/3.0/sign-out_v2.png 
+*An option with long breadcrumbs and multiple account options: http://fullahead.org/work/wet-boew/3.0/your-account_v1.png 
+*When viewed on smaller screen (eg. Mobile device/smart phone): http://fullahead.org/work/wet-boew/3.0/sign-out-mobile_v1.png 
+
 '''Test results:'''
