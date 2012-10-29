@@ -37,7 +37,27 @@
 
 == Tabbed interface style-4 ==
 
-'''Scope:'''
+'''Scope:''' Determine whether people understand that the images are links.
 
 '''Related issues:'''
 * [https://github.com/wet-boew/wet-boew/issues/557 #557 Usability problem with tabs-style-4]
+
+'''Tasks:'''
+{|
+|-
+! Name
+! Description
+! Assigned to
+! Status
+|-
+| Test plan
+| Develop test plan.
+| 
+| Not started
+|}
+
+'''Materials:''' N/A.
+
+'''Test plan:''' [[Tabbed interface style-4 test plan]]
+
+'''Test results:''' [[Tabbed interface style-4 test results]]
