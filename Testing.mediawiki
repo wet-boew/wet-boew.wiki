@@ -4,3 +4,6 @@
 * Testing of two positions for the sign-in/sign-out, to the right of the breadcrumb and in the Government of Canada navigation bar.
 * Testing of how the sign-in/sign-out would integrate with the breadcrumb when the breadcrumb is long.
 * Testing of the workflow from sign-in to sign-out.
+
+'''Related issues:'''
+* [https://github.com/wet-boew/wet-boew/issues/338 #338 Application Sign In/Out Link]
