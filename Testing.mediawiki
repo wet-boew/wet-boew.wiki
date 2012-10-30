@@ -40,7 +40,7 @@
 '''Scope:''' Determine whether people understand that the images are links.
 
 '''Related issues:'''
-* [https://github.com/wet-boew/wet-boew/issues/557 #557 Usability problem with tabs-style-4]
+* [https://github.com/wet-boew/wet-boew/issues/577 #577 Usability problem with tabs-style-4]
 
 '''Tasks:'''
 {|
