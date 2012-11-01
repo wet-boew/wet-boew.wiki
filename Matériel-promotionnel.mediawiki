@@ -13,6 +13,6 @@ Disponible en :
 <span style="padding: 1em;">[[https://raw.github.com/wet-boew/wet-boew-attachments/master/Promo/WET_Poster_Preview_French.png|width=300px|alt=Poster en français pour la Boîte à outils de l'expérience Web.]]</span>
 <span style="padding: 1em;">[[https://raw.github.com/wet-boew/wet-boew-attachments/master/Promo/WET_Poster_Preview_English.png|width=300px|alt=Poster en anglais pour la Boîte à outils de l'expérience Web.]]</span>
 
-Disponible en:
+Disponible en :
 * [https://github.com/wet-boew/wet-boew-attachments/raw/master/Promo/WET_Poster_French.pdf français, en format PDF]
 * [https://github.com/wet-boew/wet-boew-attachments/raw/master/Promo/WET_Poster_English.pdf anglais, en format PDF]
