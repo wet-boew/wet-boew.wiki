@@ -1,0 +1,16 @@
+== Logo ==
+
+[[https://raw.github.com/wet-boew/wet-boew-attachments/master/Promo/WET_Logo.png|width=200px|alt=Logo for the Web Experience Toolkit.]]
+
+Available in:
+* [https://raw.github.com/wet-boew/wet-boew-attachments/master/Promo/WET_Logo.png PNG format]
+* [https://raw.github.com/wet-boew/wet-boew-attachments/master/Promo/WET%20Logo.svg SVG format]
+
+== Poster ==
+
+<span style="padding: 1em;">[[https://raw.github.com/wet-boew/wet-boew-attachments/master/Promo/WET_Poster_Preview_English.png|width=300px|alt=English poster for the Web Experience Toolkit.]]</span>
+<span style="padding: 1em;">[[https://raw.github.com/wet-boew/wet-boew-attachments/master/Promo/WET_Poster_Preview_French.png|width=300px|alt=French poster for the Web Experience Toolkit.]]</span>
+
+Available in:
+* [https://github.com/wet-boew/wet-boew-attachments/raw/master/Promo/WET_Poster_English.pdf English PDF format]
+* [https://github.com/wet-boew/wet-boew-attachments/raw/master/Promo/WET_Poster_French.pdf French PDF format]
