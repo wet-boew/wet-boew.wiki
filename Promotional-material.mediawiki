@@ -1,5 +1,9 @@
 <p align="right">''[[Matériel promotionnel | français]]''</p>
 
+Use the material on this page when promoting the Web Experience Toolkit. Unless otherwise noted, all the material on this page are available under the same [https://github.com/wet-boew/wet-boew/blob/master/License-eng.txt terms and conditions] as the Web Experience Toolkit.
+
+If you develop additional promotional material, please share them on this page for others to use.
+
 == Logo ==
 
 [[https://raw.github.com/wet-boew/wet-boew-attachments/master/Promo/WET_Logo.png|width=200px|alt=Logo for the Web Experience Toolkit.]]
