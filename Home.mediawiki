@@ -44,6 +44,7 @@ If you wish to [[Creating Documentation | create or edit the existing documentat
 * [[Variants]]
 * [[Other components]]
 * [[External Projects used in WET]]
+* [[Promotional material]]
 
 ==History==
 * [[v3.0.1 release notes]]
