@@ -43,6 +43,7 @@ Si vous désirez [[Créer des documents | créer ou modifier de la documentation
 * [[Variants (fra)|Variants]]
 * [[Autres composants]]
 * [[Projets externes utilisés par la BOEW]]
+* [[Matériel promotionnel]]
 
 ==Historique==
 * [[v3.0.1 release notes|v3.0.1 - notes d'utilisation]]
