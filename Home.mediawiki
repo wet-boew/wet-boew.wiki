@@ -23,15 +23,15 @@ Past events related to WET are listed here with links to more information where 
 * [[WxT CodeFest]] (July 10, 2012) - a festival to code, contribute and learn about WET
 
 
-==Ongoing projects and work activities==
+==Ongoing projects==
 * [[WxT-Brainstorming-Session---new-components | Brainstorm new WxT components]] Add an idea or a request.
-* [[Sub project testing schedule (v3.1)]] These components need to be tested.
+* [[Sub project testing schedule (v3.1)]] These components need to be tested. Any takers?
+* [[Job Descriptions]] What are the skills and roles needed to produce usable, accessible websites? Add a sample public sector job description or help write one.
 
-==Past projects and work activities==
+===Past projects===
 * [[Sub project testing schedule (v3.0)]]
 
-==Documentation==
-===Introduction===
+==Documentation for Implementers==
 WET operates on the principle of progressive enhancement, and implements well established techniques increasing the accessibility and usability of web content. If you are new to WET, please begin with our ''Getting Started'' section, which contains all the information anyone new requires to access, implement or contribute to the toolkit. Otherwise, see the ''Reference'' section.
 
 If you wish to [[Creating Documentation | create or edit the existing documentation]] please follow the guidelines.
@@ -41,6 +41,7 @@ If you wish to [[Creating Documentation | create or edit the existing documentat
 ** [[Using Github for WET]]
 ** [[Implementing WET]]
 ** [[Developing for WET]]
+
 ===Reference===
 * [[Roadmap]]
 * [[Core Framework]]
