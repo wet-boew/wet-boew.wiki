@@ -75,7 +75,6 @@ There are no known issues at this point in time. If you find one, please contrib
 Requested features and options that will be added in future patches:
 * Volume Control
 * Expand to Fullscreen
-* Loading Indicator
 
 ==Version History==
 * [https://github.com/wet-boew/wet-boew/commits/master/src/js/workers/multimedia.js Multimedia.js] 
