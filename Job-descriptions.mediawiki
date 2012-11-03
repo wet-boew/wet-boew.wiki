@@ -13,7 +13,7 @@ What are the skills required to create usable, accessible, interoperable website
 
 
 ==Related projects==
-[Accessibility responsibility breakdown (WCAG 2.0) http://wet-boew.github.com/wet-boew/demos/arb-rra/arb-rra-eng.html] The responsibilities associated with meeting WCAG 2.0 success criteria must be assigned to the various individuals involved to ensure the success of the content accessibility project. 
+[http://wet-boew.github.com/wet-boew/demos/arb-rra/arb-rra-eng.html Accessibility responsibility breakdown (WCAG 2.0)] The responsibilities associated with meeting WCAG 2.0 success criteria must be assigned to the various individuals involved to ensure the success of the content accessibility project. 
 
 
 
