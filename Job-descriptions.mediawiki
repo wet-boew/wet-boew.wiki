@@ -6,8 +6,9 @@ What are the skills required to create usable, accessible, interoperable website
 *technical writing
 *prototyping
 *coding
-*
-*
+*heuristic review
+*review, understand analytics & make recommendations for improvements
+
 
 ==Sample UX-related Job Titles==
 
