@@ -6,23 +6,29 @@ The Web Experience Toolkit (WET) includes ready-made tools and solutions for bui
 
 The toolkit complies with the new Standards on Web [http://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=23601 Accessibility], [http://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=24227 Usability] and [http://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=25875 Interoperability]. WET is highly recommended for use on Government of Canada Websites.
 
-View the [http://www.tbs.gc.ca/ws-nw/wet-boew/terms Terms and Conditions].
-
-==Events==
-Events related to WET are listed here.
+Read the [http://www.tbs.gc.ca/ws-nw/wet-boew/terms Terms and Conditions].
 
 
-===Upcoming===
-* [http://www.gtec.ca/ GTEC 2012] (Nov 5-8 2012) - the Government Technology Exhibition and Conference, this year WET is an honouree as part of Web Renewal in the Federal Awards Tier
+==Upcoming Events==
+Upcoming events related to WET are listed here with links to more information where available.
+
+* [http://www.gtec.ca/conference/conference-overview.php?session_id=54  GTEC panel discussion (Webcast)] (November 7, 2:00 - 3:00) Putting Canadians First Through Open Collaborative Web Development 
 * [[WET Community Group Strategy & Governance Meeting]] (November 14, 2012)
-* [[Sub project testing schedule (v3.1)]]
-===Past===
+
+===Past Events===
+Past events related to WET are listed here with links to more information where available.
 * [[WET Community Group]] (October 18, 2012) - a session to start and organize a WET community
 * [[WET Discovery Day]] (August 17, 2012) - a session for developers who are new to WET
 * COE Usability Discovery Day (July 19, 2012) - a session on User-Centred Design and other Usability concepts
 * [[WxT CodeFest]] (July 10, 2012) - a festival to code, contribute and learn about WET
+
+
+==Ongoing projects and work activities==
+* [[WxT-Brainstorming-Session---new-components | Brainstorm new WxT components]] Add an idea or a request.
+* [[Sub project testing schedule (v3.1)]] These components need to be tested.
+
+==Past projects and work activities==
 * [[Sub project testing schedule (v3.0)]]
-* [[WxT-Brainstorming-Session---new-components | Brainstorming new WxT components]]
 
 ==Documentation==
 ===Introduction===
