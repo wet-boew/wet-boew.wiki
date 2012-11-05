@@ -111,9 +111,9 @@ The code for the tabbed interface is located in several places within the '''sou
 * Content that is hidden by default can be missed by users 
 * Extra user effort is required to view all the content 
 * A large page load may initially show all the tab content prior to the feature restyling it. 
-* Tab headings may have accessibility issues if they are not descriptive enough (e.g., using "1", "2", and "3" for the the news slider). Use the '''wn-invisible''' class to make tab headings more descriptive without affecting the appearance. For example: 
-<pre>1<span class="wn-invisible"> Top news today</span>
-2<span class="wn-invisible"> Did you know?</span></pre>
+* Tab headings may have accessibility issues if they are not descriptive enough (e.g., using "1", "2", and "3" for the the news slider). Use the '''wb-invisible''' class to make tab headings more descriptive without affecting the appearance. For example: 
+<pre>1<span class="wb-invisible"> Top news today</span>
+2<span class="wb-invisible"> Did you know?</span></pre>
 * Adding transition effects to the tabs (e.g., elegant fade in/out) creates the risk of a user selecting two tabs in a row before the transition effect for the first tab can complete. In such a situation, the second tab will be selected but the first tab panel will be displayed. Because of this risk, this feature does not demonstrate, nor recommend adjusting the animate setting (currently set to "false"). 
 * Usability testing revealed critical issues with the tabbed interface when used with text. Users expect that when they select text, they will be taken to a new page. 
 
