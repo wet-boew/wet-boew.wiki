@@ -43,3 +43,5 @@ What are the skills required to create usable, accessible, interoperable website
 *[http://www.boxesandarrows.com/view/building-the-ux55 Building the UX Dreamteam - Part 2 by Anthony Colfelt, 2008/07/10]
 *[http://jobs.boxesandarrows.com/jobs Boxes and Arrows UX Job Board]
 *[http://www.creativeskillset.org/interactive/careers/article_4759_1.asp Jobs in the Interactive Media sector (honeycomb)]
+* [http://www5.hrsdc.gc.ca/noc/english/noc/2011/Welcome.aspx HRSDC’s National Occupational Classification] (the US equivalent is [http://www.onetonline.org/ O*Net]
+:[http://www5.hrsdc.gc.ca/noc/english/noc/2011/ProfileQuickSearch.aspx?val=2&val1=2175&val65=* 2175 Web designers and developers description & links to related unit groups] 
