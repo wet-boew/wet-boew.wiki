@@ -45,3 +45,4 @@ What are the skills required to create usable, accessible, interoperable website
 *[http://www.creativeskillset.org/interactive/careers/article_4759_1.asp Jobs in the Interactive Media sector (honeycomb)]
 * [http://www5.hrsdc.gc.ca/noc/english/noc/2011/Welcome.aspx HRSDC’s National Occupational Classification] (the US equivalent is [http://www.onetonline.org/ O*Net]
 :[http://www5.hrsdc.gc.ca/noc/english/noc/2011/ProfileQuickSearch.aspx?val=2&val1=2175&val65=* 2175 Web designers and developers description & links to related unit groups] 
+:[http://www5.hrsdc.gc.ca/noc/english/noc/2011/ProfileQuickSearch.aspx?val=2&val1=2174&val65=* 2174 Computer programmers and interactive media developers]
