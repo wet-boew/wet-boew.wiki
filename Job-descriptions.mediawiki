@@ -23,6 +23,11 @@ What are the skills required to create usable, accessible, interoperable website
 
 
 ==Public Sector Job Descriptions==
+*[http://www.howto.gov/web-content/governance/roles-and-responsibilities/position-descriptions Sample positions for web staff from howto.gov (US Government)]
+** [http://www.howto.gov/sites/default/files/first-fridays-usability-detailee-entry-level.docx Usability and User Experience Specialist, entry-level (.docx)]
+** [http://www.howto.gov/sites/default/files/usability-and-user-experience-intern.docx Usability and User Experience Intern (.docx)]
+** [http://www.howto.gov/sites/default/files/usability-specialist.doc Usability Specialist (.doc)]
+* [http://www.usability.gov/templates/index.html Usability.gov templates, including sample statements of work (US Government)]
 *[http://www.gojobs.gov.on.ca/Preview.aspx?JobID=45871 Job Advertisement for User Experience Lead (Ontario Public Service)]
 *[http://www.gojobs.gov.on.ca/PDR.aspx?Language=English&JobID=45871 Job Specification for User Experience Lead (Ontario Public Service]
 *[http://www.consumerfinance.gov/jobs/design-technology-fellows/ Design technology fellowships at the Consumer Financial Protection Bureau, US Government]
