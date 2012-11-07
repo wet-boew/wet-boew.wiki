@@ -12,7 +12,7 @@ Read the [http://www.tbs.gc.ca/ws-nw/wet-boew/terms Terms and Conditions].
 ==Upcoming Events==
 Upcoming events related to WET are listed here with links to more information where available.
 
-* [http://www.gtec.ca/conference/conference-overview.php?session_id=54  GTEC panel discussion (Webcast)] (November 7, 2:00 - 3:00) Putting Canadians First Through Open Collaborative Web Development 
+* [http://www.gtec.ca/conference/conference-overview.php?session_id=54  GTEC panel discussion (Webcast)] (November 7, 2:00 - 3:00) Putting Canadians First Through Open Collaborative Web Development [https://meet53548790.adobeconnect.com/gteccollaborative1400]
 * [[WET Community Group Strategy & Governance Meeting]] (November 14, 2012)
 
 ===Past Events===
