@@ -8,17 +8,22 @@ What are the skills required to create usable, accessible, interoperable website
 *coding
 *heuristic review
 *review, understand analytics & make recommendations for improvements
+*Web marketing/SEO
+
 
 
 ==Sample UX-related Job Titles==
 
 *UX Researcher
-*UX Designer - can be graphic, interaction, information or visual design
+*Visual designer
+*Interaction designer
+*Design process manager
 *Usability Architect
 *Usability tester
+*Information designer
 *Information Architect
-*Content strategist
-*Content producer
+*Content strategist (Editor/curator)
+*Content producer (Copy writer)
 
 
 
