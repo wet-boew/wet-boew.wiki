@@ -77,6 +77,7 @@ The code for archiving content is located in several places within the '''source
 
 ==Known Issues==
 * The solution described in the [http://www.tbs-sct.gc.ca/ws-nw/wa-aw/wa-aw-guid-eng.asp Guidance on Implementing the Standard on Web Accessibility] has not been updated to describe the tested approach.
+* The link on the [http://www.tbs-sct.gc.ca/ws-nw/wu-fe/rot-rid/index-eng.asp reduce the rot page] is broken now that the pattern library has been removed.
 
 ==Version History==
 * [https://github.com/wet-boew/wet-boew/commits/master/src/js/workers/archived.js Archived.js] 
