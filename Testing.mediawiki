@@ -2,7 +2,7 @@
 
 '''Research questions:'''
 * Where should the sign-in/sign-out link be displayed?
-* How are people getting to a Web applications?
+* How are people getting to a Web application?
 ** Is the application standalone (i.e., has its own domain)?
 ** Is the application integrated into a Web site (i.e., people get to it from a page on a Web site)?
 ** Is the application integrated into a Web presence (i.e., every page on a Web site has a sign-in link to get to the application)?
