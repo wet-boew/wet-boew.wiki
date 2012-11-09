@@ -6,6 +6,7 @@
 ** Is the application standalone (i.e., has its own domain)?
 ** Is the application integrated into a Web site (i.e., people get to it from a page on a Web site)?
 ** Is the application integrated into a Web presence (i.e., every page on a Web site has a sign-in link to get to the application)?
+* What happens when a user clicks on a link that would take them away from the application while signed-in to an application (e.g., the canada.gc.ca link)?
 
 '''Scope:'''
 * Testing of two positions for the sign-in/sign-out, to the right of the breadcrumb and in the Government of Canada navigation bar.
