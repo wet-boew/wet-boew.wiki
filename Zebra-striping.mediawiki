@@ -34,7 +34,7 @@ There are'''three''' kinds of zebra striping for tables:
 * If there is no table columns summaries (summary row group defined with a ''tfoot'' element), the row grouping elements ''thead'', ''tbody'' can be omitted.
 
 ==Implementation==
-To implement this feature, add the class "wet-boew-zebra" to the top <code>ul</code>, <code>ol</code>, <code>dl</code> or <code>table</code> element.
+To implement this feature, add the class <code>wet-boew-zebra</code> to the top <code>ul</code>, <code>ol</code>, <code>dl</code> or <code>table</code> element.
 
 <pre>
 <table class="wet-boew-zebra">
@@ -62,13 +62,13 @@ Working Example
 "list object" make reference to unordered list (ul), ordered list (ol) and definition list (dl)
 
 ====alterwg class====
-Generate the striping with an alternate white and gray stripe on list object
+Generates alternating white and gray stripes on list objects
 
 ====nohover class====
-Disable the default hover effect on list object
+Disables the default hover effect on list objects
 
 ====nomargin class====
-Remove the default left margin on list object
+Removes the default left margin on list objects
 
 ===Parameters/Options for table object===
 
@@ -76,25 +76,25 @@ Remove the default left margin on list object
 This is a '''table parser option''' not related to the zebra striping. But this option may change the default zebra stilling on complex table.
 
 
-That option is to let the table parser know if the table can contains summary group, by default each group is know as a data group. An example that show this new option is the [http://wet-boew.github.com/wet-boew/demos/zebra/invoice.html Invoice Table Working Examples]. Please read the [http://wet-boew.github.com/wet-boew/demos/tableparser/index-eng.html HTML Table techniques issued from the WET Toolbox 3.0] documentation for more details.
+That option is to let the table parser know if the table can contains summary group, by default each group is known as a data group. An example that show this new option is the [http://wet-boew.github.com/wet-boew/demos/zebra/invoice.html Invoice Table Working Examples]. Please read the [http://wet-boew.github.com/wet-boew/demos/tableparser/index-eng.html HTML Table techniques issued from the WET Toolbox 3.0] documentation for more details.
 
 ====columnhighlight class====
-This do a column base striping. To get it working your table must contain the "col" element.
+Applies column base striping. To get it working, your table must contain the <code>col</code> element.
 
 ====norowheaderhighlight class====
-Remove the row cell header highlight on data cell mouse hover.
+Removes the row cell header highlight on data cell mouse hover.
 
 ====nocolheaderhighlight class====
-Remove the column cell header highlight on data cell mouse hover.
+Removes the column cell header highlight on data cell mouse hover.
 
 ====complextableparsing class====
-Force the simple table to be analyzed with the table usability parser. This would enable the header cell highlight on simple table. To have the alternate row styling, blue and white, use also the vectorstripe option.
+Force the simple table to be analyzed with the table usability parser. This enables the header cell highlight on simple tables. To have the alternating blue and white row styling, use the <code>vectorstripe</code> option.
 
 ====vectorstripe class====
 Force the alternate row styling, blue and white, even on complex table
 
 ==Development==
-The zebra striping for table use an advance table parser to auto detect the data cell relationship. The cell (th, td) relationship is determined base on their placement, the size and on which group (colgroup, col, thead, tbody, tfoot) they belong too.
+The zebra striping for table use an advance table parser to auto detect the data cell relationship. The cell (th, td) relationship is determined base on their placement, the size and on which group (colgroup, col, thead, tbody, tfoot) they belong to.
 
 * [http://wet-boew.github.com/wet-boew/demos/tableparser/About-the-Table-Usability-Concept.html About the Table Usability Concept]
 * [http://wet-boew.github.com/wet-boew/demos/tableparser/ExtendedDefinition.html Extended definition of HTML 5 table elements]
