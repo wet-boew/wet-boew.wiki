@@ -5,16 +5,16 @@
 ===Purpose===
 Adds zebra stripes to ordered list, unordered list, definition list, table rows, table columns and provide visual support for the complex data table relationship.
 
-===Note: Zebra stipping for tables===
-Their is '''three''' kinds of zebra stipping for tables.
-* Zebra Stripping for '''simple''' table
-** Generate zebra stippe white and blue aternated
-* Zebra Stripping for '''complex''' table
-** Generate larger border between data group
-** Support styling for key cell and description cell
-* Zebra Stripping for '''complex''' table with the option "'''hassum'''"
-** Generate larger border between two or more consecutive data or summary group
-** Change the background color for cell that is location in a summary group
+===Note: Zebra striping for tables===
+There are'''three''' kinds of zebra striping for tables:
+* Zebra striping for '''simple''' tables
+** Generates alternating white and blue zebra striping
+* Zebra striping for '''complex''' tables
+** Generates larger border between data group
+** Supports styling for key cell and description cell
+* Zebra striping for '''complex''' table with the option "'''hassum'''"
+** Generates larger border between two or more consecutive data or summary groups
+** Changes the background colour for cells that are in a summary group
 
 '''See the difference between ...'''
 * A simple table and a complex table
@@ -31,7 +31,7 @@ Their is '''three''' kinds of zebra stipping for tables.
 * One data row group,
 * Zero summary row group defined with a ''tbody'' element. 
 * Zero or one summary row group defined with the ''tfoot'' element
-* If there is no table columns summaries (summary row group defined with a ''tfoot'' element), the row grouping elements ''thead'', ''tbody'' can be omited.
+* If there is no table columns summaries (summary row group defined with a ''tfoot'' element), the row grouping elements ''thead'', ''tbody'' can be omitted.
 
 ==Implementation==
 To implement this feature, add the class "wet-boew-zebra" to the top <code>ul</code>, <code>ol</code>, <code>dl</code> or <code>table</code> element.
@@ -73,13 +73,13 @@ Remove the default left margin on list object
 ===Parameters/Options for table object===
 
 ====hassum class====
-This is a '''table parser option''' not related to the zebra stipping. But this option may change the default zebra stilling on complex table.
+This is a '''table parser option''' not related to the zebra striping. But this option may change the default zebra stilling on complex table.
 
 
 That option is to let the table parser know if the table can contains summary group, by default each group is know as a data group. An example that show this new option is the [http://wet-boew.github.com/wet-boew/demos/zebra/invoice.html Invoice Table Working Examples]. Please read the [http://wet-boew.github.com/wet-boew/demos/tableparser/index-eng.html HTML Table techniques issued from the WET Toolbox 3.0] documentation for more details.
 
 ====columnhighlight class====
-This do a column base stripping. To get it working your table must contain the "col" element.
+This do a column base striping. To get it working your table must contain the "col" element.
 
 ====norowheaderhighlight class====
 Remove the row cell header highlight on data cell mouse hover.
@@ -94,7 +94,7 @@ Force the simple table to be analyzed with the table usability parser. This woul
 Force the alternate row styling, blue and white, even on complex table
 
 ==Development==
-The zebra stripping for table use an advance table parser to auto detect the data cell relationship. The cell (th, td) relationship is determined base on their placement, the size and on which group (colgroup, col, thead, tbody, tfoot) they belong too.
+The zebra striping for table use an advance table parser to auto detect the data cell relationship. The cell (th, td) relationship is determined base on their placement, the size and on which group (colgroup, col, thead, tbody, tfoot) they belong too.
 
 * [http://wet-boew.github.com/wet-boew/demos/tableparser/About-the-Table-Usability-Concept.html About the Table Usability Concept]
 * [http://wet-boew.github.com/wet-boew/demos/tableparser/ExtendedDefinition.html Extended definition of HTML 5 table elements]
@@ -142,7 +142,7 @@ WCAG 2.0 Technique
 
 ==Version History==
 * WET 3.0.2
-** This update is about the '''table parser''', but may have repercusion on the zebra stripping for complex table.
+** This update is about the '''table parser''', but may have repercussion on the zebra striping for complex table.
 *** Disabled the default behaviour regarding to detect summary group, that feature now require the option "hassum" to be set on the table element
 
 * WET 3.0.1
