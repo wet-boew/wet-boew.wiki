@@ -1,25 +1,27 @@
 == Application sign-in/sign-out ==
 
-'''Research questions:'''
-* Where should the sign-in/sign-out link be displayed?
-* Potential positions:
-** Above the H1
-*** But the Skip to Content link sends the user to the H1, which would skip the sign-in/sign-out link.
-** Below the H1
-*** What happens if there is no H1 (visible or at all)?
-*** What happens if the is content in the right column below the H1 (e.g., related links)?
-** To the right of the breadcrumb
-*** What happens if there is no breadcrumb?
-** In the footer
-*** Under what heading? In which order under that heading?
-*** What if the footer is empty?
-** In the GC navigation bar
-*** Before or after the language toggle?
-** In the site navigation bar
-*** Following other menu items or to the right?
-** In a left navigation bar
-*** Under what heading? In which order under that heading?
-** In the content
+'''Research question:''' Where should the sign-in/sign-out link be displayed?
+
+'''Potential solutions:'''
+* Above the H1
+** But the Skip to Content link sends the user to the H1, which would skip the sign-in/sign-out link.
+* Below the H1
+** What happens if there is no H1 (visible or at all)?
+** What happens if the is content in the right column below the H1 (e.g., related links)?
+* To the right of the breadcrumb
+** What happens if there is no breadcrumb?
+* In the footer
+** Under what heading? In which order under that heading?
+** What if the footer is empty?
+* In the GC navigation bar
+** Before or after the language toggle?
+* In the site navigation bar
+** Following other menu items or to the right?
+* In a left navigation bar
+** Under what heading? In which order under that heading?
+* In the content
+
+'''Other considerations:'''
 * How are people getting to a Web application?
 ** Is the application standalone (i.e., has its own domain)?
 ** Is the application integrated into a Web site (i.e., people get to it from a page on a Web site)?
