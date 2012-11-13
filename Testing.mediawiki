@@ -1,6 +1,8 @@
 == Application sign-in/sign-out ==
 
-'''Research question:''' Where should the sign-in/sign-out link be displayed?
+'''Research question(s):'''
+* Where should the link to sign-in/sign-out of an application displayed?
+* Should the link be a text link or a button?
 
 '''Potential solutions:'''
 * Above the H1
