@@ -18,6 +18,7 @@
 * On which type of pages would sign-out links be displayed?
 ** Application content pages.
 * What happens when a user clicks on a link that would take them away from the application while signed-in to an application (e.g., the canada.gc.ca link)?
+* Accessibility.
 
 '''Potential solutions:'''
 * Above the H1
