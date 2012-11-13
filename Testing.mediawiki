@@ -12,6 +12,11 @@
 ** Are they accessing it through a domain or sub-domain?
 ** Are they clicking on a standalone link?
 ** Are they clicking on a link integrated into the content of a page?
+* On which type of pages would sign-in links be displayed?
+** Home pages.
+** Content pages (w/ and w/o left navigation bar, w/ and w/o right column or floating box).
+* On which type of pages would sign-out links be displayed?
+** Application content pages.
 * What happens when a user clicks on a link that would take them away from the application while signed-in to an application (e.g., the canada.gc.ca link)?
 
 '''Potential solutions:'''
