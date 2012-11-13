@@ -2,7 +2,7 @@
 
 '''Research question(s):'''
 * Where should the link to sign-in/sign-out of an application displayed?
-* Should the link be a text link or a button?
+* Should the link be displayed as text or as a button?
 
 '''Potential solutions:'''
 * Above the H1
