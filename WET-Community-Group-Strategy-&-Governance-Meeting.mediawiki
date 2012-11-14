@@ -50,7 +50,6 @@ If you plan on attending this meeting, please add your name to the list.
 # Samantha Lovelace
 # Steven Leconte
 # Thomas Gohard
-# Jeremy Sivaneswaran
 
 
 If you need more details, or to be contacted about future sessions, please contact Laura at the email address above (especially if she doesn't already have your email address!).
