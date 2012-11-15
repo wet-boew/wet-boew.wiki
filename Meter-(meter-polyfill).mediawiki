@@ -3,7 +3,7 @@
 '''Project lead:''' Paul Jackson ([[@pjackson28| https://github.com/pjackson28]])
 
 ===Purpose===
-The HTML5 '''meter'''elements displays a scalar measurement in a know range. Because some browsers do not support this functionality natively, this polyfill emulates the same functionality using generic HTML and WAI-ARIA.
+The HTML5 '''meter''' element displays a scalar measurement in a know range. Because some browsers do not support this functionality natively, this polyfill emulates the same functionality using generic HTML and WAI-ARIA.
 
 ===Rationale===
 Browsers that do not support the '''meter''' element natively ignore the meter functionality and therefore, nothing would be displayed. This polyfill ensures that the meter is displayed and the necessary information is exposed to assistive technologies by adding ARIA.
