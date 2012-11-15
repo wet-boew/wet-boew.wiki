@@ -97,8 +97,8 @@ All menu elements should link within the site. The horizontal menu bar should no
 
 ==Version History==
 * [https://github.com/wet-boew/wet-boew/blob/master/src/js/workers/menubar.js Menubar.js]
-* [https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/menubar.scss Menubar.scss]
-* [https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/menubar-ie7.scss Menubar-ie7.scss]
+* [https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/includes/_menubar.scss _menubar.scss]
+* [https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/includes/_menubar-ie7.scss _menubar-ie7.scss]
 * [https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/resize.js Resize.js]
 * [https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/equalheights.js Equalheight.js]
 * [https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/hoverintent.js Hoverintent.js]
