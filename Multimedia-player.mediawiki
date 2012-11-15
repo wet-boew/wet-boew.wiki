@@ -64,8 +64,8 @@ The multimedia player is dependent on the [[Progress bar (progress polyfill) | p
 
 The code for the multimedia player is located in several places within the '''source''' folder of WET:
 * [[js/workers/multimedia.js | https://github.com/wet-boew/wet-boew/blob/feature-multimedia-player/src/js/workers/multimedia.js]] - contains the JavaScript code for the multimedia player
-* [[js/sass/multimedia.scss | https://github.com/wet-boew/wet-boew/blob/feature-multimedia-player/src/js/sass/multimedia.scss]] - contains the CSS for the multimedia player
-* [[js/sass/multimedia-ie7.scss | https://github.com/wet-boew/wet-boew/blob/feature-multimedia-player/src/js/sass/multimedia-ie7.scss]] - contains the IE7 specific CSS for the multimedia player
+* [[js/sass/includes/_multimedia.scss | https://github.com/wet-boew/wet-boew/blob/feature-multimedia-player/src/js/sass/includes/_multimedia.scss]] - contains the CSS for the multimedia player
+* [[js/sass/includes/_multimedia-ie7.scss | https://github.com/wet-boew/wet-boew/blob/feature-multimedia-player/src/js/sass/includes/_multimedia-ie7.scss]] - contains the IE7 specific CSS for the multimedia player
 * [[js/bin/multimedia.swf | https://github.com/wet-boew/wet-boew/tree/feature-multimedia-player/src/js/bin]] - contains the fallback flash player for when the browser does not natively support the video.<br/> '''Note:''' the code for the flash player fallback can be found in the [[wet-boew-multimedia-fallback | https://github.com/wet-boew/wet-boew-multimedia-fallback]] repository.
 
 ==Known Issues==
@@ -78,8 +78,8 @@ Requested features and options that will be added in future patches:
 
 ==Version History==
 * [https://github.com/wet-boew/wet-boew/commits/master/src/js/workers/multimedia.js Multimedia.js] 
-* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/multimedia.scss Multimedia.scss] 
-* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/multimedia-ie7.scss Multimedia-ie7.scss] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/includes/_multimedia.scss _multimedia.scss] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/includes/_multimedia-ie7.scss _multimedia-ie7.scss] 
 * [https://github.com/wet-boew/wet-boew/commits/master/src/js/bin/multimedia.swf Multimedia.swf] 
 
 ==Related Pages==
