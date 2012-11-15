@@ -45,8 +45,8 @@ Expandable/collapsible content is dependent upon native support for the HTML5 ''
 
 The code for the expandable/collapsible content is located in several places within the '''source''' folder of WET:
 * [[js/polyfills/details.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/polyfills/details.js]] - contains the JavaScript code for the expandable/collapsible content polyfill
-* [[js/sass/details.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/progress.scss]] - contains the CSS for the expandable/collapsible content polyfill
-* [[js/sass/details-ie7.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/details-ie7.scss]] - contains the IE7-specific CSS for the expandable/collapsible content polyfill
+* [[js/sass/includes/_details.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/includes/_details.scss]] - contains the CSS for the expandable/collapsible content polyfill
+* [[js/sass/includes/_details-ie7.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/includes/_details-ie7.scss]] - contains the IE7-specific CSS for the expandable/collapsible content polyfill
 
 ==Known Issues==
 There are no known issues at this point in time. 
