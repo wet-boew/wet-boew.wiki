@@ -88,7 +88,7 @@ La validation des formulaires est dépendent sur [http://bassistance.de/jquery-p
 
 Le code pour la validation des formulaires est situé dans plusieurs endroits dans le dossier '''source''' de la BOEW&#160;:
 * [[js/workers/formvalid.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/workers/formvalid]] - contient le JavaScript pour la validation des formulaires
-* [[js/sass/formvalid.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/formvalid.scss]] - contient le CSS pour la validation des formulaires
+* [[js/sass/includes/_formvalid.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/includes/_formvalid.scss]] - contient le CSS pour la validation des formulaires
 * [[js/dependencies/validate.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/validate.js]] - fichier de script principal de jQuery Validation
 * [[js/dependencies/validateAdditional.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/validateAdditional.js]] - méthodes de validation supplémentaires pour jQuery Validation
 * [[js/i18n/formvalid/ | https://github.com/wet-boew/wet-boew/tree/master/src/js/i18n/formvalid]] - fichiers d'internalisation pour jQuery Validation]]
@@ -102,7 +102,7 @@ Le code pour la validation des formulaires est situé dans plusieurs endroits da
 
 ==Historique des versions==
 * [https://github.com/wet-boew/wet-boew/commits/master/src/js/workers/formvalid.js Formvalid.js] 
-* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/formvalid.scss Formvalid.scss] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/includes/_formvalid.scss _formvalid.scss] 
 * [https://github.com/wet-boew/wet-boew/commits/master/src/js/dependencies/validate.js Validate.js]
 * [https://github.com/wet-boew/wet-boew/commits/master/src/js/dependencies/validateAdditional.js validateAdditional.js]
 
