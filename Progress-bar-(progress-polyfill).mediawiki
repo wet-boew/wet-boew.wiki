@@ -1,7 +1,7 @@
 <p align="right">''[[Barre de progression (correctif pour l'élément progress) | français]]''</p>
 
 ==Background==
-'''Project Lead:''' Laurent Goderre([[@LaurentGoderre| https://github.com/LaurentGoderre]])
+'''Project Lead:''' Laurent Goderre ([[@LaurentGoderre| https://github.com/LaurentGoderre]])
 
 ===Purpose===
 The HTML5 <code>progress</code> element allows to display the progress of a task. Because some browsers do not support this functionality natively, this polyfill emulates the same functionality using generic HTML and WAI-ARIA.
@@ -54,7 +54,7 @@ The progress bar is dependent upon native support for the HTML5 progress element
 
 The code for the progress bar is located in several places within the '''source''' folder of WET:
 * [[js/polyfills/progress.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/polyfills/progress.js]] - contains the JavaScript code for the progress polyfill
-* [[js/sass/progress.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/progress.scss]] - contains the CSS for the progress polyfill
+* [[js/sass/includes/_progress.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/includes/_progress.scss]] - contains the CSS for the progress polyfill
 * [[js/images/progress/ | https://github.com/wet-boew/wet-boew/blob/master/src/js/images/progress/]] - contains the images for the progress polyfill
 
 ==Known Issues==
@@ -62,7 +62,7 @@ There are no known issues at this point in time.
 
 ==Version History==
 * [https://github.com/wet-boew/wet-boew/commits/master/src/js/polyfills/progress.js Progress.js] 
-* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/progress.scss Progress.scss]
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/includes/_progress.scss _progress.scss]
 
 ==References==
 * [http://www.w3.org/TR/html5/the-progress-element.html#the-progress-element HTML5 progress element]
