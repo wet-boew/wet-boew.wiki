@@ -87,7 +87,7 @@ Form validation is dependent on [http://bassistance.de/jquery-plugins/jquery-plu
 
 The code for form validation is located in several places within the '''source''' folder of WET:
 * [[js/workers/formvalid.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/workers/formvalid.js]] - contains the JavaScript code for form validation
-* [[js/sass/formvalid.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/formvalid.scss]] - contains the CSS for form validation
+* [[js/sass/includes/_formvalid.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/includes/_formvalid.scss]] - contains the CSS for form validation
 * [[js/dependencies/validate.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/validate.js]] - main jQuery Validation plugin script file
 * [[js/dependencies/validateAdditional.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/validateAdditional.js]] - additional validation methods for jQuery Validation
 * [[js/i18n/formvalid/ | https://github.com/wet-boew/wet-boew/tree/master/src/js/i18n/formvalid]] - internationalization files for jQuery Validation]]
@@ -101,7 +101,7 @@ The code for form validation is located in several places within the '''source''
 
 ==Version History==
 * [https://github.com/wet-boew/wet-boew/commits/master/src/js/workers/formvalid.js Formvalid.js] 
-* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/formvalid.scss Formvalid.scss] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/includes/_formvalid.scss _formvalid.scss] 
 * [https://github.com/wet-boew/wet-boew/commits/master/src/js/dependencies/validate.js Validate.js]
 * [https://github.com/wet-boew/wet-boew/commits/master/src/js/dependencies/validateAdditional.js validateAdditional.js]
 
