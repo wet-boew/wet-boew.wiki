@@ -132,9 +132,9 @@ If a WET 2.x implementation of this component is migrated into WET 3.x, the foll
 This component's source code can be found within the following files under the [[WET repository | https://github.com/wet-boew/wet-boew]]:
 
 * [[jQuery plugin | https://github.com/wet-boew/wet-boew/blob/master/src/js/workers/footnotes.js]]
-* [[SCSS | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/footnotes.scss]]
-* [[SCSS overrides for IE8 | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/footnotes-ie8.scss]]
-* [[SCSS overrides for IE7 | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/footnotes-ie7.scss]]
+* [[SCSS | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/includes/_footnotes.scss]]
+* [[SCSS overrides for IE8 | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/includes/_footnotes-ie8.scss]]
+* [[SCSS overrides for IE7 | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/includes/_footnotes-ie7.scss]]
 
 ==Known Issues==
 
@@ -162,9 +162,9 @@ The following consists of this component's full version history in both its curr
 This component's WET 3.x source file commit histories can be found below:
 
 * [[History of jQuery plugin | https://github.com/wet-boew/wet-boew/commits/master/src/js/workers/footnotes.js]]
-* [[History of SCSS | https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/footnotes.scss]]
-* [[History of SCSS overrides for IE8 | https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/footnotes-ie8.scss]]
-* [[History of SCSS overrides for IE7 | https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/footnotes-ie7.scss]]
+* [[History of SCSS | https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/includes/_footnotes.scss]]
+* [[History of SCSS overrides for IE8 | https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/includes/_footnotes-ie8.scss]]
+* [[History of SCSS overrides for IE7 | https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/includes/_footnotes-ie7.scss]]
 
 ===WET 2.x===
 
