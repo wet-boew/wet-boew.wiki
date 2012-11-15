@@ -6,17 +6,20 @@
 '''Needs translation'''
 
 ===Purpose===
-The HTML5 '''details''' and '''summary''' elements allows content to be expanded and collapsed. Because some browsers do not support this functionality natively, this polyfill emulates the same functionality using generic HTML and WAI-ARIA.
+The HTML5 '''meter''' element displays a scalar measurement in a know range. Because some browsers do not support this functionality natively, this polyfill emulates the same functionality using generic HTML and WAI-ARIA.
 
 ===Rationale===
-Browsers that do not support the '''meter''' element natively ignore the meter and therefore, the scalar value is not displayed. This polyfill ensures that the inforcontent can be expanded/collapsed and the necessary information is exposed to assistive technologies by adding ARIA.
+Browsers that do not support the '''meter''' element natively ignore the meter functionality and therefore, nothing would be displayed. This polyfill ensures that the meter is displayed and the necessary information is exposed to assistive technologies by adding ARIA.
 
 ==Implementation==
-To use the polyfill, standard '''meter''' element must be used. In cases where browser don't support these elements, the polyfill is automatically loaded.
+To use the polyfill, the standard '''meter''' element must be used. In cases where browser don't support this element, the polyfill is automatically loaded.
+
+===Parameters/Options===
+The meter polyfill accepts the same six parameters as the HTML5 '''meter''' element. 
 
 ===Code d'exemple===
 
-[[Exemples pratiques | http://wet-boew.github.com/wet-boew/demos/details/meter-eng.html]]
+[[Exemples pratiques | http://wet-boew.github.com/wet-boew/demos/details/meter-fra.html]]
 
 ====Normal====
 <pre>
