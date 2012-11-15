@@ -53,8 +53,8 @@ Le lecteur multimédia dépend du script polyfill de barre de progression.
 
 Le code pour ce lecteur multimédia se trouve à plusieurs endroits dans le répertoire '''source''' de la BOEW : 
 * [[js/workers/multimedia.js | https://github.com/wet-boew/wet-boew/blob/feature-multimedia-player/src/js/workers/multimedia.js]] : contient le code JavaScript du lecteur multimédia;
-* [[js/sass/multimedia.scss | https://github.com/wet-boew/wet-boew/blob/feature-multimedia-player/src/js/sass/multimedia.scss]] : contient le fichier css du lecteur multimédia;
-* [[js/sass/multimedia-ie7.scss | https://github.com/wet-boew/wet-boew/blob/feature-multimedia-player/src/js/sass/multimedia-ie7.scss]] : contient le fichier css particulier à IE7 du lecteur multimédia;
+* [[js/sass/includes/_multimedia.scss | https://github.com/wet-boew/wet-boew/blob/feature-multimedia-player/src/js/sass/includes/_multimedia.scss]] : contient le fichier css du lecteur multimédia;
+* [[js/sass/includes/_multimedia-ie7.scss | https://github.com/wet-boew/wet-boew/blob/feature-multimedia-player/src/js/sass/includes/_multimedia-ie7.scss]] : contient le fichier css particulier à IE7 du lecteur multimédia;
 * [[js/bin/multimedia.swf | https://github.com/wet-boew/wet-boew/tree/feature-multimedia-player/src/js/bin]] : contient le lecteur Flash de secours utilisé lorsque le navigateur Web n’offre pas la prise en charge native du format de vidéo employé. <br/>'''Remarque :''' Le code pour ce lecteur Flash de secours est accessible à partir du référentiel suivant : wet-boew-multimedia-fallback.
 
 
@@ -70,8 +70,8 @@ Les options et fonctionnalités demandées seront ajoutées dans des mises à jo
 
 ==Historique des versions==
 * [https://github.com/wet-boew/wet-boew/commits/master/src/js/workers/multimedia.js Multimedia.js] 
-* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/multimedia.scss Multimedia.scss] 
-* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/multimedia-ie7.scss Multimedia-ie7.scss] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/_multimedia.scss _multimedia.scss] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/_multimedia-ie7.scss _multimedia-ie7.scss] 
 * [https://github.com/wet-boew/wet-boew/commits/master/src/js/bin/multimedia.swf Multimedia.swf] 
 
 ==Pages connexes==
