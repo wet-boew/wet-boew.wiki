@@ -48,11 +48,11 @@ Le composant de mise en subrillance de texte met en surbrillance n'importe quel 
 ==Développement==
 Le code pour la mise en surbrillance de texte se trouve à plusieurs endroits dans le répertoire '''source''' de la BOEW&#160;:
 * [[js/workers/texthighlight.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/workers/texthighlight.js]] - contien le code JavaScript pour la mise en surbrillance de texte
-* [[js/sass/texthighlight.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/texthighlight.scss]] - contient le CSS pour la mise en surbrillance de texte
+* [[js/sass/includes/_texthighlight.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/includes/_texthighlight.scss]] - contient le CSS pour la mise en surbrillance de texte
 
 ==Problèmes connus==
 * N’aide pas l’utilisateur à accéder aux mots mis en surbrillance évidence 
 
 ==Historique des versions==
 * [https://github.com/wet-boew/wet-boew/commits/master/src/js/workers/texthighlight.js Texthighlight.js] 
-* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/texthighlightformvalid.scss Texthighlight.scss] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/includes/_texthighlight.scss _texthighlight.scss] 
