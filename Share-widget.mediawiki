@@ -99,8 +99,8 @@ The share widget is dependent on [http://keith-wood.name/bookmark.html jQuery Bo
 
 The code for the share widget is located in several places within the '''source''' folder of WET:
 * [[js/workers/share.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/workers/share.js]] - contains the JavaScript code for the share widget
-* [[js/sass/share.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/share.scss]] - contains the css for the share widget
-* [[js/sass/share-ie7.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/share-ie7.scss]] - contains the IE7 specific css for the share widget
+* [[js/sass/includes/_share.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/includes/_share.scss]] - contains the css for the share widget
+* [[js/sass/includes/_share-ie7.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/includes/_share-ie7.scss]] - contains the IE7 specific css for the share widget
 * [[js/images/share/ | https://github.com/wet-boew/wet-boew/blob/master/src/js/images/share/]] - contains the images for the share widget
 * [[js/dependencies/bookmark.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/bookmark.js]] - main jQuery Bookmark script file
 
@@ -126,8 +126,8 @@ A disclaimer must be included that states no endorsement is implied through use 
 
 ==Version History==
 * [https://github.com/wet-boew/wet-boew/commits/master/src/js/workers/share.js Share.js] 
-* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/share.scss Share.scss] 
-* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/share-ie7.scss Share-ie7.scss] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/includes/_share.scss _share.scss] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/includes/_share-ie7.scss _share-ie7.scss] 
 * [https://github.com/wet-boew/wet-boew/commits/master/src/js/dependencies/bookmark.js Bookmark.js] 
 
 ==References==
