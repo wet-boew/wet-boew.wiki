@@ -43,9 +43,9 @@ Need help with the conversion? See: http://www.calculateme.com/Time/Minutes/ToMi
 ==Development==
 The code for the session timeout is located in several places within the '''source''' folder of WET:
 * [[js/workers/sessiontimeout.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/workers/	sessiontimeout.js]] - contains the JavaScript code for the session timeout
-* [[js/sass/sessiontimeout.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/sessiontimeout.js]] - contains the CSS for the session timeout
-* [[js/sass/sessiontimeout-ie7.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/sessiontimeout-ie7.scss]] - contains the IE7 specific CSS for the session timeout
-* [[js/sass/sessiontimeout-ie8.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/sessiontimeout-ie8.scss]] - contains the IE8 specific CSS for the session timeout
+* [[js/sass/includes/_sessiontimeout.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/includes/_sessiontimeout.css]] - contains the CSS for the session timeout
+* [[js/sass/includes/_sessiontimeout-ie7.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/includes/_sessiontimeout-ie7.scss]] - contains the IE7 specific CSS for the session timeout
+* [[js/sass/includes/_sessiontimeout-ie8.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/includes/_sessiontimeout-ie8.scss]] - contains the IE8 specific CSS for the session timeout
 * [[js/images/sessiontimeout/ | https://github.com/wet-boew/wet-boew/blob/master/src/js/images/sessiontimeout/]] - contains the images for the session timeout
 
 ==Known Issues==
@@ -54,6 +54,6 @@ The code for the session timeout is located in several places within the '''sour
 
 ==Version History==
 * [https://github.com/wet-boew/wet-boew/commits/master/src/js/workers/sessiontimeout.js Sessiontimeout.js]
-* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/sessiontimeout.scss Sessiontimeout.scss] 
-* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/sessiontimeout-ie7.scss Sessiontimeout-ie7.scss] 
-* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/sessiontimeout-ie8.scss Sessiontimeout-ie8.scss] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/includes/_sessiontimeout.scss _sessiontimeout.scss] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/includes/_sessiontimeout-ie7.scss _sessiontimeout-ie7.scss] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/includes/_sessiontimeout-ie8.scss _sessiontimeout-ie8.scss] 
