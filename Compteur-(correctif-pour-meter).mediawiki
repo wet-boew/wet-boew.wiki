@@ -1,0 +1,56 @@
+<p align="right">''[[Meter (meter polyfill) | english]]''</p>
+
+==Vue d'ensemble==
+'''Chef du projet :''' Paul Jackson ([[@pjackson28| https://github.com/pjackson28]])
+
+'''Needs translation'''
+
+===Purpose===
+The HTML5 '''details''' and '''summary''' elements allows content to be expanded and collapsed. Because some browsers do not support this functionality natively, this polyfill emulates the same functionality using generic HTML and WAI-ARIA.
+
+===Rationale===
+Browsers that do not support the '''meter''' element natively ignore the meter and therefore, the scalar value is not displayed. This polyfill ensures that the inforcontent can be expanded/collapsed and the necessary information is exposed to assistive technologies by adding ARIA.
+
+==Implementation==
+To use the polyfill, standard '''meter''' element must be used. In cases where browser don't support these elements, the polyfill is automatically loaded.
+
+===Code d'exemple===
+
+[[Exemples pratiques | http://wet-boew.github.com/wet-boew/demos/details/meter-eng.html]]
+
+====Normal====
+<pre>
+<meter min="20" value="65" max="80">75 % (normal)</meter>
+</pre>
+
+====Trop haut====
+<pre>
+<meter min="0" value="90" max="100" high="80">90 % (top haut)</meter>
+</pre>
+
+====Trop bas====
+<pre>
+<meter min="100" low="120" value="115" max="200" high="180">15 % (trop bas)</meter>
+</pre>
+
+==Exemples==
+* [http://wet-boew.github.com/wet-boew/demos/meter/meter-eng.html Exemples en anglais]
+* [http://wet-boew.github.com/wet-boew/demos/meter/meter-fra.html Exemples en français]
+
+==Développement==
+Le compteur est dépendent sur le soutien natif pour l'élément '''meter'' de HTML5 et le correctif pour meter.
+
+Le code pour le correctif pour meter se trouve à plusieurs endroits dans la répertoire source de la BOEW&#160;: 
+
+* [[js/polyfills/meter.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/polyfills/meter.js]] - contient le code JavaScript pour le correctif pour meter
+* [[js/sass/details.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/includes/_meter.scss]] - contient le CSS pour le correctif pour meter
+
+==Problèmes connus==
+Il n’existe actuellement aucun problème connu.
+
+==Historique des versions==
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/polyfills/meter.js Meter.js] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/includes/_meter.scss _meter.scss]
+
+==Références==
+* [http://www.w3.org/TR/html5/interactive-elements.html#the-meter-element Élément meter de HTML5]
