@@ -39,11 +39,11 @@ Le sélecteur de date est dépendent sur le soutien natif pour l'élément '''in
 
 Le code pour le sélecteur de date se trouve à plusieurs endroits dans le répertoire '''source''' de la BOEW&#160;:
 * [[js/workers/datepicker.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/polyfills/datepicker.js]] - contient le code JavaScript pour le correctif de sélecteur de date
-* [[js/sass/datepicker.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/datepicker.scss]] - contient le CSS pour le correctif de sélecteur de date
+* [[js/sass/includes/_datepicker.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/includes/_datepicker.scss]] - contient le CSS pour le correctif de sélecteur de date
 * [[js/images/datepicker/ | https://github.com/wet-boew/wet-boew/blob/master/src/js/images/datepicker/]] - contient les images CSS pour le correctif de sélecteur de date
 * [[js/dependencies/calendar.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/calendar.js]] - le fichier script du bibliothèque '''calendar'''
-* [[js/sass/calendar-base.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/calendar-base.scss]] - le CSS de base du bibliothèque '''calendar'''
-* [[js/sass/calendar-theme.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/calendar-theme.scss]] - le CSS de thème du bibiliothèque '''calendar'''
+* [[js/sass/includes/_calendar-base.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/includes/_calendar-base.scss]] - le CSS de base du bibliothèque '''calendar'''
+* [[js/sass/includes/_calendar-theme.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/includes/_calendar-theme.scss]] - le CSS de thème du bibiliothèque '''calendar'''
 * [[js/images/calendar/ | https://github.com/wet-boew/wet-boew/blob/master/src/js/images/calendar/]] - les images du bibiliothèque '''calendar'''
 
 ==Problèmes connus==
@@ -54,10 +54,10 @@ N'hésitez pas à [[suggérer des améliorations | https://github.com/wet-boew/w
 
 ==Historique des versions==
 * [https://github.com/wet-boew/wet-boew/commits/master/src/js/workers/datepicker.js Datepicker.js] 
-* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/datepicker.scss Datepicker.scss] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/includes/_datepicker.scss _datepicker.scss] 
 * [https://github.com/wet-boew/wet-boew/commits/master/src/js/dependencies/calendar.js Calendar.js] 
-* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/calendar-base.scss Calendar-base.scss] 
-* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/calendar-theme.scss Calendar-theme.scss] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/includes/_calendar-base.scss _calendar-base.scss] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/includes/_calendar-theme.scss _calendar-theme.scss] 
 
 ==Pages connexes==
 * [[Calendrier d'événements (interface du calendrier)]]
