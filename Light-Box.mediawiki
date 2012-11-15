@@ -81,16 +81,16 @@ Lightbox depends on [http://www.jacklmoore.com/colorbox ColorBox] ([http://www.o
 
 The code for Lightbox is located in several places within the '''source''' folder of WET:
 * [[js/workers/lightbox.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/workers/lightbox.js]] - contains the JavaScript code for Lightbox
-* [[js/sass/lightbox.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/lightbox.scss]] - contains the CSS for Lightbox
-* [[js/images/lightbox | https://github.com/wet-boew/wet-boew/blob/master/src/js/images/loghtbox/]] - contains the images for Lightbox
-* [[js/dependencies/colorbox.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/colorbox.scss]] - script file for ColorBox
+* [[js/sass/lightbox.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/includes/_lightbox.scss]] - contains the CSS for Lightbox
+* [[js/images/lightbox | https://github.com/wet-boew/wet-boew/blob/master/src/js/images/lightbox/]] - contains the images for Lightbox
+* [[js/dependencies/colorbox.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/includes/_colorbox.scss]] - script file for ColorBox
 
 ==Known Issues==
 There are no known technical issues. If you find one, please contribute by filing an issue.
 
 ==Version History==
 * [https://github.com/wet-boew/wet-boew/commits/master/src/js/workers/lightbox.js Lightbox.js] 
-* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/lightbox.scss Lightbox.scss] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/includes/_lightbox.scss _lightbox.scss] 
 * [https://github.com/wet-boew/wet-boew/commits/master/src/js/dependencies/colorbox.js Colorbox.js] 
 
 ==References==
