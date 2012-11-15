@@ -30,7 +30,7 @@ The feedback form is dependent upon the [[Form validation]] component and is sty
 
 The code for the feedback form is located in several places within the source folder of WET:
 * [[js/workers/feedback.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/workers/feedback.js]]  - contains the JavaScript code for the feedback form
-* [[js/sass/feedback.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/feedback.scss]] - contains the CSS for the feedback form
+* [[js/sass/includes/_feedback.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/includes/_feedback.scss]] - contains the CSS for the feedback form
 
 ==Known Issues==
 * Sending the submitted data to an email account may create security and privacy risks for certain types of data 
@@ -38,7 +38,7 @@ The code for the feedback form is located in several places within the source fo
 
 ==Version History==
 * [https://github.com/wet-boew/wet-boew/commits/master/src/js/workers/feedback.js feedback.js]
-* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/feedback.scss feedback.scss]
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/includes/_feedback.scss _feedback.scss]
 
 ==Related Pages==
 * [[Form validation]]
