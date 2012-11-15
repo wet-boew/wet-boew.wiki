@@ -8,13 +8,12 @@ Le thème base a été créé pour donner un modèle pour la création des autre
 === Description ===
 Le thème base à été créé pour conformer aux principes de la Norme sur la facilité des sites Web.
 
-* [http://wet-boew.github.com/wet-boew/demos/theme-base/index-fra.html Tous exemples pratiques]
+* [http://wet-boew.github.com/wet-boew/demos/theme-base/index-fra.html Tous les exemples pratiques]
 * [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-sitemenu-fra.html Exemple pratique avec un mégamenu]
 * [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-secnav1-sitemenu-fra.html Exemple pratique avec un mégamenu et un menu vertical facultatif (navigation secondaire version 1)]
 * [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-secnav2-sitemenu-fra.html Exemple pratique avec un mégamenu et un menu vertical facultatif (navigation secondaire version 2)]
 
 === Avantages ===
-* Top tasks have been tested with users: contact us, search, return to home page, learn about us, stay connected through social media, navigate the site, read the terms and conditions, and toggling to the users official language of choice.
 * Les premières tâches ont été essayées avec les utilisateurs&#160;: contactez-nous, la recherche, retourner à la page d'accueil, à propos de nous, rester connexes par les médias sociaux, naviguer le site, lire les avis, et basculer la langue officielle de choix.
 * Conformes à la Norme sur l'accessibilité des sites Web et la Norme sur la facilité d'emploi des sites Web 
 * Conformes à WCAG 2.0 AA 
@@ -26,41 +25,42 @@ Le thème base à été créé pour conformer aux principes de la Norme sur la f
 ===Utilisation recommandée===
 * Fournir la couche de présentation pour les pages Web 
 
-====Use When====
-*This theme can be used to build additional themes for the Web Experience Toolkit.
+====Quand utiliser====
+*Ce thème peut être utilisé pour construire des thèmes supplémentaires pour la Bo&icirc;te à outils de l'expérience Web. 
 
-====Do Not Use When====
-* This theme should not be used as is, it should only be used as a template for another theme.
+====Quand ne pas utiliser====
+* Ce thème ne devrait pas être utilisé sans modification. Il devrait être utilisé seulement comme un modèle pour un autre thème. 
 
-====Appearance====
-The theme adapts the Web Experience Toolkit core framework for use on other sites.
+====Apparence====
+Le thème adapte la BOEW pour l'usage sur les autres sites. 
 
-====Content====
+====Contenu====
 Content should focus on users' top tasks. Users tend to navigate through the content area first and then to the menus. They are looking for keywords that will help them meet their information need. Write in active voice and use verbs. Users will often scan the information looking for things that stand out - like links. Each link must be descriptive and representative of the content to which it leads. This is especially pronounced when users are accessing the site via a mobile device. 
+Le contenu devrait se fixer sur les premières tâches des utilisateurs. Les utilisateurs ont tendance à naviguer par le zone de contenu premier et les menus deuxième. Ils cherchent des mots-clés qui les aideront à rencontrer leur besoin d'informations. Écrire dans la voix active et les verbes d'usage. Les utilisateurs scruteront souvent les informations distinctes - comme les liens. Chaque lien doit être descriptif et représentatif du contenu à lequel il mène. Ceci est surtout prononcé quand les utilisateurs accèdent au site via un appareil mobile. 
 
-==Implementation==
-=== General instructions ===
-# Use the '''\theme-base\&#42;.html''' files to create your Web pages.
-# '''Optional:''' Create and install one or more new CSS files (will be used for custom CSS)
-# '''Optional:''' Create link(s) to the new CSS file(s) in between the following comments:
+==Implémentation==
+=== Instructions générales ===
+# Utiliser '''\theme-base\&#42;.html''' pour créer vos pages Web.
+# '''Facultatif :''' Créer et installer un our plusieurs fichers CSS (pour le CSS personnalisé)
+# '''Facultatif :''' Créer les liens aux nouveaux fichiers CSS entre les commentaires suivants&#160;:
 <pre>
 < !-- CustomScriptsCSSStart -->
 < !-- CustomScriptsCSSEnd -->
 </pre>
-# Correct all '''&#42;.css''', '''&#42;.js''', and '''&#42;.gif''' file paths referenced in the installed '''&#42;.html''' files
-# Replace the page title (in between '''&lt;title&gt;''' and '''&lt;/title&gt;,'''), the site title, and the content title (in between '''&lt;h1 id="wb-cont"&gt;''' and '''&lt;/h1&gt;''') 
-# Replace the metadata values 
+# Corriger les URLs des '''&#42;.css''', '''&#42;.js''' et '''&#42;.gif''' dans les fichiers '''&#42;.html'''
+# Remplacer le titre de la page (entre '''&lt;title&gt;''' et '''&lt;/title&gt;,'''), le titre du site et le titre du contenu (entre '''&lt;h1 id="wb-cont"&gt;''' et '''&lt;/h1&gt;''') 
+# Remplacer les valeurs des métadonnées
 
-=== Content page-specific instructions (cont&#42;.html) ===
-# Correct the menu bar links or [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-eng.html remove the menu bar]
-# Correct the mega menu links or [http://wet-boew.github.com/wet-boew/demos/menubar/hsitenavbar-eng.html remove the mega menus]
-# Correct the '''English/français''' link or remove those links
-# '''Optional:''' Implement either [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-secnav1-eng.html secondary navigation version 1] or [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-secnav2-eng.html secondary navigation version 2]
-# Correct the site title
-# Correct the search field
-# Correct the breadcrumb links or remove the breadcrumb
-# Correct the site footer links
-# Correct the '''Date modified/Date de modification'''
+=== Instructions spécifique à les pages de contenu (cont&#42;.html) ===
+# Corriger les liens de la barre de menu our [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-fra.html éliminer la barre de menu]
+# Corriger les liens des mégamenus ou [http://wet-boew.github.com/wet-boew/demos/menubar/hsitenavbar-fra.html éliminer les mégamenus]
+# Corriger les liens '''English/français''' ou éliminer ses liens
+# '''Facultatif :''' Mettre en oeuvre [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-secnav1-fra.html navigation secondaire version 1] ou [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-secnav2-eng.html navigation secondaire version 2]
+# Corriger le titre du site
+# Corriger la zone de recherche
+# Corriger le fil d'Ariane ou éliminer le fil d'Ariane
+# Corriger les liens dans le pied dde page du site
+# Corriger le valeur pour '''Date modified/Date de modification'''
 
 ==Exemples==
 * [http://wet-boew.github.com/wet-boew/demos/theme-base/index-eng.html Exemples pratiques en anglais]
