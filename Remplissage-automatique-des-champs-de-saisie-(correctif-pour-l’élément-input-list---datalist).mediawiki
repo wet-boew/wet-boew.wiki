@@ -47,16 +47,16 @@ La remplissage automatique est dépendent sur le soutien natif pour l'attribute 
 Le code pour la remplissage automatique se trouve à plusieurs endroits dans la répertoire source de la BOEW&#160;: 
 
 * [[js/polyfills/datalist.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/polyfills/datalist.js]] - contient le code JavaScript pour la remplissage automatique
-* [[js/sass/datalist.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/datalist.scss]] - contient le CSS pour la remplissage automatique
-* [[js/sass/datalist-ie7.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/datalist-ie7.scss]] - contient le CSS spécifique à IE7 pour la remplissage automatique
+* [[js/sass/includes/_datalist.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/includes/_datalist.scss]] - contient le CSS pour la remplissage automatique
+* [[js/sass/includes/_datalist-ie7.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/includes/_datalist-ie7.scss]] - contient le CSS spécifique à IE7 pour la remplissage automatique
 
 ==Problèmes connus==
 Il n’existe actuellement aucun problème connu. 
 
 ==Historique des versions==
 * [https://github.com/wet-boew/wet-boew/commits/master/src/js/polyfills/details.js Datalist.js] 
-* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/details.scss Datalist.scss]
-* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/details-ie7.scss Datalist-ie7.scss]
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/includes/_details.scss _datalist.scss]
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/includes/_details-ie7.scss _datalist-ie7.scss]
 
 ==Références==
 * [http://www.w3.org/TR/html5/common-input-element-attributes.html#the-list-attribute Attribut list de HTML5]
