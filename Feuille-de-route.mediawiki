@@ -20,11 +20,8 @@
 |Janvier 2013
 |Lancement de v3.0.4
 |-
-|Décembre 2012
+|rowspan="2"|Décembre 2012
 |Lancement de v3.0.3
-|-
-|rowspan="2"|Novembre 2012
-|Lancement de v3.0.2
 |-
 |Termination du soutien pour IE7
 |}
@@ -33,6 +30,9 @@
 {|
 ! Date
 ! Jalon
+|-
+|2012-11-15
+|[[v3.0.2 release notes|Lancement de v3.0.2]]
 |-
 |2012-10-09
 |[[v3.0.1 release notes|Lancement de v3.0.1]]
