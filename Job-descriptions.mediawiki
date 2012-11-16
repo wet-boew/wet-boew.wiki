@@ -2,15 +2,26 @@ What are the skills required to create usable, accessible, interoperable website
 
 ==UX Activities Required==
 *user research
-*user testing
-*technical writing
-*prototyping
-*coding
+**Experimental Design 
+**Statistical Analysis 
+**Audience Analysis/User Profiling 
+**Task Analysis 
+**Scenario Development
+*user testing 
 *heuristic review
+*technical writing
+*design
+**Human–computer interaction (HCI) 
+**Human Factors Engineering 
+**Cognitive Psychology 
+**Interaction Design 
+**Information Design 
+**Visual design 
+**Rapid Prototyping
+**prototyping
+*coding
 *review, understand analytics & make recommendations for improvements
 *Web marketing/SEO
-
-
 
 ==Sample UX-related Job Titles==
 
