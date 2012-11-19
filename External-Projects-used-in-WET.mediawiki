@@ -13,6 +13,7 @@
 * [https://github.com/chriseppstein/compass Compass]
 * [https://github.com/jshint/jshint JSHint]
 * [https://github.com/travis-ci/travis-ci Travis CI]
+* [https://github.com/stubbornella/csslint CSSLint]
 
 == Plugins ==
 * [http://jquery.com/ jQuery]
