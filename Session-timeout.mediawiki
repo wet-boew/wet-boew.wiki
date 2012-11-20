@@ -17,7 +17,7 @@ This sub project will help web asset owners provide session timeout and inactivi
 
 ==Implementation==
 The code you're allowed to edit is:
-<pre><span class="wet-boew-sessiontimeout"> data-wet-boew="{inactivity: 1200000, reactionTime: 30000, sessionalive: 1200000, logouturl: './', refreshCallbackUrl: './'}"></span></pre>
+<pre><span class="wet-boew-sessiontimeout" data-wet-boew="{inactivity: 1200000, reactionTime: 30000, sessionalive: 1200000, logouturl: './', refreshCallbackUrl: './'}"></span></pre>
 
 This allows you to configure the component:
 * '''inactivity:''' This is the inactivity period of time after which the dialog message will appear.
