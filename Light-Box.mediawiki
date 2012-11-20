@@ -39,7 +39,6 @@ To implement Light box to a '''single image/picture''' on your page you need to 
 
 ===Item Gallery===
 To implement Light box to a '''group of images/pictures''' on your page you need to use this code:
-
 <pre>
 <div class="wet-boew-lightbox">
   <ul class="lb-gallery">
@@ -71,6 +70,18 @@ To implement Light box to a '''group of hidden images/pictures''' on your page y
 </div>
 </pre>
 [[Working Demo | http://wet-boew.github.com/wet-boew/demos/lightbox/lightbox-eng.html#examples3]]
+
+===Alternative Image Title (v3.1 alpha)===
+To implement an '''alternative image title for a light box''' use the light box link's <code>data-title</code> attribute to specify a page element by its ID: 
+<pre>
+<div class="wet-boew-lightbox">
+  <a class="lb-item" href="image/image_source.jpg" title="Alt text for the image" data-title="element_id">
+    <img src="image/image_source.jpg" alt="Alt text for the image">
+  </a>
+</div>
+<p id="element_id">Alternative light box title for the image</p>
+</pre>
+[[Working Demo | http://wet-boew.github.com/wet-boew/demos/lightbox/lightbox-eng.html#examples4]]
 
 ==Examples==
 * [http://wet-boew.github.com/wet-boew/demos/lightbox/lightbox-eng.html English examples]
