@@ -71,7 +71,19 @@ Pour mettre en œuvre Lightbox à un '''groupe d'images ou de photos cachées'''
 </div>
 </pre>
 
-[[Exemple | http://wet-boew.github.com/wet-boew/demos/lightbox/lightbox-eng.html#examples3]]
+[[Exemple | http://wet-boew.github.com/wet-boew/demos/lightbox/lightbox-fra.html#examples3]]
+
+===Titre de l'image alternative (v3.1 alpha)===
+Pour mettre en oeuvre '''un titre d'image alternative pour Lightbox''', utilisez l'attribut de lien <code>data-title</code> pour spécifier l'element de la page par son ID :
+<pre>
+<div class="wet-boew-lightbox">
+  <a class="lb-item" href="images/image_source.jpg" title="Texte alternatif pour l'image" data-title="element_id">
+    <img src="images/image_source.jpg" alt="Texte alternatif pour l'image" class="image-actual" />
+  </a>
+</div>
+<p id="element_id">Titre de l'image alternative</p>
+</pre>
+[[Exemple  | http://wet-boew.github.com/wet-boew/demos/lightbox/lightbox-fra.html#examples4]]
 
 ==Exemples==
 * [http://wet-boew.github.com/wet-boew/demos/lightbox/lightbox-eng.html Exemples en anglais]
