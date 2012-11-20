@@ -10,5 +10,5 @@ These are the various variants of WET.
 * [[Wordpress variant]]
 
 ==Variants in development==
-* .NET variant
-* Dot Net Nuke variant
+* [https://github.com/wet-boew/wet-boew-dotnet .NET variant]
+* [https://github.com/wet-boew/wet-boew-dotnetnuke Dot Net Nuke variant]
