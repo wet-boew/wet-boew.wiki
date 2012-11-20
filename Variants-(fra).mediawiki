@@ -10,5 +10,5 @@ Voice les variants divers de la BOEW.
 * [[Variant pour Wordpress]]
 
 ==Variants en développement==
-* Variant pour .NET
-* Variant pour Dot Net Nuke
+* [https://github.com/wet-boew/wet-boew-dotnet Variant pour .NET]
+* [https://github.com/wet-boew/wet-boew-dotnetnuke Variant pour Dot Net Nuke]
