@@ -11,4 +11,4 @@ Voice les variants divers de la BOEW.
 
 ==Variants en développement==
 * [https://github.com/wet-boew/wet-boew-dotnet Variant pour .NET]
-* [https://github.com/wet-boew/wet-boew-dotnetnuke Variant pour Dot Net Nuke]
+* [https://github.com/wet-boew/wet-boew-dotnetnuke Variant pour DotNetNuke]
