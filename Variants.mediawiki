@@ -11,4 +11,4 @@ These are the various variants of WET.
 
 ==Variants in development==
 * [https://github.com/wet-boew/wet-boew-dotnet .NET variant]
-* [https://github.com/wet-boew/wet-boew-dotnetnuke Dot Net Nuke variant]
+* [https://github.com/wet-boew/wet-boew-dotnetnuke DotNetNuke variant]
