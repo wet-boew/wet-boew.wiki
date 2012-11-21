@@ -1,0 +1,74 @@
+<p align="right">''[[ | français]]''</p>
+
+This component creates buttons that expand and collapse all <code>details</code> elements on a page.  It can also automatically expand <code>details</code> elements for page printing.
+
+__TOC__
+
+==Overview==
+'''Project lead:''' Pat Heard ([[@patheard | https://github.com/patheard]])
+
+===Benefits===
+* Single click to expand and collapse all <code>details</code> elements on a page.
+* Automatically expand <code>details</code> elements for printing.
+* Conforms to WCAG 2.0 AA
+* Uses WAI-ARIA to enhance accessibility
+* Progressive enhancement approach 
+
+===Recommended usage===
+* Pages with multiple <code>details</code> elements.
+* Pages that require their <code>details</code> elements expanded for printing.
+
+==Implementation==
+# Add the '''wet-boew-toggledetails''' class to the tag that will hold the toggle button(s).
+# Specify the configuration options using CSS classes.
+
+===Configuration Options===
+{|
+! CSS Class
+! Details
+|-
+|accent-first
+|Accents the first button
+|-
+|print-open
+|Automatically open details when printing
+|-
+|toggle
+|Add a button that opens and closes details elements
+|-
+|toggle-close
+|Add a button that will only close details elements
+|-
+|toggle-open
+|Add a button that will only open details elements
+|}
+
+===Examples===
+====Single Toggle Button====
+Creates a single toggle button that alternates between expanding and collapsing the <code>details</code> elements on the page:
+
+<pre>
+<div class="wet-boew-toggledetails"></div>
+</pre>
+
+====Multiple Toggle Buttons====
+Creates multiple buttons (toggle, open and close), visually accents the first button and expands all <code>details</code> elements when the page is printed:
+
+<pre>
+<div class="wet-boew-toggledetails toggle toggle-open toggle-close accent-first print-open"></div>
+</pre>
+
+==Working Examples==
+* [http://wet-boew.github.com/wet-boew/demos/details/toggledetails-eng.html English]
+
+==Development==
+The code for toggle details is located in several places within the '''source''' folder of WET:
+* [[js/workers/toggledetails.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/workers/toggledetails.js]] - contains the JavaScript code for toggle details
+* [[js/sass/includes/_toggledetails.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/includes/_toggledetails.scss]] - contains the CSS for toggle details
+
+==Known Issues==
+* None at this time
+
+==Version History==
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/workers/toggledetails.js toggledetails.js] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/includes/_toggledetails.scss _toggledetails.scss] 
