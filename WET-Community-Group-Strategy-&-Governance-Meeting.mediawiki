@@ -51,9 +51,58 @@ If you plan on attending this meeting, please add your name to the list.
 # Steven Leconte
 # Thomas Gohard
 
+If you need more details, or to be contacted about future sessions, please contact Laura at the email address above (especially if she doesn't already have your email address!).
+
 ==Notes from meeting==
 
+We need to improve communications about the Web Experience Toolkit. Brainstorming resulted in the following notes being jotted down.
+
+===Target Audiences===
+*Current: developers, implementers
+*Potential: IT Procurement, Entrepreneurs/start-ups, small/medium sized business owners, marketers, communications strategists, content strategists, consultants, inventors, testers, designers, UX researchers.
+
+===Principles===
+*Reusable
+*Accessible
+*Usable
+*Flexible
+*Interoperable
+*Free
+*Evolving
+*Community-based
+*Open source
+*Tested
+
+===Mission===
+tbd
+
+===Current situation===
+
+On GitHub: 
+*download code
+*Read documentation
+*View samples
+*Find out the details of the Terms and conditions
+*Contributor guidelines
+*roadmap
+
+Still need:
+*Plain language feature guides
+*Forum for:
+**discussing new projects
+**sharing technical issues
+**presenting business examples
+**community-based tech support.
+
+===Next steps===
+*Continue to expand release management team to folks outside of GC who are actively implementing WET. (Paul)
+*Help define how/what's required for presenting business examples (Systemscope)
+*Update tagging approach within issues section so that it works better as a forum (Stephen)
+*Update TBS website with business examples (Thomas)
+*Update working examples with documentation that is currently available on GitHub wiki pages. (Jeremy)
 
 
 
-If you need more details, or to be contacted about future sessions, please contact Laura at the email address above (especially if she doesn't already have your email address!).
+
+
+
