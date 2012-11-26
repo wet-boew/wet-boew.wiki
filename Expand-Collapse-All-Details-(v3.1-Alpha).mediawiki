@@ -31,16 +31,16 @@ __TOC__
 |Accents the first button
 |-
 |print-open
-|Automatically open details when printing
+|Automatically expand details when printing
 |-
 |toggle
-|Add a button that opens and closes details elements
+|Add a button that expands and collapses details elements
 |-
 |toggle-close
-|Add a button that will only close details elements
+|Add a button that will only collapse details elements
 |-
 |toggle-open
-|Add a button that will only open details elements
+|Add a button that will only expand details elements
 |}
 
 ===Examples===
@@ -60,6 +60,7 @@ Creates multiple buttons (toggle, open and close), visually accents the first bu
 
 ==Working Examples==
 * [http://wet-boew.github.com/wet-boew/demos/details/toggledetails-eng.html English]
+* [http://wet-boew.github.com/wet-boew/demos/details/toggledetails-fra.html French]
 
 ==Development==
 The code for toggle details is located in several places within the '''source''' folder of WET:
