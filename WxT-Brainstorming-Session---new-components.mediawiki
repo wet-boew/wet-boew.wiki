@@ -13,8 +13,8 @@
 |What's the best way to display long publications in HTML? Currently, there seems to be an over-reliance on PDF to provide a visually appealing report or document. It would be great to create a project in WET that provides our website users with an optimized HTML view rather than forcing them to the PDF option.
 |-
 |2
-|
-|
+|Most Basic Implementation
+|What is the minimal HTML markup requirement to have the WxT functional ? No Styling, No Mobile Support. Only get the minimal to progressively enhance the User Experience with the WxT plugin.
 |-
 |3
 |
