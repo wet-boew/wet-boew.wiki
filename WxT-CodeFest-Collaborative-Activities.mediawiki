@@ -167,9 +167,9 @@ Check the examples
 '''References:'''
 * [http://duboisp.github.com/wet-boew/demos/table-parser/About-the-Table-Usability-Concept.html About the Table Usability Concept]
 * [http://duboisp.github.com/wet-boew/demos/table-parser/Witch_Zebra_You_Like.html Witch Zebra You Like ?]
-* [http://duboisp.github.com/wet-boew/demos/table-parser/Key-Description-Cell-Table-Row.html “Keys” and “Description” cell in a table row - Table Usability]
+* [http://duboisp.github.com/wet-boew/demos/table-parser/Key-Description-Cell-Table-Row.html "Keys" and "Description" cell in a table row - Table Usability]
 * [http://duboisp.github.com/wet-boew/demos/table-parser/Summary-Cell.html "Summary" Cell - Table Usability]
-* [http://duboisp.github.com/wet-boew/demos/table-parser/Data-Cell.html “Data” Cell - Table Usability]
+* [http://duboisp.github.com/wet-boew/demos/table-parser/Data-Cell.html "Data" Cell - Table Usability]
 
 == Automated Remote Usability Testing ==
 
