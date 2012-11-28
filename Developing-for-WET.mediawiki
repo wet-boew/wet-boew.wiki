@@ -338,6 +338,23 @@ It is here where your stack would be processed one at the time.
 The [https://github.com/wet-boew/wet-boew/blob/master/src/js/workers/zebra.js#L357 Zebra Stripping plugin] have implanted this method
 
 
+
+====Loading your own dependency after the PE====
+
+Technically you could wait for the "wb-init-loaded" event and then fire pe.add._load(js, msg) where "js" is the path to the JS file and "msg" is a string with the event name to fire once loading is complete. 
+
+So something like this work:
+
+<pre>
+pe.document.one('my-custom-event', function () {
+    ...form stuff...
+});
+
+pe.document.one('wb-init-loaded', function () {
+    pe.add._load(js, 'my-custom-event');
+});
+</pre>
+
 ===Adding SASS/SCSS===
 ====SASS Overview====
 SASS is an extension to the CSS format that adds extra feature like variables, nested rules, math, mixins, etc.  SASS needs to be converted into CSS when used on the web, so part of the build process involves converting your SASS into CSS usable in your web project.  In WET, there are different SASS files which style the website depending upon how it is being viewed.  (ex: base-print.scss is for print view while base-ie7.scss includes internet explorer 7 specific styling.)
