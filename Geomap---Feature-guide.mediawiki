@@ -69,10 +69,28 @@ geomap: {id:'geomap', codeToRun:'<config file name>'}
 
 ====Options====
 
-{direction:ltr}(open parent). |_.Option|_.Value|_.Default|_.Description|
-{direction:ltr}(odd). |.codeToRun|.String|.|.Name of the config file that contains the code for customizing the *OpenLayers.Map* map object (through the *map* variable). The config file must be put in the */js/lib/geomap/* directory. There should be a different config file for each language that is supported.|
-{direction:ltr}(even). |.theme|.String|.default|.Name of the directory that contains the theme files. The directory must be in */js/support/geomap/theme/*. For a working example of a custom theme, compare http://dev.openlayers.org/sandbox/sbeorchia/openlayers/theme/default/ with the default theme.|
-{direction:ltr}(odd). |.api|.String|.|.Comma separated list of API URLs to load before the map. The list must be a URL-encoded string. For example, if you want to load the Google and Yahoo APIs, you would use *apis: encodeURIComponent('http://maps.google.com/maps?file=api&v=2&key=abcdefg1234,http://api.maps.yahoo.com/ajaxymap?v=3.0&appid=myapp')* replacing the values for "key" and "appid" with your own key and appid.|
+{|
+|-
+! Option
+! Value
+! Default
+! Description
+|-
+| codeToRun
+| String
+| 
+| Name of the config file that contains the code for customizing the *OpenLayers.Map* map object (through the *map* variable). The config file must be put in the */js/lib/geomap/* directory. There should be a different config file for each language that is supported.
+|-
+| theme
+| String
+| default
+| Name of the directory that contains the theme files. The directory must be in */js/support/geomap/theme/*. For a working example of a custom theme, compare http://dev.openlayers.org/sandbox/sbeorchia/openlayers/theme/default/ with the default theme.
+|-
+| api
+| String
+| 
+| Comma separated list of API URLs to load before the map. The list must be a URL-encoded string. For example, if you want to load the Google and Yahoo APIs, you would use *apis: encodeURIComponent('http://maps.google.com/maps?file=api&v=2&key=abcdefg1234,http://api.maps.yahoo.com/ajaxymap?v=3.0&appid=myapp')* replacing the values for "key" and "appid" with your own key and appid.
+|}
 
 =====QueryResults plugin=====
 
