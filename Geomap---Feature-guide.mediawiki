@@ -135,10 +135,28 @@ geomap: { restServiceUrl: '<rest service url to query>', number of the layer to 
 
 ====Options====
 
-{direction:ltr}(open parent). |_.Option|_.Value|_.Default|_.Description|
-{direction:ltr}(odd). |.restServiceUrl|.String|.|.The url of the REST service that contains the data points to be queried.|
-{direction:ltr}(even). |.layerNumber|.Integer|.|.The number of the layer to be queried.|
-{direction:ltr}(odd). |.lang|.String|.|.Locale to be used by the plugin.|
+{|
+|-
+! Option
+! Value
+! Default
+! Description|
+|-
+| restServiceUrl
+| String
+| 
+| The url of the REST service that contains the data points to be queried.
+|-
+| layerNumber
+| Integer
+| 
+| The number of the layer to be queried.
+|-
+| lang
+| String
+| 
+| Locale to be used by the plugin.
+|}
 
 ===Version history===
 
