@@ -1,0 +1,36 @@
+== Mega menu submenu highlights ==
+
+'''Research question(s):'''
+* Will users get confused while navigating a mega menu submenu containing highlights using keyboard only as the highlights are horizontal but the vertical directional keys must be used for navigation?
+
+'''Other considerations:'''
+* Accessibility.
+
+'''Potential solutions:'''
+
+'''Scope:'''
+
+'''Related issues:'''
+* [https://github.com/wet-boew/wet-boew/issues/738 #738 Usability problem with the meagmenu 'Focus' area]
+
+'''Tasks:'''
+{|
+|-
+! Name
+! Description
+! Assigned to
+! Status
+|-
+| Test plan
+| Develop test plan.
+| 
+| Not started
+|}
+
+'''Materials:'''
+
+'''''Mockups:'''''
+
+'''Test plan:''' [[Mega menu submenu highlights test plan]]
+
+'''Test results:''' [[Mega menu submenu highlights test results]]
