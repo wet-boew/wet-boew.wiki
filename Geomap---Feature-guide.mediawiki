@@ -216,4 +216,3 @@ geomap: { restServiceUrl: '<rest service url to query>', number of the layer to 
 ===Help improve this feature===
 
 This feature was built through open collaboration. You can help to improve this feature by reporting issues or by contributing to the project.
-
