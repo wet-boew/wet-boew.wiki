@@ -80,7 +80,7 @@ console.log((new Date()).getTime() - test);
 ! colspan="2" | % Change
 |-
 ! Since last month
-! Sunce Aug 26, 2012
+! Since Aug 26, 2012
 |-
 | Accessible footnotes
 | n/a
@@ -110,15 +110,17 @@ console.log((new Date()).getTime() - test);
 | 131 (126, 2, 1, 1, 1)
 | 807 (141, 89, 163, 414)
 | 949(161, 121, 172, 495)
-| +17.6%
-| +624.4%
+| 891 (150, 104, 170, 467)
+| -6.1%
+| +580.2%
 |-
 | Charts (complex)
 | 213 (206, 3, 1, 0, 1, 1, 1)
 | 1682 (229, 182, 155, 157, 176, 188, 595)
 | 1967 (261, 202, 194, 182, 207, 215, 706)
-| +16.9%
-| +823.5%
+| 1842 (
+| -6.4%
+| +764.8%
 |-
 | Core framework (incl. dependencies)
 | 205.5
