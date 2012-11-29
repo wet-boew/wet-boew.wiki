@@ -1,17 +1,22 @@
 {|
 |-
 ! Test item
+! WET component(s)
 ! Status
 |-
 | [[Application interaction patterns (testing)]]
+| GC Web usability theme
 | Planning
 |-
 | [[Tabbed interface style-4 (testing)]]
+| Tabbed interface
 | Open
 |-
 | [[Date picker Go To (testing)]]
+| Date picker
 | Open
 |-
 | [[Mega menu submenu highlights (testing)]]
+| Mega menu
 | Open
 |}
