@@ -11,7 +11,6 @@ h2. Core framework
 h2. Plugins and widgets
 
 |_.Sub project|_.Lead(s)|
-|[[Accessible footnotes]]|"@EricDunsworth":https://github.com/EricDunsworth|
 |[[Archiving content]]|"@berubs":https://github.com/berubs|
 |[[Charts and graphs]]|"@duboisp":https://github.com/duboisp|
 |Coda slider|"@patheard":https://github.com/patheard|
@@ -19,6 +18,7 @@ h2. Plugins and widgets
 |[[Events calendar (Calendar interface)]]|"@berubs":https://github.com/berubs|
 |[[Feedback form]]|"@pjackson28":https://github.com/pjackson28|
 |Filterable content|"@matty-tee":https://github.com/matty-tee|
+|[[Footnotes]]|"@EricDunsworth":https://github.com/EricDunsworth|
 |Form enhancement|"@duboisp":https://github.com/duboisp|
 |[[Form validation]]|"@pjackson28":https://github.com/pjackson28|
 |[[Geomap]]|"@aleciaf":https://github.com/aleciaf|
