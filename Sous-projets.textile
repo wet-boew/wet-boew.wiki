@@ -31,7 +31,7 @@ h2. Plugiciels et gadgets
 |[[Lightbox]]|"@ericpoirier":https://github.com/ericpoirier|
 |Panorama||
 |[[Mise en surbrillance de texte]]|"@pjackson28":https://github.com/pjackson28|
-|[[Notes de bas de page accessibles]]|"@EricDunsworth":https://github.com/EricDunsworth|
+|[[Notes de bas de page]]|"@EricDunsworth":https://github.com/EricDunsworth|
 |[[Onglet coulissant]]|"@berubs":https://github.com/berubs|
 |[[Prettify (code source)]]|"@pjackson28":https://github.com/pjackson28|
 |[[Rayage du zèbre]]|"@duboisp":https://github.com/duboisp|
