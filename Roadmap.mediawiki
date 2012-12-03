@@ -31,6 +31,9 @@
 ! Date
 ! Milestone
 |-
+|2012-12-02
+|v3.1a1 (Alpha 1) released
+|-
 |2012-11-15
 |[[v3.0.2 release notes|v3.0.2 released]]
 |-
