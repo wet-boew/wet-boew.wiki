@@ -75,15 +75,15 @@ Style sheets are still loaded using conditional statements, however, in the newe
 
 ''WET 3.0''
  <--[if lte IE 8]>
- <script src="../../build/js/polyfills/html5shiv-min.js"></script>
- <link rel="stylesheet" href="../../build/grids/css/util-ie-min.css" />
- <link rel="stylesheet" href="../../build/js/css/pe-ap-ie-min.css" />
- <link rel="stylesheet" href="../../build/theme-gcwu-fegc/css/theme-ie-min.css" />
+ <script src="../../js/polyfills/html5shiv-min.js"></script>
+ <link rel="stylesheet" href="../grids/css/util-ie-min.css" />
+ <link rel="stylesheet" href="../js/css/pe-ap-ie-min.css" />
+ <link rel="stylesheet" href="../../theme-gcwu-fegc/css/theme-ie-min.css" />
  <[endif]-->
  <--[if gt IE 8]><!-->
- <link rel="stylesheet" href="../../build/grids/css/util-min.css" />
- <link rel="stylesheet" href="../../build/js/css/pe-ap-min.css" />
- <link rel="stylesheet" href="../../build/theme-gcwu-fegc/css/theme-min.css" />
+ <link rel="stylesheet" href="../../grids/css/util-min.css" />
+ <link rel="stylesheet" href="../../js/css/pe-ap-min.css" />
+ <link rel="stylesheet" href="../../theme-gcwu-fegc/css/theme-min.css" />
  <--<![endif]-->
 
 
