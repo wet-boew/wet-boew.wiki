@@ -6,7 +6,7 @@ The following is a short overview for people who want to use WET for their websi
 
 The following are the only two folders you need to take from the WET project:
 
-* The '''build folder''' includes all the components used to create a WET page.  Files in this folder should not be changed as they has been compiled specifically though a build process. 
+* The '''dist folder''' includes all the components used to create a WET page.  Files in this folder should not be changed as they has been compiled specifically though a build process. '''Note:''' WET v3.0.2 and earlier included these components in the '''build folder'''.
 * The '''demos folder''' includes the html files for the website.  It does not have to be named "demos".  Currently, this folder includes a series of sample files showing WET functionality.  You won't need any of this for your website.
 
 ==Creating a WET site (example)==
