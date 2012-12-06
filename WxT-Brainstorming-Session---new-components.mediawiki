@@ -17,8 +17,8 @@
 |What is the minimal HTML markup requirement to have the WxT functional ? No Styling, No Mobile Support. Only get the minimal to progressively enhance the User Experience with the WxT plugin.
 |-
 |3
-|
-|
+|Live Chat Web Interface
+|Slideout ? Dialog ? How the interface would look like in a usability/accessibility point of view ?
 |-
 |4
 |
