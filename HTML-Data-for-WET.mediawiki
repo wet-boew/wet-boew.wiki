@@ -43,7 +43,7 @@ Project ideas to date:
 :Using the Web Usability standard Web Page Types, developing HTML data and attributes for the GC Standard Page types
 * ... other ideas ... 
 
-2. Develop a common Proactive Disclosure template with HTML data (microdata) metadata elements and attributes.
+2. Develop a common Proactive Disclosure template with HTML data metadata elements and attributes.
 Some work has already been done on this:
 [https://docs.google.com/document/d/1m8W4TGObkPlBrn0pyDdvpZmjvQrrA2Eu5KfoRjGG9TU/edit DRAFT Proactive Disclosure Common Schema]
 
