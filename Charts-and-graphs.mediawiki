@@ -152,7 +152,7 @@ It possible to overwrite all the default setting above by using the WET setting 
 * ''2011-02-07'' '''1.0''': Initial release
 
 ==References==
-* [http://wet-boew.github.com/wet-boew/docs/tableparser/validator-htmltable.html HTML Table Validator]
+* [http://wet-boew.github.com/wet-boew/demos/tableparser/validator-htmltable.html HTML Table Validator]
 
 ===HTML Tables Techniques===
 * [http://wet-boew.github.com/wet-boew/demos/tableparser/keycell-techniques.html Defining a Key Cell]
