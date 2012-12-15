@@ -6,7 +6,9 @@
 ** [https://github.com/EricDunsworth @EricDunsworth]: 2 commits
 ** [https://github.com/cfarquharson @cfarquharson]: 1 commit
 ** [https://github.com/berubs @berubs]: 1 commit
-* [https://github.com/wet-boew/wet-boew/downloads Download]
+* '''Downloads'''
+** [https://github.com/wet-boew/wet-boew/archive/v3.0.1-release.zip Source code + Production files]
+* '''Git tag:''' v3.0.1-release
 
 ==Changes from v3.0 to v3.0.1==
 * [https://github.com/wet-boew/wet-boew/commit/467944721c160b5dfc05a435c2df12e17fd36da7 v3.0.1 build]
