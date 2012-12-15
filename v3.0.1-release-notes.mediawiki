@@ -1,4 +1,7 @@
 * '''Release date:''' 2012-10-09
+* '''Downloads'''
+** [https://github.com/wet-boew/wet-boew/archive/v3.0.1-release.zip Source code + Production files]
+* '''Git tag:''' v3.0.1-release
 * '''Number of commits:''' 163
 ** [https://github.com/pjackson28 @pjackson28]: 110 commits
 ** [https://github.com/duboisp @duboisp]: 33 commits
@@ -6,9 +9,6 @@
 ** [https://github.com/EricDunsworth @EricDunsworth]: 2 commits
 ** [https://github.com/cfarquharson @cfarquharson]: 1 commit
 ** [https://github.com/berubs @berubs]: 1 commit
-* '''Downloads'''
-** [https://github.com/wet-boew/wet-boew/archive/v3.0.1-release.zip Source code + Production files]
-* '''Git tag:''' v3.0.1-release
 
 ==Changes from v3.0 to v3.0.1==
 * [https://github.com/wet-boew/wet-boew/commit/467944721c160b5dfc05a435c2df12e17fd36da7 v3.0.1 build]
