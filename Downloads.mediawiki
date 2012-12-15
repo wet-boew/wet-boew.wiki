@@ -11,7 +11,7 @@
 |[https://github.com/wet-boew/wet-boew/archive/gh-pages.zip Download]
 |
 |-
-|v3.1.0-a1
+|v3.1.0 Alpha 1
 |[https://github.com/wet-boew/wet-boew/archive/v3.1.0-a1.zip Download]
 |
 |
