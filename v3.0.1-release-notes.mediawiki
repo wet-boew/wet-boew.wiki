@@ -1,7 +1,6 @@
 * '''Release date:''' 2012-10-09
 * '''Downloads'''
-** [https://github.com/wet-boew/wet-boew/archive/v3.0.1-release.zip Source code + Production files]
-* '''Git tag:''' v3.0.1-release
+** [https://github.com/wet-boew/wet-boew/archive/v3.0.1-release.zip Source code + Production files] ('''Git tag:''' v3.0.1-release)
 * '''Number of commits:''' 163
 ** [https://github.com/pjackson28 @pjackson28]: 110 commits
 ** [https://github.com/duboisp @duboisp]: 33 commits
