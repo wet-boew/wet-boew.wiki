@@ -1,0 +1,44 @@
+
+== Version 3.1 ==
+
+{|
+! Version
+! Source code
+! Production files
+! Release notes
+|Latest
+|[https://github.com/wet-boew/wet-boew/archive/master.zip Download]
+|[https://github.com/wet-boew/wet-boew/archive/gh-pages.zip Download]
+|
+|-
+|v3.1.0-a1
+|[https://github.com/wet-boew/wet-boew/archive/v3.1.0-a1.zip Download]
+|
+|
+|}
+
+== Version 3.0 ==
+
+{|
+! Version
+! Source code
+! Production files
+! Release notes
+|-
+|Latest
+|[https://github.com/wet-boew/wet-boew/archive/v3.0.zip Download]
+|
+|
+|-
+|v3.0.2
+|colspan="2"|[https://github.com/wet-boew/wet-boew/archive/v3.0.2-release.zip Download]
+|[[v3.0.1 release notes]]
+|-
+|v3.0.1
+|colspan="2"|[https://github.com/wet-boew/wet-boew/archive/v3.0.1-release.zip Download]
+|[[v3.0.1 release notes]]
+|-
+|v3.0.0
+|colspan="2"|[https://github.com/wet-boew/wet-boew/archive/v3.0.0-release.zip Download]
+|[[v3.0 release notes]]
+|}
