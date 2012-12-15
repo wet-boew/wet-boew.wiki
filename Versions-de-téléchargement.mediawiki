@@ -1,4 +1,4 @@
-<p align="right">''[[Versions de téléchargement | français]]''</p>
+<p align="right">''[[Downloads | english]]''</p>
 
 == Version 3.1 ==
 
@@ -9,8 +9,8 @@
 ! Notes d'utilisation
 |-
 |Dernières modifications
-|[https://github.com/wet-boew/wet-boew/archive/master.zip Download]
-|[https://github.com/wet-boew/wet-boew/archive/gh-pages.zip Download]
+|[https://github.com/wet-boew/wet-boew/archive/master.zip Télécharger]
+|[https://github.com/wet-boew/wet-boew/archive/gh-pages.zip Télécharger]
 |
 |-
 |v3.1.0 Alpha 1
