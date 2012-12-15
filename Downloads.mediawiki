@@ -6,7 +6,7 @@
 ! Production files
 ! Release notes
 |-
-|Latest
+|Latest changes
 |[https://github.com/wet-boew/wet-boew/archive/master.zip Download]
 |[https://github.com/wet-boew/wet-boew/archive/gh-pages.zip Download]
 |
@@ -25,7 +25,7 @@
 ! Production files
 ! Release notes
 |-
-|Latest
+|Latest changes
 |[https://github.com/wet-boew/wet-boew/archive/v3.0.zip Download]
 |
 |
