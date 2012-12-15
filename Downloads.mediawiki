@@ -31,14 +31,17 @@
 |
 |-
 |v3.0.2
-|colspan="2"|[https://github.com/wet-boew/wet-boew/archive/v3.0.2-release.zip Download]
-|[[v3.0.1 release notes]]
+|[https://github.com/wet-boew/wet-boew/archive/v3.0.2-release.zip Download]
+|[https://github.com/wet-boew/wet-boew/archive/v3.0.2-release.zip Download]
+|[[v3.0.2 release notes]]
 |-
 |v3.0.1
-|colspan="2"|[https://github.com/wet-boew/wet-boew/archive/v3.0.1-release.zip Download]
+|[https://github.com/wet-boew/wet-boew/archive/v3.0.1-release.zip Download]
+|[https://github.com/wet-boew/wet-boew/archive/v3.0.1-release.zip Download]
 |[[v3.0.1 release notes]]
 |-
 |v3.0.0
-|colspan="2"|[https://github.com/wet-boew/wet-boew/archive/v3.0.0-release.zip Download]
+|[https://github.com/wet-boew/wet-boew/archive/v3.0.0-release.zip Download]
+|[https://github.com/wet-boew/wet-boew/archive/v3.0.0-release.zip Download]
 |[[v3.0 release notes]]
 |}
