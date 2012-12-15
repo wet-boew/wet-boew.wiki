@@ -1,0 +1,49 @@
+<p align="right">''[[Versions de téléchargement | français]]''</p>
+
+== Version 3.1 ==
+
+{|
+! Version
+! Code source
+! Fichiers de production
+! Notes d'utilisation
+|-
+|Dernières modifications
+|[https://github.com/wet-boew/wet-boew/archive/master.zip Download]
+|[https://github.com/wet-boew/wet-boew/archive/gh-pages.zip Download]
+|
+|-
+|v3.1.0 Alpha 1
+|[https://github.com/wet-boew/wet-boew/archive/v3.1.0-a1.zip Télécharger]
+|
+|
+|}
+
+== Version 3.0 ==
+
+{|
+! Version
+! Code source
+! Fichiers de production
+! Notes d'utilisation
+|-
+|Dernières modifications
+|[https://github.com/wet-boew/wet-boew/archive/v3.0.zip Télécharger]
+|
+|
+|-
+|v3.0.2
+|[https://github.com/wet-boew/wet-boew/archive/v3.0.2-release.zip Télécharger]
+|[https://github.com/wet-boew/wet-boew/archive/v3.0.2-release.zip Télécharger]
+|[[v3.0.2 release notes | Notes d'utilisation]]
+|-
+|v3.0.1
+|[https://github.com/wet-boew/wet-boew/archive/v3.0.1-release.zip Télécharger]
+|[https://github.com/wet-boew/wet-boew/archive/v3.0.1-release.zip Télécharger]
+|[[v3.0.1 release notes | Notes d'utilisation]]
+|-
+|v3.0.0
+|[https://github.com/wet-boew/wet-boew/archive/v3.0.0-release.zip Télécharger]
+|[https://github.com/wet-boew/wet-boew/archive/v3.0.0-release.zip Télécharger]
+|[[v3.0 release notes | Notes d'utilisation]]
+|}
