@@ -39,21 +39,22 @@ There are a a variety of differences in the HTML for a page using WET 2.3 and a 
 WET 3.0 uses IE conditional statements which change the classes in the html tag based on what browser is viewing the page.<br/>
 
 ''WET 2.3''
- <html lang="en">
+<pre><html lang="en"></pre>
 
 ''WET 3.0''
+<pre>
  <--[if IE 7]> <html lang="en" class="no-js ie7"> <![endif]-->
  <--[if IE 8]> <html lang="en" class="no-js ie8"> <![endif]-->
  <--[if gt IE 8]><!-->
  <html lang="en" class="no-js">
  <--<![endif]-->
-
+</pre>
 
 ===Viewport Metadata===
 WET 3.0 has an extra metadata element for the viewport.<br/>
 
 ''WET 3.0''
- <meta name="viewport" content="width=device-width, initial-scale=1" />
+<pre> <meta name="viewport" content="width=device-width, initial-scale=1" /></pre>
 
 ===JQuery Loading===
 JQuery is loaded differently in WET 3.  See   * [Changes to JQuery Integration](#jquerychange) for more information.
@@ -62,6 +63,7 @@ JQuery is loaded differently in WET 3.  See   * [Changes to JQuery Integration](
 Style sheets are still loaded using conditional statements, however, in the newer version of WET, there are only two statements.  Style sheets are now loaded based on whether the browser is less than or equal to IE 8, or greater than IE 8 (which also includes browsers that are not IE).<br/>
 
 ''WET 2.3''
+<pre>
  <link href="../css/base.css" rel="stylesheet" />
  <--[if IE 6]><![endif]-->
  <--[if IE 8]><link href="../css/base-ie8.css" rel="stylesheet" /><![endif]-->
@@ -72,8 +74,10 @@ Style sheets are still loaded using conditional statements, however, in the newe
  <--[if IE 7]><link href="css/theme-clf2-nsi2-ie7.css" rel="stylesheet" /><![endif]-->
  <--[if lte IE 6]><link href="css/theme-clf2-nsi2-ie6.css" rel="stylesheet" /><![endif]-->
  <-- CSSEnd -->
+</pre>
 
 ''WET 3.0''
+<pre>
  <--[if lte IE 8]>
  <script src="../../js/polyfills/html5shiv-min.js"></script>
  <link rel="stylesheet" href="../grids/css/util-ie-min.css" />
@@ -85,7 +89,7 @@ Style sheets are still loaded using conditional statements, however, in the newe
  <link rel="stylesheet" href="../../js/css/pe-ap-min.css" />
  <link rel="stylesheet" href="../../theme-gcwu-fegc/css/theme-min.css" />
  <--<![endif]-->
-
+</pre>
 
 ===Class Names===
 
@@ -96,28 +100,36 @@ Most of the class names are different in this version of WET. A list of these ch
 Themes should use prefixes to avoid conflict with non-WET CSS.
 
 ''WET 2.3''
+<pre>
  <ul id="cn-tphp">
  <li id="cn-sh-link-1"><a href="#cn-cont">Skip to main content</a></li>
  <li id="cn-sh-link-2"><a href="#cn-nav">Skip to side navigation</a></li>
+</pre>
 and
- <div id="cn-bcrumb"><h2>Breadcrumb trail</h2>
+<pre> <div id="cn-bcrumb"><h2>Breadcrumb trail</h2> </pre>
 
 ''WET 3.0''
+<pre>
  <ul id="wb-tphp">
  <li id="wb-skip1"><a href="#wb-cont">Skip to main content</a></li>
  <li id="wb-skip2"><a href="#wb-nav">Skip to footer</a></li>
+</pre>
 and
- <div id="gcwu-bc"><h2>Breadcrumb trail</h2>
+<pre> <div id="gcwu-bc"><h2>Breadcrumb trail</h2> </pre>
 
 * Longer class names have been shortened.
 
 ''WET 2.3''
+<pre>
  <body>
  <div id="cn-body-inner-1col">
+</pre>
 
 ''WET 3.0''
+<pre>
  <body>
  <div id="wb-body">
+</pre>
 
 ===Mobile Support===
 Although there isn't any code to change in the HTML for mobile support (what I've mentioned above will take care of that), be aware of WET's new support for mobile.  Since WET 3 switches to mobile view based on browser size, this is easy to test on a desktop. Open up any browser aside from IE and resize your page horizontally so that it's smaller than the content area.  The page should change to mobile view.
