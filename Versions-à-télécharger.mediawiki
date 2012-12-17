@@ -10,7 +10,7 @@
 |-
 |Dernières modifications
 |[https://github.com/wet-boew/wet-boew/archive/master.zip Télécharger]
-|[https://github.com/wet-boew/wet-boew/archive/gh-pages.zip Télécharger]
+|[https://github.com/wet-boew/wet-boew/archive/master-dist.zip Télécharger]
 |
 |-
 |v3.1.0 Alpha 1
@@ -29,7 +29,7 @@
 |-
 |Dernières modifications
 |[https://github.com/wet-boew/wet-boew/archive/v3.0.zip Télécharger]
-|
+|[https://github.com/wet-boew/wet-boew/archive/v3.0-dist.zip Télécharger]
 |
 |-
 |v3.0.2
