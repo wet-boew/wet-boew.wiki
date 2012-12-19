@@ -19,7 +19,7 @@ __TOC__
 * Pages that require their <code>details</code> elements expanded for printing.
 
 ==Implementation==
-# Add the '''wet-boew-toggledetails''' class to the tag that will hold the toggle button(s).
+# Add the '''wet-boew-expandcollapseall''' class to the tag that will hold the button(s).
 # Specify the configuration options using CSS classes.
 
 ===Configuration Options===
@@ -44,32 +44,32 @@ __TOC__
 |}
 
 ===Examples===
-====Single Toggle Button====
+====Single Button====
 Creates a single toggle button that alternates between expanding and collapsing the <code>details</code> elements on the page:
 
 <pre>
-<div class="wet-boew-toggledetails"></div>
+<div class="wet-boew-expandcollapseall"></div>
 </pre>
 
-====Multiple Toggle Buttons====
-Creates multiple buttons (toggle, open and close), visually accents the first button and expands all <code>details</code> elements when the page is printed:
+====Multiple Buttons====
+Creates multiple buttons (toggle, expand and collapse), visually accents the first button and expands all <code>details</code> elements when the page is printed:
 
 <pre>
-<div class="wet-boew-toggledetails toggle toggle-open toggle-close accent-first print-open"></div>
+<div class="wet-boew-expandcollapseall toggle toggle-open toggle-close accent-first print-open"></div>
 </pre>
 
 ==Working Examples==
-* [http://wet-boew.github.com/wet-boew/demos/details/toggledetails-eng.html English]
-* [http://wet-boew.github.com/wet-boew/demos/details/toggledetails-fra.html French]
+* [http://wet-boew.github.com/wet-boew/demos/details/expandcollapseall-eng.html English]
+* [http://wet-boew.github.com/wet-boew/demos/details/expandcollapseall-fra.html French]
 
 ==Development==
 The code for toggle details is located in several places within the '''source''' folder of WET:
-* [[js/workers/toggledetails.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/workers/toggledetails.js]] - contains the JavaScript code for toggle details
-* [[js/sass/includes/_toggledetails.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/includes/_toggledetails.scss]] - contains the CSS for toggle details
+* [[js/workers/expandcollapseall.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/workers/expandcollapseall.js]] - contains the JavaScript code for expand/collapse all content
+* [[js/sass/includes/_expandcollapseall.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/includes/_expandcollapseall.scss]] - contains the CSS for expand/collapse all content
 
 ==Known Issues==
 * None at this time
 
 ==Version History==
-* [https://github.com/wet-boew/wet-boew/commits/master/src/js/workers/toggledetails.js toggledetails.js] 
-* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/includes/_toggledetails.scss _toggledetails.scss] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/workers/expandcollapseall.js expandcollapseall.js] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/includes/_expandcollapseall.scss _expandcollapseall.scss] 
