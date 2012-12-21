@@ -37,6 +37,11 @@
 |[https://github.com/wet-boew/wet-boew/archive/v3.0-dist.zip Download]
 |
 |-
+|v3.0.3
+|[https://github.com/wet-boew/wet-boew/archive/v3.0.3-release-src.zip Download]
+|[https://github.com/wet-boew/wet-boew/archive/v3.0.3-release-dist.zip Download]
+|
+|-
 |v3.0.2
 |[https://github.com/wet-boew/wet-boew/archive/v3.0.2-release.zip Download]
 |[https://github.com/wet-boew/wet-boew/archive/v3.0.2-release.zip Download]
