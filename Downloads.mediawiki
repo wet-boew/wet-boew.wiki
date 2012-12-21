@@ -16,7 +16,7 @@
 |v3.1.0 Beta 1
 |[https://github.com/wet-boew/wet-boew/archive/v3.1.0-b1-src.zip Download]
 |[https://github.com/wet-boew/wet-boew/archive/v3.1.0-b1-dist.zip Download]
-|
+|[[v3.1.0 Beta 1 release notes | Notes d'utilisation]]
 |-
 |v3.1.0 Alpha 1
 |[https://github.com/wet-boew/wet-boew/archive/v3.1.0-a1.zip Download]
@@ -40,7 +40,7 @@
 |v3.0.3
 |[https://github.com/wet-boew/wet-boew/archive/v3.0.3-release-src.zip Download]
 |[https://github.com/wet-boew/wet-boew/archive/v3.0.3-release-dist.zip Download]
-|
+|[[v3.0.3 release notes | Notes d'utilisation]]
 |-
 |v3.0.2
 |[https://github.com/wet-boew/wet-boew/archive/v3.0.2-release.zip Download]
