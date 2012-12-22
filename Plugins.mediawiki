@@ -18,6 +18,7 @@ All plugins related to WET are available below.
 * [[Menu bar | Menu Bar]] - Provides an interactive menu bar with optional mega menu sub-menus.
 * [[Multimedia Player]] - Provides a multimedia player for embedding accessible video and audio into web pages.
 * [[Prettify (source code) | Prettify]] - Provides syntax highlighting of source code snippets in an html page using google-code-prettify.
+* [[Responsive Images | Responsive Images]] - (v3.1 Beta) Provides support for responsive images by emulating the proposed [[HTML5 &lt;picture&gt; | http://picture.responsiveimages.org/]] element.
 * [[Session timeout | Session Timeout]] - Helps Web asset owners to provide session timeout and inactivity timeout functionality.
 * [[Share widget | Share Widget ]] - Facilitates sharing Web content on social media platforms.
 * [[Slide-out tab | Slide-Out Tab]] - Provides a tab at the edge of the content area that can slide out to show content.
