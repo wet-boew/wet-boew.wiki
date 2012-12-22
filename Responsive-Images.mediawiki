@@ -1,0 +1,91 @@
+<p align="right">''[[ | français]]''</p>
+
+This plugin emulates the proposed HTML5 [[&lt;picture&gt; element|http://picture.responsiveimages.org/]]. It allows multiple sizes of an image to be specified that target different screen resolutions and devices. The plugin has a dependency on the [[Picturefill|https://github.com/scottjehl/picturefill]] and [[matchMedia|https://github.com/paulirish/matchMedia.js]] libraries.
+
+__TOC__
+
+==Overview==
+'''Project lead:''' Pat Heard ([[@patheard | https://github.com/patheard]])
+
+===Benefits===
+* User is shown an image tailored to their screen resolution and device.
+* Supports all media queries and combinations of media queries (fine grained control over the display of images to the user).  
+* Conforms to WCAG 2.0 AA.
+* Progressive enhancement approach.
+
+===Recommended usage===
+* Prominent images used in the content area of the page.
+
+==Implementation==
+# Add the '''wet-boew-responsiveimg''' class to any element on the page.
+# Specify the image source(s), alt tag and media queries with data attributes:
+
+===Data Attributes===
+{|
+! Attribute
+! Purpose
+|-
+|data-picture
+|Identifies the &lt;div&gt; as a responsive image.
+|-
+|data-alt
+|Alternate text that will be used for the image's alt attribute.
+|-
+|data-src
+|Path to the image.
+|-
+|data-media
+|CSS media query that determines when the image source is used. <br/>If not specified, this is the default image to display for browsers that don't support CSS media queries.
+|}
+
+===Examples===
+====Browser Width====
+Uses a min-width media query to display different image sizes based on the user's browser width:
+
+* First &lt;div [data-src]&gt; is the default image. This is displayed if the browser doesn't support media queries or none of the media queries match.
+* Next four &lt;div [data-src] [data-media]&gt; elements are the image sources for different min-widths.
+* &lt;img&gt; in the &lt;noscript&gt; tag is served to non-JavaScript browsers.
+
+<pre>
+<div data-picture data-alt="Image alt text" class="wet-boew-responsiveimg">
+   <div data-src="large.jpg"></div>
+	
+   <div data-src="small.jpg" data-media="(min-width: 0px)"></div>
+   <div data-src="medium.jpg" data-media="(min-width: 500px)"></div>
+   <div data-src="large.jpg" data-media="(min-width: 960px)"></div>
+   <div data-src="extralarge.jpg" data-media="(min-width: 1200px)"></div>
+ 
+   <noscript><img src="large.jpg" alt="Image alt text"></noscript>
+</div></pre>
+
+* [http://wet-boew.github.com/wet-boew/demos/responsiveimg/responsiveimg-eng.html#example1 Working Example]
+
+====Device Resolution====
+Uses two media queries to display high-resolution versions of an image to devices that will support it (i.e. Retina displays):
+
+<pre>
+<div data-picture data-alt="Image alt text" class="wet-boew-responsiveimg">
+   <div data-src="low-resolution.jpg"></div>
+   <div data-src="high-resolution.jpg" data-media="(-webkit-min-device-pixel-ratio: 2),(min-resolution: 192dpi)"></div>
+ 
+   <noscript><img src="low-resolution.jpg" alt="Image alt text"></noscript>
+</div></pre>
+
+* [http://wet-boew.github.com/wet-boew/demos/responsiveimg/responsiveimg-eng.html#example2 Working Example]
+
+==Working Example==
+* [http://wet-boew.github.com/wet-boew/demos/responsiveimg/responsiveimg-eng.html English]
+
+==Development==
+The code for responsive images is located in several places within the '''source''' folder of WET:
+* [[js/workers/responsiveimg.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/workers/responsiveimg.js]] - contains the JavaScript code for responsive images
+* [[js/dependencies/picturefill.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/picturefill.js]] - [[responsive image library|https://github.com/scottjehl/picturefill]] by Scott Jehl (License: MIT/GPLv2)
+* [[js/dependencies/matchMedia.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/matchMedia.js]] - [[window.matchMedia|https://github.com/paulirish/matchMedia.js]] polyfill by Scott Jehl, Paul Irish and Nicholas Zakas (License: Dual MIT/BSD)
+
+==Known Issues==
+The plugin only works with browsers that [[support CSS media queries|http://caniuse.com/css-mediaqueries]].  Browsers that don't support media queries display the image from the &lt;div [data-src]&gt; element with no data-media attribute set.
+
+==Version History==
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/workers/responsiveimg.js responsiveimg.js] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/dependencies/picturefill.js picturefill.js] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/dependencies/matchMedia.js matchMedia.js]
