@@ -6,7 +6,7 @@
 Adds zebra stripes to ordered list, unordered list, definition list, table rows, table columns and provide visual support for the complex data table relationship.
 
 ===Note: Zebra striping for tables===
-There are'''three''' kinds of zebra striping for tables:
+There are '''three''' kinds of zebra striping for tables:
 * Zebra striping for '''simple''' tables
 ** Generates alternating white and blue zebra striping
 * Zebra striping for '''complex''' tables
