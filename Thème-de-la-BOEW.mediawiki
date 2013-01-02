@@ -1,6 +1,6 @@
 <p align="right">''[[ WET theme | english]]''</p>
 
-Le thème de la BOEW a été créé pour donner un exemple d'implémentation de la thème base.
+Le thème de la BOEW a été créé pour donner un exemple d'implémentation du thème base.
 
 == Vue d’ensemble ==
 '''Chef du projet&#160;:''' Chad Farquharson ([[@cfarquharson | https://github.com/cfarquharson]])
