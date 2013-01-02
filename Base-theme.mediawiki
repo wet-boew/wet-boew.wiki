@@ -69,8 +69,8 @@ Content should focus on users' top tasks. Users tend to navigate through the con
 ==Development==
 The code for the Base theme is located in several places within the '''source''' folder of WET:
 * [[theme-base/js/theme.js | https://github.com/wet-boew/wet-boew/blob/master/src/theme-base/js/theme.js]] - contains the JavaScript code for the Base theme
-* [[theme-base/sass/theme.scss | https://github.com/wet-boew/wet-boew/blob/master/src/theme-gcwu-intranet/sass/theme.scss]] - contains the CSS for the Base theme content pages
-* [[theme-base/sass/theme-ie.scss | https://github.com/wet-boew/wet-boew/blob/master/src/theme-gcwu-intranet/sass/theme-ie.scss]] - contains the IE7/8-specific CSS for the Base theme content pages
+* [[theme-base/sass/theme.scss | https://github.com/wet-boew/wet-boew/blob/master/src/theme-base/sass/theme.scss]] - contains the CSS for the Base theme content pages
+* [[theme-base/sass/theme-ie.scss | https://github.com/wet-boew/wet-boew/blob/master/src/theme-base/sass/theme-ie.scss]] - contains the IE7/8-specific CSS for the Base theme content pages
 * [[theme-base/sass/includes/ | https://github.com/wet-boew/wet-boew/blob/master/src/theme-base/sass/includes/]] - contains the include files for building the CSS files for the Base theme
 * [[theme-base/jquery.mobile/jquery.mobile.theme.css | https://github.com/wet-boew/wet-boew/blob/master/src/theme-base/jquery.mobile/jquery.mobile.theme.css]] - contains the jQuery Mobile specific CSS for the Base theme
 * [[theme-base/images/ | https://github.com/wet-boew/wet-boew/blob/master/src/theme-base/images/]] - contains the images for the Base theme
