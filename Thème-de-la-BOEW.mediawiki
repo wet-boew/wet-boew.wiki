@@ -1,0 +1,92 @@
+<p align="right">''[[ WET theme | english]]''</p>
+
+Le thème de la BOEW a été créé pour donner un exemple d'implémentation de la thème base.
+
+== Vue d’ensemble ==
+'''Chef du projet&#160;:''' Chad Farquharson ([[@cfarquharson | https://github.com/cfarquharson]])
+
+=== Description ===
+Le thème de la BOEW à été créé pour conformer aux principes de la Norme sur la facilité des sites Web.
+
+* [http://wet-boew.github.com/wet-boew/demos/theme-wet-boew/index-fra.html Tous les exemples pratiques]
+* [http://wet-boew.github.com/wet-boew/demos/theme-wet-boew/cont-sitemenu-fra.html Exemple pratique avec un mégamenu]
+* [http://wet-boew.github.com/wet-boew/demos/theme-wet-boew/cont-secnav1-sitemenu-fra.html Exemple pratique avec un mégamenu et un menu vertical facultatif (navigation secondaire version 1)]
+* [http://wet-boew.github.com/wet-boew/demos/theme-wet-boew/cont-secnav2-sitemenu-fra.html Exemple pratique avec un mégamenu et un menu vertical facultatif (navigation secondaire version 2)]
+
+=== Avantages ===
+* Les premières tâches ont été essayées avec les utilisateurs&#160;: contactez-nous, la recherche, retourner à la page d'accueil, à propos de nous, rester connexes par les médias sociaux, naviguer le site, lire les avis, et basculer la langue officielle de choix.
+* Conformes à la Norme sur l'accessibilité des sites Web et la Norme sur la facilité d'emploi des sites Web 
+* Conformes à WCAG 2.0 AA 
+* Conception réactive avec le soutien pour les appareils mobiles et les ordinateurs de table
+* Recours aux balises sémantiques HTML5 et à la spécification WAI-ARIA pour accroître l’accessibilité
+* Regroupe le gros de la navigation sous le domaine du contenu 
+* Conformité aux critères HTML5 et XML
+
+===Utilisation recommandée===
+* Fournir la couche de présentation pour les pages Web 
+
+====Quand utiliser====
+* Ce thème peut être utilisé pour construire des thèmes supplémentaires pour la Bo&icirc;te à outils de l'expérience Web. 
+
+====Quand ne pas utiliser====
+* Ce thème ne devrait pas être utilisé sans modification. Il devrait être utilisé seulement comme un modèle pour un autre thème. 
+
+====Apparence====
+Le thème adapte la BOEW pour l'usage sur les autres sites. 
+
+====Contenu====
+Content should focus on users' top tasks. Users tend to navigate through the content area first and then to the menus. They are looking for keywords that will help them meet their information need. Write in active voice and use verbs. Users will often scan the information looking for things that stand out - like links. Each link must be descriptive and representative of the content to which it leads. This is especially pronounced when users are accessing the site via a mobile device. 
+Le contenu devrait se fixer sur les premières tâches des utilisateurs. Les utilisateurs ont tendance à naviguer par le zone de contenu premier et les menus deuxième. Ils cherchent des mots-clés qui les aideront à rencontrer leur besoin d'informations. Écrire dans la voix active et les verbes d'usage. Les utilisateurs scruteront souvent les informations distinctes - comme les liens. Chaque lien doit être descriptif et représentatif du contenu à lequel il mène. Ceci est surtout prononcé quand les utilisateurs accèdent au site via un appareil mobile. 
+
+==Implémentation==
+=== Instructions générales ===
+# Utiliser '''\theme-wet-boew\&#42;.html''' pour créer vos pages Web.
+# '''Facultatif :''' Créer et installer un our plusieurs fichers CSS (pour le CSS personnalisé)
+# '''Facultatif :''' Créer les liens aux nouveaux fichiers CSS entre les commentaires suivants&#160;:
+<pre>
+< !-- CustomScriptsCSSStart -->
+< !-- CustomScriptsCSSEnd -->
+</pre>
+# Corriger les URLs des '''&#42;.css''', '''&#42;.js''' et '''&#42;.gif''' dans les fichiers '''&#42;.html'''
+# Remplacer le titre de la page (entre '''&lt;title&gt;''' et '''&lt;/title&gt;,'''), le titre du site et le titre du contenu (entre '''&lt;h1 id="wb-cont"&gt;''' et '''&lt;/h1&gt;''') 
+# Remplacer les valeurs des métadonnées
+
+=== Instructions spécifique à les pages de contenu (cont&#42;.html) ===
+# Corriger les liens de la barre de menu our [http://wet-boew.github.com/wet-boew/demos/theme-wet-boew/cont-fra.html éliminer la barre de menu]
+# Corriger les liens des mégamenus ou [http://wet-boew.github.com/wet-boew/demos/menubar/hsitenavbar-fra.html éliminer les mégamenus]
+# Corriger les liens '''English/français''' ou éliminer ses liens
+# '''Facultatif :''' Mettre en oeuvre [http://wet-boew.github.com/wet-boew/demos/theme-wet-boew/cont-secnav1-fra.html navigation secondaire version 1] ou [http://wet-boew.github.com/wet-boew/demos/theme-wet-boew/cont-secnav2-eng.html navigation secondaire version 2]
+# Corriger le titre du site
+# Corriger la zone de recherche
+# Corriger le fil d'Ariane ou éliminer le fil d'Ariane
+# Corriger les liens dans le pied dde page du site
+# Corriger le valeur pour '''Date modified/Date de modification'''
+
+==Exemples==
+* [http://wet-boew.github.com/wet-boew/demos/theme-wet-boew/index-eng.html Exemples pratiques en anglais]
+* [http://wet-boew.github.com/wet-boew/demos/theme-wet-boew/index-fra.html Exemples pratiques en français]
+
+==Développement==
+Le code pour le thème base se trouve dans plusieurs places dans le dossier source de la BOEW&#160;: 
+* [[theme-wet-boew/js/theme.js | https://github.com/wet-boew/wet-boew/blob/master/src/theme-wet-boew/js/theme.js]] - contient le JavaScript du thème de la BOEW
+* [[theme-wet-boew/sass/theme.scss | https://github.com/wet-boew/wet-boew/blob/master/src/theme-wet-boew/sass/theme.scss]] - contient le CSS pour les pages de contenu du thème de la BOEW
+* [[theme-wet-boew/sass/theme-ie.scss | https://github.com/wet-boew/wet-boew/blob/master/src/theme-wet-boew/sass/theme-ie.scss]] - contient le CSS spécifique à IE7/8 pour les pages des contenu du thème de la BOEW
+* [[theme-wet-boew/sass/includes/ | https://github.com/wet-boew/wet-boew/blob/master/src/theme-wet-boew/sass/includes/]] - contient les fichiers à inclure pour créer les fichies CSS du thème de la BOEW
+* [[theme-wet-boew/jquery.mobile/jquery.mobile.theme.css | https://github.com/wet-boew/wet-boew/blob/master/src/theme-wet-boew/jquery.mobile/jquery.mobile.theme.css]] - contient le CSS spécifique à jQuery Mobile du thème de la BOEW
+* [[theme-wet-boew/images/ | https://github.com/wet-boew/wet-boew/blob/master/src/theme-wet-boew/images/]] - contient les images du thème de la BOEW
+* [[theme-wet-boew/jquery.mobile/images/ | https://github.com/wet-boew/wet-boew/blob/master/src/theme-wet-boew/jquery.mobile/images/]] - contient les images spécifique à jQuery Mobile pour le thème de la BOEW
+
+==Problèmes connus==
+* Les styles des CSS ne seront pas entièrement uniformes d’un fureteur à l’autre puisque plusieurs interpréteront différemment la syntaxe des CSS. 
+* L'essai de facilité d'emploi est nécessaire pour les [http://wet-boew.github.com/wet-boew/demos/grids/grid-base-eng.html styles dans la système styles in the CSS grid system].
+
+==Historique des versions==
+* [https://github.com/wet-boew/wet-boew/commits/master/src/theme-wet-boew/js/theme.js Theme.js] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/theme-wet-boew/sass/theme.scss Theme.scss] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/theme-wet-boew/sass/theme-ie.scss Theme-ie.scss] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/theme-wet-boew/jquery.mobile/jquery.mobile.theme.css Jquery.mobile.theme.css] 
+
+===Related Documentation===
+* [[ Barre de menu]]
+* [[ Mega-menu | Mega menu ]]
+* [[ Vertical-menu | Vertical menu ]]
