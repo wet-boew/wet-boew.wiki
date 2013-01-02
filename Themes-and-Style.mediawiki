@@ -6,6 +6,7 @@ There are currently three themes available in WET.
 * [[Base theme]] - The base theme was developed to provide a template for creating other themes.
 * [[GC Web Usability theme]] - The GC Web Usability theme was developed to comply with the Standard on Web Usability and is recommended for use with all Government of Canada websites.
 * [[GC Web Usability Intranet theme]] - The GC Web Usability Intranet theme adapts the GC Web Usability theme for intranet sites.
+* [[WET theme]] - The WET theme was developed to provide an example implementation of the Base theme.
 * [[CLF 2.0 theme]] - The CLF 2.0 theme was developed to comply with CLF 2.0, while working with the WET toolkit.
 
 ==Style==
