@@ -5,7 +5,12 @@
 ===Purpose===
 Adds zebra stripes to ordered list, unordered list, definition list, table rows, table columns and provide visual support for the complex data table relationship.
 
-===Note: Zebra striping for tables===
+====Note: Zebra striping for tables====
+
+Table footnotes added in the tfoot row group in a table is '''not supported''' by the zebra stripping project. If you have table like that, you may have a WCAG 2.0 Faillure by mixing a layout table with a data table.
+* [http://www.w3.org/TR/WCAG-TECHS/F46.html F46: Failure of Success Criterion 1.3.1 due to using th elements, caption elements, or non-empty summary attributes in layout tables]
+* [http://www.w3.org/html/wg/drafts/html/master/common-idioms.html#footnotes 4.13.5 Footnotes (Common idioms without dedicated elements)]
+
 There are '''three''' kinds of zebra striping for tables:
 * Zebra striping for '''simple''' tables
 ** Generates alternating white and blue zebra striping
