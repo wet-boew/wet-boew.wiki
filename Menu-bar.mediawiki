@@ -32,7 +32,7 @@ Primary site navigation implemented as links in a horizontal menu bar. The menu 
 # '''Optional:''' If creating mega menus add the '''mb-mega''' class to the div created earlier.
 # '''Optional:''' If a working link to the top level page is required, then add the following to the end of the mega menu:
 <pre>
-&lt;div class="mb-main-link"&gt;&lt;a href="#"&gt;Section 3 - Main page&lt;/a&gt;&lt;/div&gt;
+<div class="mb-main-link"><a href="#">Section 3 - Main page</a&></div>
 </pre>
 
 ==Development==
