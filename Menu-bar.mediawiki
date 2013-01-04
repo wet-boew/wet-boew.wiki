@@ -30,6 +30,10 @@ Primary site navigation implemented as links in a horizontal menu bar. The menu 
 ==Implementation==
 # Create a '''div''' element with the '''wet-boew-menubar''' class
 # '''Optional:''' If creating mega menus add the '''mb-mega''' class to the div created earlier.
+# '''Optional:''' If a working link to the top level page is required, then add the following to the end of the mega menu:
+<pre>
+&lt;div class="mb-main-link"&gt;&lt;a href="#"&gt;Section 3 - Main page&lt;/a&gt;&lt;/div&gt;
+</pre>
 
 ==Development==
 Menu bar is dependent upon the following 3rd party plugins:
