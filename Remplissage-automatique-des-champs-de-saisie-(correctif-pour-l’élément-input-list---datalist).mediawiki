@@ -54,10 +54,10 @@ Le code pour la remplissage automatique se trouve à plusieurs endroits dans la 
 Il n’existe actuellement aucun problème connu. 
 
 ==Historique des versions==
-* [https://github.com/wet-boew/wet-boew/commits/master/src/js/polyfills/details.js Datalist.js] 
-* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/includes/_details.scss _datalist.scss]
-* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/includes/_details-ie7.scss _datalist-ie7.scss]
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/polyfills/datalist.js Datalist.js] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/includes/_datalist.scss _datalist.scss]
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/includes/_datalist-ie7.scss _datalist-ie7.scss]
 
 ==Références==
-* [http://www.w3.org/TR/html5/common-input-element-attributes.html#the-list-attribute Attribut list de HTML5]
-* [http://www.w3.org/TR/html5/the-button-element.html#the-datalist-element Élément datalist de HTML5]
+* [http://www.w3.org/TR/html5/forms.html#the-list-attribute Attribut list de HTML5]
+* [http://www.w3.org/TR/html5/forms.html#the-datalist-element Élément datalist de HTML5]
