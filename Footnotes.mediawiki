@@ -1,4 +1,4 @@
-<p align="right">''[[Notes de bas de page accessibles | français]]''</p>
+<p align="right">''[[Notes de bas de page | français]]''</p>
 
 This component provides a consistent, accessible way of handling footnotes across websites.
 
