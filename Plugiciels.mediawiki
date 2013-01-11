@@ -9,7 +9,7 @@ Les suivants sont tous les plugiciels reliés à la BOEW.
 
 ===Plugiciels actuels===
 * [[Barre de menu]] - Fournit une barre de menu avec des sous-menus facultatifs en forme de mégamenus.
-* [[Contenue archivé]] - Fournit un avis « archivé » pour votre contenu archivé. L’avis apparaît au haut de la fenêtre du navigateur lorsque l’utilisateur fait défiler vers le bas de la page.
+* [[Contenu archivé]] - Fournit un avis « archivé » pour votre contenu archivé. L’avis apparaît au haut de la fenêtre du navigateur lorsque l’utilisateur fait défiler vers le bas de la page.
 * [[Calendrier d'événements (interface du calendrier)]] - Permet de produire de façon dynamique une interface de calendrier pour parcourir une liste d'événements 
 * [[Expiration de la session]] - Aide les propriétaires d'actifs Web à configurer leurs actifs avec une fonction « Expiration de la session ». 
 * [[Feuille de réponse]] - Permet aux utilisateurs de présenter leurs commentaires relativement à une page Web en particulier ou au site Web en général. 
