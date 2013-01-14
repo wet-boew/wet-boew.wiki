@@ -1,3 +1,6 @@
+== Use cases ==
+'''Please use the [[Use case template]] when adding new use cases for consideration.'''
+
 == Application sign-in/sign-out ==
 
 '''Research question(s):'''
