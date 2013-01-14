@@ -1,3 +1,5 @@
+<p align="right">''[[Modèle de cas d'utilisation | français]]''</p>
+
 == Name ==
 
 The name of the use case. The name should be based on the interaction described by the use case.
