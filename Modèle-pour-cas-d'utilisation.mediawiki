@@ -1,3 +1,5 @@
+<p align="right">''[[Use case template | English]]''</p>
+
 == Nom ==
 
 Le nom du cas d'utilisation. Le nom devrait se baser sur l'interaction décrite dans le cas d'utilisation.
