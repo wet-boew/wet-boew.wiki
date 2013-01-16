@@ -20,4 +20,7 @@ Starting dates for core working group testing of the WET v3.1 sub-projects.
 |-
 |January 2, 2013
 |WET theme
+|-
+|January 15, 2013
+|Responsive images
 |}
