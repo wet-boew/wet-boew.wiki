@@ -31,9 +31,9 @@ Providing WET for Java Web applications in this fashion provides the following m
 If you use Maven, this means that you can include WET as a Maven dependency simply by providing the appropriate dependency information in the <code><dependencies></code> section of your POM file, like so:
 <pre>
 <dependency>
-    <groupId>ca.gc.tbs-sct.wet-boew</groupId>
+    <groupId>com.github.wet-boew</groupId>
     <artifactId>wet-gcwu-intranet-theme-overlay</artifactId>
-    <version>3.0</version>
+    <version>3.0.3</version>
     <type>war</type>
     <scope>runtime</scope>
 </dependency>
@@ -54,7 +54,7 @@ What you probably want to do is "overlay" this dependency onto your project, hen
                 <configuration>
                     <overlays>
                         <overlay>
-                            <groupId>ca.gc.tbs-sct.wet-boew</groupId>
+                            <groupId>com.github.wet-boew</groupId>
                             <artifactId>wet-gcwu-intranet-theme-overlay</artifactId>
                             <targetPath>static/WET</targetPath>
                         </overlay>
