@@ -57,6 +57,7 @@ If you wish to [[Creating Documentation | create or edit the existing documentat
 * [[Promotional material]]
 
 ==History==
+* [[v3.0.4 release notes]]
 * [[v3.1.0 Beta 1 release notes]]
 * [[v3.0.3 release notes]]
 * [[v3.0.2 release notes]]
