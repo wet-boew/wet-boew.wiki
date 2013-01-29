@@ -1,7 +1,7 @@
 <p align="right">''[[Versions à télécharger | français]]''</p>
 
 == Version 3.1 ==
-
+<p>Development releases</p>
 {|
 ! Version
 ! Source code
@@ -25,7 +25,7 @@
 |}
 
 == Version 3.0 ==
-
+<p>Stable releases</p>
 {|
 ! Version
 ! Source code
