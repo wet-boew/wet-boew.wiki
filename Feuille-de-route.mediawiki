@@ -16,8 +16,11 @@
 |-
 |Termination du soutien pour IE7
 |-
-|Février 2013
+|rowspan="2"|2013-02-11
+|Lancement de v3.1 Bêta 2
+|-
 |Lancement de v3.0.5
+|-
 |}
 
 ==Jalons passés==
