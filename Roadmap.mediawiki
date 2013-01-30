@@ -16,7 +16,8 @@
 |-
 |End of support for IE7
 |-
-|February 2013
+|rowspan="2"|2013-02-11
+|v3.1.0 Beta 2 release
 |v3.0.5 release
 |}
 
