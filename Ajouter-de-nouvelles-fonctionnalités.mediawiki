@@ -1,3 +1,4 @@
+<p align="right">[[Add-New-Functionality | english]]</p>
 Needs Translation
 
 In order to add new functionality, such as a JQuery plugin, you will want to develop within the appropriate src folder and build the finished code with an ant script.
