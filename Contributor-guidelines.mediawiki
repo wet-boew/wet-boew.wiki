@@ -6,6 +6,7 @@
 
 ==Creating a Pull Request==
 * Pull requests are welcome. Please make sure your changes are to the latest code and limit the commit range to just the files you intended to change (to avoid conflicts).
+** To cut down on commit pollution in the main code base consider [http://git-scm.com/book/en/Git-Branching-Rebasing Rebasing] your commits before you create a pull request to the main branch
 * New components should be added in a feature-* branch (e.g., feature-lightbox) that is created off of the master branch.
 * Bug fixes and patches that apply to all versions should be submitted to the v3.0 branch.
 ** Licensing for all new components and supporting code must be compatible with the MIT license used by WET.
