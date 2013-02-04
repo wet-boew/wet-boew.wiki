@@ -144,6 +144,12 @@ It possible to overwrite all the default setting above by using the WET setting 
 * Use [https://github.com/duboisp/flot Flot project]
 * Use the full potential of the complex table technique
 
+===Experimental Working Example===
+* [http://wet-boew.github.com/flot/examples/datatable/categories-named-series.html Categories with named series]
+* [http://wet-boew.github.com/flot/examples/datatable/basic-usage.html Basic]
+* [http://wet-boew.github.com/flot/examples/datatable/categories.html Categories]
+* [http://wet-boew.github.com/flot/examples/datatable/annotating.html Annotating]
+
 ==Version History==
 * ''2012-09-17'' '''WET 3.0''': Current version
 * ''2012-03-14'' '''2.01''': Percentage calculation for the pie chart was fixed because sometime it does not equal to 100%
