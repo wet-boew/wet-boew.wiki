@@ -10,7 +10,7 @@
 * New components should be added in a feature-* branch (e.g., feature-lightbox) that is created off of the master branch.
 * Bug fixes and patches that apply to all versions should be submitted to the v3.0 branch.
 ** Licensing for all new components and supporting code must be compatible with the MIT license used by WET.
-** New plugins should use [https://github.com/wet-boew/wet-boew/blob/master/src/pluginTemplate.js pluginTemplate.js] as the basis for the JavaScript code.
+** New plugins should use [https://raw.github.com/wiki/wet-boew/wet-boew/pluginTemplate.js pluginTemplate.js] as the basis for the JavaScript code.
 ** Include the WET terms and conditions comment block in all text-based source files that fall under Crown Copyright.
 * [http://validator.w3.org/nu/ Validate your HTML markup]. Markup should be well-formed HTML5. 
 ** To test for well-formed markup, validate with an XHTML5 preset and a checkmark next to "Be lax about HTTP Content-Type". 

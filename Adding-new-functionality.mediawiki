@@ -35,7 +35,7 @@ PE.progress(params);
 </pre>
 
 ===Creating plugins===
-To create a new plugin navigate to **src/js/workers** and add your code in a separate .js file.  Make sure to follow the coding conventions used in the other jQuery plugins so your code will properly compile during the build process.  You can view the sample template [https://raw.github.com/wiki/wet-boew/wet-boew/pluginTemplate.js pluginTemplate.js].  Fortunately, there is already an ant script which will build our plugin.  All you have to do is worry about the plugin file.
+To create a new plugin navigate to **src/js/workers** and add your code in a separate .js file.  Make sure to follow the coding conventions used in the other jQuery plugins so your code will properly compile during the build process.  You can view the sample template [https://raw.github.com/wiki/wet-boew/wet-boew/pluginTemplate.js pluginTemplate.js here].  Fortunately, there is already an ant script which will build our plugin.  All you have to do is worry about the plugin file.
 
 You will need to always follow these conventions when creating a jQuery plugin:
 
