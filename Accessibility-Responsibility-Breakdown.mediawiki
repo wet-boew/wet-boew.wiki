@@ -6,7 +6,6 @@ __TOC__
 
 ==Overview==
 '''Project Lead:''' Denis Boudreau ([[@dboudreau | https://github.com/dboudreau]])
-* multi-line/paragraph description.
 
 ===Benefits===
 * Helps to identify the accessibility responsibilities for each role in the Web production chain
