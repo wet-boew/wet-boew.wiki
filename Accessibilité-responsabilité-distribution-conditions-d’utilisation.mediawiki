@@ -1,4 +1,4 @@
-<p align="right">[[Accessibility Responsibility Breakdown Terms and Conditions of Use | english]]</p>
+<p align="right">''[[Accessibility Responsibility Breakdown Terms and Conditions of Use | english]]''</p>
 À moins d’avis contraire, le code source du programme informatique pour la distribution des responsabilités en lien avec l’accessibilité est protégé par des droits d’auteurs, Coopérative 
 
 AccessibilitéWeb, et est distribué en vertu de la licence MIT. 
