@@ -5,7 +5,7 @@
 * Les demandes de retrait sont les bienvenues. Assurez-vous d'apporter les changements dans la dernière version du code et de limiter le champ de validation (commit range) seulement aux fichiers que vous aviez l’intention de modifier (pour éviter les conflits).
 * Les nouvelles composantes devraient être ajoutées dans un branchement de type feature-* (p. ex., feature-lightbox). 
 ** Les licences de toutes les nouvelles composantes et du code afférent doivent être compatibles avec la licence MIT utilisée par la Boîte à outils de l’expérience Web (BOEW).
-** Les nouveaux modules d’extension devraient se servir de [https://github.com/wet-boew/wet-boew/blob/master/src/pluginTemplate.js pluginTemplate.js] comme base pour le code JavaScript.
+** Les nouveaux modules d’extension devraient se servir de [https://raw.github.com/wiki/wet-boew/wet-boew/pluginTemplate.js pluginTemplate.js] comme base pour le code JavaScript.
 ** Inclure le bloc de texte sur les conditions d’utilisation de la BOEW dans tous les fichiers sources textuels soumis aux droits d’auteur de la Couronne.
 * [http://validator.w3.org/nu/ Valider votre balisage HTML]. Le balisage devrait être en HTML5 bien formé. 
 ** Pour vérifier si le balisage est bien formé, valider à l’aide d’un préréglage XHTML5 et cocher la case «&#160;Be lax about HTTP Content-Type&#160;». 
@@ -82,7 +82,7 @@ PE.progress(params);
 </pre>
 
 ====Creating plugins====
-To create a new plugin navigate to **src/js/workers** and add your code in a separate .js file.  Make sure to follow the coding conventions used in the other jQuery plugins so your code will properly compile during the build process.  You can view a sample template on the root called **pluginTemplate.js**.  Fortunately, there is already an ant script which will build our plugin.  All you have to do is worry about the plugin file.
+To create a new plugin navigate to **src/js/workers** and add your code in a separate .js file.  Make sure to follow the coding conventions used in the other jQuery plugins so your code will properly compile during the build process.  You can view the sample template [https://raw.github.com/wiki/wet-boew/wet-boew/pluginTemplate.js pluginTemplate.js here].  Fortunately, there is already an ant script which will build our plugin.  All you have to do is worry about the plugin file.
 
 You will need to always follow these conventions when creating a jQuery plugin:
 
