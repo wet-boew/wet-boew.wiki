@@ -15,7 +15,7 @@ The archiving approach helps users identify Web pages that have been archived on
 ===Benefits===
 * This approach has been usability tested with users. 
 * Complies to Section 6.1.5 of the Standard on Web Usability.
-* Helps users identify identify that content is archived when coming to the site from a search engine by including the the word '''"ARCHIVED"''' in the page title (the '''h1''' and '''&lt;title&gt;''' elements); 
+* Helps users identify identify that content is archived when coming to the site from a search engine by including the the word '''"ARCHIVED"''' in the page title (the <code><h1></code> and <code><title></code> elements); 
 * Broader use of this pattern across the Government of Canada will allow users to learn to identify archived content on any Government of Canada site. 
 * Provides a link to the content that replaces this content, if there is any.
 * Helps users identify identify that content is archived when they arrive at an anchored link and not at the top of the page by including a progressive enhancement that indicates that the Web page is archived when the user scrolls the page. 
@@ -24,9 +24,9 @@ The archiving approach helps users identify Web pages that have been archived on
 This approach is mandatory for Government of Canada Web pages that have been archived online. 
 
 A Web page can be archived online if it is:
-** maintained for reference, research or recordkeeping purposes; 
-** will not be altered or updated after the date of archiving; and 
-**stored in a digital repository. 
+* maintained for reference, research or record keeping purposes; 
+* will not be altered or updated after the date of archiving; and 
+*stored in a digital repository. 
 
 Examples include; a new policy that has replaced an old policy, older versions of reports, events that have happened in the past (such as conferences).
 
@@ -65,9 +65,7 @@ For archived non-HTML pages, (e.g. PDFs), include the following:
 ** "ARCHIVED" in the title; and, 
 ** ARCHIVED in the link. 
 
-==Examples==
-* [http://wet-boew.github.com/wet-boew/demos/archived/archived-eng.html English example]
-* [http://wet-boew.github.com/wet-boew/demos/archived/archived-fra.html French example]
+[http://wet-boew.github.com/wet-boew/demos/archived/archived-eng.html Example]
 
 ==Development==
 The code for archiving content is located in several places within the '''source''' folder of WET:
@@ -84,5 +82,5 @@ The code for archiving content is located in several places within the '''source
 * [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/archived.scss Archived.scss] 
 
 ==Related documentation==
-* [[GC-Web-Usability-theme | GC Web Usability theme]]
+* [[GC Web Usability theme]]
 
