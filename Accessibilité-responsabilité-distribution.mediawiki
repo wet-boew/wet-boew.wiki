@@ -2,8 +2,8 @@
 
 Ce composant présente une répartition des responsabilités en matière d'accessibilité à chaque étape de la chaîne de production Web en conformité avec WCAG 2.0.
 
-== Vue d’ensemble ==
-'''Chef du projet&#160;:''' Denis Boudreau ([[@dboudreau | https://github.com/dboudreau]])
+== Aperçu ==
+'''Responsable du projet : ''' Denis Boudreau ([[@dboudreau | https://github.com/dboudreau]])
 
 === Avantages ===
 * Prestation aux utilisateurs d’une façon commune de présenter des commentaires 
