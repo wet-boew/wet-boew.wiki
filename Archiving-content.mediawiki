@@ -38,7 +38,7 @@ Examples include; a new policy that has replaced an old policy, older versions o
 ==Implementation==
 
 ===HTML pages===
-# Prepend '''"ARCHIVED - " / "ARCHIVÉE -"''' to the page title and the content area h1 element.
+# Prepend '''"ARCHIVED - " / "ARCHIVÉE -"''' to the page title and the content area <code><h1></code> element.
 # Add the following code right after the content area h1 element (correcting the image path and grids classes as needed and replacing the opening message with text that is more relevant to the archived page):
 
 '''English pages:'''
