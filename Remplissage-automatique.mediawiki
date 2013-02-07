@@ -1,4 +1,4 @@
-<p align="right">''[[Auto complete for text input fields (input list + datalist polyfill) | english]]''</p>
+<p align="right">''[[Auto Complete | english]]''</p>
 
 ==Overview==
 '''Chef du projet :''' Eric Poirier ([[@ericpoirier | https://github.com/ericpoirier]])
