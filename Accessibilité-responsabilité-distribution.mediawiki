@@ -19,7 +19,7 @@ Ce composant présente une répartition des responsabilités en matière d'acces
 Migrer les dossiers *.html selon la présentation et le format du site Web. 
 
 ==Élaboration==
-La distribution des responsabilités pour l’accessibilité dépend de [http://accessibiliteweb.com/fr/accessibilite/repartitions/wcag-2-0.html articles de la Coopérative Accessibilité Web] ([https://github.com/wet-boew/wet-boew/wiki/R%C3%A9partition-des-responsabilit%C3%A9s-d%27accessibilit%C3%A9---Bo%C3%AEte-%C3%A0-outils-de-l%27exp%C3%A9rience-Web-(BOEW)---Conditions-r%C3%A9gissant-l%27utilisation Licence MIT])
+La distribution des responsabilités pour l’accessibilité dépend de [http://accessibiliteweb.com/fr/accessibilite/repartitions/wcag-2-0.html articles de la Coopérative AccessibilitéWeb] ([https://github.com/wet-boew/wet-boew/wiki/R%C3%A9partition-des-responsabilit%C3%A9s-d%27accessibilit%C3%A9---Bo%C3%AEte-%C3%A0-outils-de-l%27exp%C3%A9rience-Web-(BOEW)---Conditions-r%C3%A9gissant-l%27utilisation Licence MIT])
 
 ===Enjeux connus===
 * Certaines chaînes de production Web peuvent utiliser des terminologies différentes 
