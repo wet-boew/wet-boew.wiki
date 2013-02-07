@@ -6,22 +6,21 @@ Ce composant présente une répartition des responsabilités en matière d'acces
 '''Responsable du projet : ''' Denis Boudreau ([[@dboudreau | https://github.com/dboudreau]])
 
 === Avantages ===
-* Prestation aux utilisateurs d’une façon commune de présenter des commentaires 
-* Facilitation de la présentation de commentaires utiles provenant des utilisateurs 
-* Masquage des champs que les utilisateurs ne doivent pas remplir 
-* Conformes à WCAG 2.0 AA
-* Recours aux WAI-ARIA pour accroître l’accessibilité
-* Approche d'amélioration progressive
+* Permet d’établir les responsabilités liées à chacun des rôles de la chaîne de production Web 
+* Présente une interface basée sur des onglets pour trouver rapidement le rôle pertinent de la chaîne de production Web 
+* Respecte WCAG 2.0 AA 
+* Repose sur WAI-ARIA pour améliorer l’accessibilité 
+* Approche d’améliorations progressives 
 
 ===Utilisation recommandée===
-* Feuille de réponse commune et accessible partout dans le site Web 
+* Établir les responsabilités en lien avec l’accessibilité pour chacun des éléments de la chaîne de production Web
 
 ==Mise en œuvre==
-Faites passer les fichiers .html vers la présentation et la conception du site Web.
+Migrer les dossiers *.html selon la présentation et le format du site Web. 
 
-==Développement==
-La répartition des responsabilités d'accessibilité est dépendent sur les [http://accessibiliteweb.com/fr/accessibilite/repartitions/wcag-2-0.html articles de la Coopérative AccessibilitéWeb] ([https://github.com/wet-boew/wet-boew/wiki/R%C3%A9partition-des-responsabilit%C3%A9s-d%27accessibilit%C3%A9---Bo%C3%AEte-%C3%A0-outils-de-l%27exp%C3%A9rience-Web-(BOEW)---Conditions-r%C3%A9gissant-l%27utilisation Licence MIT])
+==Élaboration==
+La distribution des responsabilités pour l’accessibilité dépend de [http://accessibiliteweb.com/fr/accessibilite/repartitions/wcag-2-0.html articles de la Coopérative AccessibilitéWeb] ([https://github.com/wet-boew/wet-boew/wiki/R%C3%A9partition-des-responsabilit%C3%A9s-d%27accessibilit%C3%A9---Bo%C3%AEte-%C3%A0-outils-de-l%27exp%C3%A9rience-Web-(BOEW)---Conditions-r%C3%A9gissant-l%27utilisation Licence MIT])
 
-===Problèmes connus===
-* Certaines chaînes de production Web pourraient utiliser une terminologie différente.
-* Certaines chaînes de production Web pourraient répartir les rôles et responsabilités différemment.
+===Enjeux connus===
+* Certaines chaînes de production Web peuvent utiliser des terminologies différentes 
+* Certaines chaînes de production Web peuvent diviser les rôles et les responsabilités de différentes façons 
