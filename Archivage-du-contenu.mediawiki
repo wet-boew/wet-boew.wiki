@@ -1,11 +1,10 @@
 <p align="right">''[[ Archiving content | english]]''</p>
+La Norme sur la facilité d’emploi du Web nécessite un avis de contenu archivé pour clairement aviser les utilisateurs que la page a été archivée sur le Web.   
 
 __TOC__
 
 ==Aperçu==
 '''Responsable du projet : '''Stephane Berube ([[@berubs | https://github.com/pjackson28]])
-
-La Norme sur la facilité d’emploi du Web nécessite un avis de contenu archivé pour clairement aviser les utilisateurs que la page a été archivée sur le Web.   
 
 ===Description===
 L’approche d’archivage permet aux utilisateurs d’identifier les pages Web qui ont été archivées en ligne.
