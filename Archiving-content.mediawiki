@@ -1,11 +1,11 @@
 <p align="right">''[[Archivage du contenu | français]]''</p>
 
+The Standard on Web Usability requires an archived content notice to clearly inform users that the Web page has been archived on the Web. 
+
 __TOC__
 
 ==Overview==
 '''Project lead:''' Stephane Berube ([[@berubs | https://github.com/pjackson28]])
-
-The Standard on Web Usability requires an archived content notice to clearly inform users that the Web page has been archived on the Web.
 
 ===Description===
 The archiving approach helps users identify Web pages that have been archived online. 
