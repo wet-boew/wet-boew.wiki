@@ -54,7 +54,7 @@ If the "autoproxy" flag doesn't work, you should try manually setting your proxy
 
 ===Manually download through the browser===
 * If issues are still encountered, you may manually download the required files to their expected location before running Ant. Note that the below versions may change, you may verify the versions required in https://github.com/wet-boew/wet-boew/blob/master/build/build-tasks.properties
-1. Download http://jruby.org.s3.amazonaws.com/downloads/1.6.7.2/jruby-complete-1.6.7.2.jar to build/lib
+1. Download http://jruby.org.s3.amazonaws.com/downloads/1.7.2/jruby-complete-1.7.2.jar to build/lib
 
 2. Create the folder build/lib/jruby-compiled and copy the gems inside
 ** Sass - http://production.cf.rubygems.org/gems/sass-3.2.5.gem
