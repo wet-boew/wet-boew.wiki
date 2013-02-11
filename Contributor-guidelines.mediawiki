@@ -1,5 +1,5 @@
 <p align="right">[[Lignes directrices pour les contributeurs | français]]</p>
-==Filing a bug==
+==Filing a bug or an Issue==
 * What version of WET is affected experienced in (v3.0.0, v3.0.1, etc)? If it is not the latest stable version, does to the [[Roadmap#wiki-Past_milestones | latest]] resolve the issue?
 * What browser was the bug found in? (IE8, FireFox 18, Chrome 24, or a combination of browsers)
 * A link to a page that can be used to reproduce the issue (demo or public URL). If a public page cannot be provided, a picture should be attached showing the issue (use GitHub's [[issue attachment feature | https://github.com/blog/1347-issue-attachments]])
