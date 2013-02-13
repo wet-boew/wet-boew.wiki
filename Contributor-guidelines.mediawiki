@@ -19,7 +19,7 @@ Should be added in a feature-* branch (e.g., feature-lightbox) that is created o
 * Include the WET terms and conditions comment block in all text-based source files that fall under Crown Copyright.
 ===Bug fixes and patches that apply to all versions===
 Should be submitted to the v3.0 branch.
-* Create the a fresh branch off master by using:
+* Create the a fresh branch off v3.0 by using:
 ** git fetch upstream
 ** git checkout upstream/v3.0
 ** git checkout -b my-patch-description
