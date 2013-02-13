@@ -1,7 +1,7 @@
 <p align="right">''[[Downloads | english]]''</p>
 
 == Version 3.1 ==
-
+<p>En développement</p>
 {|
 ! Version
 ! Code source
@@ -25,17 +25,12 @@
 |}
 
 == Version 3.0 ==
-
+<p>Version stable</p>
 {|
 ! Version
 ! Code source
 ! Fichiers de production
 ! Notes d'utilisation
-|-
-|Dernières modifications
-|[https://github.com/wet-boew/wet-boew/archive/v3.0.zip Télécharger]
-|[https://github.com/wet-boew/wet-boew/archive/v3.0-dist.zip Télécharger]
-|
 |-
 |v3.0.4
 |[https://github.com/wet-boew/wet-boew/archive/v3.0.4-release-src.zip Télécharger]
@@ -61,4 +56,13 @@
 |[https://github.com/wet-boew/wet-boew/archive/v3.0.0-release.zip Télécharger]
 |[https://github.com/wet-boew/wet-boew/archive/v3.0.0-release.zip Télécharger]
 |[[v3.0 release notes | Notes d'utilisation]]
+|}
+
+<p>En développement</p>
+{|
+! Code source
+! Fichiers précompilés
+|-
+|[https://github.com/wet-boew/wet-boew/archive/v3.0.zip Télécharger]
+|[https://github.com/wet-boew/wet-boew/archive/v3.0-dist.zip Télécharger]
 |}
