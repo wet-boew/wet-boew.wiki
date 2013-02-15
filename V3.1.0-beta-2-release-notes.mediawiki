@@ -13,7 +13,7 @@
 ** [https://github.com/berubs @berubs]: 11 commits
 ** [https://github.com/duboisp @duboisp]: 11 commits
 ** [https://github.com/EricDunsworth @EricDunsworth]: 10 commits
-** unknown: 8 commit
+** unknown: 8 commits
 ** [https://github.com/jeresiv @jeresiv]: 5 commits
 ** [https://github.com/vu-nguyen @vu-nguyen]: 2 commits
 ** [https://github.com/MaddyDaigle @MaddyDaigle]: 1 commit
