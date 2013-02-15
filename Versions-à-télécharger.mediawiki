@@ -15,7 +15,7 @@
 |-
 |v3.1.0 Bêta 2
 |[https://github.com/wet-boew/wet-boew/archive/v3.1.0-b2-src.zip Télécharger]
-|
+|[https://github.com/wet-boew/wet-boew/archive/v3.1.0-b2-dist.zip Télécharger]
 |
 |-
 |v3.1.0 Bêta 1
