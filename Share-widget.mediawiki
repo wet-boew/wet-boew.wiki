@@ -28,9 +28,9 @@ Having a share widget on your site enables users to quickly share content with t
 
 Pinterest is not in the list of sites that come with the jQuery bookmark plugin but it provides a way to add your own.
 
-In order to add Pintrest using the share widget, use the following line in your settings.js:
+In order to add Pintrest using the share widget, use the following line in your settings.js located in the:
 
-$.bookmark.addSite('example', 'Example', 'img/example.png', 'en', 'other', 'http://www.example.net/?url={u}&title={t}'); 
+'''$.bookmark.addSite('example', 'Example', 'img/example.png', 'en', 'other', 'http://www.example.net/?url={u}&title={t}'); '''
 
 ===Configuration options===
 
