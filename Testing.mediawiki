@@ -19,4 +19,9 @@
 | [[Mega menu submenu highlights (testing)]]
 | Mega menu
 | Open
+|-
+| [[Archived Web page colour (testing)]]
+| Archived Web page template
+| Open
+
 |}
