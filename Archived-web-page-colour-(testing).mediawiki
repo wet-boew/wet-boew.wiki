@@ -1,0 +1,26 @@
+== Archived Web page colour ==
+
+'''Scope:''' Determine what colour to use for the archived Web page template.
+
+'''Related issues:'''
+* [https://github.com/wet-boew/wet-boew/issues/1142 #1142 Archived page needs updating]
+
+'''Tasks:'''
+{|
+|-
+! Name
+! Description
+! Assigned to
+! Status
+|-
+| Test plan
+| Develop test plan.
+| 
+| Not started
+|}
+
+'''Materials:''' N/A.
+
+'''Test plan:''' [[Archived Web page colour test plan]]
+
+'''Test results:''' [[Archived Web page colour test results]]
