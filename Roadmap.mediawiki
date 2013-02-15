@@ -9,23 +9,24 @@
 |End of support for IE8
 |-
 |September 2013
-|v3.2 release
+|v4.0 release
 |-
 |rowspan="2"|March 2013
 |v3.1 release
 |-
 |End of support for IE7
-|-
-|rowspan="2"|2013-02-11
-|v3.1.0 Beta 2 release
-|-
-|v3.0.5 release
 |}
 
 ==Past milestones==
 {|
 ! Date
 ! Milestone
+|-
+|rowspan="2"|2013-02-15
+|[[v3.1.0 Beta 2 release notes|v3.1.0 Beta 2 released]]
+|-
+|2013-02-15
+|[[v3.0.5 release notes|v3.0.5 released]]
 |-
 |2013-01-24
 |[[v3.0.4 release notes|v3.0.4 released]]
