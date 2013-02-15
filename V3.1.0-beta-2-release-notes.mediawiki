@@ -2,6 +2,21 @@
 * '''Downloads'''
 ** [https://github.com/wet-boew/wet-boew/archive/v3.1.0-b2-src.zip Source code] ('''Git tag:''' v3.1.0-b2-src)
 ** [https://github.com/wet-boew/wet-boew/archive/v3.1.0-b2-dist.zip Production files] ('''Git tag:''' v3.1.0-b2-dist)
-* '''Number of commits:'''
+* '''Number of commits:''' 1014
+** [https://github.com/pjackson28 @pjackson28]: 463 commits
+** [https://github.com/nschonni @nschonni]: 261 commits
+** [https://github.com/LaurentGoderre @LaurentGoderre]: 141 commits
+** [https://github.com/patheard @patheard]: 32 commits
+** [https://github.com/cfarquharson @cfarquharson]: 31 commits
+** [https://github.com/atlantiswebconsulting @atlantiswebconsulting]: 22 commits
+** [https://github.com/CalvinRodo @CalvinRodo]: 15 commits
+** [https://github.com/berubs @berubs]: 11 commits
+** [https://github.com/duboisp @duboisp]: 11 commits
+** [https://github.com/EricDunsworth @EricDunsworth]: 10 commits
+** unknown: 8 commit
+** [https://github.com/jeresiv @jeresiv]: 5 commits
+** [https://github.com/vu-nguyen @vu-nguyen]: 2 commits
+** [https://github.com/MaddyDaigle @MaddyDaigle]: 1 commit
+** [https://github.com/gazzzou @gazzzou]: 1 commit
 
 ==Changes from v3.1.0-b1 to v3.1.0-b2==
