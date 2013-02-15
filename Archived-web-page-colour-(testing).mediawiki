@@ -19,7 +19,11 @@
 | Not started
 |}
 
-'''Materials:''' N/A.
+'''Materials:'''
+
+'''''Research:'''''
+* [http://simple.wikipedia.org/wiki/Warning_colouration Warning colours in nature]
+* [http://www.metoffice.gov.uk/weather/uk/guide/colour_warnings.html MET Office weather warning colours]
 
 '''Test plan:''' [[Archived Web page colour test plan]]
 
