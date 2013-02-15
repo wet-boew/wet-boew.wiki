@@ -30,7 +30,7 @@ Pinterest is not in the list of sites that come with the jQuery bookmark plugin 
 
 In order to add Pintrest using the share widget, use the following line in your settings.js located in the:
 
-'''$.bookmark.addSite('example', 'Example', 'img/example.png', 'en', 'other', 'http://www.example.net/?url={u}&title={t}'); '''
+<pre>$.bookmark.addSite('example', 'Example', 'img/example.png', 'en', 'other', 'http://www.example.net/?url={u}&title={t}'); </pre>
 
 ===Configuration options===
 
