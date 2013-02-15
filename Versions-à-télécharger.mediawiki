@@ -1,0 +1,68 @@
+<p align="right">''[[Downloads | english]]''</p>
+
+== Version 3.1 ==
+<p>En développement</p>
+{|
+! Version
+! Code source
+! Fichiers de production
+! Notes d'utilisation
+|-
+|Dernières modifications
+|[https://github.com/wet-boew/wet-boew/archive/master.zip Télécharger]
+|[https://github.com/wet-boew/wet-boew/archive/master-dist.zip Télécharger]
+|
+|-
+|v3.1.0 Bêta 1
+|[https://github.com/wet-boew/wet-boew/archive/v3.1.0-b1-src.zip Télécharger]
+|[https://github.com/wet-boew/wet-boew/archive/v3.1.0-b1-dist.zip Télécharger]
+|[[v3.1.0 Beta 1 release notes | Notes d'utilisation]]
+|-
+|v3.1.0 Alpha 1
+|[https://github.com/wet-boew/wet-boew/archive/v3.1.0-a1.zip Télécharger]
+|
+|[[v3.1.0 Alpha 1 release notes| Notes d'utilisation]]
+|}
+
+== Version 3.0 ==
+<p>Version stable</p>
+{|
+! Version
+! Code source
+! Fichiers de production
+! Notes d'utilisation
+|-
+|v3.0.4
+|[https://github.com/wet-boew/wet-boew/archive/v3.0.4-release-src.zip Télécharger]
+|[https://github.com/wet-boew/wet-boew/archive/v3.0.4-release-dist.zip Télécharger]
+|[[v3.0.4 release notes | Notes d'utilisation]]
+|-
+|v3.0.3
+|[https://github.com/wet-boew/wet-boew/archive/v3.0.3-release-src.zip Télécharger]
+|[https://github.com/wet-boew/wet-boew/archive/v3.0.3-release-dist.zip Télécharger]
+|[[v3.0.3 release notes | Notes d'utilisation]]
+|-
+|v3.0.2
+|[https://github.com/wet-boew/wet-boew/archive/v3.0.2-release.zip Télécharger]
+|[https://github.com/wet-boew/wet-boew/archive/v3.0.2-release.zip Télécharger]
+|[[v3.0.2 release notes | Notes d'utilisation]]
+|-
+|v3.0.1
+|[https://github.com/wet-boew/wet-boew/archive/v3.0.1-release.zip Télécharger]
+|[https://github.com/wet-boew/wet-boew/archive/v3.0.1-release.zip Télécharger]
+|[[v3.0.1 release notes | Notes d'utilisation]]
+|-
+|v3.0.0
+|[https://github.com/wet-boew/wet-boew/archive/v3.0.0-release.zip Télécharger]
+|[https://github.com/wet-boew/wet-boew/archive/v3.0.0-release.zip Télécharger]
+|[[v3.0 release notes | Notes d'utilisation]]
+|}
+
+<p>En développement</p>
+{|
+! Code source
+! Fichiers précompilés
+|-
+|[https://github.com/wet-boew/wet-boew/archive/v3.0.zip Télécharger]
+|[https://github.com/wet-boew/wet-boew/archive/v3.0-dist.zip Télécharger]
+|}
