@@ -9,7 +9,7 @@
 |Termination du soutien pour IE8
 |-
 |Septembre 2013
-|Lancement de v3.2
+|Lancement de v4.0
 |-
 |rowspan="2"|Mars 2013
 |Lancement de v3.1
