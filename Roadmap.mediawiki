@@ -20,14 +20,14 @@
 |-
 |v3.1.5 release
 |-
-|v3.0.9 release
+|v3.0.11 release
 |-
 |rowspan="3"|July 2013
 |v4.0.0 Beta
 |-
 |v3.1.4 release
 |-
-|v3.0.9 release
+|v3.0.10 release
 |-
 |rowspan="2"|June 2013
 |v3.1.3 release
