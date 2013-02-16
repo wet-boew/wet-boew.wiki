@@ -21,7 +21,7 @@
 |v3.0.9 release
 |-
 |rowspan="3"|July 2013
-|v4.0.0 Beta release
+|v4.0.0 Beta
 |-
 |v3.1.4 release
 |-
