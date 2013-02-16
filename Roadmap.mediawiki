@@ -3,7 +3,7 @@
 ==Future milestones==
 {|
 ! Date (estimated)
-! Milestone
+! Milestones
 |-
 |Fall 2013
 |End of support for IE8
@@ -55,7 +55,7 @@
 ==Past milestones==
 {|
 ! Date
-! Milestone
+! Milestones
 |-
 |rowspan="2"|2013-02-15
 |[[v3.1.0 Beta 2 release notes|v3.1.0 Beta 2 released]]
