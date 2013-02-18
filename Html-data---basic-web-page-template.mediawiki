@@ -1,0 +1,34 @@
+HTML data markup for the basic Web page template in RDFa lite 1.1.
+
+== Specify the vocabulary and identify the basic Web page template as type "WebPage" ==
+<code><body vocab="http://schema.org/" typeof="WebPage"></code>
+
+== Identify the breadcrumb ==
+<code><div id="gcwu-bc" property="breadcrumb"></code>
+
+== Identify main content of page ==
+<code><div id="wb-main" property="mainContentOfPage"></code>
+
+== Identify date modified ==
+<code><div id="gcwu-date-mod" property="dateModified"></code>
+
+== Identify the header ==
+<code><div id="wb-head" typeof="WPHeader"></code>
+
+== Identify the footer ==
+<code><div id="wb-foot" typeof="WPFooter"></code>
+
+== Identify the GC navigation bar ==
+<code><div id="gcwu-gcnb" typeof="SiteNavigationElement"></code>
+
+== Identify the primary site navigation ==
+<code><div id="gcwu-psnb" typeof="SiteNavigationElement"></code>
+
+== Identify the secondary site navigation ==
+<code><div id="gcwu-wb-sec" typeof="SiteNavigationElement"></code>
+
+== Identify the site footer navigation ==
+<code><div id="gcwu-sft" typeof="SiteNavigationElement"></code>
+
+== Identify the GC footer navigation ==
+<code><div id="gcwu-gcft" typeof="SiteNavigationElement"></code>
