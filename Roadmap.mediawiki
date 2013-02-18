@@ -6,7 +6,7 @@
 ! Milestones
 |-
 |rowspan="4"|Fall/Winter 2013
-|v4.0 release
+|v4.0.0 release
 |-
 |v3.1.x release
 |-
