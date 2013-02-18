@@ -51,6 +51,7 @@ Past events related to WET are listed here with links to more information where 
 * [[Sub project testing schedule (v3.1)]] These components need to be tested. Any takers?
 * [[Job Descriptions]] What are the skills and roles needed to produce usable, accessible websites? Add a sample public sector job description or help write one.
 * [[Testing]] Repository of on-going and planned testing efforts.
+*[[HTML data - Basic Web page template]]
 
 ===Past projects===
 * [[Sub project testing schedule (v3.0)]]
