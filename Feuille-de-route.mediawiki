@@ -10,27 +10,23 @@
 |-
 |rowspan="3"|Septembre 2013
 |Lancement de v4.0
+
 |-
-|Lancement de v3.1.6
+|rowspan="4"|Automne/hiver 2013
+|Lancement de v4.0.0
 |-
-|Termination du soutien pour v3.0.x
+|Lancement de v3.1.x
 |-
-|rowspan="3"|Août 2013
-|Lancement de v4.0 (Bêta)
+|Fin du soutien pour v3.0.x
 |-
-|Lancement de v3.1.5
+|Fin du soutien pour IE7
 |-
-|Lancement de v3.0.11
+|rowspan="3"|Été/automne 2013
+|Lancement de v4.0.0 Bêta
 |-
-|rowspan="2"|Juillet 2013
-|Lancement de v3.1.4
+|Lancement de v3.1.x
 |-
-|Lancement de v3.0.10
-|-
-|rowspan="2"|Juin 2013
-|Lancement de v3.1.3
-|-
-|Lancement de v3.0.9
+|Lancement de v3.0.x
 |-
 |rowspan="2"|Mai 2013
 |Lancement de v3.1.2
@@ -47,7 +43,7 @@
 |-
 |Lancement de v3.0.6
 |-
-|Termination du soutien pour IE7
+|Fin du soutien pour IE7
 |}
 
 ==Jalons passés==
