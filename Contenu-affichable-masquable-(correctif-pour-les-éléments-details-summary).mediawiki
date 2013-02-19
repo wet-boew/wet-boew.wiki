@@ -1,4 +1,4 @@
-<p align="right">''[[Expandable collapsible content (details summary polyfill) | english]]''</p>
+<p align="right">''[[Expandable Collapsible Content | english]]''</p>
 
 ==Vue d'ensemble==
 '''Chef du projet :''' Alexander Canas ([[@canasa| https://github.com/canasa]])
