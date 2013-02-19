@@ -1,4 +1,4 @@
-<p align="right">''[[ Form validation | english]]''</p>
+<p align="right">''[[ SSI Variant | english]]''</p>
 
 Ce composant adapte la BOEW pour le SSI.
 
