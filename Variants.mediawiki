@@ -7,7 +7,7 @@ These are the various variants of WET.
 * [[Java & Maven Variant]]
 * [[PHP Variant]]
 * [[SSI Variant]]
-* [[Wordpress Variant]]
+* [[WordPress Variant]]
 
 ==Variants in development==
 * [https://github.com/wet-boew/wet-boew-dotnet .NET Variant]
