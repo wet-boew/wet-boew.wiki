@@ -1,4 +1,4 @@
-<p align="right">''[[ PHP variant | english]]''</p>
+<p align="right">''[[ PHP Variant | english]]''</p>
 
 Cette composante adapte la BOEW pour le PHP.
 
