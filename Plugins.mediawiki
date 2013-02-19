@@ -25,7 +25,7 @@ All plugins related to WET are available below.
 * [[Tabbed Interface | Tabbed Interface]] - Dynamically transforms multiple sections of content into a tabbed interface. 
 * [[Text Highlighting]] - Automatically highlights certain words on a Web page. The words to highlight can be set through the query string.
 * [[Web Feeds | Web Feeds]] - Aggregates and displays entries from one or more web feeds.
-* [[Zebra Striping | Zebra striping]] - Adds alternating highlights to rows in lists or tables.
+* [[Zebra Striping | Zebra Striping]] - Adds alternating highlights to rows in lists or tables.
 
 ===Plugins in Development===
 * [[Filterable Content]] - Coming in WET 3.1
