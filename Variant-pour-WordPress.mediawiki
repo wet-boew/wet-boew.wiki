@@ -1,4 +1,4 @@
-<p align="right">''[[ WordPress variant | english]]''</p>
+<p align="right">''[[ WordPress Variant | english]]''</p>
 
 Ce composant adapte la BOEW pour WorPress.
 
