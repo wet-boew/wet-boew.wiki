@@ -1,4 +1,4 @@
-<p align="right">''[[ Slider control (input type=‘range’ polyfill) | english]]''</p>
+<p align="right">''[[ Slider Control | english]]''</p>
 
 ==Contexte==
 '''Chef de projet :''' Serge Bédard([[@sbed| https://github.com/sbed]])
