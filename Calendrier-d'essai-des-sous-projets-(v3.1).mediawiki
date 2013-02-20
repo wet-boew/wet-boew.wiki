@@ -24,8 +24,10 @@ Dates de début pour les examens des sous-projets de la BOEW v3.1 par des pairs 
 |15 janvier, 2013
 |Images sensibles
 |-
-|rowspan="2"|19 février, 2013
+|rowspan="3"|19 février, 2013
 |Mise à jour de la conception mobile (y compris la conception de tablette)
 |-
 |Amélioration des tables
+|-
+|Affichage de droit à gauche
 |}
