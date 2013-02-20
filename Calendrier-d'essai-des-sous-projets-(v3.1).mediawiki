@@ -13,6 +13,11 @@ Dates de début pour les examens des sous-projets de la BOEW v3.1 par des pairs 
 |-
 |Mémoire persistente (correctif pour localStorage, Web Storage (HTML5)) (nouvelle démo pour un composant de v3.0)
 |-
+|rowspan="2"|19 février, 2013
+|Mise à jour de la conception mobile (y compris la conception de tablette)
+|-
+|Amélioration des tables
+|-
 |rowspan="2"|18 octobre, 2012
 |&#171;&#160;HTML table validator&#160;&#187; (Outils optimaux de contenu)
 |-
