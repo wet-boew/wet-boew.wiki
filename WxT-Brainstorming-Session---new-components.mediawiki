@@ -21,14 +21,22 @@
 |Slideout ? Dialog ? How the interface would look like in a usability/accessibility point of view ?
 |-
 |4
-|
-|
+|Accessible popups
+|Often have requirement to provide supplementary information (e.g. definition, logins, annotations, guidance). This is a very common requirement that has been challenging in the past but HTML5 and CSS3 make possible accessible solutions.
 |-
-|5
-|
-|
+|5 
+|Alternate format presentation
+|A consistent way to present alternate formats (PDF, ePub, DAISY, etc.) and related help links within publication contexts, e.g. as a standard right side content container.
 |-
-|6
-|
-|
+|6 
+| Standardized, semantically smart backmatter presentation for publications
+| A presentation container for all the standard backmatter information that is normally associated with GoC publications. Nice if it could also be presented in a manner that would make it possible to automatically derive/download metadata from it, for example, so the publication can be referenced in other systems such as library catalogs or citation manager. There should be some mechanism to ensure metadata is being made available in standards formats that can be reused (see next point).
+|-
+|7 
+|Metadata citation microformat for reuse of publication metadata. 
+| Might look at something like Dublin Core microformats or MODS. Ultimately, it should be easy to grab metadata for publications and do things with it, like build catalogs or allow the records to be imported into existing catalogs. This is essential for any real interoperability of government information.
+|-
+|8 
+|Structured News Release Presentation Format
+|Common semantics and presentation elements for press releases and their archive navigation. Common presentation and semantics here could be a boon for future interoperability and consistent indexing of this common document type.
 |}
