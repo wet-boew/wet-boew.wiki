@@ -17,7 +17,9 @@
 | Not started
 |}
 
-'''Materials:''' N/A.
+'''Materials:'''
+'''''Sites that use this style:'''''
+* [[http://www.forces.gc.ca/site/home-accueil-eng.asp Department of National Defense]]
 
 '''Test plan:''' [[Tabbed interface style-4 test plan]]
 
