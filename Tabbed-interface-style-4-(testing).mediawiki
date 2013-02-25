@@ -1,5 +1,3 @@
-== Tabbed interface style-4 ==
-
 '''Scope:''' Determine whether people understand that the images are links.
 
 '''Related issues:'''
