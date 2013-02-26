@@ -27,6 +27,8 @@
 '''''Sites that use this style:'''''
 * [http://www.forces.gc.ca/site/home-accueil-eng.asp Department of National Defense]
 
+'''Heuristic Evaluation:''' [[Tabbed interface style-4 heuristic evaluation]]
+
 '''Test plan:''' [[Tabbed interface style-4 test plan]]
 
 '''Test results:''' [[Tabbed interface style-4 test results]]
