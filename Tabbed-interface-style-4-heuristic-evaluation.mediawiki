@@ -11,7 +11,3 @@
 
 *'''Minimalist and Aesthetic Design:'''
 *#The small image, in observed usage, does not introduce any new information that was not or could not have been contained in the tab description. (In the example file every word is identical.)
-
-*'''Minimalist and Aesthetic Design:'''
-
-#The small image, in observed usage, does not introduce any new information that was not or could not have been contained in the tab description. (In the example file every word is identical.)
