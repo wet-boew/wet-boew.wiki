@@ -1,0 +1,14 @@
+'''Neilson's (10) Heuristics (Only violated heuristics are mentioned.):'''
+
+*'''Consistency and Standards:'''
+*#It is not immediately obvious that the image is clickable. Being completely flat and often devoid of clear action words it does not resemble a link or a button.
+*#It might not be obvious to users that tabs are clickable in some visual styles.
+*#The widget is not clearly framed. (In cluttered visual areas the tabs and image are not clearly part of one functional unit separate from other elements with which it borders.)
+*#The widget does not have a title despite resembling the types of navigation menus that are consistently separated under headings in Government of Canada pages. (See left hand navigation vs. tabbed interface widget on the right, on the National Defence and Forces Canada website: http://www.forces.gc.ca/site/home-accueil-eng.asp. On this particular website consistency is also broken with a redundant link to every image link except the one found in the widget.)
+
+*'''Flexibility and Efficiency of Use:'''
+Two clicks are required to reach desired page where 1 click would have been sufficient. There is no way for the user to get to the desired page directly by clicking the tab-description.
+
+*'''Minimalist and Aesthetic Design:'''
+
+The small image, in observed usage, does not introduce any new information that was not or could not have been contained in the tab description. (In the example file every word is identical.)
