@@ -32,3 +32,5 @@
 '''Test plan:''' [[Tabbed interface style-4 test plan]]
 
 '''Test results:''' [[Tabbed interface style-4 test results]]
+
+'''Recommendations:''' [[Tabbed interface style-4 heuristic Recommendations]]
