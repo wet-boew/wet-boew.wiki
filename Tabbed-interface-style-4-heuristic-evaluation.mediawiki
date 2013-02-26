@@ -3,7 +3,7 @@
 *'''Consistency and Standards:'''
 *#It is not immediately obvious that the image is clickable. Being completely flat and often devoid of clear action words it does not resemble a link or a button.
 *#It might not be obvious to users that tabs are clickable in some visual styles.
-*#The widget is not clearly framed. (In cluttered visual areas the tabs and image are not clearly part of one functional unit separate from other elements with which it borders. See [[http://www.forces.gc.ca/site/home-accueil-eng.asp]])
+*#The widget is not clearly framed. (In cluttered visual areas the tabs and image are not clearly part of one functional unit separate from other elements with which it borders. See [[http://www.forces.gc.ca/site/home-accueil-eng.asp]]. Clear hierarchical and functional separation on the left and visual clutter with poor separation on the right.)
 *#The widget does not have a title despite resembling the types of navigation menus that are consistently separated under headings in Government of Canada pages. (See left hand navigation vs. tabbed interface widget on the right, on the National Defence and Forces Canada website: http://www.forces.gc.ca/site/home-accueil-eng.asp. On this particular website consistency is also broken with a redundant link to every image link except the one found in the widget.)
 
 *'''Flexibility and Efficiency of Use:'''
