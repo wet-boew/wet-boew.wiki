@@ -14,12 +14,12 @@
 | Test plan
 | Develop test plan.
 | 
-| Not started
+| Started
 |-
 | Heuristic evaluation
 | Perform a heuristic evaluation to identify potential usability problems with style-4 of the widget.
 |
-| Not started
+| Started
 |}
 
 '''Materials:'''
