@@ -10,7 +10,7 @@
 |-
 | [[Tabbed interface style-4 (testing)]]
 | Tabbed interface
-| Open
+| In progress
 |-
 | [[Date picker Go To (testing)]]
 | Date picker
