@@ -16,6 +16,7 @@
 '''Design Recommendations Based on Heuristic Evaluation:'''
 *Modify the image to be more clearly clickable. Possible solutions:
 **Add an internal button like in Style-2.
+**Add an icon at the left side of each tab that would suggest its function. (Ex. A triangle facing towards the right is often used to indicate a menu item that can be expanded. For the currently selected tab the triangle would point downwards.)
 **Add action words to the images such as "show", "learn more", or "go to" to describe their function.
 **Give the image a clickable physical appearance. Flat images appear to be part of the background, blend in, and do not appear to be something that can be pressed. Adding shading so that the image appears to protrude from the page makes it both more noticeable and appear to be something that can be pressed by analogy to the world at large.
 
