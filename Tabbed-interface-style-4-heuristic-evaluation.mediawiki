@@ -1,30 +1,18 @@
-'''Neilson's (10) Heuristics (Only violated heuristics are mentioned.):'''
-
+'''We evaluated Style 4 of the tabbed interface plugin against Nielsen's usability heuristics to identify potential usability problems that should be tested with users.'''
+</br>
+'''We found the following potential usability problems: '''
 *'''Consistency and Standards:'''
-*#It is not immediately obvious that the image is clickable. Being completely flat and often devoid of clear action words it does not resemble a link or a button.
-*#It might not be obvious to users that tabs are clickable in some visual styles.
-*#The widget is not clearly a functional unit. The elements are not framed or otherwise clearly joined together. (In cluttered visual areas the tabs and image are not clearly part of one functional unit separate from other elements with which it borders. See [[http://www.forces.gc.ca/site/home-accueil-eng.asp]]. Clear hierarchical and functional separation on the left and visual clutter with poor separation on the right.)
-*#*This is especially problematic because the connection between the controls (clickable tabs) and the image is not necessarily apparent at first glance.
-*#The widget does not have a title despite resembling the types of navigation menus that are consistently separated under headings in Government of Canada pages. (See [[http://www.forces.gc.ca/site/home-accueil-eng.asp]] left hand navigation vs. tabbed interface widget on the right. On this particular website consistency is also broken with a redundant text link under every image link except the one found in the widget.)
+*#The image does not look clickable . The image is flat, the text in the image does not contain action words, and the text around the image does not provide any indication that the image may be clickable. Clickable elements normally resemble a link or a button .
+*#It might not be obvious to users that tabs are clickable in some visual styles . The gradient style used on the demo page [link demo page] does not match common styles used for buttons and links. Conversely, styles that use standard underlined text (indicating a link) or create the visual effect of flat element protruding from the background make use of common associations..
+*#There is nothing to visually associate the image with the tabs that control it. When other elements are present above or below, it is not clear that the tabs and the image are part of the same interface element  (see image below).
+*#The plugin  looks like a vertical navigation menu . This could confuse users who may expect the tabs to behave as links and take them to another page instead of changing the image displayed above.
+*#The image looks like an advertisement. Users may not see it (see banner blindness), or click on it, for that reason. 
 </br></br>
 *'''Flexibility and Efficiency of Use:'''
-*#Two clicks are required to reach desired page where 1 click would have been sufficient. There is no way for the user to get to the desired page directly by clicking the tab-description.
+*#Two clicks are required to reach desired page where 1 click would have been sufficient . There is no way for the user to get to the desired page directly by clicking the tab-description.
 </br></br>
 *'''Minimalist and Aesthetic Design:'''
-*#The small image, in observed usage, does not introduce any new information that was not or could not have been contained in the tab description. (In the example file every word is identical.)
-</br></br>
-'''Design Recommendations Based on Heuristic Evaluation:'''
-*Modify the image to be more clearly clickable. Possible solutions:
-**Add an internal button like in Style-2.
-**Add an icon at the left side of each tab that would suggest its function. (Ex. A triangle facing towards the right is often used to indicate a menu item that can be expanded. For the currently selected tab the triangle would point downwards.)
-**Add action words to the images such as "show", "learn more", or "go to" to describe their function.
-**Give the image a clickable physical appearance. Flat images appear to be part of the background, blend in, and do not appear to be something that can be pressed. Adding shading so that the image appears to protrude from the page makes it both more noticeable and appear to be something that can be pressed by analogy to the world at large.
-</br></br>
-*Modify the widget so that it is clearly part of a functional whole with a specific purpose:
-**Add a frame. This can be a solid frame, shading, or transparent internal white-space.
-**Add a title that describes the common denominator for the links gathered in the tabs or simply the purpose of the element. Ex. "Learn more about our programs:"
-</br></br>
-'''Example of good design for clickable images:''' [http://www.getprepared.gc.ca/index-eng.aspx] The three images at the top-centre are clearly clickable.
-*Use of informative action words.
-*Use of shading so the images stand out from the background and appear like elements that can be interacted with (and pressed down like a button).
-*Use of white-space, title, and frame makes it clear that they are three elements of a functional whole and implies that they are various alternatives for additional information/action.
+*#The small image size makes it hard for the image to convey additional information that could not be contained in the tab label. In observed usage the image and tab label text has been identical. When this redundancy occurs it should be justified by site goals.
+</br></n>
+*'''Visibility of System Status'''
+*#The tab associated with the image that is currently displayed is visually distinct from other tabs. But, when there are many tabs, it may be difficult to make that association for the tabs that are further below the image as the tabs are visually distant from the image to which they are related.
