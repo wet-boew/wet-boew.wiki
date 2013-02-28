@@ -6,10 +6,19 @@
 *#The widget is not clearly framed. (In cluttered visual areas the tabs and image are not clearly part of one functional unit separate from other elements with which it borders. See [[http://www.forces.gc.ca/site/home-accueil-eng.asp]]. Clear hierarchical and functional separation on the left and visual clutter with poor separation on the right.)
 *#The widget does not have a title despite resembling the types of navigation menus that are consistently separated under headings in Government of Canada pages. (See [[http://www.forces.gc.ca/site/home-accueil-eng.asp]] left hand navigation vs. tabbed interface widget on the right. On this particular website consistency is also broken with a redundant text link under every image link except the one found in the widget.)
 
-
 *'''Flexibility and Efficiency of Use:'''
 *#Two clicks are required to reach desired page where 1 click would have been sufficient. There is no way for the user to get to the desired page directly by clicking the tab-description.
 
-
 *'''Minimalist and Aesthetic Design:'''
 *#The small image, in observed usage, does not introduce any new information that was not or could not have been contained in the tab description. (In the example file every word is identical.)
+
+'''Design Recommendations Based on Heuristic Evaluation:'''
+*Modify the image to be more clearly clickable. Possible solutions:
+**Add an internal button like in Style-2.
+**Add an action words to the images such as "show", "learn more", or "go to" to describe their function.
+**Give the image a clickable physical appearance. Flat images appear to be part of the background, blend in, and do not appear to be something that can be pressed. Adding shading so that the image appears to protrude from the page makes it both more noticeable and appear to be something that can be pressed by analogy to the world at large.
+
+Ex: [http://www.getprepared.gc.ca/index-eng.aspx] The three images at the top-centre are clearly press-able.
+*Use of informative action words.
+*Use of shading so the images stand out from the background and appear like elements that can be interacted with (and pressed).
+*Use of white-space, title, and frame makes it clear that they are three elements of a functional whole and implies that they are various alternatives for additional information/action.
