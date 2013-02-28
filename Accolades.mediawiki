@@ -1,0 +1,17 @@
+
+==Articles/Blogs==
+
+==Videos==
+{|
+! Title
+! Event
+! Time of WET reference
+|-
+|[http://sydney2013.drupal.org/creating-dynamic-and-accessible-content-drupal-7-using-wai-aria Creating dynamic and accessible content in Drupal 7 using WAI-ARIA]
+|DrupalCon Australia (2013-02-07)
+|16:00+
+|-
+|[http://www.youtube.com/watch?feature=player_embedded&v=3eHUKAgZCEU#! GitHub in Government]
+|New York State Senate Capitol Camp (2012-11-16) 
+|9:35 and 17:15
+|}
