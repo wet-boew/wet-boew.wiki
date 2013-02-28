@@ -3,7 +3,8 @@
 *'''Consistency and Standards:'''
 *#It is not immediately obvious that the image is clickable. Being completely flat and often devoid of clear action words it does not resemble a link or a button.
 *#It might not be obvious to users that tabs are clickable in some visual styles.
-*#The widget is not clearly framed. (In cluttered visual areas the tabs and image are not clearly part of one functional unit separate from other elements with which it borders. See [[http://www.forces.gc.ca/site/home-accueil-eng.asp]]. Clear hierarchical and functional separation on the left and visual clutter with poor separation on the right.)
+*#The widget is not clearly a functional unit. The elements are not framed or otherwise clearly joined together. (In cluttered visual areas the tabs and image are not clearly part of one functional unit separate from other elements with which it borders. See [[http://www.forces.gc.ca/site/home-accueil-eng.asp]]. Clear hierarchical and functional separation on the left and visual clutter with poor separation on the right.)
+*#*This is especially problematic because the connection between the controls (clickable tabs) and the image is not necessarily apparent at first glance.
 *#The widget does not have a title despite resembling the types of navigation menus that are consistently separated under headings in Government of Canada pages. (See [[http://www.forces.gc.ca/site/home-accueil-eng.asp]] left hand navigation vs. tabbed interface widget on the right. On this particular website consistency is also broken with a redundant text link under every image link except the one found in the widget.)
 
 *'''Flexibility and Efficiency of Use:'''
@@ -15,12 +16,12 @@
 '''Design Recommendations Based on Heuristic Evaluation:'''
 *Modify the image to be more clearly clickable. Possible solutions:
 **Add an internal button like in Style-2.
-**Add an action words to the images such as "show", "learn more", or "go to" to describe their function.
+**Add action words to the images such as "show", "learn more", or "go to" to describe their function.
 **Give the image a clickable physical appearance. Flat images appear to be part of the background, blend in, and do not appear to be something that can be pressed. Adding shading so that the image appears to protrude from the page makes it both more noticeable and appear to be something that can be pressed by analogy to the world at large.
 
 *Modify the widget so that it is clearly part of a functional whole with a specific purpose:
-**Add a title that describes the common denominator for the links gathered in the tabbs or simply the purpose of the element. Ex. "Learn more:"
 **Add a frame. This can be a solid frame, shading, or transparent internal white-space.
+**Add a title that describes the common denominator for the links gathered in the tabs or simply the purpose of the element. Ex. "Learn more about our programs:"
 
 Ex: [http://www.getprepared.gc.ca/index-eng.aspx] The three images at the top-centre are clearly press-able.
 *Use of informative action words.
