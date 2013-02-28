@@ -24,7 +24,7 @@
 **Add a frame. This can be a solid frame, shading, or transparent internal white-space.
 **Add a title that describes the common denominator for the links gathered in the tabs or simply the purpose of the element. Ex. "Learn more about our programs:"
 
-'''Example of good design for clickable images:''' [http://www.getprepared.gc.ca/index-eng.aspx] The three images at the top-centre are clearly press-able.
+'''Example of good design for clickable images:''' [http://www.getprepared.gc.ca/index-eng.aspx] The three images at the top-centre are clearly clickable.
 *Use of informative action words.
-*Use of shading so the images stand out from the background and appear like elements that can be interacted with (and pressed).
+*Use of shading so the images stand out from the background and appear like elements that can be interacted with (and pressed down like a button).
 *Use of white-space, title, and frame makes it clear that they are three elements of a functional whole and implies that they are various alternatives for additional information/action.
