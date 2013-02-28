@@ -1,3 +1,5 @@
+The goal of this page is to compile a list of accolades and positive mentions for the Web Experience Toolkit. Please help out by adding any accolades or positive mentions that have not already been listed. 
+
 ==Articles/Blogs==
 {|
 ! Title
@@ -24,8 +26,6 @@
 | 2012-11-30
 | Roberto Montero
 | Personal blog
-
-http://roberto-montero.com/blog/web-experience-toolkit-distribution
 }
 
 ==Videos==
