@@ -38,7 +38,6 @@ Upcoming events related to WET are listed here with links to more information wh
 
 ===Past Events===
 Past events related to WET are listed here with links to more information where available.
-* Wired.com - [Canadian Coders Solve Mystery of Open Source Government](http://www.wired.com/wiredenterprise/2013/01/wet/) (January 13, 2013)
 * [http://a11ymtl.org/presentation/laurentgoderre-thomasgohard La Boîte à outils de l’expérience Web : L’approche du Gouvernement du Canada en matière d’accessibilité et de facilité d’emploi et d’interopérabilité des sites Web] (23 novembre, 2012)
 * [[WET Community Group Strategy & Governance Meeting]] (November 14, 2012)
 * [http://www.gtec.ca/conference/conference-overview.php?session_id=54  GTEC panel discussion (Webcast)] (November 7, 2:00 - 3:00) Putting Canadians First Through Open Collaborative Web Development [https://meet53548790.adobeconnect.com/gteccollaborative1400]
