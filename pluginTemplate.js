@@ -63,11 +63,10 @@
 
 			// Extend the defaults with settings passed through settings.js (wet_boew_pluginName), class-based overrides and the data-wet-boew attribute
 			// Only needed if there are configurable options (has 'metadata' dependency)
-			$.metadata.setType("attr", "data-wet-boew");
 			if (typeof wet_boew_pluginName !== 'undefined' && wet_boew_pluginName !== null) {
-				$.extend(opts, wet_boew_pluginName, overrides, elm.metadata());
+				$.extend(opts, wet_boew_pluginName, overrides, elm.metadata({type: 'attr', name: 'data-wet-boew'}));
 			} else {
-				$.extend(opts, overrides, elm.metadata());
+				$.extend(opts, overrides, elm.metadata({type: 'attr', name: 'data-wet-boew'}));
 			}
 
 			// Do plugin stuff here...
