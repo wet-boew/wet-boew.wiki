@@ -18,6 +18,10 @@
 **Add an action words to the images such as "show", "learn more", or "go to" to describe their function.
 **Give the image a clickable physical appearance. Flat images appear to be part of the background, blend in, and do not appear to be something that can be pressed. Adding shading so that the image appears to protrude from the page makes it both more noticeable and appear to be something that can be pressed by analogy to the world at large.
 
+*Modify the widget so that it is clearly part of a functional whole with a specific purpose:
+**Add a title that describes the common denominator for the links gathered in the tabbs or simply the purpose of the element. Ex. "Learn more:"
+**Add a frame. This can be a solid frame, shading, or transparent internal white-space.
+
 Ex: [http://www.getprepared.gc.ca/index-eng.aspx] The three images at the top-centre are clearly press-able.
 *Use of informative action words.
 *Use of shading so the images stand out from the background and appear like elements that can be interacted with (and pressed).
