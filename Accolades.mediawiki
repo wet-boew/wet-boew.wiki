@@ -26,6 +26,11 @@ The goal of this page is to compile a list of accolades and positive mentions fo
 | 2012-11-30
 | Roberto Montero
 | Personal blog
+|-
+| [http://www.openplus.ca/content/big-win-drupal-wxt-ottawaca A big WIN for Drupal WxT - Ottawa.ca]
+| 2012-11-30
+| Robin Galipeau
+| OpenPlus.ca
 |}
 
 ==Videos==
@@ -41,4 +46,24 @@ The goal of this page is to compile a list of accolades and positive mentions fo
 |[http://www.youtube.com/watch?feature=player_embedded&v=3eHUKAgZCEU#! GitHub in Government]
 |New York State Senate Capitol Camp (2012-11-16) 
 |9:35 to 9:47 and 17:15 to 20:00
+|}
+
+
+==Awards==
+{|
+! Award
+! Event
+! Year
+|-
+|Excellence in Public Service Delivery
+|Government Technology Exhibition and Conference (GTEC)
+|2012
+|-
+|People's Choice
+|Association of Public Sector Information Professionals (DPI) 
+|2011
+|-
+|Share & Re-Use
+|Association of Public Sector Information Professionals (DPI) 
+|2011
 |}
