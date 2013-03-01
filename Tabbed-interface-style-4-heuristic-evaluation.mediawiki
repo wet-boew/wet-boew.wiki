@@ -6,7 +6,7 @@
 *#It might not be obvious to users that tabs are clickable in some visual styles . The gradient style used on the demo page [link demo page] does not match common styles used for buttons and links. Conversely, styles that use standard underlined text (indicating a link) or create the visual effect of flat element protruding from the background make use of common associations..
 *#There is nothing to visually associate the image with the tabs that control it. When other elements are present above or below, it is not clear that the tabs and the image are part of the same interface element  (see image below).
 *#The plugin  looks like a vertical navigation menu . This could confuse users who may expect the tabs to behave as links and take them to another page instead of changing the image displayed above.
-*#The image looks like an advertisement. Users may not see it (see banner blindness), or click on it, for that reason. 
+*#The image looks like an advertisement. Users may not see it (see banner blindness [[http://en.wikipedia.org/wiki/Banner_blindness]]), or click on it, for that reason. 
 </br></br>
 *'''Flexibility and Efficiency of Use:'''
 *#Two clicks are required to reach desired page where 1 click would have been sufficient . There is no way for the user to get to the desired page directly by clicking the tab-description.
