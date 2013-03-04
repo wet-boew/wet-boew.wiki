@@ -2,6 +2,7 @@
 </br>
 
 {| class="wikitable"
+|+Table 1: Heuristic Evaluation Results
 |-
 ! scope="col"| ID
 ! scope="col"| Heuristic Violated
