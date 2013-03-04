@@ -10,11 +10,6 @@ __TOC__
 ===Description===
 The WET theme was developed to meet the principles of the Standard on Web Usability.
 
-* [http://wet-boew.github.com/wet-boew/demos/theme-wet-boew/index-eng.html All working examples]
-* [http://wet-boew.github.com/wet-boew/demos/theme-wet-boew/cont-sitemenu-eng.html Working example with mega menu]
-* [http://wet-boew.github.com/wet-boew/demos/theme-wet-boew/cont-secnav1-sitemenu-eng.html Working example with mega menu and optional vertical menu (secondary navigation version 1)]
-* [http://wet-boew.github.com/wet-boew/demos/theme-wet-boew/cont-secnav2-sitemenu-eng.html Working example with mega menu and optional vertical menu (secondary navigation version 2)]
-
 ===Benefits===
 * Top tasks have been tested with users: contact us, search, return to home page, learn about us, stay connected through social media, navigate the site, read the terms and conditions, and toggling to the users official language of choice.
 * Conforms to the Standard on Web Accessibility and meets the principles of the Standard on Web Usability 
@@ -52,19 +47,21 @@ Content should focus on users' top tasks. Users tend to navigate through the con
 # Replace the metadata values 
 
 === Content page-specific instructions (cont&#42;.html) ===
-# Correct the menu bar links or [http://wet-boew.github.com/wet-boew/demos/theme-wet-boew/cont-eng.html remove the menu bar]
+# Correct the menu bar links or [http://wet-boew.github.com/wet-boew/demos/theme-wet-boew/cont-nositemenubc-eng.html remove the menu bar]
 # Correct the mega menu links or [http://wet-boew.github.com/wet-boew/demos/menubar/hsitenavbar-eng.html remove the mega menus]
-# Correct the '''English/français''' link or remove those links
+# Correct the '''English/français''' link or [http://wet-boew.github.com/wet-boew/demos/theme-wet-boew/cont-nosearchlang-eng.html  remove the language selection links]
 # '''Optional:''' Implement either [http://wet-boew.github.com/wet-boew/demos/theme-wet-boew/cont-secnav1-eng.html secondary navigation version 1] or [http://wet-boew.github.com/wet-boew/demos/theme-wet-boew/cont-secnav2-eng.html secondary navigation version 2]
 # Correct the site title
-# Correct the search field
-# Correct the breadcrumb links or remove the breadcrumb
+# [http://wet-boew.github.com/wet-boew/demos/theme-wet-boew/cont-subsite-eng.html Add a sub-site title]
+# Correct the search field or [http://wet-boew.github.com/wet-boew/demos/theme-wet-boew/cont-nosearchlang-eng.html remove the search field]
+# Correct the breadcrumb links or [http://wet-boew.github.com/wet-boew/demos/theme-wet-boew/cont-nositemenubc-eng.html remove the breadcrumb trail]
 # Correct the site footer links
-# Correct the '''Date modified/Date de modification'''
+# Correct the '''Date modified/Date de modification''' or remove '''Date modified/Date de modification'''
 
 ==Examples==
-* [http://wet-boew.github.com/wet-boew/demos/theme-wet-boew/index-eng.html English working examples]
-* [http://wet-boew.github.com/wet-boew/demos/theme-wet-boew/index-fra.html French working examples]
+* [http://wet-boew.github.com/wet-boew/demos/theme-wet-boew/index-eng.html All working examples]
+* [http://wet-boew.github.com/wet-boew/demos/theme-wet-boew/index-eng.html#en English working examples]
+* [http://wet-boew.github.com/wet-boew/demos/theme-wet-boew/index-eng.html#fr French working examples]
 
 ==Development==
 The code for the WET theme is located in several places within the '''source''' folder of WET:
