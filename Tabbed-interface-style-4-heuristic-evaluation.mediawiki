@@ -2,7 +2,7 @@
 </br>
 '''We found the following potential usability problems: '''
 
-#(Consistency and Standards) The image does not look clickable . The image is flat, the text in the image does not contain action words, and the text around the image does not provide any indication that the image may be clickable. Clickable elements normally resemble a link or a button.
+#'''(Consistency and Standards)''' The image does not look clickable . The image is flat, the text in the image does not contain action words, and the text around the image does not provide any indication that the image may be clickable. Clickable elements normally resemble a link or a button.
 
 #(Consistency and Standards) It might not be obvious to users that tabs are clickable in some visual styles . The gradient style used on the demo page [link demo page] does not match common styles used for buttons and links. Conversely, styles that use standard underlined text (indicating a link) or create the visual effect of flat element protruding from the background make use of common associations..
 
