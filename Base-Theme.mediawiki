@@ -10,15 +10,6 @@ __TOC__
 ===Description===
 The Base theme was developed to meet the principles of the Standard on Web Usability.
 
-* [http://wet-boew.github.com/wet-boew/demos/theme-base/index-eng.html All working examples]
-* [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-eng.html Content page example]
-* [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-secnav1-eng.html Content page example with optional vertical menu (secondary navigation version 1)]
-* [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-secnav2-eng.html Content page example with optional vertical menu (secondary navigation version 2)]
-* [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-subsite-eng.html Content page example with a  subsite title]
-* [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-nosearchlang-eng.html Content page example with no search or language selection links]
-* [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-nositemenubc-eng.html Content page example with no site menu or breadcrumb trail]
-* [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-nosearchlangsitemenubc-eng.html Content page example with no search, language selection link, site menu or breadcrumb trail]
-
 ===Benefits===
 * Top tasks have been tested with users: contact us, search, return to home page, learn about us, stay connected through social media, navigate the site, read the terms and conditions, and toggling to the users official language of choice.
 * Conforms to the Standard on Web Accessibility and meets the principles of the Standard on Web Usability 
