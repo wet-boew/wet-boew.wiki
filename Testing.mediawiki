@@ -23,5 +23,8 @@
 | [[Archived Web page colour (testing)]]
 | Archived Web page template
 | Open
-
+|-
+| [[Responsive tables (testing)]]
+| Table enhancement
+| Open
 |}
