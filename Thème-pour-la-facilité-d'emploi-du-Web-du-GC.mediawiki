@@ -5,7 +5,11 @@ Le thème de la facilité d'emploi Web GC a été créé pour assurer la conform
 == Vue d’ensemble ==
 '''Chef du projet&#160;:''' Paul Jackson ([[@pjackson28 | https://github.com/pjackson28]])
 
+=== Description ===
+Le thème base à été créé pour conformer aux principes de la Norme sur la facilité des sites Web.
+
 === Avantages ===
+* Les premières tâches ont été essayées avec les utilisateurs&#160;: contactez-nous, la recherche, retourner à la page d'accueil, à propos de nous, rester connexes par les médias sociaux, naviguer le site, lire les avis, et basculer la langue officielle de choix.
 * Conformes à la Norme sur l'accessibilité des sites Web et la Norme sur la facilité d'emploi des sites Web 
 * Conformes à WCAG 2.0 AA 
 * Conception réactive avec le soutien pour les appareils mobiles et les ordinateurs de table
@@ -14,7 +18,72 @@ Le thème de la facilité d'emploi Web GC a été créé pour assurer la conform
 * Conformité aux critères HTML5 et XML
 
 ===Utilisation recommandée===
-* Fournir la couche de présentation pour les pages Web 
 
-===Risques possibles===
+====Quand utiliser====
+*Ce thème doit être utilisé pour les sites Web du gouvernement du Canada (dotés d'applications Web). 
+
+====Quand ne pas utiliser====
+* Ce thème peut seulement être utilisé pour les sites Web du gouvernement du Canada (dotés d'applications Web). 
+
+====Apparence====
+The theme prescribes the look of the template for content pages, splash pages and server error pages. Content layout, including that of the home page, is not prescribed, except for the Priorities section that is right-aligned somewhere below the breadcrumbs. 
+
+Le thème prescrit l'apparence du modèle pour les pages de contenu, les pages d'entrée et les pages de messages du serveur. La mise en page du contenu, y compris cela de la page d'accueil, n'est pas prescrit, sauf la section pour les Priorités qui est aligné à droite au dessous du fil d'Ariane. 
+
+====Contenu====
+Le contenu devrait se fixer sur les premières tâches des utilisateurs. Les utilisateurs ont tendance à naviguer par le zone de contenu premier et les menus deuxième. Ils cherchent des mots-clés qui les aideront à rencontrer leur besoin d'informations. Écrire dans la voix active et les verbes d'usage. Les utilisateurs scruteront souvent les informations distinctes - comme les liens. Chaque lien doit être descriptif et représentatif du contenu à lequel il mène. Ceci est surtout prononcé quand les utilisateurs accèdent au site via un appareil mobile. 
+
+==Implémentation==
+=== Instructions générales ===
+# Utiliser '''\theme-gcwu-fegc\&#42;.html''' pour créer vos pages Web.
+# '''Facultatif :''' Créer et installer un our plusieurs fichers CSS (pour le CSS personnalisé)
+# '''Facultatif :''' Créer les liens aux nouveaux fichiers CSS entre les commentaires suivants&#160;:
+<pre>
+< !-- CustomScriptsCSSStart -->
+< !-- CustomScriptsCSSEnd -->
+</pre>
+# Corriger les URLs des '''&#42;.css''', '''&#42;.js''' et '''&#42;.gif''' dans les fichiers '''&#42;.html'''
+# Remplacer le titre de la page (entre '''&lt;title&gt;''' et '''&lt;/title&gt;,'''), le titre du site et le titre du contenu (entre '''&lt;h1 id="wb-cont"&gt;''' et '''&lt;/h1&gt;''') 
+# Remplacer les valeurs des métadonnées
+
+=== Instructions spécifique à les pages de contenu (cont&#42;.html) ===
+# Corriger les liens de la barre de menu ou [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-fegc/application-nositemenubc-fra.html éliminer la barre de menu (où permis par la ''Norme sur la facilité d'emploi des sites Web'')]
+# Corriger les liens des mégamenus ou [http://wet-boew.github.com/wet-boew/demos/menubar/hsitenavbar-fra.html éliminer les mégamenus]
+# Corriger les liens de sélection de la langue ou [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-fegc/application-nosearchlang-fra.html éliminer les liens de sélection de la langue (où permis par la ''Norme sur la facilité d'emploi des sites Web'')]
+# '''Facultatif :''' Mettre en oeuvre [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-fegc/cont-secnav1-fra.html navigation secondaire version 1] ou [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-fegc/cont-secnav2-eng.html navigation secondaire version 2]
+# Corriger le titre du site
+# Corriger la zone de recherche ou [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-fegc/application-nosearchlang-fra.html éliminer la zone de recherche (où permis par la ''Norme sur la facilité d'emploi des sites Web'')]
+# Corriger le fil d'Ariane ou [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-fegc/application-nositemenubc-fra.html éliminer le fil d'Ariane (où permis par la ''Norme sur la facilité d'emploi des sites Web'')]
+* Corriger les liens '''Transparency/Transparence'''
+# Corriger les liens dans le pied de page du site
+# Corriger le valeur pour '''Date modified/Date de modification''' ou [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-fegc/application-nosearchlang-fra.html remplacer avec '''Version''' (où permis par la ''Norme sur la facilité d'emploi des sites Web'')]
+
+==Exemples==
+* [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-fegc/index-fra.html Tous les exemples pratiques]
+* [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-fegc/index-fra.html#en Exemples pratiques en anglais]
+* [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-fegc/index-fra.html#fr Exemples pratiques en français]
+
+==Développement==
+Le code pour le thème base se trouve dans plusieurs places dans le dossier source de la BOEW&#160;: 
+* [[theme-gcwu-fegc/js/theme.js | https://github.com/wet-boew/wet-boew/blob/master/src/theme-gcwu-fegc/js/theme.js]] - contient le JavaScript du thème pour la facilité d'emploi Web du GC
+* [[theme-gcwu-fegc/sass/theme.scss | https://github.com/wet-boew/wet-boew/blob/master/src/theme-gcwu-fegc/sass/theme.scss]] - contient le CSS pour les pages de contenu du thème pour la facilité d'emploi Web du GC
+* [[theme-gcwu-fegc/sass/theme-ie.scss | https://github.com/wet-boew/wet-boew/blob/master/src/theme-gcwu-fegc/sass/theme-ie.scss]] - contient le CSS spécifique à IE7/8 pour les pages des contenu du thème pour la facilité d'emploi Web du GC
+* [[theme-gcwu-fegc/sass/includes/ | https://github.com/wet-boew/wet-boew/blob/master/src/theme-gcwu-fegc/sass/includes/]] - contient les fichiers à inclure pour créer les fichies CSS du thème pour la facilité d'emploi Web du GC
+* [[theme-gcwu-fegc/jquery.mobile/jquery.mobile.theme.css | https://github.com/wet-boew/wet-boew/blob/master/src/theme-gcwu-fegc/jquery.mobile/jquery.mobile.theme.css]] - contient le CSS spécifique à jQuery Mobile du thème pour la facilité d'emploi Web du GC
+* [[theme-gcwu-fegc/images/ | https://github.com/wet-boew/wet-boew/blob/master/src/theme-gcwu-fegc/images/]] - contient les images du thème pour la facilité d'emploi Web du GC
+* [[theme-gcwu-fegc/jquery.mobile/images/ | https://github.com/wet-boew/wet-boew/blob/master/src/theme-gcwu-fegc/jquery.mobile/images/]] - contient les images spécifique à jQuery Mobile pour le thème pour la facilité d'emploi Web du GC
+
+==Problèmes connus==
 * Les styles des CSS ne seront pas entièrement uniformes d’un fureteur à l’autre puisque plusieurs interpréteront différemment la syntaxe des CSS. 
+* L'essai de facilité d'emploi est nécessaire pour les [http://wet-boew.github.com/wet-boew/demos/grids/grid-base-eng.html styles dans la système styles in the CSS grid system].
+
+==Historique des versions==
+* [https://github.com/wet-boew/wet-boew/commits/master/src/theme-gcwu-fegc/js/theme.js Theme.js] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/theme-gcwu-fegc/sass/theme.scss Theme.scss] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/theme-gcwu-fegc/sass/theme-ie.scss Theme-ie.scss] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/theme-gcwu-fegc/jquery.mobile/jquery.mobile.theme.css Jquery.mobile.theme.css] 
+
+===Documentation connexes===
+* [[ Barre de menu]]
+* [[ Mega-menu | Mega menu ]]
+* [[ Vertical-menu | Vertical menu ]]
