@@ -31,6 +31,6 @@ Starting dates for core working group testing of the WET v3.1 sub-projects.
 |-
 |Right-to-left display
 |-
-|March 1, 2013
+|March 4, 2013
 |Geomap
 |}
