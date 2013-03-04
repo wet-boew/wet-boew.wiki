@@ -45,7 +45,7 @@ Le contenu devrait se fixer sur les premières tâches des utilisateurs. Les uti
 # Remplacer le titre de la page (entre '''&lt;title&gt;''' et '''&lt;/title&gt;,'''), le titre du site et le titre du contenu (entre '''&lt;h1 id="wb-cont"&gt;''' et '''&lt;/h1&gt;''') 
 # Remplacer les valeurs des métadonnées
 
-=== Instructions spécifique à les pages de contenu (cont&#42;.html) ===
+=== Instructions spécifique aux pages de contenu (cont&#42;.html) ===
 # Corriger les liens de la barre de menu ou [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-nositemenubc-fra.html éliminer la barre de menu]
 # Corriger les liens des mégamenus ou [http://wet-boew.github.com/wet-boew/demos/menubar/hsitenavbar-fra.html éliminer les mégamenus]
 # Corriger les liens de sélection de la langue ou [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-nosearchlang-fra.html éliminer les liens de sélection de la langue]
