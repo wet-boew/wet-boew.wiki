@@ -19,4 +19,4 @@
 #'''(Visibility of System Status)''' The tab associated with the image that is currently displayed is visually distinct from other tabs. But, when there are many tabs, it may be difficult to make that association for the tabs that are further below the image as the tabs are visually distant from the image to which they are related.
 </br>
 '''Conclusions:'''
-Potential usability problems exist with the tabbed interface style 4. Usability testing should be conducted to verify these potential problems and to gauge the severity of potential usability issues.
+Potential usability problems exist with the tabbed interface style 4. Usability testing should be conducted to verify these potential problems and to gauge the severity of potential usability issues. [https://github.com/wet-boew/wet-boew/wiki/Tabbed-interface-style-4-test-plan]
