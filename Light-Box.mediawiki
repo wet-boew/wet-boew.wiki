@@ -83,6 +83,27 @@ To implement an '''alternative image title for a light box''' use the light box
 </pre>
 [[Working Demo | http://wet-boew.github.com/wet-boew/demos/lightbox/lightbox-eng.html#examples4]]
 
+=== Styling ===
+
+In order to style a lightbox gallery to look like it does in the working examples, some extra classes can be used.
+
+<pre>
+<div class="wet-boew-lightbox">
+   <ul class="lb-gallery equalize list-bullet-none indent-none">
+      <li class="span-2 float-left margin-right-none" >
+         <a class="lb-item-gal" href="image1.jpg" title="Image 1 title">
+            <img src="thumb_image1.jpg" alt="Image 1 title" />
+         </a>
+      </li>
+      <li class="span-2 float-left margin-right-none" >
+         <a class="lb-item-gal" href="image2.jpg" title="Image 2 title">
+            <img src="thumb_image2.jpg" alt="Image 2 title" />
+         </a>
+      </li>
+[...]
+</ul></div>
+</pre>
+
 ==Examples==
 * [http://wet-boew.github.com/wet-boew/demos/lightbox/lightbox-eng.html English examples]
 * [http://wet-boew.github.com/wet-boew/demos/lightbox/lightbox-fra.html French examples]
