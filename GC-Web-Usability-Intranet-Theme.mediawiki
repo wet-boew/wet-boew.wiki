@@ -10,12 +10,6 @@ __TOC__
 ===Description===
 The GC Web Usability Intranet theme was developed to meet the principles of the Standard on Web Usability.
 
-* [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-intranet/index-eng.html All working examples]
-* [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-intranet/cont-sitemenu-eng.html Working example with mega menu]
-* [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-intranet/cont-secnav1s-sitemenu-eng.html Working example with mega menu and optional vertical menu (secondary navigation version 1)]
-* [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-intranet/cont-secnav2-sitemenu-eng.html Working example with mega menu and optional vertical menu (secondary navigation version 2)]
-* [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-intranet/cont-subsite-eng.html Working example with a sub-site]
-
 ===Benefits===
 * Top tasks have been tested with users: contact us, search, return to home page, learn about us, stay connected through social media, navigate the site, read the terms and conditions, and toggling to the users official language of choice.
 * Conforms to the Standard on Web Accessibility and meets the principles of the Standard on Web Usability 
@@ -28,7 +22,7 @@ The GC Web Usability Intranet theme was developed to meet the principles of the 
 ===Recommended usage===
 
 ====Use When====
-*This theme can be used on Government of Canada intranet sites (including web applications).
+* This theme can be used on Government of Canada intranet sites (including web applications).
 
 ====Do Not Use When====
 * This theme can only be used on Government of Canada intranet sites.
@@ -55,30 +49,29 @@ Content should focus on users' top tasks. Users tend to navigate through the con
 # [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-intranet/index-eng.html Additional instructions]
 
 === Content page-specific instructions (cont&#42;.html) ===
-# Correct the menu bar links or [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-intranet/cont-eng.html remove the mega menu]
+# Correct the menu bar links or [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-intranet/cont-nositemenubc-eng.html remove the mega menu]
 # Correct the mega menu links or [http://wet-boew.github.com/wet-boew/demos/menubar/hsitenavbar-eng.html remove the mega menus]
-# Correct the '''English/français''' link
-# '''Optional:''' [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-intranet/cont-subsite-eng.html Implement the sub-site design]
+# Correct the '''English/français''' link or [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-intranet/cont-nosearchlang-eng.html remove the language selection links]
+# '''Optional:''' [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-intranet/cont-subsite-eng.html Add a sub-site title]
 # '''Optional:''' Implement either [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-intranet/cont-secnav1-eng.html secondary navigation version 1] or [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-intranet/cont-secnav2-eng.html secondary navigation version 2]
-# Correct the site title
-# Correct the search field
-# Correct the breadcrumb
-# Correct the '''Transparency/Transparence''' link
+# Correct the search field or [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-intranet/cont-nosearchlang-eng.html remove the search field]
+# Correct the breadcrumb trail or [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-intranet/cont-nositemenubc-eng.html remove the breadcrumb trail]
+# Correct the '''Transparency/Transparence''' link or remove the '''Transparency/Transparence''' link
 # Correct the site footer links
-# Correct the '''Date modified/Date de modification'''
+# Correct the '''Date modified/Date de modification''' or remove the '''Date modified/Date de modification'''
 
 === Welcome page-specific instructions (sp-pe&#42;.html) ===
 # Correct the English and French language links
 # '''Optional:''' [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-intranet/sp-pe-mult-eng-fra.html Include language links for other languages]
 
 === Server message page-specific instructions (serv&#42;.html) ===
-
 # Replace the English and/or French messages.
 # '''Optional:''' [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-intranet/serv-mult-eng-fra.html Include messages for other languages]
 
 ==Examples==
-* [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-intranet/index-eng.html English working examples]
-* [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-intranet/index-fra.html French working examples]
+* [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-intranet/index-eng.html All working examples]
+* [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-intranet/index-eng.html#en English working examples]
+* [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-intranet/index-fra.html#fr French working examples]
 
 ==Development==
 The code for the GC Web Usability Intranet theme is located in several places within the '''source''' folder of WET:
