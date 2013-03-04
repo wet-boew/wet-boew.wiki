@@ -17,7 +17,7 @@ Le thème base à été créé pour conformer aux principes de la Norme sur la f
 * [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-fra.html Exemple d'une page de contenu]
 * [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-secnav1-fra.html Exemple d'une page de contenu avec un menu vertical facultatif (navigation secondaire version 1)]
 * [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-secnav2-fra.html Exemple d'une page de contenu avec un menu vertical facultatif (navigation secondaire version 2)]
-* [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-subsite-fra.html Exemple d'une page de contenu avec un sous-site]
+* [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-subsite-fra.html Exemple d'une page de contenu avec un titre d'un sous-site]
 * [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-nosearchlang-fra.html Exemple d'une page de contenu sans recherche ou lien de sélection de la langue]
 * [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-nositemenubc-fra.html Exemple d'une page de contenu sans menu du site ou fil d'Ariane]
 * [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-nosearchlangsitemenubc-fra.html Exemple d'une page de contenu san recherche, lien de sélection de la langue, menu du site our fil d'Ariane]
@@ -66,6 +66,7 @@ Le contenu devrait se fixer sur les premières tâches des utilisateurs. Les uti
 # Corriger les liens de sélection de la langue ou [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-nosearchlang-fra.html éliminer les liens de sélection de la langue]
 # '''Facultatif :''' Mettre en oeuvre [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-secnav1-fra.html navigation secondaire version 1] ou [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-secnav2-eng.html navigation secondaire version 2]
 # Corriger le titre du site
+# [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-subsite-fra.html Ajouter le titre du sous-site]
 # Corriger la zone de recherche ou [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-nosearchlang-fra.html éliminer la zone de recherche]
 # Corriger le fil d'Ariane ou [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-nositemenubc-fra.html éliminer le fil d'Ariane]
 # Corriger les liens dans le pied de page du site
