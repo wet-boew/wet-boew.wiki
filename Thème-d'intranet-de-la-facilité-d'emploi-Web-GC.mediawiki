@@ -34,7 +34,7 @@ Le contenu devrait se fixer sur les premières tâches des utilisateurs. Les uti
 
 ==Implémentation==
 === Instructions générales ===
-# Utiliser '''\theme-base\&#42;.html''' pour créer vos pages Web.
+# Utiliser '''\theme-gcwu-intranet\&#42;.html''' pour créer vos pages Web.
 # '''Facultatif :''' Créer et installer un our plusieurs fichers CSS (pour le CSS personnalisé)
 # '''Facultatif :''' Créer les liens aux nouveaux fichiers CSS entre les commentaires suivants&#160;:
 <pre>
