@@ -59,11 +59,11 @@ Le contenu devrait se fixer sur les premières tâches des utilisateurs. Les uti
 
 === Instructions spécifiques aux pages d'entrée (sp-pe&#42;.html) ===
 # Corriger les liens '''English/Français'''
-# '''Facultatif&#160;:''' [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-intranet/sp-pe-mult-fra-eng.html Ajouter les autres liens de sélection de la langue]
+# '''Facultatif&#160;:''' [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-fegc/sp-pe-mult-fra-eng.html Ajouter les autres liens de sélection de la langue]
 
 === Instructions spécifiques aux pages de messages du serveur (serv&#42;.html) ===
 # Remplacer les messages en anglais et français
-# '''Facultatif&#160;:''' [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-intranet/serv-mult-fra-eng.html Ajouter des messages pour les autres langues]
+# '''Facultatif&#160;:''' [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-fegc/serv-mult-fra-eng.html Ajouter des messages pour les autres langues]
 
 ==Exemples==
 * [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-fegc/index-fra.html Tous les exemples pratiques]
