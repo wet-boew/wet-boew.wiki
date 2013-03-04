@@ -11,9 +11,13 @@ __TOC__
 The Base theme was developed to meet the principles of the Standard on Web Usability.
 
 * [http://wet-boew.github.com/wet-boew/demos/theme-base/index-eng.html All working examples]
-* [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-sitemenu-eng.html Working example with mega menu]
-* [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-secnav1-sitemenu-eng.html Working example with mega menu and optional vertical menu (secondary navigation version 1)]
-* [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-secnav2-sitemenu-eng.html Working example with mega menu and optional vertical menu (secondary navigation version 2)]
+* [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-eng.html Content page example]
+* [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-secnav1-eng.html Content page example with optional vertical menu (secondary navigation version 1)]
+* [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-secnav2-eng.html Content page example with optional vertical menu (secondary navigation version 2)]
+* [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-subsite-eng.html Content page example with subsite]
+* [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-nosearchlang-eng.html Content page example with no search or language selection links]
+* [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-nositemenubc-eng.html Content page example with no site menu or breadcrumb trail]
+* [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-nosearchlangsitemenubc-eng.html Content page example with no search, language selection link, site menu or breadcrumb trail]
 
 ===Benefits===
 * Top tasks have been tested with users: contact us, search, return to home page, learn about us, stay connected through social media, navigate the site, read the terms and conditions, and toggling to the users official language of choice.
@@ -52,19 +56,20 @@ Content should focus on users' top tasks. Users tend to navigate through the con
 # Replace the metadata values 
 
 === Content page-specific instructions (cont&#42;.html) ===
-# Correct the menu bar links or [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-eng.html remove the menu bar]
+# Correct the menu bar links or [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-nositemenubc-eng.html remove the menu bar]
 # Correct the mega menu links or [http://wet-boew.github.com/wet-boew/demos/menubar/hsitenavbar-eng.html remove the mega menus]
-# Correct the '''English/français''' link or remove those links
+# Correct the language selection link(s) or [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-nosearchlang-eng.html remove the language selection links]
 # '''Optional:''' Implement either [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-secnav1-eng.html secondary navigation version 1] or [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-secnav2-eng.html secondary navigation version 2]
 # Correct the site title
-# Correct the search field
-# Correct the breadcrumb links or remove the breadcrumb
+# Correct the search field or [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-nosearchlang-eng.html remove the search field]
+# Correct the breadcrumb links or [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-nositemenubc-eng.html remove the breadcrumb trail]
 # Correct the site footer links
-# Correct the '''Date modified/Date de modification'''
+# Correct the '''Date modified/Date de modification''' or remove the '''Date modified/Date de modification'''
 
 ==Examples==
-* [http://wet-boew.github.com/wet-boew/demos/theme-base/index-eng.html English working examples]
-* [http://wet-boew.github.com/wet-boew/demos/theme-base/index-fra.html French working examples]
+* [http://wet-boew.github.com/wet-boew/demos/theme-base/index-eng.html All working examples]
+* [http://wet-boew.github.com/wet-boew/demos/theme-base/index-eng.html#en English working examples]
+* [http://wet-boew.github.com/wet-boew/demos/theme-base/index-fra.html#fr French working examples]
 
 ==Development==
 The code for the Base theme is located in several places within the '''source''' folder of WET:
