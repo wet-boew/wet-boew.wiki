@@ -54,7 +54,6 @@ Content should focus on users' top tasks. Users tend to navigate through the con
 # Correct the '''English/français''' link or [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-fegc/application-nosearchlang-eng.html remove the language selection link (where permitted by the ''Standard on Web Usability'')]
 # [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-fegc/cont-mult-eng.html Add additional language selection links]
 # '''Optional:''' Implement either [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-fegc/cont-secnav1-eng.html secondary navigation version 1] or [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-fegc/cont-secnav2-eng.html secondary navigation version 2]
-# Correct the site title
 # Correct the search field or [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-fegc/application-nosearchlang-eng.html remove the search field (where permitted by the ''Standard on Web Usability'']
 # Correct the breadcrumb or [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-fegc/application-nositemenubc-eng.html  remove the breadcrumb (where permitted by the ''Standard on Web Usability'')]
 # Correct the '''Transparency/Transparence''' link
