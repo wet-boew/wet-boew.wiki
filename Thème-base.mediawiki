@@ -8,20 +8,6 @@ Le thème base a été créé pour donner un modèle pour la création des autre
 === Description ===
 Le thème base à été créé pour conformer aux principes de la Norme sur la facilité des sites Web.
 
-* [http://wet-boew.github.com/wet-boew/demos/theme-base/index-fra.html Tous les exemples pratiques]
-* [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-sitemenu-fra.html Exemple pratique avec un mégamenu]
-* [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-secnav1-sitemenu-fra.html Exemple pratique avec un mégamenu et un menu vertical facultatif (navigation secondaire version 1)]
-* [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-secnav2-sitemenu-fra.html Exemple pratique avec un mégamenu et un menu vertical facultatif (navigation secondaire version 2)]
-
-* [http://wet-boew.github.com/wet-boew/demos/theme-base/index-fra.html Tous les exemples pratiques]
-* [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-fra.html Exemple d'une page de contenu]
-* [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-secnav1-fra.html Exemple d'une page de contenu avec un menu vertical facultatif (navigation secondaire version 1)]
-* [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-secnav2-fra.html Exemple d'une page de contenu avec un menu vertical facultatif (navigation secondaire version 2)]
-* [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-subsite-fra.html Exemple d'une page de contenu avec un titre d'un sous-site]
-* [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-nosearchlang-fra.html Exemple d'une page de contenu sans recherche ou lien de sélection de la langue]
-* [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-nositemenubc-fra.html Exemple d'une page de contenu sans menu du site ou fil d'Ariane]
-* [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-nosearchlangsitemenubc-fra.html Exemple d'une page de contenu san recherche, lien de sélection de la langue, menu du site our fil d'Ariane]
-
 === Avantages ===
 * Les premières tâches ont été essayées avec les utilisateurs&#160;: contactez-nous, la recherche, retourner à la page d'accueil, à propos de nous, rester connexes par les médias sociaux, naviguer le site, lire les avis, et basculer la langue officielle de choix.
 * Conformes à la Norme sur l'accessibilité des sites Web et la Norme sur la facilité d'emploi des sites Web 
