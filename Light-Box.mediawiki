@@ -85,7 +85,7 @@ To implement an '''alternative image title for a light box''' use the light box
 
 === Styling ===
 
-In order to style a lightbox gallery to look like it does in the working examples, some extra classes can be used.
+By default, there are no additional classes used to style the gallery as it appears in the [[working demo| http://wet-boew.github.com/wet-boew/demos/lightbox/lightbox-eng.html]]. In order to style the lightbox gallery to look like it does in the demo, some extra classes can be used to remove the bullets, indentation and resize the images:
 
 <pre>
 <div class="wet-boew-lightbox">
