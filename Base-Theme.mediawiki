@@ -61,7 +61,7 @@ Content should focus on users' top tasks. Users tend to navigate through the con
 # Correct the language selection link(s) or [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-nosearchlang-eng.html remove the language selection links]
 # '''Optional:''' Implement either [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-secnav1-eng.html secondary navigation version 1] or [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-secnav2-eng.html secondary navigation version 2]
 # Correct the site title
-# '''Optional:''' [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-subsite-eng.html Add a sub-site title]
+# '''Optional:''' [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-subsite-eng.html Add the sub-site title]
 # Correct the search field or [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-nosearchlang-eng.html remove the search field]
 # Correct the breadcrumb links or [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-nositemenubc-eng.html remove the breadcrumb trail]
 # Correct the site footer links
