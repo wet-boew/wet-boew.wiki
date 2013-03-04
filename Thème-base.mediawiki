@@ -82,7 +82,7 @@ Le code pour le thème base se trouve dans plusieurs places dans le dossier sour
 * [https://github.com/wet-boew/wet-boew/commits/master/src/theme-base/sass/theme-ie.scss Theme-ie.scss] 
 * [https://github.com/wet-boew/wet-boew/commits/master/src/theme-base/jquery.mobile/jquery.mobile.theme.css Jquery.mobile.theme.css] 
 
-===Pages connexes===
+==Pages connexes==
 * [[ Barre de menu]]
 * [[ Mega-menu | Mega menu ]]
 * [[ Vertical-menu | Vertical menu ]]
