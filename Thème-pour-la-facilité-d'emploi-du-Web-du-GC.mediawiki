@@ -86,3 +86,4 @@ Le code pour le thème base se trouve dans plusieurs places dans le dossier sour
 * [[ Barre de menu]]
 * [[ Mega-menu | Mega menu ]]
 * [[ Vertical-menu | Vertical menu ]]
+* [[ Archiving-content | Archiving content ]]
