@@ -83,7 +83,7 @@ The code for the Base theme is located in several places within the '''source'''
 * [https://github.com/wet-boew/wet-boew/commits/master/src/theme-base/sass/theme-ie.scss Theme-ie.scss] 
 * [https://github.com/wet-boew/wet-boew/commits/master/src/theme-base/jquery.mobile/jquery.mobile.theme.css Jquery.mobile.theme.css] 
 
-===Related Documentation===
+==Related Documentation==
 * [[ Menu-bar | Menu bar]]
 * [[ Mega-menu | Mega menu ]]
 * [[ Vertical-menu | Vertical menu ]]
