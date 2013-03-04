@@ -13,6 +13,15 @@ Le thème base à été créé pour conformer aux principes de la Norme sur la f
 * [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-secnav1-sitemenu-fra.html Exemple pratique avec un mégamenu et un menu vertical facultatif (navigation secondaire version 1)]
 * [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-secnav2-sitemenu-fra.html Exemple pratique avec un mégamenu et un menu vertical facultatif (navigation secondaire version 2)]
 
+* [http://wet-boew.github.com/wet-boew/demos/theme-base/index-fra.html Tous les exemples pratiques]
+* [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-fra.html Exemple d'une page de contenu]
+* [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-secnav1-fra.html Exemple d'une page de contenu avec un menu vertical facultatif (navigation secondaire version 1)]
+* [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-secnav2-fra.html Exemple d'une page de contenu avec un menu vertical facultatif (navigation secondaire version 2)]
+* [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-subsite-fra.html Exemple d'une page de contenu avec un sous-site]
+* [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-nosearchlang-fra.html Exemple d'une page de contenu sans recherche ou lien de sélection de la langue]
+* [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-nositemenubc-fra.html Exemple d'une page de contenu sans menu du site ou fil d'Ariane]
+* [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-nosearchlangsitemenubc-fra.html Exemple d'une page de contenu san recherche, lien de sélection de la langue, menu du site our fil d'Ariane]
+
 === Avantages ===
 * Les premières tâches ont été essayées avec les utilisateurs&#160;: contactez-nous, la recherche, retourner à la page d'accueil, à propos de nous, rester connexes par les médias sociaux, naviguer le site, lire les avis, et basculer la langue officielle de choix.
 * Conformes à la Norme sur l'accessibilité des sites Web et la Norme sur la facilité d'emploi des sites Web 
@@ -52,19 +61,20 @@ Le contenu devrait se fixer sur les premières tâches des utilisateurs. Les uti
 # Remplacer les valeurs des métadonnées
 
 === Instructions spécifique à les pages de contenu (cont&#42;.html) ===
-# Corriger les liens de la barre de menu our [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-fra.html éliminer la barre de menu]
+# Corriger les liens de la barre de menu our [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-nositemenubc-fra.html éliminer la barre de menu]
 # Corriger les liens des mégamenus ou [http://wet-boew.github.com/wet-boew/demos/menubar/hsitenavbar-fra.html éliminer les mégamenus]
-# Corriger les liens '''English/français''' ou éliminer ses liens
+# Corriger les liens de sélection de la langue ou [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-nosearchlang-fra.html éliminer les liens de sélection de la langue]
 # '''Facultatif :''' Mettre en oeuvre [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-secnav1-fra.html navigation secondaire version 1] ou [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-secnav2-eng.html navigation secondaire version 2]
 # Corriger le titre du site
-# Corriger la zone de recherche
-# Corriger le fil d'Ariane ou éliminer le fil d'Ariane
+# Corriger la zone de recherche ou [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-nosearchlang-fra.html éliminer la zone de recherche]
+# Corriger le fil d'Ariane ou [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-nositemenubc-fra.html éliminer le fil d'Ariane]
 # Corriger les liens dans le pied dde page du site
-# Corriger le valeur pour '''Date modified/Date de modification'''
+# Corriger le valeur pour '''Date modified/Date de modification''' ou éliminer le valeur pour '''Date modified/Date de modification'''
 
 ==Exemples==
-* [http://wet-boew.github.com/wet-boew/demos/theme-base/index-eng.html Exemples pratiques en anglais]
-* [http://wet-boew.github.com/wet-boew/demos/theme-base/index-fra.html Exemples pratiques en français]
+* [http://wet-boew.github.com/wet-boew/demos/theme-base/index-fra.html Tous les exemples pratiques]
+* [http://wet-boew.github.com/wet-boew/demos/theme-base/index-fra.html#en Exemples pratiques en anglais]
+* [http://wet-boew.github.com/wet-boew/demos/theme-base/index-fra.html#fr Exemples pratiques en français]
 
 ==Développement==
 Le code pour le thème base se trouve dans plusieurs places dans le dossier source de la BOEW&#160;: 
