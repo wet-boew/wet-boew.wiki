@@ -46,7 +46,7 @@ Le contenu devrait se fixer sur les premières tâches des utilisateurs. Les uti
 # Remplacer les valeurs des métadonnées
 
 === Instructions spécifique à les pages de contenu (cont&#42;.html) ===
-# Corriger les liens de la barre de menu our [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-nositemenubc-fra.html éliminer la barre de menu]
+# Corriger les liens de la barre de menu ou [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-nositemenubc-fra.html éliminer la barre de menu]
 # Corriger les liens des mégamenus ou [http://wet-boew.github.com/wet-boew/demos/menubar/hsitenavbar-fra.html éliminer les mégamenus]
 # Corriger les liens de sélection de la langue ou [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-nosearchlang-fra.html éliminer les liens de sélection de la langue]
 # '''Facultatif :''' Mettre en oeuvre [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-secnav1-fra.html navigation secondaire version 1] ou [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-secnav2-eng.html navigation secondaire version 2]
