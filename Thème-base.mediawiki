@@ -68,7 +68,7 @@ Le contenu devrait se fixer sur les premières tâches des utilisateurs. Les uti
 # Corriger le titre du site
 # Corriger la zone de recherche ou [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-nosearchlang-fra.html éliminer la zone de recherche]
 # Corriger le fil d'Ariane ou [http://wet-boew.github.com/wet-boew/demos/theme-base/cont-nositemenubc-fra.html éliminer le fil d'Ariane]
-# Corriger les liens dans le pied dde page du site
+# Corriger les liens dans le pied de page du site
 # Corriger le valeur pour '''Date modified/Date de modification''' ou éliminer le valeur pour '''Date modified/Date de modification'''
 
 ==Exemples==
