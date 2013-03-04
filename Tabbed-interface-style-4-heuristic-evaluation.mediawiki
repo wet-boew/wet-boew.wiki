@@ -11,7 +11,6 @@
 #(Consistency and Standards) The plugin  looks like a vertical navigation menu . This could confuse users who may expect the tabs to behave as links and take them to another page instead of changing the image displayed above.
 
 #(Consistency and Standards) The image looks like an advertisement. Users may not see it (see [http://en.wikipedia.org/wiki/Banner_blindness banner blindness]), or click on it, for that reason. 
-</br>
 
 #(Flexibility and Efficiency of Use) Two clicks are required to reach desired page where 1 click would have been sufficient . There is no way for the user to get to the desired page directly by clicking the tab-description.
 </br>
