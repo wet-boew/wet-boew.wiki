@@ -1,0 +1,3 @@
+==GC Web Usability theme==
+* [[English content page changes]]
+* [[French content page changes]]
