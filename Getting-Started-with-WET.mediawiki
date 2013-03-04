@@ -42,7 +42,7 @@ The following is an overview of the different directories contained in the WET p
 ** '''theme-gcwu-fegc:''' This is the GC Web Usability theme, designed for all external facing Government of Canada websites. 
 ** '''theme-gcwu-intranet:''' This is the GC Web Usability Intranet theme, designed for all internal facing Government of Canada websites.
 * '''demo''' This folder contains the working examples for all WET features, components and plug-ins.
-* '''docs''' This folder contains the website for WET documentation and can be accessed [http://wet-boew.github.com/wet-boew/demos/index-eng.html here].
+* '''docs''' This folder contains the [http://wet-boew.github.com/wet-boew/demos/index-eng.html website for WET documentation].
 * '''src''' - This folder includes the initial files and source code for the WET 3.0 project and is used solely for WET development. The build folder is built from code contained in this folder.
 * '''test''' - This folder is used for testing purposes by the developers of WET.
 
