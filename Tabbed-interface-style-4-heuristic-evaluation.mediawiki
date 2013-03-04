@@ -12,19 +12,15 @@
 | The image does not look clickable . The image is flat, the text in the image does not contain action words, and the text around the image does not provide any indication that the image may be clickable. Clickable elements normally resemble a link or a button.
 |-
 ! scope="row"| 2
-| Consistency and Standards
 | It might not be obvious to users that tabs are clickable in some visual styles . The gradient style used on the demo page [link demo page] does not match common styles used for buttons and links. Conversely, styles that use standard underlined text (indicating a link) or create the visual effect of flat element protruding from the background make use of common associations.
 |-
 ! scope="row"| 3
-| Consistency and Standards
 | There is nothing to visually associate the image with the tabs that control it. When other elements are present above or below, it is not clear that the tabs and the image are part of the same interface element  (see image below).
 |-
 ! scope="row"| 4
-| Consistency and Standards
 | The plugin  looks like a vertical navigation menu . This could confuse users who may expect the tabs to behave as links and take them to another page instead of changing the image displayed above.
 |-
 ! scope="row"| 5
-| Consistency and Standards
 | The image looks like an advertisement. Users may not see it (see [http://en.wikipedia.org/wiki/Banner_blindness banner blindness]), or click on it, for that reason. 
 |-
 ! scope="row"| 6
