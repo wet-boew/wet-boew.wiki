@@ -30,8 +30,8 @@
 * [http://github.com/cowboy/jquery-outside-events/ jQuery outside events]
 * [https://github.com/lojjic/PIE CSS3 PIE]
 * [https://code.google.com/p/google-code-prettify/ Google Code Preffity]
-* [https://github.com/DmitryBaranovskiy/raphael/ Raphael]
-* [https://github.com/cowboy/jquery-resize jQuery resize event]
+* [https://github.com/DmitryBaranovskiy/raphael/ Raphael] (dropped in v3.1)
+* [https://github.com/cowboy/jquery-resize jQuery resize event] (dropped in v3.0.6 and v3.1)
 * [https://github.com/jzaefferer/jquery-validation jQuery Validation]
 * [https://github.com/slevithan/xregexp XRegExp]
 * [https://github.com/mathiasbynens/jquery-details jQuery details]
