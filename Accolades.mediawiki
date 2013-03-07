@@ -31,6 +31,11 @@ The goal of this page is to compile a list of accolades and positive mentions fo
 | 2012-11-30
 | Robin Galipeau
 | OpenPlus.ca
+|-
+| [http://de.reddit.com/r/programming/comments/yra8u/the_canadian_government_published_their_first/]
+| 2012-08-24
+| Various
+| Reddit programming discussion
 |}
 
 ==Videos==
