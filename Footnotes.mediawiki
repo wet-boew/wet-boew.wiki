@@ -124,6 +124,7 @@ If a WET 2.x implementation of this component is migrated into WET 3.x, the foll
 * Footnotes section's class name has changed from <code>footnotes-container</code> to <code>wet-boew-footnotes</code>
 * Footnotes section (or its <code><div></code> container) should be wrapped within a <code><section></code> element
 * Footnote IDs are now declared directly on <code><dd></code> elements (instead of <code><dt></code> elements)
+* Paragraph class name for footnote return links has changed from <code>float-left</code> to <code>footnote-return</code>
 * Multi-referenced footnotes now use additional nested spans around the "first" text in their hidden return links (i.e. <code>first</code> now becomes <code><span>first</span></code>)
 * Multi-paragraph footnotes no longer require a container <code><div></code> to render properly
 
