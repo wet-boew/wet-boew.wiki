@@ -34,7 +34,7 @@ If you wish to [[Creating Documentation | create or edit the existing documentat
 ==Upcoming Events==
 Upcoming events related to WET are listed here with links to more information where available.
 
-* There are no events currently planned.
+* planning [[WET codefest 2.0 Summer 2013]] has begun stay tuned for dates, registration and volunteer call
 
 ===Past Events===
 Past events related to WET are listed here with links to more information where available.
