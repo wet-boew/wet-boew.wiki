@@ -1,0 +1,46 @@
+{{In progress}}
+
+=Background=
+The WSO and the Web Experience Toolkit community are working together to host a second Codefest. This codefest will take place of the Summer of 2013. It is an open event for public servants, Wxt contributors and interested organizations.
+
+=Work plan=
+[To be filled when a workplan has been discussed and milestones have been set.
+
+=Task list=
+* Possible Location
+:* The Hub
+:* City Hall
+:* Canada School
+:* Department of Foreign Affairs, first floor
+
+*Date (tentative)
+:* July
+*Wifi
+:* Location must have Wifi to serve 150 people
+*Registration
+:* In the past we've used a bilingual eventbrite tickets
+*Partners
+:* Ottawa U
+:* City of Ottawa
+:* NeoInsight
+:* Last year we had Eliquo
+:* Add your group to the list
+*Structure of day
+:*speakers?
+:*tutorials
+:*coding sessions
+:*debugging
+:*project time
+:* ice breaker/community building
+
+*Focus of day
+:* Mobile
+:* What is the next related release?
+*Speakers?
+
+=Ongoing discussions=
+*How to help satellite events on East Coast, Toronto and BC?
+:*Toolkits and code links, open pads for them to contribute
+
+=Contact=
+For more information [mailto:ws-nw@tbs-sct.gc.ca contact the Web Standards office].
