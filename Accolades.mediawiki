@@ -72,3 +72,18 @@ The goal of this page is to compile a list of accolades and positive mentions fo
 |Association of Public Sector Information Professionals (DPI) 
 |2011
 |}
+
+==Known implementations==
+{|
+! Name
+! URL
+|-
+| 40+ Government of Canada departments
+| Various
+|-
+| City of Ottawa website
+| http://ottawa.ca/en
+|-
+| CKAN extension that adds the Web Experience Toolkit to CKAN 2.0
+| https://github.com/open-data/ckanext-wet-boew
+|}
