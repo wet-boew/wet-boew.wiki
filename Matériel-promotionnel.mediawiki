@@ -10,7 +10,6 @@ Si vous développez du matériel promotionnel additionnel, veuillez le partager 
 
 Disponible en :
 * [https://raw.github.com/wet-boew/wet-boew-attachments/master/Promo/WET_Logo.png format PNG]
-* [https://raw.github.com/wet-boew/wet-boew-attachments/master/Promo/WET%20Logo.svg format SVG]
 * [https://raw.github.com/wet-boew/wet-boew-attachments/master/Promo/WET%20Logo%20-%20Full%20Bleed.svg format SVG - &#171;&#160;Full Bleed&#160;&#187;]
 * [https://raw.github.com/wet-boew/wet-boew-attachments/master/Promo/WET%20Logo%20-%20Safe%20Area.svg format SVG - &#171;&#160;Safe Area&#160;&#187;]
 
