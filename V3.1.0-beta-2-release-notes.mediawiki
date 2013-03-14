@@ -20,7 +20,7 @@
 ** [https://github.com/gazzzou @gazzzou]: 1 commit
 
 ==Changes from v3.1.0-b1 to v3.1.0-b2==
-0486dc6890c2b3d49618e0c71e835f3df5760280 Resolved merge conflict.]
+* [https://github.com/wet-boew/wet-boew/commit/0486dc6890c2b3d49618e0c71e835f3df5760280 Resolved merge conflict.]
 * [https://github.com/wet-boew/wet-boew/commit/1445be4999511d0c977f4ef59669f9b127777d3b Updated readme and top level pages with v3.1.0-b2 and v3.0.5 release information.]
 * [https://github.com/wet-boew/wet-boew/commit/aefcf2e7149b7912322ed0f9003c6e8fccd86297 Fixed dance conditional for pe.resize.]
 * [https://github.com/wet-boew/wet-boew/commit/d4245034fa31e63a03a5074f9c97944fca284f71 Reduced heading bottom margins to 0.25em (#1222). Also pe.resize is no longer called for old IE in the pe-ap.js dance function since not needed (#974).]
