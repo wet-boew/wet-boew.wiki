@@ -11,7 +11,7 @@ Having a share widget on your site enables users to quickly share content with t
 ==Implementation==
 # '''&lt;div class="wet-boew-share"&gt;&lt;/div&gt;''' to the Web page.
 # Specify a width for the widget (e.g., '''class="span-5 margin-bottom-none"''')
-# Configure the options either globally or on a page-by-page basis. Options are configured globally by adding '''var wet_boew_share = { ... options ...};''' to '''settings.js''' or on a page-by-page by applying configuration classes or '''data_wet_boew_share="{... options ...}"''' to the widget element.
+# Configure the options either globally or on a page-by-page basis. Options are configured globally by adding '''var wet_boew_share = { ... options ...};''' to '''settings.js''' or on a page-by-page by applying configuration classes or '''data_wet_boew_share='{"option1": value1, "option2": value2, ...}' ''' to the widget element.
 
 '''Global configuration example:'''
 
@@ -22,7 +22,7 @@ Having a share widget on your site enables users to quickly share content with t
 
 '''Page configuration example:'''
 
-<pre><div class="wet-boew-share" data-wet-boew="{sites:['digg','facebook','twitter']}"></div></pre>
+<pre><div class="wet-boew-share" data-wet-boew='{"sites":["digg","facebook","twitter"]}'></div></pre>
 
 == Adding Pintrest ==
 
