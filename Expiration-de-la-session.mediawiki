@@ -28,7 +28,7 @@ Les paramètres suivants vous permettent de configurer la fonction&#160;:
 * '''refreshCallbackUrl :''' Ceci est l'URL pour effectuer une actualisation ajax, doit retourner true/false.
 
 Le seul paramètre requis est '''logouturl''', tous les autres champs sont facultatifs. Le JavaScript par défaut serait&#160;:
-<pre><span class="wet-boew-sessiontimeout" data-wet-boew="{logouturl: './'}"></span></pre>
+<pre><span class="wet-boew-sessiontimeout" data-wet-boew='{"logouturl": "./"'}'></span></pre>
 
 '''NOTE IMPORTANTE :''' Les paramètres '''inactivity''', '''reactionTime''' et '''sessionAlive''' sont mis en millisecondes. Le seule paramètre obligatoire est le '''logouturl'''. Les paramètres '''inactivity''' et ''sessionalive''' est fixé à 20 minutes par défaut avec un temps de 30 secondes pour la confirmation du message de dialogue. Le paramètre '''refreshCallbackUrl''' ne doit pas être une page contenant la fonction d'expiration de la session de nouveau sinon une boucle sera créé, il devrait être tout simplement une page qui rafraîchit la session.
 
