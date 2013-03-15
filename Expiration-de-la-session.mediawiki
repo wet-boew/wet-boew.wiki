@@ -18,7 +18,7 @@ Ce sous-projet aidera les propriétaires d'actifs Web à configurer leurs actifs
 
 == Mise en oeuvre ==
 Le code que vous êtes autorisés à modifier (dans la page) est&#160;:
-<pre><span class="wet-boew-sessiontimeout" data-wet-boew="{inactivity: 1200000, reactionTime: 30000, sessionalive: 1200000, logouturl: './', refreshCallbackUrl: './'}"></span></pre>
+<pre><span class="wet-boew-sessiontimeout" data-wet-boew='{"inactivity": 1200000, "reactionTime": 30000, "sessionalive": 1200000, "logouturl": "./", "refreshCallbackUrl": "./"}"></span></pre>
 
 Les paramètres suivants vous permettent de configurer la fonction&#160;:
 * '''inactivity :''' période de temps d'inactivité après laquelle la boîte de dialogue apparaîtra.
