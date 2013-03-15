@@ -26,7 +26,7 @@ Rather than automatically including the share button on every page of your site,
 ==Mise en oeuvre==
 # Ajouter '''<div class="wet-boew-share"></div>''' à une page Web.
 # Specifier la largeur du gadget (p. ex., '''class="span-5 margin-bottom-none"''')
-# Configurer les options globales ou uniques à chaque page. Configurer les options globales en ajoutant '''var wet_boew_share = { ... options ...};''' à '''settings.js'''. Configurer les options uniques à chaque page en ajoutant à l'élément du gadget les classes de configuration ou '''data_wet_boew_share="{... options ...}"'''.
+# Configurer les options globales ou uniques à chaque page. Configurer les options globales en ajoutant '''var wet_boew_share = { ... options ...};''' à '''settings.js'''. Configurer les options uniques à chaque page en ajoutant à l'élément du gadget les classes de configuration ou '''data_wet_boew_share='{"option1": valeur1, "option2": "valeur2" ...}' '''.
 
 '''Exemple d'une configuration globale&#160;:'''
 
@@ -37,7 +37,7 @@ Rather than automatically including the share button on every page of your site,
 
 '''Exemple d'une configuration unique à une page&#160;:'''
 
-<pre><div class="wet-boew-share" data-wet-boew="{sites:['digg','facebook','twitter']}"></div></pre>
+<pre><div class="wet-boew-share" data-wet-boew='{"sites":["digg","facebook","twitter"]}'></div></pre>
 
 ===Options de configuration===
 
