@@ -64,7 +64,7 @@ It has the same properties as '''imgShow''' above.
 ===Example===
 
 <pre>
-<div class="wet-boew-slideout" data-wet-boew="{imgShow: {src: 'images/show-afficher.png', height: 62, width: 17, alt: 'Show the table of contents'}, imgHide: {src: 'images/hide-cacher.png', height: 62, width: 17, alt: 'Hide the table of contents'} }">
+<div class="wet-boew-slideout" data-wet-boew='{"imgShow": {"src": "images/show-afficher.png", "height": 62, "width": 17, "alt": "Show the table of contents"}, "imgHide": {"src": "images/hide-cacher.png", "height": 62, "width": 17, "alt": "Hide the table of contents"} }'>
     <h2>Table of Contents</h2>
     <ul id="list">
         <li><a href="#">Context</a></li>
