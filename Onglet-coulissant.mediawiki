@@ -1,4 +1,4 @@
-<p align="right">''[[Slide-out Tab | English]]''</p>
+<p align="right">''[[Slide-out Tab | english]]''</p>
 
 Ce composant affiche un onglet au bord de la zone de contenu avec la capacité de glisser pour afficher le contenu.
 
@@ -62,7 +62,7 @@ Il a les mêmes propriétés que '''imgShow''' auparavant.
 === Exemple ===
 
 <pre>
-<div class="wet-boew-slideout" data-wet-boew="{imgShow: {src: 'images/show-afficher.png', height: 62, width: 17, alt: 'Afficher la table des matières'}, imgHide: {src: 'images/hide-cacher.png', height: 62, width: 17, alt: 'Cacher la table des matières'} }">
+<div class="wet-boew-slideout" data-wet-boew='{"imgShow": {"src": "images/show-afficher.png", "height": 62, "width": 17, "alt": "Afficher la table des matières"}, "imgHide": {"src": "images/hide-cacher.png", "height": 62, "width": 17, "alt": "Cacher la table des matières"} }'>
     <h2>Table of Contents</h2>
     <ul id="list">
         <li><a href="#">Context</a></li>
