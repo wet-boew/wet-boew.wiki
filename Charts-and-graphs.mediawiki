@@ -49,6 +49,7 @@ Working Example
 * [http://wet-boew.github.com/wet-boew/demos/charts/simple-eng.html Charts - English examples]
 * [http://wet-boew.github.com/wet-boew/demos/charts/simpleCustomized-eng.html Charts - Customized - English examples]
 * [http://wet-boew.github.com/wet-boew/demos/charts/complex-eng.html Complex charts - English examples]
+* [http://wet-boew.github.com/wet-boew/demos/charts/labels-eng.html Labels Chart - English examples - WxT 3.1]
 
 ===Parameters/Options===
 
@@ -65,15 +66,19 @@ The options in the Charts and graphs component need to be prefixed with a namesp
 * '''width''': Number. This set the width of the graphic in pixel. eg. "wb-charts-width-300", "wb-charts-width-255".
 * '''height''': Number. This set the height of the graphic in pixel. eg. "wb-charts-height-500", "wb-charts-height-715".
 * '''graphclass''': String. This allow you to set custom class to the figure container element generated during the creation of the chart. With this you can set your own style to the chart container and legend. eg. Add the "bold" class to the graphic once generated "wb-charts-graphclass-bold". Once the charts is generated that will produce the action of adding the class "bold" to the figure element (<code><figure class="wb-charts bold"></code>). This can be useful when you want to set specific style to the legend "ul" list, like by forcing 2 column rendering or completly hide the legend.
-* '''topvalue''': ''(new)'' Number. This set the top value used for y-axis in the chart. eg. "wb-charts-topvalue-4000000", wb-charts-topvalue-10
-* '''topvaluenegative''': ''(new)'' Boolean. This set the value set with "topvalue" to be in his negative form.
-* '''bottomvalue''': ''(new)'' Number. This set the bottom value used for the y-axis in the chart. eg "wb-charts-bottomvalue-0, wb-charts-bottomvalue-50".
-* '''bottomvaluenegative''': ''new'' Boolean. This set the value set with "bottomvalue" to be in his negative form.
-* '''nocutaxis''': ''(new)'' Boolean. This is to disable the auto axis cut. eg. "wb-charts-nocutaxis-true"
-* '''steps''': ''new'' Number. This force the step value to be taken to draw the chart. eg. "wb-charts-steps-5500"
-* '''parseDirection''': ''(new)'' Enumeration ("y", "x"). This define the direction on how the data table should be read. By default the value is "x".
-* '''noencapsulation''': ''(new)'' Boolean. This disable the moving of the data source html table inside a details/summary below the charts. eg. "wb-charts-noencapsulation-true"
-* '''maxwidth''': ''(new)'' Number. This set the maximum allowed width in pixel for the charts.
+* '''topvalue''': ''(WxT 3.0.x)'' Number. This set the top value used for y-axis in the chart. eg. "wb-charts-topvalue-4000000", wb-charts-topvalue-10
+* '''topvaluenegative''': ''(WxT 3.0.x)'' Boolean. This set the value set with "topvalue" to be in his negative form.
+* '''bottomvalue''': ''(WxT 3.0.x)'' Number. This set the bottom value used for the y-axis in the chart. eg "wb-charts-bottomvalue-0, wb-charts-bottomvalue-50".
+* '''bottomvaluenegative''': ''(WxT 3.0.x)'' Boolean. This set the value set with "bottomvalue" to be in his negative form.
+* '''nocutaxis''': ''(WxT 3.0.x)'' Boolean. This is to disable the auto axis cut. eg. "wb-charts-nocutaxis-true"
+* '''steps''': ''(WxT 3.0.x)'' Number. This force the step value to be taken to draw the chart. eg. "wb-charts-steps-5500"
+* '''parseDirection''': ''(WxT 3.0.x)'' Enumeration ("y", "x"). This define the direction on how the data table should be read. By default the value is "x".
+* '''noencapsulation''': ''(WxT 3.0.x)'' Boolean. This disable the moving of the data source html table inside a details/summary below the charts. eg. "wb-charts-noencapsulation-true"
+* '''maxwidth''': ''(WxT 3.0.x)'' Number. This set the maximum allowed width in pixel for the charts.
+* '''labelposition''': ''(WxT 3.1)'' Number. Specify wich row or column that would be use to label the charts.
+* '''uniformtick''': ''(WxT 3.1)'' Boolean. 'True' by default. Determine how the colspan/rowspan could have an effect on the position of the label in the chart.
+
+
 
 '''Only available for pie chart'''
 * '''decimal''': ''(new)'' Number. This set decimal precision. For an example if you may have a pie chart with a quarter that is bellow 0.5 % can not be display properly. eg. "wb-charts-decimal-1, wb-charts-decimal-2"
