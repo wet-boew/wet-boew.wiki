@@ -1,4 +1,4 @@
-<p align="right">[[  | français]]</p>
+<p align="right">[[Guide-d'utilisation-Github-pour-WXT-Drupal  | français]]</p>
 
 ==Contributing in Git==
 
