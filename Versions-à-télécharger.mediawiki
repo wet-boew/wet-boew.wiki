@@ -37,6 +37,11 @@
 ! Fichiers de production
 ! Notes d'utilisation
 |-
+|v3.0.5
+|[https://github.com/wet-boew/wet-boew/archive/v3.0.5-release-src.zip Télécharger]
+|[https://github.com/wet-boew/wet-boew/archive/v3.0.5-release-dist.zip Télécharger]
+|[[v3.0.4 release notes | Notes d'utilisation]]
+|-
 |v3.0.4
 |[https://github.com/wet-boew/wet-boew/archive/v3.0.4-release-src.zip Télécharger]
 |[https://github.com/wet-boew/wet-boew/archive/v3.0.4-release-dist.zip Télécharger]
