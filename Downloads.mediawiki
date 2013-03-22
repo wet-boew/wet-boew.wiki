@@ -37,11 +37,6 @@
 ! Production files
 ! Release notes
 |-
-|Latest changes
-|[https://github.com/wet-boew/wet-boew/archive/master.zip Download]
-|[https://github.com/wet-boew/wet-boew/archive/master-dist.zip Download]
-|
-|-
 |v3.0.5
 |[https://github.com/wet-boew/wet-boew/archive/v3.0.5-release-src.zip Download]
 |[https://github.com/wet-boew/wet-boew/archive/v3.0.5-release-dist.zip Download]
