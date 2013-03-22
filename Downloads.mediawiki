@@ -5,7 +5,7 @@
 {|
 ! Version
 ! Source code
-! Production files
+! Precompiled files
 ! Release notes
 |-
 |Latest changes
