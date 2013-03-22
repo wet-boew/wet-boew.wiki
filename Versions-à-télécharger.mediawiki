@@ -5,7 +5,7 @@
 {|
 ! Version
 ! Code source
-! Fichiers de production
+! Fichiers précompilés
 ! Notes d'utilisation
 |-
 |Dernières modifications
