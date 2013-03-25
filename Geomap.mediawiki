@@ -62,24 +62,29 @@ Note: GeoMap does not require a base map configuration. A default base map will 
 ! Parameter (global and data-wet-boew)
 ! Value
 ! Default
+| Description
+|-
+| tables
+| Array
+| ''
+| An array if inline HTML table id's from which map features are to be loaded.
+|-
+| layersFile
+| String
+| ''
+| Path to local or remote JavaScript file that lists feature layers and associated configurations that are to be added to the map.
+|}
+
+{|
 ! Configuration class
 ! Description
 |-
-|
-|
-|
 | position
 | Controls the display of the mouse position control.
 |-
-|
-|
-| 
 | scaleline
 | Controls the display of the scale line control.
 |-
-|
-|
-|
 | tab
 | Adds a tab control to the page where layer tables will be added.
 |}
