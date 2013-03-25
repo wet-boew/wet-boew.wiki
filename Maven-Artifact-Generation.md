@@ -10,7 +10,7 @@ These steps only need to be done once:
 https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide#SonatypeOSSMavenRepositoryUsageGuide-2.Signup
 3. Get someone to grant you permissions to the WET Nexus repository.
 4. Create a Maven settings.xml file under your <user home>/.m2 folder (create it if it doesn't exist).  Contents of the settings.xml file should be like this (insert the proper password):
-<pre>
+<pre><code>
 <settings>
   <servers>
     <server>
@@ -25,7 +25,7 @@ https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage
     </server>
   </servers>
 </settings>
-</pre>
+</code></pre>
 
 5. Download and install Gpg4win.
 6. Using Kleopatra (comes with Gpg4win), import the WET private key.  Instructions can be found here: http://www.gpg4win.org/doc/en/gpg4win-compendium_25.html
