@@ -17,7 +17,7 @@ This feature adds a Web map to your page through a simple wrapper for OpenLayers
 * Supports Firefox, Opera, Safari, Chrome, and IE 7+
 
 ==Implementation==
-# '''&lt;div class="wet-boew-geomap"&gt;&lt;/div&gt;''' to the Web page.
+# Add '''&lt;div class="wet-boew-geomap"&gt;&lt;/div&gt;''' to the Web page.
 # Specify a width for the widget (e.g., '''class="span-5 margin-bottom-none"''')
 # Add '''&lt;div class="wet-boew-geomap-layers"&gt;&lt;/div&gt;''' to the Web page where you want the layer(s) listing to be rendered.
 # If a legend is required add '''&lt;div class="wet-boew-geomap-legend"&gt;&lt;/div&gt;''' to the Web page where you want it to be rendered.
