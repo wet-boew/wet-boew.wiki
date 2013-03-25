@@ -64,9 +64,9 @@ Note: Geomap does not require a base map configuration. A default base map will 
 ''Adding features from local and remote data sources via a configuration file''
 <pre><div class="wet-boew-geomap" data-wet-boew='{ "layersFile": "data/config-en.js" }'></div></pre>
 
-===Configuration options===
+=== Plugin configuration options===
 
-Note: all configuration options are optional.
+Note: all plugin configuration parameters are optional.
 
 {|
 ! Parameter (data-wet-boew)
@@ -108,6 +108,70 @@ Note: all configuration options are optional.
 |-
 | tab
 | Adds a tab control to the page where layer tables will be added.
+|}
+
+Basemap configuration options
+
+{|
+! Parameter
+! Required
+! Value
+! Default
+! Description
+|-
+| title
+| yes
+| String
+| ''
+| The title of the base layer (not displayed)
+|-
+| type
+| yes
+| String
+| wms
+| The type of datasource. Note that this must be 'wms'.
+|-
+| title
+| yes
+| String
+| ''
+| The title of the base layer (not displayed)
+|-
+| url
+| yes
+| String
+| ''
+| The url of the WMS service providing the base map. For example 'http://geogratis.gc.ca/maps/CBMT'.
+|-
+| layers
+| no
+| String
+| ''
+| A comma delimited string of layer id's to be requested from the WMS service.
+|-
+| format
+| yes
+| String
+| ''
+| The mime-type of the format to be requested of the WMS service.
+|-
+| version
+| yes
+| String
+| ''
+| The version of the WMS service being requested.
+|-
+| options
+| no
+| Array
+| ''
+| A comma delimitated array of OpenLayers options for WMS layer types.
+|-
+| mapOptions
+| no
+| Array
+| ''
+| An array of OpenLayers map configuration options.
 |}
 
 === 3rd party software distributed with this feature ===
