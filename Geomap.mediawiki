@@ -61,21 +61,28 @@ Note: GeoMap does not require a base map configuration. A default base map will 
 {|
 ! Parameter (global and data-wet-boew)
 ! Value
-! Required
 ! Default
 ! Description
 |-
 | tables
-| No
 | Array
 | ''
 | An array if inline HTML table id's from which map features are to be loaded.
 |-
 | layersFile
-| No
 | String
 | ''
 | Path to local or remote JavaScript file that lists feature layers and associated configurations that are to be added to the map.
+|-
+| basemap
+| JavaScript Object
+| ''
+| A base map configuration that includes map settings (e.g. maximum & default extents, units, projection, etc.) and connection specifics for a WMS base map service.
+|-
+| layersFile
+| String
+| ''
+| A link to a configuration file that includes local and remote feature layers and their associated styles (e.g. symbology, thematic classification, etc.).
 |}
 
 {|
