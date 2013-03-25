@@ -52,6 +52,7 @@ You can use setVersion.cmd any time you create a branch for a new version, to se
 Additional information & comments
 =================================================
 Currently the Maven projects are configured to be used in both of the following scenarios:
+
 1. As part of your release branch, with the 'maven' folder residing under /build
 2. As part of the dist tag, with 'maven' folder being a sibling of 'demo' and 'dist'.
 In the first case, the relative paths used by Maven will be controlled by the mavenStage.cmd script.
