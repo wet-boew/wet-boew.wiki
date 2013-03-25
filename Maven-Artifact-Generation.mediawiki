@@ -11,20 +11,20 @@ https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage
 3. Get someone to grant you permissions to the WET Nexus repository.
 4. Create a Maven settings.xml file under your <user home>/.m2 folder (create it if it doesn't exist).  Contents of the settings.xml file should be like this (insert the proper password):
 <pre>
-    <settings>
-        <servers>
-            <server>
-                <id>sonatype-nexus-snapshots</id>
-                <username>INSERT_YOUR_NEXUS_USERNAME_HERE</username>
-                <password>INSERT_PASSWORD_HERE</password>
-            </server>
-            <server>
-                <id>sonatype-nexus-staging</id>
-                <username>INSERT_YOUR_NEXUS_USERNAME_HERE</username>
-                <password>INSERT_PASSWORD_HERE</password>
-            </server>
-        </servers>
-    </settings>
+<settings>
+    <servers>
+        <server>
+            <id>sonatype-nexus-snapshots</id>
+            <username>INSERT_YOUR_NEXUS_USERNAME_HERE</username>
+            <password>INSERT_PASSWORD_HERE</password>
+        </server>
+        <server>
+            <id>sonatype-nexus-staging</id>
+            <username>INSERT_YOUR_NEXUS_USERNAME_HERE</username>
+            <password>INSERT_PASSWORD_HERE</password>
+        </server>
+    </servers>
+</settings>
 </pre>
 
 5. Download and install Gpg4win.
