@@ -10,7 +10,7 @@ These steps only need to be done once:
 # Get someone to grant you permissions to the WET Nexus repository.
 # Create a Maven settings.xml file under your <user home>/.m2 folder (create it if it doesn't exist).
 #:Contents of the settings.xml file should be like this (insert the proper password):
-<pre>
+#:<pre>
  <settings>
     <servers>
         <server>
