@@ -61,15 +61,18 @@ Note: GeoMap does not require a base map configuration. A default base map will 
 {|
 ! Parameter (global and data-wet-boew)
 ! Value
+! Required
 ! Default
-| Description
+! Description
 |-
 | tables
+| No
 | Array
 | ''
 | An array if inline HTML table id's from which map features are to be loaded.
 |-
 | layersFile
+| No
 | String
 | ''
 | Path to local or remote JavaScript file that lists feature layers and associated configurations that are to be added to the map.
