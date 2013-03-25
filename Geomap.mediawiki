@@ -19,6 +19,7 @@ This feature adds a Web map to your page through a simple wrapper for OpenLayers
 ==Implementation==
 # '''&lt;div class="wet-boew-geomap"&gt;&lt;/div&gt;''' to the Web page.
 # Specify a width for the widget (e.g., '''class="span-5 margin-bottom-none"''')
+# If a legend is required add '''&lt;div class="wet-boew-geomap-legend"&gt;&lt;/div&gt;''' to the Web page.
 # Configure the options either globally or on a page-by-page basis. Options are configured globally by adding '''var wet_boew_geomap = { ... options ...};''' to '''settings.js''' or on a page-by-page by applying configuration classes or '''data_wet_boew_geomap='{"option1": value1, "option2": "value2", ...}' ''' to the widget element.
 
 '''Global configuration example:'''
@@ -65,12 +66,6 @@ Note: Geomap does not require a base map configuration. A default base map will 
 
 ''Adding features from local and remote data sources via a configuration file''
 <pre><div class="wet-boew-geomap" data-wet-boew='{ "layersFile": "data/config-en.js" }'></div></pre>
-
-''Adding a legend control to the page''
-
-By default, Geomap does not provide a legend control. If a legend control is required add the following markup to the page in the desired location:
-
-<pre><div class="wet-boew-geomap-legend></div></pre>
 
 ===Configuration options===
 
