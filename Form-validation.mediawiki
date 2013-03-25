@@ -23,35 +23,43 @@ __TOC__
 # Add '''required="required"''' to each mandatory form field <pre><input id="fname" name="fname" type="text" required="required" /></pre>
 # '''Optional:''' For input fields, add one of the following syntax for specialized validation:
 
+'''Note:''' The specialized validation syntax has changed in v3.0.6 and v3.1.0 from <pre>class="{validate:{property:value}}"</pre> to <pre>data-rule-property="value"</pre>. The old syntax is obsolete but will be supported for the time being to allow time to transition to the new syntax.
 {|
 ! Validation type
-! Syntax
+! Syntax (WET v3.0.6+ and v3.1.0+)
+! Syntax (WET v3.0.0 to v3.0.5)
 |-
 |Alphanumeric
+|data-rule-alphanumeric="true"
 |class="{validate:{alphanumeric:true}}"
 |-
 |Date
 |type="date"
 |-
 |Date (ISO)
+|type="date" data-rule-dateISO="true"
 |type="date" class="{validate:{dateISO:true}}"
 |-
 |Digits only
 |type="number"
 |-
 |Letters only
+|data-rule-lettersonly="true"
 |class="{validate:{lettersonly:true}}"
 |-
 |Letters and basic punctuation only (allowed punctuation: [. , ( ) "])
+|data-rule-letterswithbasicpunc="true"
 |class="{validate:{letterswithbasicpunc:true}}"
 |-
 |Maximum length of x
+|data-rule-maxlength="x"
 |class="{validate:{maxlength:x}}"
 |-
 |Maximum number x
 |max="x"
 |-
 |Minimum length of x
+|data-rule-minlength="x"
 |class="{validate:{minlength:x}}"
 |-
 |Minimum number x
@@ -61,9 +69,11 @@ __TOC__
 |type="email"
 |-
 |Range length x to y
+|data-rule-rangelenght="[x,y]"
 |class="{validate:{rangelength:[x,y]}}"
 |-
 |Telephone number (US)
+|type="tel" data-rule-phoneUS="true"
 |type="tel" class="{validate:{phoneUS:true}}"
 |-
 |Time
@@ -73,6 +83,7 @@ __TOC__
 |type="url"
 |-
 |URL (IPv6)
+|type="url" data-rule-ipv6="true"
 |type="url" class="{validate:{ipv6:true}}"
 |}
 
