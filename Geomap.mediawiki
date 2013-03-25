@@ -5,7 +5,7 @@ This feature adds a Web map to your page through a simple wrapper for OpenLayers
 
 === Benefits ===
 * Inserts dynamic maps into any Web page
-* Can load map tiles, overlays, and markers from most local or remote sources including:
+* Can load overlays, and markers from most local or remote sources including:
 ** JSON/GeoJSON
 ** ATOM/GeoRSS
 ** KML
@@ -15,6 +15,72 @@ This feature adds a Web map to your page through a simple wrapper for OpenLayers
 * Progressive enhancement approach
 * Uses WAI-ARIA to enhance accessibility
 * Supports Firefox, Opera, Safari, Chrome, and IE 7+
+
+==Implementation==
+# '''&lt;div class="wet-boew-share"&gt;&lt;/div&gt;''' to the Web page.
+# Specify a width for the widget (e.g., '''class="span-5 margin-bottom-none"''')
+# Configure the options either globally or on a page-by-page basis. Options are configured globally by adding '''var wet_boew_share = { ... options ...};''' to '''settings.js''' or on a page-by-page by applying configuration classes or '''data_wet_boew_share='{"option1": value1, "option2": "value2", ...}' ''' to the widget element.
+
+'''Global configuration example:'''
+
+<pre>var wet_boew_geomap = {
+	basemap : {
+		title: 'CBMT',
+		type: 'wms',
+		url: 'http://geogratis.gc.ca/maps/CBMT',
+		layers: 'CBMT',
+		format: 'image/png',
+		version: '1.1.1',
+		options: { singleTile: false, ratio: 1.0, projection: 'EPSG:3978', fractionalZoom: true },
+		mapOptions: {
+			maxExtent: '-3000000.0, -800000.0, 4000000.0, 3900000.0',			
+			maxResolution: 'auto',
+			projection: 'EPSG:3978',
+			restrictedExtent: '-3000000.0, -800000.0, 4000000.0, 3900000.0',
+			units: 'm',
+			displayProjection: 'EPSG:4269',
+			numZoomLevels: 12
+		}
+	};</pre>
+
+'''Page configuration example:'''
+
+== Zero Configuration ==
+<pre><div class="wet-boew-geomap"></div></pre>
+
+== Adding features from an inline HTML table ==
+<pre><div class="wet-boew-geomap" data-wet-boew="{ 'tables': [{ 'id': 'myTable'}] }"></div></pre>
+
+== Adding features from a configuration file ==
+<pre><div class="wet-boew-geomap" data-wet-boew="{ 'layersFile': 'data/config-en.js' }"></div></pre>
+
+===Configuration options===
+
+{|
+! Parameter (global and data-wet-boew)
+! Value
+! Default
+! Configuration class
+! Description
+|-
+|
+|
+|
+| position
+| Controls the display of the mouse position control.
+|-
+|
+|
+| 
+| scaleline
+| Controls the display of the scale line control.
+|-
+|
+|
+|
+| tab
+| Adds a tab control to the page where layer tables will be added.
+|}
 
 === 3rd party software distributed with this feature ===
 * [http://openlayers.org/ OpenLayers] - [http://svn.openlayers.org/trunk/openlayers/license.txt Clear BSD License]
