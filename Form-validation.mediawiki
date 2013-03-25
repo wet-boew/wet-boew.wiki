@@ -23,7 +23,7 @@ __TOC__
 # Add '''required="required"''' to each mandatory form field <pre><input id="fname" name="fname" type="text" required="required" /></pre>
 # '''Optional:''' For input fields, add one of the following syntax for specialized validation:
 
-'''Note:''' The specialized validation syntax has changed in v3.0.6 and v3.1.0 from <code>class="{validate:{property:value}}"</code> to <code>data-rule-property="value"</code>. The old syntax is obsolete but will be supported for the time being to allow time to transition to the new syntax.
+'''Note:''' The specialized validation syntax has changed in v3.0.6 and v3.1.0 from <code>class="{validate:{property:value}}"</code> to <code>data-rule-property="value"</code>. The old syntax is obsolete but will be supported for the time being to accommodate the transition to the new syntax.
 {|
 ! Validation type
 ! Syntax (WET v3.0.6+ and v3.1.0+)
@@ -35,12 +35,14 @@ __TOC__
 |-
 |Date
 |type="date"
+|type="date"
 |-
 |Date (ISO)
 |type="date" data-rule-dateISO="true"
 |type="date" class="{validate:{dateISO:true}}"
 |-
 |Digits only
+|type="number"
 |type="number"
 |-
 |Letters only
@@ -57,6 +59,7 @@ __TOC__
 |-
 |Maximum number x
 |max="x"
+|max="x"
 |-
 |Minimum length of x
 |data-rule-minlength="x"
@@ -64,8 +67,10 @@ __TOC__
 |-
 |Minimum number x
 |min="x"
+|min="x"
 |-
 |Email
+|type="email"
 |type="email"
 |-
 |Range length x to y
@@ -78,8 +83,10 @@ __TOC__
 |-
 |Time
 |type="time"
+|type="time"
 |-
 |URL (IPv4)
+|type="url"
 |type="url"
 |-
 |URL (IPv6)
