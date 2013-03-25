@@ -53,7 +53,7 @@ Note: GeoMap does not require a base map configuration. A default base map will 
 			visible: true
                 }   
 	]
-        };</pre>
+};</pre>
 
 '''Page configuration example:'''
 
