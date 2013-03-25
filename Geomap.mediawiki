@@ -17,9 +17,9 @@ This feature adds a Web map to your page through a simple wrapper for OpenLayers
 * Supports Firefox, Opera, Safari, Chrome, and IE 7+
 
 ==Implementation==
-# '''&lt;div class="wet-boew-share"&gt;&lt;/div&gt;''' to the Web page.
+# '''&lt;div class="wet-boew-geomap"&gt;&lt;/div&gt;''' to the Web page.
 # Specify a width for the widget (e.g., '''class="span-5 margin-bottom-none"''')
-# Configure the options either globally or on a page-by-page basis. Options are configured globally by adding '''var wet_boew_share = { ... options ...};''' to '''settings.js''' or on a page-by-page by applying configuration classes or '''data_wet_boew_share='{"option1": value1, "option2": "value2", ...}' ''' to the widget element.
+# Configure the options either globally or on a page-by-page basis. Options are configured globally by adding '''var wet_boew_geomap = { ... options ...};''' to '''settings.js''' or on a page-by-page by applying configuration classes or '''data_wet_boew_geomap='{"option1": value1, "option2": "value2", ...}' ''' to the widget element.
 
 '''Global configuration example:'''
 
@@ -45,14 +45,14 @@ This feature adds a Web map to your page through a simple wrapper for OpenLayers
 
 '''Page configuration example:'''
 
-== Zero Configuration ==
+''''Zero Configuration''''
 <pre><div class="wet-boew-geomap"></div></pre>
 
-== Adding features from an inline HTML table ==
-<pre><div class="wet-boew-geomap" data-wet-boew="{ 'tables': [{ 'id': 'myTable'}] }"></div></pre>
+''''Adding features from an inline HTML table''''
+<pre><div class="wet-boew-geomap" data-wet-boew='{ "tables": [{ "id": "myTable"}] }'></div></pre>
 
-== Adding features from a configuration file ==
-<pre><div class="wet-boew-geomap" data-wet-boew="{ 'layersFile': 'data/config-en.js' }"></div></pre>
+''''Adding features from a configuration file''''
+<pre><div class="wet-boew-geomap" data-wet-boew='{ "layersFile": "data/config-en.js" }'></div></pre>
 
 ===Configuration options===
 
