@@ -43,7 +43,17 @@ Note: GeoMap does not require a base map configuration. A default base map will 
 			displayProjection: 'EPSG:4269',
 			numZoomLevels: 12
 		}
-	};</pre>
+        },
+	overlays : [		
+		{
+			title: 'KML Demo EN',
+			caption: 'This is a sample KML file loaded locally by Geomap.',
+			type: 'kml',
+			url: 'data/sample.kml',		
+			visible: true
+                }   
+	]
+        };</pre>
 
 '''Page configuration example:'''
 
