@@ -32,6 +32,7 @@ https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage
 </pre>
 
 5. Download and install Gpg4win.
+
 6. Using Kleopatra (comes with Gpg4win), import the WET private key.  Instructions can be found here: http://www.gpg4win.org/doc/en/gpg4win-compendium_25.html
 
 ===WET Maven Artifact Generation===
@@ -45,9 +46,13 @@ Pre:  WET Ant build is first run, making dist folder available.
 	b. During this script, you will be prompted to enter the PGP passphrase for signing the artifacts.  The script will error out if you provide the wrong password.
 	c. These WARs are uploaded to the Sonatype Nexus repository (this part takes a while!)
 	d. Using the contents of each of the WAR overlays and theme demo folders, script creates a set of test folders in the location of your choosing (recommend outside your Git repo)
+
 2. If desired, a quick smoke test can be done by accessing the test files created in Step 1d.
+
 3. Once satisfied, release the artifacts by running 'mavenRelease.cmd'.  Be sure.  Once released to Maven Central, you can't UNrelease!
+
 4. Commit modified Maven files that now contain new version information, along with the rest of the things you commit.
+
 Exceptional flow:  If something goes really wrong and smoke test convinces you to abort entirely, you should run the 'mavenDrop.cmd' script to drop the Sonatype repository.
 
 Post: You can run setVersion.cmd afterward, to set the prerelease version of the next release.  Maven has a convention that should be followed where prerelease version has -SNAPSHOT appended, i.e. 4.0-SNAPSHOT.  The setVersion.cmd script could also be altered to use a flag to drive whether -SNAPSHOT gets appended.
@@ -59,6 +64,7 @@ You can use setVersion.cmd any time you create a branch for a new version, to se
 Currently the Maven projects are configured to be used in both of the following scenarios:
 
 1. As part of your release branch, with the 'maven' folder residing under /build
+
 2. As part of the dist tag, with 'maven' folder being a sibling of 'demo' and 'dist'.
 In the first case, the relative paths used by Maven will be controlled by the mavenStage.cmd script.
 In the second case, relative paths will be governed by defaults that reside within the Maven pom file.
