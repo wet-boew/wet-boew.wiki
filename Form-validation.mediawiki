@@ -23,7 +23,7 @@ __TOC__
 # Add '''required="required"''' to each mandatory form field <pre><input id="fname" name="fname" type="text" required="required" /></pre>
 # '''Optional:''' For input fields, add one of the following syntax for specialized validation:
 
-'''Note:''' The specialized validation syntax has changed in v3.0.6 and v3.1.0 from <pre>class="{validate:{property:value}}"</pre> to <pre>data-rule-property="value"</pre>. The old syntax is obsolete but will be supported for the time being to allow time to transition to the new syntax.
+'''Note:''' The specialized validation syntax has changed in v3.0.6 and v3.1.0 from <code>class="{validate:{property:value}}"</code> to <code>data-rule-property="value"</code>. The old syntax is obsolete but will be supported for the time being to allow time to transition to the new syntax.
 {|
 ! Validation type
 ! Syntax (WET v3.0.6+ and v3.1.0+)
