@@ -58,6 +58,8 @@ Note: GeoMap does not require a base map configuration. A default base map will 
 
 ===Configuration options===
 
+Note: all configuration options are optional.
+
 {|
 ! Parameter (data-wet-boew)
 ! Value
@@ -73,7 +75,7 @@ Note: GeoMap does not require a base map configuration. A default base map will 
 |}
 
 {|
-! Parameter (configuration file)
+! Parameter (Global and configuration file)
 ! Value
 ! Description
 |-
