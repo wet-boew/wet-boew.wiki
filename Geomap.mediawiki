@@ -5,7 +5,7 @@ This feature adds a Web map to your page through a simple wrapper for OpenLayers
 
 === Benefits ===
 * Inserts dynamic maps into any Web page
-* Can load overlays, and markers from most local or remote sources including:
+* Can load overlays, and markers from a variety of locally or remotely accessible open machine-readable formats including:
 ** JSON/GeoJSON
 ** ATOM/GeoRSS
 ** KML
