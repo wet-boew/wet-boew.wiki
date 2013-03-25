@@ -5,11 +5,12 @@ This feature adds a Web map to your page through a simple wrapper for OpenLayers
 
 === Benefits ===
 * Inserts dynamic maps into any Web page
-* Can load map tiles, overlays, and markers from most local or remote sources
-* Can perform geographic look-ups
-* Can include a toolbar for drawing custom overlays
-* Can include geo-tagged RSS feeds
-* Supports WMS and WFS protocols
+* Can load map tiles, overlays, and markers from most local or remote sources including:
+** JSON/GeoJSON
+** ATOM/GeoRSS
+** KML
+** Inline HTML table
+* Supports WMS for base map
 * Conforms to WCAG 2.0 AA
 * Progressive enhancement approach
 * Uses WAI-ARIA to enhance accessibility
@@ -20,6 +21,9 @@ This feature adds a Web map to your page through a simple wrapper for OpenLayers
 * [http://trac.osgeo.org/proj4js/ Proj4js] - [LGPL license LGPL license]
 
 == Working examples ==
+
+* [http://wet-boew.github.com/wet-boew/demos/geomap/geomap-eng.html English example]
+* [http://wet-boew.github.com/wet-boew/demos/geomap/geomap-fra.html French example]
 
 == Relevant links ==
 * Download this feature
