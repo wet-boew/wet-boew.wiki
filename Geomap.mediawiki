@@ -58,9 +58,6 @@ Note: Geomap does not require a base map configuration. A default base map will 
 
 '''Page configuration example:'''
 
-''Zero Configuration''
-<pre><div class="wet-boew-geomap"></div></pre>
-
 ''Adding features from an inline HTML table''
 <pre><div class="wet-boew-geomap" data-wet-boew='{ "tables": [{ "id": "myTable"}] }'></div></pre>
 
