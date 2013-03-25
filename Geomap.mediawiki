@@ -23,7 +23,7 @@ This feature adds a Web map to your page through a simple wrapper for OpenLayers
 
 '''Global configuration example:'''
 
-Note: GeoMap does not require a base map configuration. A default base map will be provided if none is configured.
+Note: Geomap does not require a base map configuration. A default base map will be provided if none is configured.
 
 <pre>var wet_boew_geomap = {
 	basemap : {
@@ -66,6 +66,12 @@ Note: GeoMap does not require a base map configuration. A default base map will 
 ''Adding features from local and remote data sources via a configuration file''
 <pre><div class="wet-boew-geomap" data-wet-boew='{ "layersFile": "data/config-en.js" }'></div></pre>
 
+''Adding a legend control to the page''
+
+By default, Geomap does not provide a legend control. If a legend control is required add the following markup to the page in the desired location:
+
+<pre><div class="wet-boew-geomap-legend></div></pre>
+
 ===Configuration options===
 
 Note: all configuration options are optional.
@@ -103,10 +109,10 @@ Note: all configuration options are optional.
 ! Description
 |-
 | position
-| Controls the display of the mouse position control.
+| If present the mouse position control will be shown in the lower right corner of the map.
 |-
 | scaleline
-| Controls the display of the scale line control.
+| If present the scale line control will be shown in the lower left corner of the map.
 |-
 | tab
 | Adds a tab control to the page where layer tables will be added.
