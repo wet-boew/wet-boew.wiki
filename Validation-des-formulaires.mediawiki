@@ -24,56 +24,76 @@ Ce composant fournit la validation générique et le soutien de message d'erreur
 # Ajouter '''required="required"''' à chaque champ de formulaire obligatoire <pre><input id="fname" name="fname" type="text" required="required" /></pre>
 # '''Facultatif :''' Pour les champs de saisie, ajouter la syntaxe suivante pour la validation spécializée&#160;:
 
+'''Note:''' The specialized validation syntax has changed in v3.0.6 and v3.1.0 from <code>class="{validate:{property:value}}"</code> to <code>data-rule-property="value"</code>. The old syntax is obsolete but will be supported for the time being to allow time to transition to the new syntax.
+
+'''Note :''' La syntaxe de validation spécialisée a changé en v3.0.6 et v3.1.0 de <code>class="{validate: {propriété: valeur}}"</code> à <code>data-rule-propriété="valeur"</code>. L'ancienne syntaxe est obsolète mais sera soutenue pour l'instant pour accommoder la transition vers la nouvelle syntaxe.
 {|
 ! Type de validation
-! Syntaxe
+! Syntaxe (v3.0.6+ et v3.1.0+ de la BOEW)
+! Syntaxe (v3.0.0 à v3.0.5 de la BOEW)
 |-
 |Adresse de courriel
 |type="email"
+|type="email"
 |-
 |Alphanumérique
+|data-rule-alphanumeric:"true"
 |class="{validate:{alphanumeric:true}}"
 |-
 |Chiffres seulement
 |type="number"
+|type="number"
 |-
 |Date
 |type="date"
+|type="date"
 |-
 |Date (ISO)
+|type="date" data-rule-dateISO="true"
 |type="date" class="{validate:{dateISO:true}}"
 |-
 |Heure
 |type="time"
+|type="time"
 |-
 |Lettres et des signes de ponctuation simples seulement (ponctuation qui est permis&#160;: [. , ( ) "]) 
+|data-rule-letterswithbasicpunc="true"
 |class="{validate:{letterswithbasicpunc:true}}"
 |-
 |Lettres seulement
+|data-rule-lettersonly="true"
 |class="{validate:{lettersonly:true}}"
 |-
 |Longeur entre x et y
+|data-rule-rangelength="[x,y]"
 |class="{validate:{rangelength:[x,y]}}"
 |-
 |Longeur maximum de x
+|data-rule-maxlength="x"
 |class="{validate:{maxlength:x}}"
 |-
 |Longeur minimum de x
+|data-rule-minlength="x"
 |class="{validate:{minlength:x}}"
 |-
 |Nombre maximum de x
 |max="x"
+|max="x"
 |-
 |Nombre minimum x
 |min="x"
+|min="x"
 |-
 |Numéro de téléphone (É.-U.)
+|type="tel" data-rule-phoneUS="true"
 |type="tel" class="{validate:{phoneUS:true}}"
 |-
 |URL (IPv4)
 |type="url"
+|type="url"
 |-
 |URL (IPv6)
+|type="url" data-rule-ipv6="true"
 |type="url" class="{validate:{ipv6:true}}"
 |}
 
