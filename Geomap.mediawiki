@@ -45,13 +45,13 @@ This feature adds a Web map to your page through a simple wrapper for OpenLayers
 
 '''Page configuration example:'''
 
-''''Zero Configuration''''
+'''Zero Configuration'''
 <pre><div class="wet-boew-geomap"></div></pre>
 
-''''Adding features from an inline HTML table''''
+'''Adding features from an inline HTML table'''
 <pre><div class="wet-boew-geomap" data-wet-boew='{ "tables": [{ "id": "myTable"}] }'></div></pre>
 
-''''Adding features from a configuration file''''
+'''Adding features from a configuration file'''
 <pre><div class="wet-boew-geomap" data-wet-boew='{ "layersFile": "data/config-en.js" }'></div></pre>
 
 ===Configuration options===
