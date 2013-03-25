@@ -33,6 +33,7 @@ https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage
 WET Maven Artifact Generation
 =============================
 The process has been broken down into these basic steps:
+
 Pre:  WET Ant build is first run, making dist folder available.
 
 1. Package and stage by running 'mavenStage.cmd'.  It will prompt for the required arguments if you don't give it any.
