@@ -4,6 +4,7 @@ Packaging, staging, and releasing Maven Artifacts for WET
 Prerequisites (assuming Windows)
 ================================
 These steps only need to be done once:
+
 1. Get latest version of Maven (maven.apache.org) and install it.  Download & extract, just like Ant, and add the Maven/bin folder to your path.
 2. Sign up for a Sonatype Nexus account by following the instructions here:
 https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide#SonatypeOSSMavenRepositoryUsageGuide-2.Signup
