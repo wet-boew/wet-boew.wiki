@@ -18,9 +18,9 @@ This feature adds a Web map to your page through a simple wrapper for OpenLayers
 === 3rd party software distributed with this feature ===
 * [http://openlayers.org/ OpenLayers] - [http://svn.openlayers.org/trunk/openlayers/license.txt Clear BSD License]
 * [http://trac.osgeo.org/proj4js/ Proj4js] - [LGPL license LGPL license]
-* [http://yuilibrary.com/ YUI 3] - [http://yuilibrary.com/license/ BSD license]
 
 == Working examples ==
+
 == Relevant links ==
 * Download this feature
 * [https://github.com/wet-boew/wet-boew/wiki/Geomap---Feature-guide Geomap - Feature guide]
