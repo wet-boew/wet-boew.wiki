@@ -286,7 +286,8 @@ Note: all plugin configuration parameters are optional.
                 init: { strokeColor: '#F00', fillColor: '#F00', pointRadius: '10' }
             }
         ]
-    }		
+    }
+}
 </pre>
 === 3rd party software distributed with this feature ===
 * [http://openlayers.org/ OpenLayers] - [http://svn.openlayers.org/trunk/openlayers/license.txt Clear BSD License]
