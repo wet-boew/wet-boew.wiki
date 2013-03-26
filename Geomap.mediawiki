@@ -229,6 +229,7 @@ Note: all plugin configuration parameters are optional.
 | style
 | no
 | Array
+| ''
 | An OpenLayers style object. Unique and rule based styles are supported. Note that Geomap will assign a default style if none is provided. However, the default color combination may not have the contrast required to meet WCAG guidelines. Therefore, a style should be configured before going into production.
 |-
 | tab
