@@ -313,6 +313,7 @@ Other geometry types are supported. See [http://en.wikipedia.org/wiki/Well-known
 
 <pre><tr data-geometry="-136, 61, -118, 70" data-type="bbox"> ... </tr></pre>
 
+'''Inline HTML table configuration example'''
 <pre>
 <table id="cities" class="table-simplify width-100" aria-label="Cities">
     <caption>Major cities in Canada.</caption>
