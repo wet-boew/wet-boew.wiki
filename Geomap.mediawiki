@@ -346,23 +346,12 @@ style: {
     field: 'Location',
     init: {
         // using the value from the 'Location' attribute, create a unique style for each feature
-        'Bayshore & Richmond': {
-            'pointRadius':'25', 
-            'strokeWidth':'20', 
-            'strokeColor': '#800080'
-        },
-        'Baseline & Greenbank': {
-            'pointRadius':'25', 
-            'strokeWidth':'10', 
-            'fillColor': '#800080'
-        }
+        'Bayshore & Richmond': { 'fillColor': '#990000' },
+        'Baseline & Greenbank': { 'fillColor': '#000099'}
     },
-    // specify a style for selected features (optional)
-    select: {
-        'pointRadius': 30, 
-        'externalGraphic': '../../OverIcon.png', 
-        'label': "${Location}", 'fillOpacity': 0.90
-    }
+    // specify a style for selected features (optional). Note here we are adding a label when 
+    // a feature is selected.
+    select: {'fillColor': '#990000', 'label': '${Location}' }
 }			
 </pre>
 
