@@ -32,7 +32,7 @@ Si vous désirez [[Créer des documents | créer ou modifier de la documentation
 
 ===Comment démarrer===
 * [[Comment démarrer avec la BOEW]]
-** [[Using Github for WET]]
+** [[Using Github for BOEW]]
 ** [[Implementing WET]]
 ** [[Développer pour la BOEW]]
 ===Référence===
