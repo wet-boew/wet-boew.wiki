@@ -1,4 +1,4 @@
-<p align="right">[[Guide-d'utilisation-Github-pour-BOEW-Drupal  | français]]</p>
+<p align="right">[[Guide-d'utilisation-Github-pour-BOEW  | français]]</p>
 
 ==Contributing in Git==
 
