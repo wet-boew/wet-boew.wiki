@@ -267,39 +267,62 @@ basemap : {
 
 ====Overylay configuration example====
 
-'''Rule based example - features are styled according to specified rules.'''
 
 <pre>
+
 {
-    title: "cities",
-    caption: "Major cities in Canada",
-    zoom: true,
-    tab: false,
+    title: 'Traffic Cameras',
+    caption: 'Traffic cameras in the city of Ottawa.',
+    type: 'geojson',					
+    url: 'http://stephenott.cartodb.com/api/v2/sql',
+    params: {
+        'format': 'GeoJSON',
+	'q': 'SELECT * FROM traffic_cameras LIMIT 25'
+    },
+    attributes: {				
+        location_desc: 'Location',
+	longitude: 'Latitude',
+	latitude: 'Longitude',				
+	updated_at: 'Last updated'
+    },
+    visible: true,	
+    zoom:  true,
     datatable: true,
-    style: {
-        type: 'rule',
-        rule: [
-            {
-                field: 'Population2011',
-                value: [ 1000000 ],
-                filter: 'LESS_THAN',
-                init: { strokeColor: '#0083f5', fillColor: '#57a8f0', pointRadius: '6' }
-            },
-            {
-                field: 'Population2011',
-                value: [ 1000000, 2000000 ],
-                filter: 'BETWEEN',
-                init: { strokeColor: '#F90', fillColor: '#F90', pointRadius: '8' }
-            },
-            {
-                field: 'Population2011',
-                value: [ 2000000 ],
-                filter: 'GREATER_THAN',
-                init: { strokeColor: '#F00', fillColor: '#F00', pointRadius: '10' }
-            }
-        ]
-    }
+    tab: true,
+    style: { ... }		
 }
+</pre>
+
+====Style configuration options====
+
+'''Rule based example - features are styled according to specified rules.'''
+
+<pre> 
+
+style: {
+    type: 'rule',
+    rule: [
+        {
+            field: 'Population2011',
+            value: [ 1000000 ],
+            filter: 'LESS_THAN',
+            init: { strokeColor: '#0083f5', fillColor: '#57a8f0', pointRadius: '6' }
+        },
+        {
+            field: 'Population2011',
+            value: [ 1000000, 2000000 ],
+            filter: 'BETWEEN',
+            init: { strokeColor: '#F90', fillColor: '#F90', pointRadius: '8' }
+        },
+        {
+            field: 'Population2011',
+            value: [ 2000000 ],
+            filter: 'GREATER_THAN',
+            init: { strokeColor: '#F00', fillColor: '#F00', pointRadius: '10' }
+         }
+    ]
+}
+
 </pre>
 
 '''Basic style example - all features using the same style.'''
