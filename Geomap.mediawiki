@@ -21,7 +21,8 @@ This feature adds a Web map to your page through a simple wrapper for OpenLayers
 # Specify a width for the widget (e.g., '''class="span-5 margin-bottom-none"''')
 # Add '''&lt;div class="wet-boew-geomap-layers"&gt;&lt;/div&gt;''' to the Web page where you want the layer(s) listing to be rendered.
 # If a legend is required add '''&lt;div class="wet-boew-geomap-legend"&gt;&lt;/div&gt;''' to the Web page where you want it to be rendered.
-# Configure the options either globally or on a page-by-page basis. Options are configured globally by adding '''var wet_boew_geomap = { ... options ...};''' to '''settings.js''' or on a page-by-page by applying configuration classes or '''data_wet_boew_geomap='{"option1": value1, "option2": "value2", ...}' ''' to the widget element.
+# Configure the options either globally or on a page-by-page basis. Options are configured globally by adding '''var wet_boew_geomap = { ... options ...};''' to '''settings.js'''. On the page-by-page approach a combination of applying configuration classes and/or '''data_wet_boew_geomap='{"option1": value1, "option2": "value2", ...}' ''' to the widget element can be used. 
+# Overlays containing features to be added to the map can be configured by adding an array of overlay configurations '''(i.e. overlays: [...])''' to '''var wet_boew_geomap = { ... options ...};''' in '''settings.js''' or a layers file referenced in '''data_wet_boew_geomap='{"layersFile": "data/config-en.js", ...}' '''.
 
 '''Global (settings.js) or file based (e.g. config-en.js) configuration example:'''
 
