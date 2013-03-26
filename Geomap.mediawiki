@@ -1,7 +1,7 @@
 <p align="right">[[  | français]]</p>
 
 == Overview ==
-This feature adds a Web map to your page through a simple wrapper for OpenLayers (http://www.openlayers.org/). Anything that is possible with OpenLayers, is also possible with the Geomap feature.
+This feature adds a Web map to your page through a simple wrapper for OpenLayers (http://www.openlayers.org/).
 
 === Benefits ===
 * Inserts dynamic maps into any Web page
@@ -97,7 +97,7 @@ Note: all plugin configuration parameters are optional.
 | If present the scale line control will be shown in the lower left corner of the map.
 |-
 | tab
-| Adds a tab control to the page where layer tables will be added.
+| Adds a tab control to the page where feature tables will be added.
 |}
 
 ===Basemap configuration options===
@@ -297,17 +297,21 @@ basemap : {
     }
 }
 </pre>
-=== 3rd party software distributed with this feature ===
-* [http://openlayers.org/ OpenLayers] - [http://svn.openlayers.org/trunk/openlayers/license.txt Clear BSD License]
-* [http://trac.osgeo.org/proj4js/ Proj4js] - [LGPL license LGPL license]
 
 == Working examples ==
 
 * [http://wet-boew.github.com/wet-boew/demos/geomap/geomap-eng.html English example]
 * [http://wet-boew.github.com/wet-boew/demos/geomap/geomap-fra.html French example]
 
-== Relevant links ==
-* Download this feature
-* [https://github.com/wet-boew/wet-boew/wiki/Geomap---Feature-guide Geomap - Feature guide]
-* How to report any issues or contribute to the project
-* Discussion forums
+==Development==
+The geomap widget is dependent on [http://openlayers.org/ OpenLayers] - [http://svn.openlayers.org/trunk/openlayers/license.txt Clear BSD License] and [http://trac.osgeo.org/proj4js/ Proj4js - LGPL license LGPL license].
+
+The code for the geomap widget is located in several places within the '''source''' folder of WET:
+* [[js/workers/geomap.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/workers/geomap.js]] - contains the JavaScript code for the geomap widget
+* [[js/sass/includes/_geomap.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/includes/_geomap.scss]] - contains the css for the geomap widget
+* [[js/images/geomap/ | https://github.com/wet-boew/wet-boew/blob/master/src/js/images/geomap/]] - contains the images for the geomap widget
+* [[js/dependencies/openlayers.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/openlayers.js]] - OpenLayers script file
+* [[js/dependencies/proj4js.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/proj4js.js]] - proj4js script file
+
+==Known Issues==
+There are no known technical issues at this point in time. If you find one, please contribute by filing an issue.
