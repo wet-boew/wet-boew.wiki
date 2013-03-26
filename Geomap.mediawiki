@@ -297,7 +297,21 @@ basemap : {
 
 ====Inline HTML table configuration====
 
-Geomap can create features from HTML markup in the page. Geomap requires a '''data-geometry''' attribute with feature geometry encoded in Well Known Text (WKT) or Geography Markup Language (GML), and a '''data-type''' attribute that specifies the encoding as either '''wkt''' or '''gml'''.
+Geomap can create features from HTML markup in the page. Geomap requires a '''data-geometry''' attribute with feature geometry encoded in Well Known Text (WKT) or as a bounding box extent with lower left  and upper right coordinate pairs, and a '''data-type''' attribute that specifies the encoding as either '''wkt''' or '''bbox'''.
+
+'''WKT examples'''
+
+<pre><tr data-geometry="POINT (-114.05879, 51.04668)" data-type="wkt"> ... </tr></pre>
+
+<pre><tr data-geometry="LINESTRING (30 10, 10 30, 40 40)" data-type="wkt"> ... </tr></pre>
+
+<pre><tr data-geometry="POLYGON ((30 10, 10 20, 20 40, 40 40, 30 10))" data-type="wkt"> ... </tr></pre>
+
+Other geometry types are supported. See [http://en.wikipedia.org/wiki/Well-known_text Well-Known-Text] for more examples.
+
+'''Bbox example'''
+
+<pre><tr data-geometry="-136, 61, -118, 70" data-type="bbox"> ... </tr></pre>
 
 <pre>
 <table id="cities" class="table-simplify width-100" aria-label="Cities">
