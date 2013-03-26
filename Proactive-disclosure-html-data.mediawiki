@@ -1,4 +1,4 @@
-{{TOCright}} 
+{{TOCright}} {{draft}}
 
 ==Mandatory Requirements==
 
