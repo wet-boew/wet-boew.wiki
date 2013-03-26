@@ -209,7 +209,7 @@ Note: all plugin configuration parameters are optional.
 | The url of the datasource. For example 'http://geogratis.gc.ca/api/en/nrcan-rncan/ess-sst'.
 |-
 | params
-| yes for JSON and GeoJSON only
+| no 
 | Array
 | ''
 | An array of parameters to send to the datasource/service. For example: params: { 'alt': 'json', 'q': 'alluvial' }. These will be added to the request URI.
