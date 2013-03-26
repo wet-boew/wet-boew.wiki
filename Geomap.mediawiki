@@ -49,7 +49,7 @@ This feature adds a Web map to your page through a simple wrapper for OpenLayers
 '''Page configuration example:'''
 
 ''Adding features from an inline HTML table''
-<pre><div class="wet-boew-geomap" data-wet-boew='{ "tables": [{ "id": "myTable"}] }'></div></pre>
+<pre><div class="wet-boew-geomap" data-wet-boew='{ "tables": [{ "id": "myTable", "datatable": true, "style": { ... } } ]'></div></pre>
 
 ''Adding features from local and remote data sources via a configuration file''
 <pre><div class="wet-boew-geomap" data-wet-boew='{ "layersFile": "data/config-en.js" }'></div></pre>
@@ -65,7 +65,7 @@ Note: all plugin configuration parameters are optional.
 |-
 | tables
 | Array
-| An array if inline HTML table id's from which map features are to be loaded.
+| An array if inline HTML table id's from which map features are to be loaded and their configurations.  
 |-
 | layersFile
 | String
