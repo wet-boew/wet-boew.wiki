@@ -299,46 +299,18 @@ basemap : {
 }
 </pre>
 
+'''Basic style example - all features using the same style.'''
 <pre>
+
 style: {
-				type: 'symbol',
-				init: { 'pointRadius': '15', 'externalGraphic': '../../demos/geomap/data/icons/trafficcamera.png', 'fillOpacity': 1.0 },
-				select: { 'pointRadius': '15', 'externalGraphic': '../../demos/geomap/data/icons/trafficcamera_active.png', 'fillOpacity': 1.0 }
-			}
-			/*
-			// unique value style
-			style: {
-				type: 'unique',
-				field: 'Location',
-				init: {'Bayshore & Richmond': {'pointRadius':'25', 'strokeWidth':'20', 'strokeColor': '#800080'},'Baseline & Greenbank': {'pointRadius':'25', 'strokeWidth':'10', 'fillColor': '#800080'}},
-				select: {'pointRadius': 30, 'externalGraphic': '../../OverIcon.png', 'label': "${Location}", 'fillOpacity': 0.90}
-			}
-			// rule style
-			style: {
-				type: 'rule',
-				rule: [{
-						field: 'Longitude',
-						value: [45.36],
-						filter: 'LESS_THAN',
-						init: {'pointRadius': '15', 'strokeColor': '#800000','fillColor': '#FFFFFF', 'fillOpacity': 0.90}
-				},
-						{
-					field: 'Longitude',
-						value: [45.37, 45.42],
-						filter: 'BETWEEN',
-						init: {'pointRadius': '25', 'strokeColor': '#000000','fillColor': '#222222', 'fillOpacity': 0.90}
-				},
-						{
-						field: 'Longitude',
-						value: [45.42],
-						filter: 'GREATER_THAN',
-						init: {'pointRadius': '10', 'strokeColor': '#800080','fillColor': '#800080'}
-				}],
-				select: {'pointRadius': '30', 'externalGraphic': '../../OverIcon.png', 'label': "Selected", 'fillOpacity': 0.90}
-			}
+    type: 'symbol',
+    init: { 'pointRadius': '15', 'externalGraphic': '../icon.png' },
+    select: { 'pointRadius': '15', 'externalGraphic': '../icon_selected.png' }
+}	
+		
 </pre>
 
-'''Unique style example'''
+'''Unique style example - features have unique style based on an attribute'''
 <pre>
 
 style: {
@@ -346,13 +318,14 @@ style: {
     field: 'Location',
     init: {
         // using the value from the 'Location' attribute, create a unique style for each feature
-        'Bayshore & Richmond': { 'fillColor': '#990000' },
-        'Baseline & Greenbank': { 'fillColor': '#000099'}
+        'Bayshore & Richmond': { 'fillColor': '#000099' },
+        'Baseline & Greenbank': { 'fillColor': '#009900'}
     },
     // specify a style for selected features (optional). Note here we are adding a label when 
     // a feature is selected.
     select: {'fillColor': '#990000', 'label': '${Location}' }
-}			
+}	
+		
 </pre>
 
 == Working examples ==
