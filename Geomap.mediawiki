@@ -101,6 +101,8 @@ Note: all plugin configuration parameters are optional.
 
 ===Basemap configuration options===
 
+Note: Geomap does not require a base map configuration. A default base map will be provided if none is configured.
+
 {|
 ! Parameter
 ! Required
@@ -158,8 +160,6 @@ Note: all plugin configuration parameters are optional.
 |}
 
 ====Basemap configuration example====
-
-Note: Geomap does not require a base map configuration. A default base map will be provided if none is configured.
 
 <pre>
 basemap : {
