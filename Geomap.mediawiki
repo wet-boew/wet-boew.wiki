@@ -269,7 +269,6 @@ basemap : {
 
 
 <pre>
-
 {
     title: 'Traffic Cameras',
     caption: 'Traffic cameras in the city of Ottawa.',
@@ -303,14 +302,12 @@ style: {
     type: 'symbol',
     init: { 'pointRadius': '15', 'externalGraphic': '../icon.png' },
     select: { 'pointRadius': '15', 'externalGraphic': '../icon_selected.png' }
-}	
-		
+}
 </pre>
 
 '''Rule based example - features are styled according to specified rules.'''
 
 <pre> 
-
 style: {
     type: 'rule',
     rule: [
@@ -334,13 +331,11 @@ style: {
          }
     ]
 }
-
 </pre>
 
 '''Unique style example - features have unique style based on an attribute'''
 
 <pre>
-
 style: {
     type: 'unique',
     field: 'Location',
@@ -352,8 +347,7 @@ style: {
     // specify a style for selected features (optional). Note here we are adding a label when 
     // a feature is selected.
     select: {'fillColor': '#990000', 'label': '${Location}' }
-}	
-		
+}
 </pre>
 
 == Working examples ==
