@@ -296,7 +296,8 @@ basemap : {
 </pre>
 
 ====Inline HTML table configuration====
-Geomap can create features from HTML markup in the page.
+
+Geomap can create features from HTML markup in the page. Geomap requires a '''data-geometry''' attribute with feature geometry encoded in Well Known Text (WKT) or Geography Markup Language (GML), and a '''data-type''' attribute that specifies the encoding as either '''wkt''' or '''gml'''.
 
 <pre>
 <table id="cities" class="table-simplify width-100" aria-label="Cities">
