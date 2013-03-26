@@ -266,6 +266,9 @@ basemap : {
 |}
 
 ====Overylay configuration example====
+
+'''Rule based example - features are styled according to specified rules.'''
+
 <pre>
 {
     title: "cities",
