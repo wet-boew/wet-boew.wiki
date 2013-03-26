@@ -295,6 +295,18 @@ basemap : {
 
 ====Style configuration options====
 
+'''Basic style example - all features using the same style.'''
+
+<pre>
+
+style: {
+    type: 'symbol',
+    init: { 'pointRadius': '15', 'externalGraphic': '../icon.png' },
+    select: { 'pointRadius': '15', 'externalGraphic': '../icon_selected.png' }
+}	
+		
+</pre>
+
 '''Rule based example - features are styled according to specified rules.'''
 
 <pre> 
@@ -325,18 +337,8 @@ style: {
 
 </pre>
 
-'''Basic style example - all features using the same style.'''
-<pre>
-
-style: {
-    type: 'symbol',
-    init: { 'pointRadius': '15', 'externalGraphic': '../icon.png' },
-    select: { 'pointRadius': '15', 'externalGraphic': '../icon_selected.png' }
-}	
-		
-</pre>
-
 '''Unique style example - features have unique style based on an attribute'''
+
 <pre>
 
 style: {
