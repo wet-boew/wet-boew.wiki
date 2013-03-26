@@ -295,6 +295,42 @@ basemap : {
 }
 </pre>
 
+====Inline HTML table configuration====
+Geomap can create features from HTML markup in the page.
+
+<pre>
+<table id="cities" class="table-simplify width-100" aria-label="Cities">
+    <caption>Major cities in Canada.</caption>
+    <thead>
+        <tr>
+            <th>Rank</th>
+            <th>Census subdivision</th>                            
+            <th>Population 2011</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr data-geometry="POINT (-79.3847, 43.6476)" data-type="wkt">
+            <td>1</td>
+            <td class="select">
+                <a href="../Toronto" title="Toronto">Toronto</a> 
+            </td>
+            <td>2615060</td>
+        </tr>
+        <tr data-geometry="POINT (-73.56123, 45.52927)" data-type="wkt">
+            <td>2</td>
+            <td class="select">
+                <a href="../Montreal" title="Montreal">Montreal</a>
+            </td>
+            <td>1649519</td>
+        </tr>
+        ...
+    </tbody>
+    <tfoot>
+        ...
+    </tfoot>
+</table>
+</pre>
+
 ====Style configuration options====
 
 '''Basic style example - all features using the same style.'''
