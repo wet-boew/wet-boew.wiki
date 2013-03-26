@@ -120,12 +120,6 @@ Note: all plugin configuration parameters are optional.
 | ''
 | The type of datasource. Note that this must be 'wms'.
 |-
-| title
-| yes
-| String
-| ''
-| The title of the base layer (not displayed)
-|-
 | url
 | yes
 | String
