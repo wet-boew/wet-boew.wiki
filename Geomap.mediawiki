@@ -189,6 +189,66 @@ Note: all plugin configuration parameters are optional.
 | String
 | ''
 | The title of the overlay to be displayed in the legend, tabs (if configured) and/or the page.
+|-
+| caption
+| yes
+| String
+| ''
+| The description of the overlay to be displayed in the table caption of the page.
+|-
+| type
+| yes
+| String
+| ''
+| The type of datasource for the overlay. Must be one of: atom, kml, json, geojson, georss.
+|-
+| url
+| yes
+| String
+| ''
+| The url of the datasource. For example 'http://geogratis.gc.ca/api/en/nrcan-rncan/ess-sst'.
+|-
+| params
+| yes for JSON and GeoJSON only
+| Array
+| ''
+| An array of parameters to send to the datasource/service. For example: params: { 'alt': 'json', 'q': 'alluvial' }. These will be added to the request URI.
+|-
+| visible
+| no
+| Boolean
+| false
+| Controls the visibility of the overlay. Note that without a legend the visibility of an overlay can't be changed.
+|-
+| root
+| no
+| Boolean
+| ''
+| Name of the root element that contains the array of objects that contain the features to be rendered.
+|-
+| tab
+| yes
+| String
+| ''
+| If true, the feature table will be rendered in a tab control.
+|-
+| attributes
+| no
+| Array
+| ''
+| An array of feature attributes to be displayed in the table with their aliases. For example: attributes: { location_desc: 'Location', longitude: 'Latitude', latitude: 'Longitude', updated_at: 'Last updated' }.
+|-
+| zoom
+| no
+| Boolean
+| ''
+| If true a "Zoom to feature" button will be added to each row in the feature table.
+|-
+| datatable
+| no
+| Boolean
+| ''
+| If true the feature table will be enhanced using the Tables plugin which provides sorting, paging and searching functions.
 |}
 === 3rd party software distributed with this feature ===
 * [http://openlayers.org/ OpenLayers] - [http://svn.openlayers.org/trunk/openlayers/license.txt Clear BSD License]
