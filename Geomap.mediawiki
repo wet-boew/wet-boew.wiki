@@ -42,7 +42,10 @@ This feature adds a Web map to your page through a simple wrapper for OpenLayers
 	    type: 'kml',
 	    url: 'data/sample.kml',		
 	    visible: true
-        }   
+        },
+        { 
+            ... 
+        }
     ]
 };</pre>
 
