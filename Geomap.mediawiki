@@ -25,36 +25,24 @@ This feature adds a Web map to your page through a simple wrapper for OpenLayers
 
 '''Global (settings.js) or file based (e.g. config-en.js) configuration example:'''
 
-Note: Geomap does not require a base map configuration. A default base map will be provided if none is configured.
-
 <pre>var wet_boew_geomap = {
-	basemap : {
-		title: 'CBMT',
-		type: 'wms',
-		url: 'http://geogratis.gc.ca/maps/CBMT',
-		layers: 'CBMT',
-		format: 'image/png',
-		version: '1.1.1',
-		options: { singleTile: false, ratio: 1.0, projection: 'EPSG:3978', fractionalZoom: true },
-		mapOptions: {
-			maxExtent: '-3000000.0, -800000.0, 4000000.0, 3900000.0',			
-			maxResolution: 'auto',
-			projection: 'EPSG:3978',
-			restrictedExtent: '-3000000.0, -800000.0, 4000000.0, 3900000.0',
-			units: 'm',
-			displayProjection: 'EPSG:4269',
-			numZoomLevels: 12
-		}
-        },
-	overlays : [		
-		{
-			title: 'KML Demo EN',
-			caption: 'This is a sample KML file loaded locally by Geomap.',
-			type: 'kml',
-			url: 'data/sample.kml',		
-			visible: true
-                }   
-	]
+    basemap : {
+        title: 'CBMT',
+        type: 'wms',
+	url: 'http://geogratis.gc.ca/maps/CBMT',
+	layers: 'CBMT',
+	format: 'image/png',
+	version: '1.1.1'
+    },
+    overlays : [		
+        {
+            title: 'KML Demo EN',
+            caption: 'This is a sample KML file loaded locally by Geomap.',
+	    type: 'kml',
+	    url: 'data/sample.kml',		
+	    visible: true
+        }   
+    ]
 };</pre>
 
 '''Page configuration example:'''
@@ -176,6 +164,9 @@ Note: all plugin configuration parameters are optional.
 |}
 
 ====Basemap configuration example====
+
+Note: Geomap does not require a base map configuration. A default base map will be provided if none is configured.
+
 <pre>
 basemap : {
     title: 'CBMT',
