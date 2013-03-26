@@ -1,0 +1,520 @@
+{{TOCright}} 
+
+==Mandatory Requirements==
+
+Here are the schema.org properties for proactive disclosures. 
+
+Here are the official disclosures that are mandatory:<br><br>
+
+*Under Proactive Disclosure: 
+:Disclosure of Grant and Contribution Awards 
+:Disclosure of Travel and Hospitality Expenses (by person)
+:Disclosure of Contracts 
+:Disclosure of Position Reclassifications 
+:Disclosure of Information on Founded Wrongdoing at the Treasury Board Secretariat 
+:Annual Expenditures on Travel, Hospitality and Conferences (new) (by department)
+:Quarterly Financial Reports for TBS 
+
+*Completed Access to Information Requests <br><br>
+
+As per: http://www.tbs-sct.gc.ca/tbs-sct/common/trans-eng.asp
+
+== '''Grant and Contribution - HTML Data'''  ==
+
+{| border="1" cellspacing="1" summary="Draft definition by Interop and UX WGs for grants and contribution disclosures" cellpadding="1" width="100%"
+|+ Schema.org entities 
+|-
+| '''Information Required''' 
+| '''Description (And reference to controlled vocabulary if one exists)equivalent''' 
+| '''schema.org''' 
+| '''Expected Type''' 
+| '''HTML Data Generic Entity if it exists''' 
+| '''GC extensions to schema.org (ones we had to make up)''' 
+| '''Comments about this entry'''
+|-
+| ID
+| Unique identifier of the grant or contribution. 
+| [http://schema.org/Text Text ] * Could this be a more specific type (e.g.  http://schema.org/Integer Integer])?
+| Text 
+| Text 
+| ProactiveDisclosure.id 
+| <br>
+|-
+| Department 
+| Applied Title of the Department as defined by the Federal Identity Program 
+| [http://schema.org/GovernmentOrganization GovernmentOrganization ] 
+More specific properties include: legalName, foundingDate, 
+
+| Text 
+| Organization 
+| Could extend to type of government organization - for example, Crown, Special Operating Agency&nbsp; 
+| <br>
+|-
+| Disclosure type 
+| Describe what is being disclosed. 
+| None exists 
+| Text 
+| None 
+| 
+Do we need to add "ProactiveDisclosure.DislosureType." in front of each of these? 
+
+Contracts<br>CompletedAccesstoInformationRequests <br>ExpendituresTravel <br>ExpendituresHospitality <br>ExpendituresConferences <br>PositionsReclassified <br>Grants <br>Contributions <br>Wrongdoing 
+
+| 
+|-
+| Recipient Name 
+| Name of company or individual who received funds 
+| Properties within Organization include: 
+naics OR person 
+
+| Organization 
+| Organization 
+| ProactiveDisclosure.Organization.legalName 
+| How will the system know if it's a person or an organization if it's in the same field?
+|-
+| Location 
+| City, Province, Country 
+| 
+[http://schema.org/PostalAddress PostalAddress] 
+
+addressCountry <br>addressLocality <br>addressRegion <br>postalCode <br>postOfficeBoxNumber <br>streetAddress 
+
+map 
+
+| PostalAddress 
+| PostalAddress 
+| ProactiveDisclosure.Location 
+| 
+|-
+| Date 
+| Date the funds (were awarded) in this format: YYYY-MM-DD 
+| Date 
+| [http://schema.org/Date Date&nbsp;] 
+| Date 
+| ProactiveDisclosure.Date 
+| Is in ISO 8601-2 date format as per the metadata policy
+|-
+| Value 
+| $5,183,726 
+| number<br> 
+| number 
+| Value 
+| ProactiveDisclosure.Value<br> 
+| 
+|-
+| Purpose 
+| This info needs to be descriptive to be meaningful..../Example: Transport Canada supports the ferry service between Saint John, NB and Digby, NS by providing contribution funding to a private operator for ferry operations and maintenance. 
+| None exists 
+| Text 
+| None 
+| ProactiveDisclosure.Purpose 
+| 
+|-
+| Comment 
+| This funding covers the period from April 1, 2011 to March 31,2012. Future years funding is negotiated with the Recipient on an annual basis and will be disclosed accordingly. 
+| None exists 
+| Text 
+| None 
+| ProactiveDisclosure.Comment 
+| Not sure if we need to deal with:&nbsp;Re-statement (two types - Error or Was not awarded)&nbsp;?
+|}
+
+<br> 
+
+'''Possible Content Presentation''' (this is just an idea): 
+
+<br> 
+
+[[File:DisclosureGs&amp;Cs.png|Mock-up of Grants and Contributions Disclosures]] 
+
+<br>
+
+== <br>Travel and Hospitality ==
+
+{| border="1" cellspacing="1" summary="Draft definition by Interop and UX WGs for Travel and Hospitality disclosures" cellpadding="1" width="100%"
+|+ Schema.org entities 
+|-
+| '''Information Required''' 
+| '''Description (And reference to controlled vocabulary if one exists)equivalent''' 
+| '''schema.org''' 
+| '''Expected Type''' 
+| '''HTML Data Generic Entity if it exists''' 
+| '''GC extensions to schema.org (ones we had to make up)''' 
+| '''Comments about this entry'''
+|-
+| Last, First name 
+| 
+| 
+|
+| 
+| 
+| 
+|-
+| Title 
+| 
+|  
+| 
+| 
+| 
+| 
+|-
+| Branch 
+| 
+|  
+| 
+| 
+|
+| 
+|-
+| Organizational component 
+| 
+| 
+| 
+| 
+| 
+| 
+|-
+| Purpose/Event Description 
+| 
+| 
+| 
+| 
+| 
+| 
+|-
+|  Date(s) 
+|  
+|  
+| 
+| 
+| 
+| 
+|-
+| Destination 
+| 
+| 
+| 
+|  
+| 
+| 
+|-
+| Air Fare  
+| 
+|  
+| 
+| 
+| 
+| 
+|-
+| Other Transportation 
+| 
+|  
+| 
+| 
+| 
+| 
+|-
+| Accommodations 
+| 
+|  
+| 
+| 
+| 
+| 
+|-
+| Meals and incidentals 
+| 
+|  
+| 
+| 
+| 
+| 
+|-
+| Other 
+| 
+|  
+| 
+| 
+| 
+| 
+|-
+| Total Amount
+| 
+|  
+| 
+| 
+| 
+| 
+|}
+
+<br><br>
+
+== Contracts  ==
+
+
+{| border="1" cellspacing="1" summary="Draft definition by Interop and UX WGs for grants and contribution disclosures" cellpadding="1" width="100%"
+|+ Schema.org entities 
+|-
+| '''Information Required''' 
+| '''Description (And reference to controlled vocabulary if one exists)equivalent''' 
+| '''schema.org''' 
+| '''Expected Type''' 
+| '''HTML Data Generic Entity if it exists''' 
+| '''GC extensions to schema.org (ones we had to make up)''' 
+| '''Comments about this entry'''
+|-
+| Vendor name 
+| 
+| 
+|
+| 
+| 
+| 
+|-
+| Reference number 
+| 
+|  
+| 
+| 
+| 
+| 
+|-
+| Contract Date 
+| 
+|  
+| 
+| 
+| 
+|-
+| Description of work (categories from Receiver General) 
+| 
+| 
+| 
+| 
+| 
+| 
+|-
+| Delivery Date 
+| 
+| 
+| 
+| 
+| 
+| 
+|-
+| Contract Period 
+|  
+|  
+| 
+| 
+| 
+| 
+|-
+| Original Contract Value 
+| 
+| 
+| 
+|  
+| 
+| 
+|-
+| Contract Value 
+| 
+|  
+| 
+| 
+| 
+| 
+|-
+| Comment
+| 
+|  
+| 
+| 
+| 
+| 
+|}
+
+<br><br>
+
+== Position Reclassification  ==
+
+{| border="1" cellspacing="1" summary="Draft definition by Interop and UX WGs for Position Reclassification disclosures" cellpadding="1" width="100%"
+|+ Schema.org entities 
+|-
+| '''Information Required''' 
+| '''Description (And reference to controlled vocabulary if one exists)equivalent''' 
+| '''schema.org''' 
+| '''Expected Type''' 
+| '''HTML Data Generic Entity if it exists''' 
+| '''GC extensions to schema.org (ones we had to make up)''' 
+| '''Comments about this entry'''
+|-
+| Date  
+| 
+| 
+|
+| 
+| 
+| 
+|-
+| Position title 
+| 
+|  
+| 
+| 
+| 
+| 
+|-
+| Position number 
+| 
+|  
+| 
+| 
+|
+| 
+|-
+| Previous position classification 
+| 
+| 
+| 
+| 
+| 
+| 
+|-
+| Previous Supervisory Differential 
+| 
+| 
+| 
+| 
+| 
+| 
+|-
+| Reclassified position classification 
+|  
+|  
+| 
+| 
+| 
+| 
+|-
+| Reclassified Supervisory Differential 
+| 
+| 
+| 
+|  
+| 
+| 
+|-
+| Job number 
+| 
+|  
+| 
+| 
+| 
+| 
+|-
+| Reason for reclassification
+| 
+|  
+| 
+| 
+| 
+| 
+|}
+<br><br>
+
+== Wrongdoing in the Workplace  ==
+
+{| border="1" cellspacing="1" summary="Draft definition by Interop and UX WGs for Position Reclassification disclosures" cellpadding="1" width="100%"
+|+ Schema.org entities 
+|-
+| '''Information Required''' 
+| '''Description (And reference to controlled vocabulary if one exists)equivalent''' 
+| '''schema.org''' 
+| '''Expected Type''' 
+| '''HTML Data Generic Entity if it exists''' 
+| '''GC extensions to schema.org (ones we had to make up)''' 
+| '''Comments about this entry'''
+|-
+| Case Number 
+| 
+| 
+|
+| 
+| 
+| 
+|-
+| Date 
+| 
+| 
+| 
+| 
+| 
+| 
+|-
+| Description of case
+| 
+| 
+| 
+| 
+| 
+| 
+|}
+<br><br>
+
+== Completed Access to Information Requests  ==
+
+{| border="1" cellspacing="1" summary="Draft definition by Interop and UX WGs for Position Reclassification disclosures" cellpadding="1" width="100%"
+|+ Schema.org entities 
+|-
+| '''Information Required''' 
+| '''Description (And reference to controlled vocabulary if one exists)equivalent''' 
+| '''schema.org''' 
+| '''Expected Type''' 
+| '''HTML Data Generic Entity if it exists''' 
+| '''GC extensions to schema.org (ones we had to make up)''' 
+| '''Comments about this entry'''
+|-
+| Request Number
+| 
+| 
+|
+| 
+| 
+| 
+|-
+| Summary 
+| 
+| 
+| 
+| 
+| 
+| 
+|-
+| Disposition	
+| 
+| 
+| 
+| 
+| 
+| 
+|-
+| Number of Pages
+| 
+| 
+| 
+| 
+| 
+| 
+|}
+<br><br>
+
+
+
+
+Do we have to do these ones too?
+
+:Annual Expenditures on Travel, Hospitality and Conferences (new) (by department)<br>:Quarterly Financial Reports for TBS <br>
+
+[[Category:Interoperability]] [[Category:Web Standards]]
