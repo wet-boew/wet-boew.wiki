@@ -105,7 +105,10 @@ Note: all plugin configuration parameters are optional.
 | If present the scale line control will be shown in the lower left corner of the map.
 |-
 | tab
-| Adds a tab control to the page where feature tables will be added.
+| If present a tab control will be added to the page where feature tables can be added. Note that an overlay configuration would need to specify that it is to be placed in a tab control. 
+|-
+| static
+| If present map controls (pan, zoom, select, etc.) will not be added. This is useful for scenarios where a simple map with one or more features is required to communicate some value or idea (e.g. an extent map for a data product).
 |}
 
 '''Configuration class example'''
