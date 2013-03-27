@@ -1,15 +1,17 @@
 <p align="right">[[  | français]]</p>
 
 == Overview ==
-This feature adds a Web map to your page through a simple wrapper for OpenLayers (http://www.openlayers.org/).
+This feature adds a Web map to your page through a simple wrapper for OpenLayers (http://www.openlayers.org/). 
 
 === Benefits ===
 * Inserts dynamic maps into any Web page
-* Can load overlays, and markers from a variety of locally or remotely accessible open machine-readable formats including:
+* Configurable layout
+* Can load overlays from a variety of locally or remotely accessible open machine-readable formats including:
 ** JSON/GeoJSON
 ** ATOM/GeoRSS
 ** KML
 ** Inline HTML table
+* Provides HTML table representation of overlay features and links them to the map
 * Supports WMS for base map
 * Conforms to WCAG 2.0 AA
 * Progressive enhancement approach
