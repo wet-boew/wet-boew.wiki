@@ -103,6 +103,9 @@ Note: all plugin configuration parameters are optional.
 | Adds a tab control to the page where feature tables will be added.
 |}
 
+'''Configuration class example'''
+<pre><div class="wet-boew-geomap position scaleline tab"> ... </div> </pre>
+
 ===Basemap configuration options===
 
 Note: Geomap does not require a base map configuration. A default base map will be provided if none is configured.
