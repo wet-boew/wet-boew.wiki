@@ -29,7 +29,7 @@
 * [http://github.com/cowboy/jquery-hashchange jQuery hashchange event]
 * [https://github.com/hernan/hoverIntent hoverIntent]
 * [https://code.google.com/p/jquery-json/ jQuery JSON]
-* [https://github.com/paulirish/matchMedia.js marchMedia]
+* [https://github.com/paulirish/matchMedia.js matchMedia]
 * [https://github.com/jquery/jquery-metadata jQuery Metadata]
 * [http://github.com/cowboy/jquery-outside-events/ jQuery outside events]
 * [https://github.com/scottjehl/picturefill Picturefill]
