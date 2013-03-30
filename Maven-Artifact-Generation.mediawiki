@@ -16,7 +16,7 @@ These steps only need to be done once:
 
 The process has been broken down into these basic steps:
 
-Pre:  WET Ant build is first run, making dist folder available.
+'''Pre:'''  WET Ant build is first run, making dist folder available.
 
 # Package and stage by running 'mavenStage.cmd'.  It will prompt for the required arguments if you don't give it any.
 ## Using the stuff from dist, script creates the WAR packages for each of the Maven overlays.
@@ -27,16 +27,16 @@ Pre:  WET Ant build is first run, making dist folder available.
 # Once satisfied, release the artifacts by running 'mavenRelease.cmd'.  Be sure.  Once released to Maven Central, you can't UNrelease!
 # Commit modified Maven files that now contain new version information, along with the rest of the things you commit.
 
-[b]Exceptional flow:[/b] If something goes really wrong and smoke test convinces you to abort entirely, you should run the 'mavenDrop.cmd' script to drop the Sonatype repository.
+'''Exceptional flow:''' If something goes really wrong and smoke test convinces you to abort entirely, you should run the 'mavenDrop.cmd' script to drop the Sonatype repository.
 
-[b]Post:[/b] You can run setVersion.cmd afterward, to set the prerelease version of the next release.  Maven has a convention that should be followed where prerelease version has -SNAPSHOT appended, i.e. 4.0-SNAPSHOT.  The setVersion.cmd script could also be altered to use a flag to drive whether -SNAPSHOT gets appended.  You can use setVersion.cmd any time you create a branch for a new version, to set the version of the Maven artifacts for that branch.  This could be a useful hook for further automation.
+'''Post:''' You can run setVersion.cmd afterward, to set the prerelease version of the next release.  Maven has a convention that should be followed where prerelease version has -SNAPSHOT appended, i.e. 4.0-SNAPSHOT.  The setVersion.cmd script could also be altered to use a flag to drive whether -SNAPSHOT gets appended.  You can use setVersion.cmd any time you create a branch for a new version, to set the version of the Maven artifacts for that branch.  This could be a useful hook for further automation.
 
 ===Additional information & comments===
 
 * Currently the Maven projects are configured to be used in both of the following scenarios:
-# As part of your release branch, with the 'maven' folder residing under /build
-# As part of the dist tag, with 'maven' folder being a sibling of 'demo' and 'dist'.
-In the first case, the relative paths used by Maven will be controlled by the mavenStage.cmd script.
+*# As part of your release branch, with the 'maven' folder residing under /build
+*# As part of the dist tag, with 'maven' folder being a sibling of 'demo' and 'dist'.
+*: In the first case, the relative paths used by Maven will be controlled by the mavenStage.cmd script.
 In the second case, relative paths will be governed by defaults that reside within the Maven pom file.
 
 * If the contents of any of the themes is altered significantly  i.e. different folders are included, then  someone will need to edit the Maven pom.xml files to point to the new folders.
