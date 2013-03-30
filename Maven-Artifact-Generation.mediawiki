@@ -23,7 +23,7 @@ Pre:  WET Ant build is first run, making dist folder available.
 ## During this script, you will be prompted to enter the PGP passphrase for signing the artifacts.  The script will error out if you provide the wrong password.
 ## These WARs are uploaded to the Sonatype Nexus repository (this part takes a while!)
 ## Using the contents of each of the WAR overlays and theme demo folders, script creates a set of test folders in the location of your choosing (recommend outside your Git repo)
-# If desired, a quick smoke test can be done by accessing the test files created in Step 1d.
+# If desired, a quick smoke test can be done by accessing the test files created in Step 1.4.
 # Once satisfied, release the artifacts by running 'mavenRelease.cmd'.  Be sure.  Once released to Maven Central, you can't UNrelease!
 # Commit modified Maven files that now contain new version information, along with the rest of the things you commit.
 
