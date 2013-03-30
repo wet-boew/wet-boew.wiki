@@ -6,7 +6,7 @@ __TOC__
 These steps only need to be done once:
 
 # Get latest version of Maven (maven.apache.org) and install it.  Download & extract, just like Ant, and add the Maven/bin folder to your path.
-# Sign up for a Sonatype Nexus account by following the instructions here: https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide#SonatypeOSSMavenRepositoryUsageGuide-2.Signup
+# Sign up for a Sonatype Nexus account by following the instructions [https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide#SonatypeOSSMavenRepositoryUsageGuide-2.Signup here]. 
 # Get someone to grant you permissions to the WET Nexus repository.
 # Create a Maven settings.xml file under your <code><user home>/.m2 folder</code> (create it if it doesn't exist).  See [[Maven-Artifact-Generation#contents-of-settingsxml|Contents of settings.xml]].
 # Download and install Gpg4win.
