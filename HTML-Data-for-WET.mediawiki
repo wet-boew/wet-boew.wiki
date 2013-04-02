@@ -45,7 +45,7 @@ Project ideas to date:
 
 2. Develop a common Proactive Disclosure template with HTML data metadata elements and attributes.
 Some work has already been done on this:
-[https://docs.google.com/document/d/1m8W4TGObkPlBrn0pyDdvpZmjvQrrA2Eu5KfoRjGG9TU/edit DRAFT Proactive Disclosure Common Schema]
+[https://github.com/wet-boew/wet-boew/wiki/Proactive-disclosure-html-data Proactive Disclosure Common Schema]
 
 Departments have implemented Proactive Disclosure pages differently. First discussion point is to review departmental pages and discuss how they can be streamlined and made more consistent. Examples:
 * [http://www.ic.gc.ca/eic/site/ic1.nsf/eng/07012.html Industry Canada - Transparency]
@@ -57,11 +57,11 @@ Participate! This collaborative activity is a mix of talk and technical, so conc
 
 Local collaborators:
 * [https://github.com/wet-boew/wet-boew/wiki/WxT-CodeFest-Collaborative-Activities#wiki-HTML_Data_for_WET WET GitHub wiki]
-* [https://docs.google.com/document/d/1m8W4TGObkPlBrn0pyDdvpZmjvQrrA2Eu5KfoRjGG9TU/edit DRAFT Proactive Disclosure Common Schema] Google Docs
+* [https://github.com/wet-boew/wet-boew/wiki/Proactive-disclosure-html-data Proactive Disclosure Common Schema] Google Docs
 
 Remote collaborators:
 * [http://www.twiddla.com/884038 Twiddla workspace]
-* [https://docs.google.com/document/d/1m8W4TGObkPlBrn0pyDdvpZmjvQrrA2Eu5KfoRjGG9TU/edit DRAFT Proactive Disclosure Common Schema] Google Docs
+* [https://github.com/wet-boew/wet-boew/wiki/Proactive-disclosure-html-data Proactive Disclosure Common Schema] Google Docs
 
 == Results ==
 * Below is the discussion transcript from Twiddla:
