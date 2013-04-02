@@ -42,5 +42,28 @@ The WSO and the Web Experience Toolkit community are working together to host a 
 *How to help satellite events on East Coast, Toronto and BC?
 :*Toolkits and code links, open pads for them to contribute
 
+=Proposal outline=
+Here’s my outline for the proposal:
+Introduction
+-	Codefest 2012, follow up event, prepare for next release (#)
+Objective
+-	To build capacity, community and shared tools
+Priorities
+-	Support Web standards, save money by reuse, and continue building #a11y sites
+Benefits
+-	Strengthen skills around #a11y, usability, interoperability and mobile
+Approach
+-	Partnership
+-	Open invitation
+-	Regional participation model
+-	Teleconference keynotes to save money, but still benefit from external/internal capacity/skills
+Ask
+-	Participants: add to training plan, input on potential topics, themes, problems to solve, be open to hands on work
+-	Departments: participation, benefit from capacity building in community and to indentify needs/issues with toolkit (maybe through WMC)
+-	Senior management: to champion work around #wxt and community network to build technical capacity with this horizontal/external approach
+-	WSO: assistance with translation, promotion, guidance and awareness of the needs of the larger GoC (as only this group can)
+-	Partners: space, wifi support, skills/knowledge, participation on github and issues affecting their work with the toolkit.
+
+
 =Contact=
 For more information [mailto:ws-nw@tbs-sct.gc.ca contact the Web Standards office].
