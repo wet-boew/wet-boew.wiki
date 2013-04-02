@@ -2,7 +2,7 @@
 * Retour vers la page wiki des [https://github.com/wet-boew/wet-boew/wiki/Activit%C3%A9s-de-collaboration-de-la-Journ%C3%A9e-de-codage-de-la-Bo%C3%AEte-%C3%A0-outils-de-l%E2%80%99exp%C3%A9rience-Web-%28BOEW%29 Activités de collaboration de la Journée de codage de la Boîte à outils de l'expérience Web (BOEW)]
 <hr>
 
-== Description ===
+== Description ==
 Venez explorer les meilleurs façons de mettre en œuvre dans le BOEW les [http://www.w3.org/TR/html-data-guide/ données HTML] (par exemple : [http://www.w3.org/TR/microdata/ Microdonnées], [http://www.w3.org/TR/rdfa-core/ RDFa Core 1.1 du W3C], [http://www.w3.org/TR/rdfa-lite/ RDFa Lite 1.1 du W3C], etc.). Ceci inclut l’utilisation des données HTML autant dans les gabarits principaux que sur différents types de page Web (par exemple : communiqués de presses, pages Contactez-nous, pages de divulgation proactive). <br>
 '''Mot-clé Twitter :''' [http://twitter.com/#!/search/%23WxtHTMLdata #WxtHTMLdata]
 
@@ -44,7 +44,7 @@ Les idées de projets suivantes ont été soulevées :
 
 2. Développer un gabarit commun pour les pages de divulgation proactive contenant des métadonnées et des attributs pour les données HTML (microdonnées).
 Du travail préliminaire a été réalisée à cet effet :
-[https://docs.google.com/document/d/1m8W4TGObkPlBrn0pyDdvpZmjvQrrA2Eu5KfoRjGG9TU/edit DRAFT Proactive Disclosure Common Schema] – Note : en anglais seulement
+[https://github.com/wet-boew/wet-boew/wiki/Proactive-disclosure-html-data Proactive Disclosure Common Schema] – Note : en anglais seulement
 
 Les ministères et organismes du GC ont mis en œuvre de façons variées les pages de divulgation proactive. Le premier point de discussion fera l’objet d’une revue d’exemples ministériels et d’une discussion de la façon dont ces pages pourraient être simplifiées et rendues plus cohérentes. Exemples :
 * [http://www.ic.gc.ca/eic/site/ic1.nsf/fra/07012.html Industrie Canada - Transparence]
@@ -56,11 +56,11 @@ Participez! Il s’agit d’une séance de collaboration qui mêle les discussio
 
 Pour les collaborateurs locaux :
 * [https://github.com/wet-boew/wet-boew/wiki/Activit%C3%A9s-de-collaboration-de-la-Journ%C3%A9e-de-codage-de-la-Bo%C3%AEte-%C3%A0-outils-de-l%E2%80%99exp%C3%A9rience-Web-%28BOEW%29] 
-* [https://docs.google.com/document/d/1m8W4TGObkPlBrn0pyDdvpZmjvQrrA2Eu5KfoRjGG9TU/edit DRAFT Proactive Disclosure Common Schema] Google Docs – Note : en anglais seulement
+* [https://github.com/wet-boew/wet-boew/wiki/Proactive-disclosure-html-data Proactive Disclosure Common Schema] Google Docs – Note : en anglais seulement
 
 Pour les collaborateurs à distance :
 * [http://www.twiddla.com/xxxx Twiddla workspace] -- Note: le numéro de la salle Twiddla sera annoncé avant la début de la séance
-* [https://docs.google.com/document/d/1m8W4TGObkPlBrn0pyDdvpZmjvQrrA2Eu5KfoRjGG9TU/edit DRAFT Proactive Disclosure Common Schema] Google Docs – Note : en anglais seulement
+* [https://github.com/wet-boew/wet-boew/wiki/Proactive-disclosure-html-data Proactive Disclosure Common Schema] Google Docs – Note : en anglais seulement
 
 
 == Mais donnez-moi plus de références! ==
