@@ -7,15 +7,15 @@ The goal of this page is to compile a list of accolades and positive mentions fo
 ! Author
 ! Publication
 |-
-| [http://www.wired.com/wiredenterprise/2013/01/wet/ Canadian Coders Solve Mystery of Open Source Government]
-| 2013-01-11
-| Robert McMillan
-| Wired
-|-
 | [http://www.myplanetdigital.com/article/wetkit-steals-show-drupalcamp-ottawa WetKit steals the show at DrupalCamp Ottawa]
 | 2013-03-04
 | Patrick Connolly
 | Myplanet Digital
+|-
+| [http://www.wired.com/wiredenterprise/2013/01/wet/ Canadian Coders Solve Mystery of Open Source Government]
+| 2013-01-11
+| Robert McMillan
+| Wired
 |-
 | [http://www.canadiangovernmentexecutive.ca/e-government/ict/item/1027-the-right-solutions-%E2%80%93-by-design.html The right solutions – by design]
 | 2012-10-09
