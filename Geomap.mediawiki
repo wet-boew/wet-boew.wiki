@@ -1,4 +1,4 @@
-<p align="right">[[  | français]]</p>
+<p align="right">[[Géocarte | français]]</p>
 
 == Overview ==
 This feature adds a Web map to your page through a simple wrapper for OpenLayers (http://www.openlayers.org/). 
