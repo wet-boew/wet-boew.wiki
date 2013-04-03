@@ -85,6 +85,9 @@ The object of this Codefest remains the same:
 :*An online kit for hosting a satellite event will be made available
 :Teleconference keynotes as a cost effective solution, but still allow the community to benefit from external/internal knowledge and skills sharing
 
+=Schedule=
+
+
 ==Intended outcomes==
 *
 *
