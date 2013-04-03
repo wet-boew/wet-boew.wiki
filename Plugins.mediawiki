@@ -13,13 +13,13 @@ All plugins related to WET are available below.
 * [[Feedback Form | Feedback Form]] - Allows users to submit feedback for a specific Web page or the Web site in general.
 * [[Footnotes | Footnotes]] - Provides a consistent, accessible way of handling footnotes across websites.
 * [[Form Validation | Form Validation]] - Provides generic validation and error message handling for Web forms.
-* [[Geomap]] - This feature adds a Web map to your page through a simple wrapper.
+* [[Geomap]] (v3.1) - This feature adds a Web map to your page through a simple wrapper.
 * [[Language Selector]] - Provides ASP, Javascript, Perl, and PHP approaches for automatically linking to different language versions of the current page.
 * [[Light Box]] - Helps you build a photo gallery on a web page.
 * [[Menu Bar | Menu Bar]] - Provides an interactive menu bar with optional mega menu sub-menus.
 * [[Multimedia Player]] - Provides a multimedia player for embedding accessible video and audio into web pages.
 * [[Prettify (Source Code) | Prettify]] - Provides syntax highlighting of source code snippets in an html page using google-code-prettify.
-* [[Responsive Images | Responsive Images]] - (v3.1 Beta) Provides support for responsive images by emulating the proposed [[HTML5 &lt;picture&gt; | http://picture.responsiveimages.org/]] element.
+* [[Responsive Images | Responsive Images]] (v3.1) - Provides support for responsive images by emulating the proposed [[HTML5 &lt;picture&gt; | http://picture.responsiveimages.org/]] element.
 * [[Session Timeout | Session Timeout]] - Helps Web asset owners to provide session timeout and inactivity timeout functionality.
 * [[Share Widget | Share Widget ]] - Facilitates sharing Web content on social media platforms.
 * [[Slide-Out Tab | Slide-Out Tab]] - Provides a tab at the edge of the content area that can slide out to show content.
