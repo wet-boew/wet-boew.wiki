@@ -31,12 +31,14 @@
 |-
 |v3.0.7 release
 |-
-|rowspan="3"|April 2013
+|rowspan="4"|April 2013
 |v3.1.0 release
 |-
 |v3.0.6 release
 |-
 |End of support for IE7
+|-
+|v3.1.0 Release candidate 1
 |}
 
 ==Past milestones==
