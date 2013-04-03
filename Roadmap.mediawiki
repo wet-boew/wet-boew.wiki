@@ -21,17 +21,17 @@
 |-
 |v3.0.x release
 |-
-|rowspan="2"|May 2013
+|rowspan="2"|June 2013
 |v3.1.2 release
 |-
 |v3.0.8 release
 |-
-|rowspan="2"|April 2013
+|rowspan="2"|May 2013
 |v3.1.1 release
 |-
 |v3.0.7 release
 |-
-|rowspan="3"|March 2013
+|rowspan="3"|April 2013
 |v3.1.0 release
 |-
 |v3.0.6 release
