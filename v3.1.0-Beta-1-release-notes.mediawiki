@@ -1,7 +1,7 @@
 * '''Release date:''' 2012-12-21
 * '''Downloads'''
 ** [https://github.com/wet-boew/wet-boew/archive/v3.1.0-b1-src.zip Source code] ('''Git tag:''' v3.1.0-b1-src)
-** [https://github.com/wet-boew/wet-boew/archive/v3.1.0-b1-dist.zip Production files] ('''Git tag:''' v3.1.0-b1-dist)
+** [https://github.com/wet-boew/wet-boew-dist/archive/v3.1.0-b1-dist.zip Production files] ('''Git tag:''' v3.1.0-b1-dist)
 * '''Number of commits:''' 195
 ** [https://github.com/LaurentGoderre @LaurentGoderre]: 115 commits
 ** [https://github.com/pjackson28 @pjackson28]: 42 commits
