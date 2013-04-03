@@ -15,7 +15,8 @@ Les suivants sont tous les plugiciels reliés à la BOEW.
 * [[Feuille de réponse]] - Permet aux utilisateurs de présenter leurs commentaires relativement à une page Web en particulier ou au site Web en général. 
 * [[Gadget de partage]] - Aide à partager le contenu Web dans divers résaux sociaux. 
 * [[Gadget des fils de syndication]] - Regroupe et affiche des données d'un ou plusieurs fils de syndication.
-* [[Géocarte]] - Ajoute une carte Web à votre page au moyen d’un simple adaptateur.
+* [[Géocarte]] (v3.1) - Ajoute une carte Web à votre page au moyen d’un simple adaptateur.
+* [[Images adaptatifs]] (v3.1)
 * [[Interface à onglets]] - Convertit de façon dynamique plusieurs sections de contenu en une interface à onglets.  
 * [[Lecteur multimédia]] - Offre un lecteur multimédia qui permet d’intégrer dans des pages Web des fichiers vidéo et audio accessibles.
 * [[Lightbox]] - Aide à construire galerie de photos à partir de photos sur une page Web.
