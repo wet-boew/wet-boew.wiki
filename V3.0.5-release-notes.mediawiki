@@ -2,7 +2,7 @@
 * '''Downloads'''
 ** [https://github.com/wet-boew/wet-boew/archive/v3.0.5-release-src.zip Source code] ('''Git tag:''' v3.0.5-release-src)
 ** [https://github.com/wet-boew/wet-boew-dist/archive-dist/v3.0.5-release-dist.zip Production files] ('''Git tag:''' v3.0.5-release-dist)
-* '''Number of commits:'''
+* '''Number of commits:''' 96
 ** [https://github.com/pjackson28 @pjackson28]: 36 commits
 ** [https://github.com/nschonni @nschonni]: 26 commits
 ** [https://github.com/LaurentGoderre @LaurentGoderre]: 17 commits
