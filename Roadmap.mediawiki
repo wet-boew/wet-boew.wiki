@@ -38,7 +38,8 @@
 |-
 |End of support for IE7
 |-
-|April 3, 2013|v3.1.0 Release candidate 1
+|April 3, 2013
+|v3.1.0 Release candidate 1
 |}
 
 ==Past milestones==
