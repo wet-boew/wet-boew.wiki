@@ -36,6 +36,11 @@ The goal of this page is to compile a list of accolades and positive mentions fo
 | 2012-08-24
 | Various
 | Reddit programming discussion
+|-
+| [http://www.myplanetdigital.com/article/wetkit-steals-show-drupalcamp-ottawa WetKit steals the show at DrupalCamp Ottawa]
+| 2013-03-04
+| Patrick Connolly
+| My Planet Digital blog
 |}
 
 ==Videos==
