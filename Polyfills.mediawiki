@@ -5,7 +5,7 @@ The poly-fills are javascript components that mimic the behaviour of HTML5 tags 
 ==Current Polyfills==
 * [[Auto Complete]] - Adds auto-complete functionality to specific text input fields by dynamically displaying a list of words that match the user's input.
 * [[Date picker (input type='date' polyfill, calendar interface)]] - This feature dynamically generates a calendar interface for selecting a date in a form.
-* [[Expandable/Collapsible Content]] 
+* [[Expandable collapsible content (details summary polyfill)]] 
 * [[Mathematical Scientific Formula Display]] 
 * [[Meter (meter polyfill)]] (v3.1)
 * [[Persistent storage (localstorage polyfill, web storage (html5))]]
