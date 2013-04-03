@@ -1,4 +1,4 @@
-<p align="right">''[[Archivage du contenu | français]]''</p>
+<p align="right">''[[Contenu archivé | français]]''</p>
 
 The Standard on Web Usability requires an archived content notice to clearly inform users that the Web page has been archived on the Web. 
 
