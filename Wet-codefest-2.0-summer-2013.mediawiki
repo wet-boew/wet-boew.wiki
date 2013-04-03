@@ -42,27 +42,43 @@ The WSO and the Web Experience Toolkit community are working together to host a 
 *How to help satellite events on East Coast, Toronto and BC?
 :*Toolkits and code links, open pads for them to contribute
 
-=Proposal outline=
-Here’s my outline for the proposal:
+=Proposal=
+Here’s my draft proposal:
 ==Introduction==
-*Codefest 2012, follow up event, prepare for next release (#)
+*The first ever WET Codefest was a hands on event to support the continuing work of WET. It was successful in building a strong community in an effort to increase adoption rates and engage new project leaders. 
+*The second WET Codefest 2.0 is slated for early July 2013. 
+*Adoption of WET continues to grow especially since the project moved to Github
+*Github has enabled even greater participation (89 associated participants – numerous GC/Non-GC contributions)
+*Codefest 2.0 intends to follow up, focus on interoperability, mobility and prepare for next release (v 4.0 Beta)
+
 ==Objective==
-*To build capacity, community, prepare for interoperability implementation and shared tools
-==Priorities==
-*Support Web standards, save money by reuse, and continue building #a11y sites
+The object of this Codefest remains the same:
+:*to support the continuing work to build and maintain WET, 
+:*to strengthen the community, increase adoption, engage new project leaders and
+:*build capacity around implementing mobile and interoperable websites.
+
 ==Benefits==
-*Strengthen skills around #a11y, usability, interoperability and mobile
+*Strengthen capacity to contribute to WET and WET implementations, 
+*Shared Usability testing results for the WET project, development of interoperability functionality and shared approaches to mobile 
+
 ==Approach==
-*Partnership
-*Open invitation
-*Regional participation model
-*Teleconference keynotes to save money, but still benefit from external/internal capacity/skills
+*WSO, WMC working groups and the WET project leaders/community intend to partner with the larger community
+:*work with (TBD) and other partners who are reusing WET
+*Open invitation 
+:*Invitation will go out to all partners and interested departments
+*Regional participation model 
+:*An online kit for hosting a satellite event will be made available
+:*Teleconference keynotes as a cost effective solution, but still allow the community to benefit from external/internal knowledge and skills sharing
+
 ==Ask==
-*Participants: add to training plan, input on potential topics, themes, problems to solve, be open to hands on work
-*Departments: participation, benefit from capacity building in community and to indentify needs/issues with toolkit (maybe through WMC)
-*Senior management: to champion work around #wxt and community network to build technical capacity with this horizontal/external approach
-*Web Standards' Office: assistance with translation, promotion, guidance and awareness of the needs of the larger GoC (as only this group can)
-*Partners: space, wifi support, skills/knowledge, participation on github and issues affecting their work with the toolkit.
+*WSO, WMC working groups and the WET project leaders/community intend to partner with the larger community
+:*work with (TBD) and other partners who are reusing WET
+*Open invitation 
+:*Invitation will go out to all partners and interested departments
+*Regional participation model 
+:*An online kit for hosting a satellite event will be made available
+:Teleconference keynotes as a cost effective solution, but still allow the community to benefit from external/internal knowledge and skills sharing
+
 
 =Contact=
 For more information [mailto:ws-nw@tbs-sct.gc.ca contact the Web Standards office].
