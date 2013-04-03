@@ -8,7 +8,7 @@ The poly-fills are javascript components that mimic the behaviour of HTML5 tags 
 * [[Expandable/Collapsible Content]] 
 * [[Mathematical Scientific Formula Display]] 
 * [[Persistent Storage]]
-* [[Progress Bar]] 
+* [[Progress bar (progress polyfill)]] 
 * [[Slider Control]] 
 
 ==Polyfills in Development==
