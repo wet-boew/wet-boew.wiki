@@ -13,6 +13,7 @@ All plugins related to WET are available below.
 * [[Feedback Form | Feedback Form]] - Allows users to submit feedback for a specific Web page or the Web site in general.
 * [[Footnotes | Footnotes]] - Provides a consistent, accessible way of handling footnotes across websites.
 * [[Form Validation | Form Validation]] - Provides generic validation and error message handling for Web forms.
+* [[Geomap]] - This feature adds a Web map to your page through a simple wrapper.
 * [[Language Selector]] - Provides ASP, Javascript, Perl, and PHP approaches for automatically linking to different language versions of the current page.
 * [[Light Box]] - Helps you build a photo gallery on a web page.
 * [[Menu Bar | Menu Bar]] - Provides an interactive menu bar with optional mega menu sub-menus.
@@ -28,11 +29,10 @@ All plugins related to WET are available below.
 * [[Zebra Striping | Zebra Striping]] - Adds alternating highlights to rows in lists or tables.
 
 ===Plugins in Development===
-* [[Filterable Content]] - Coming in WET 3.1
-* [[Form Enhancement]] - 
-* [[Geomap]] - This feature adds a Web map to your page through a simple wrapper.
-* '''Rate This Page''' - 
-* [[Tracked Changes]] - Coming soon
+* [[Filterable Content]]
+* [[Form Enhancement]]
+* '''Rate This Page'''
+* [[Tracked Changes]]
 
 ===Plugins in Previous Versions===
 * '''Checkbox List Enhancement''' - Merged into the core and CSS grids system
