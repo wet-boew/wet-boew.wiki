@@ -56,6 +56,7 @@ The object of this Codefest remains the same:
 :*to support the continuing work to build and maintain WET, 
 :*to strengthen the community, increase adoption, engage new project leaders and
 :*build capacity around implementing mobile and interoperable websites.
+:*mobile first design jam
 
 ==Benefits==
 *Strengthen capacity to contribute to WET and WET implementations, 
