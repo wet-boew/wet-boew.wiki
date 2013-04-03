@@ -38,6 +38,11 @@ The WSO and the Web Experience Toolkit community are working together to host a 
 :* What is the next related release?
 *Speakers?
 
+=Target audience=
+*developers
+*designers
+*content owners
+
 =Ongoing discussions=
 *How to help satellite events on East Coast, Toronto and BC?
 :*Toolkits and code links, open pads for them to contribute
