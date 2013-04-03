@@ -1,0 +1,8 @@
+* '''Release date:''' 2013-04-03
+* '''Downloads'''
+** [https://github.com/wet-boew/wet-boew/archive/v3.1.0-rc1-src.zip Source code] ('''Git tag:''' v3.1.0-rc1-src)
+** [https://github.com/wet-boew/wet-boew-dist/archive/v3.1.0-rc1-dist.zip Production files] ('''Git tag:''' v3.1.0-rc1-dist)
+* '''Number of commits:'''
+
+
+==Changes from v3.1.0-b2 to v3.1.0-rc1==
