@@ -1,4 +1,4 @@
-<p align="right">''[[Meter | english]]''</p>
+<p align="right">''[[Meter (meter polyfill) | english]]''</p>
 
 ==Vue d'ensemble==
 '''Chef du projet :''' Paul Jackson ([[@pjackson28| https://github.com/pjackson28]])
