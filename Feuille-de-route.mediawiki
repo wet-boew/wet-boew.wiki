@@ -36,7 +36,7 @@
 |-
 |Lancement de v3.0.6
 |-
-|Lancement de v3.1.0 Version candidate
+|Lancement de v3.1.0 Version candidate 1
 |-
 |Fin du soutien pour IE7
 |}
