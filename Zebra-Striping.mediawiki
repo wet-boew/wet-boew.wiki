@@ -144,6 +144,7 @@ WCAG 2.0 Technique
 
 ==Future==
 * Revise the zebra styling for complex multi-level table 
+* SCSS - Use more significative @extends like  "%zebra-table-summary-background-color" instead of "%zebra-background-color-eee". That with the objective of ease future customization.
 
 ==Version History==
 * WET 3.0.2
