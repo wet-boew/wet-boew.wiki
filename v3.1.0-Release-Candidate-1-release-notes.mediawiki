@@ -664,3 +664,4 @@
 * [https://github.com/wet-boew/wet-boew/commit/1f795b994f164abfa2a199ee21277e7ad7186b82 Corrected documentation links for Auto-complete and Zebra striping.]
 * [https://github.com/wet-boew/wet-boew/commit/097e2d6a99e3309d485996b7c24a96f54084cd6e Added documentation links to the WET and Base theme working examples pages.]
 * [https://github.com/wet-boew/wet-boew/commit/2fe9dce667cdfaee31be979e1a9f7f17e27df1aa Moved zebra striping example references to index pages.]
+* [https://github.com/wet-boew/wet-boew/commit/439b92eafaaafc1a57089d74c161c5953c99f029 Updated README.md and home pages with reference to the v3.1.0 Release Candidate 1.]
