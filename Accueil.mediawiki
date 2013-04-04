@@ -5,13 +5,13 @@ __TOC__
 ==C'est quoi la Boîte à outils de l’expérience Web?==
 
 * Bibliothèque de code pour construire des sites Web innovants qui sont&#160;:
-** Accessibles, utilisables et interopérables
-** Optimizés pour les appareils mobiles
-** Multilingues
-* Modèles et composants réutilisables qui sont flexibles et personnalisables
+** [http://wet-boew.github.com/wet-boew/index-fra.html#accessibilit Accessibles], [http://wet-boew.github.com/wet-boew/index-fra.html#facilit-demploi utilisables] et [http://wet-boew.github.com/wet-boew/index-fra.html#interoprabilit interopérables]
+** [http://wet-boew.github.com/wet-boew/index-fra.html#conception-adaptif-qui-est-optimiz-pour-les-appareils-mobiles Optimizés pour les appareils mobiles]
+** [http://wet-boew.github.com/wet-boew/index-fra.html#multilingue Multilingues]
+* [http://wet-boew.github.com/wet-boew/index-fra.html#personnalisable-et-rutilisable Modèles et composants réutilisables qui sont flexibles et personnalisables]
 * Logiciels libres
 ** Libre d'utiliser à des fins commerciales et non commerciales (licence MIT - [http://wet-boew.github.com/wet-boew/License-fra.txt Conditions régissant l'utilisation])
-** Développé ouvertement sur GitHub par la communauté
+** [http://wet-boew.github.com/wet-boew/index-fra.html#approche-collaborative Développé ouvertement sur GitHub par la communauté]
 
 ==Documentation==
 ===Introduction===
