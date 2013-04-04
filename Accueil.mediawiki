@@ -13,6 +13,16 @@ __TOC__
 ** Libre d'utiliser à des fins commerciales et non commerciales (licence MIT - [http://wet-boew.github.com/wet-boew/License-fra.txt Conditions régissant l'utilisation])
 ** [http://wet-boew.github.com/wet-boew/index-fra.html#approche-collaborative Développé ouvertement sur GitHub par la communauté]
 
+==Ressources clés==
+* [http://wet-boew.github.com/wet-boew/index-fra.html#avantages Avantages]
+* [http://wet-boew.github.com/wet-boew/demos/index-fra.html Exemples pratiques]
+* [[Accueil#Documentation|Documentation]]
+* [[Développer-pour-la-boew#wiki-Lignes_directrices_pour_les_contributeurs|Lignes directrices pour les contributeurs]]
+* [[Versions à télécharger]]
+* [http://wet-boew.github.com/wet-boew/Licence-fra.txt Conditions régissant l'utilisation]
+* [http://wet-boew.github.com/wet-boew/demos/index-eng.html#historique-des-versions Historique des versions]
+* [[Feuille de route]]
+
 ==Documentation==
 ===Introduction===
 
@@ -27,8 +37,6 @@ Si vous désirez [[Créer des documents | créer ou modifier de la documentation
 ** [[Développer pour la BOEW]]
 
 ===Référence===
-* [[Versions à télécharger]]
-* [[Feuille de route]]
 * [[Cadre fondamental]]
 * [[Thèmes et style]]
 * [[Plugiciels]]
