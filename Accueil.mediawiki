@@ -50,7 +50,7 @@ Les évènements relatif à la BOEW sont listés ci-bas.
 * [[Calendrier d'essai des sous projets (v3.0)]]
 * [[WxT-Brainstorming-Session---new-components | Brainstorming new WxT components]]
 
-==Projets actuels==
+==Projets==
 * [[WxT-Brainstorming-Session---new-components | Brainstorm new WxT components]] Add an idea or a request.
 * [[Calendrier d'essai des sous projets (v3.1)]]
 * [[Job Descriptions]] What are the skills and roles needed to produce usable, accessible websites? Add a sample public sector job description or help write one.
