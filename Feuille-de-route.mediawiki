@@ -12,7 +12,7 @@
 |-
 |Fin du soutien pour v3.0.x
 |-
-|Fin du soutien pour IE7
+|Fin du soutien pour IE8
 |-
 |rowspan="3"|Été/automne 2013
 |Lancement de v4.0.0 Bêta
@@ -45,7 +45,7 @@
 ! Jalons
 |-
 |2013-04-03
-|[[v3.1.0 Release Candidate 1 release notes|Lancement de v3.1.0 Version candidate 1]]
+|[[v3.1.0 Release Candidate 1 release notes|Lancement de v3.1.0 Candidate 1]]
 |-
 |rowspan="2"|2013-02-15
 |[[v3.1.0 Beta 2 release notes|Lancement de v3.1.0 Bêta 2]]
@@ -73,7 +73,7 @@
 |[[v3.0 release notes|Lancement de v3.0]]
 |-
 |2012-09-12
-|Lancement de v3.0rc1 (version candidate 1)
+|Lancement de v3.0rc1 (Candidate 1)
 |-
 |2012-09-03
 |Lancement de v3.0b4 (Bêta 4)
