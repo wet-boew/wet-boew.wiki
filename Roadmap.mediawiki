@@ -37,15 +37,15 @@
 |v3.0.6 release
 |-
 |End of support for IE7
-|-
-|2013-04-03
-|v3.1.0 Release candidate 1
 |}
 
 ==Past milestones==
 {|
 ! Date
 ! Milestones
+|-
+|2013-04-03
+|[[v3.1.0 Release Candidate 1 release notes|v3.1.0 Release Candidate 1]]
 |-
 |rowspan="2"|2013-02-15
 |[[v3.1.0 Beta 2 release notes|v3.1.0 Beta 2 released]]
