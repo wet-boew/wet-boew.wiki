@@ -9,7 +9,7 @@
 ** [https://github.com/cfarquharson @cfarquharson]: 1 commit
 ** [https://github.com/berubs @berubs]: 1 commit
 
-==Changes from v3.0 to v3.0.1==
+==Changes from v3.0.0 to v3.0.1==
 * [https://github.com/wet-boew/wet-boew/commit/9b9a6d1437804927e29a92f59b0a884d88d8df43 Updated references to key resources. Removed unnecessary images.]
 * [https://github.com/wet-boew/wet-boew/commit/a76188247e6edfa2aaed7856f0e050711f79d4fd minor spelling mistakes]
 * [https://github.com/wet-boew/wet-boew/commit/32c87a6958e039f1bb95ccc2fa0622e39eb14b89 Table Validator - Changed the error no 18 for an warning]
