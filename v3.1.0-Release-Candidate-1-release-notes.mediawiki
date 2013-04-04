@@ -2,8 +2,8 @@
 * '''Downloads'''
 ** [https://github.com/wet-boew/wet-boew/archive/v3.1.0-rc1-src.zip Source code] ('''Git tag:''' v3.1.0-rc1-src)
 ** [https://github.com/wet-boew/wet-boew-dist/archive/v3.1.0-rc1-dist.zip Production files] ('''Git tag:''' v3.1.0-rc1-dist)
-* '''Number of commits:''' 1158
-** [https://github.com/pjackson28 @pjackson28]: 711 commits
+* '''Number of commits:''' 1159
+** [https://github.com/pjackson28 @pjackson28]: 712 commits
 ** [https://github.com/jvanulde @jvanulde]: 90 commits
 ** [https://github.com/nschonni @nschonni]: 86 commits
 ** [https://github.com/jvanulde @jolevesq]: 82 commits
@@ -678,3 +678,4 @@
 * [https://github.com/wet-boew/wet-boew/commit/097e2d6a99e3309d485996b7c24a96f54084cd6e Added documentation links to the WET and Base theme working examples pages.]
 * [https://github.com/wet-boew/wet-boew/commit/2fe9dce667cdfaee31be979e1a9f7f17e27df1aa Moved zebra striping example references to index pages.]
 * [https://github.com/wet-boew/wet-boew/commit/439b92eafaaafc1a57089d74c161c5953c99f029 Updated README.md and home pages with reference to the v3.1.0 Release Candidate 1.]
+* [https://github.com/wet-boew/wet-boew/commit/07388a4329f9cc696b9b6c496ab14e71e24be03f Updated build version to -rc1 for the rc1 release.]
