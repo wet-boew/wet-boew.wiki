@@ -2,15 +2,15 @@
 Bienvenue au Wiki de la Boîte à outils de l'expérience Web (BOEW).
 __TOC__
 
-==C'est quoi la Boîte à outils de l’expérience Web?==
+==Qu’est-ce que la Boîte à outils de l’expérience Web?==
 
-* Bibliothèque de code pour construire des sites Web innovants qui sont&#160;:
-** [http://wet-boew.github.com/wet-boew/index-fra.html#accessibilit Accessibles], [http://wet-boew.github.com/wet-boew/index-fra.html#facilit-demploi utilisables] et [http://wet-boew.github.com/wet-boew/index-fra.html#interoprabilit interopérables]
-** [http://wet-boew.github.com/wet-boew/index-fra.html#conception-adaptif-qui-est-optimiz-pour-les-appareils-mobiles Optimizés pour les appareils mobiles]
+* Une bibliothèque de code pour construire des sites Web innovants&#160;:
+** [http://wet-boew.github.com/wet-boew/index-fra.html#accessibilit Accessibles], [http://wet-boew.github.com/wet-boew/index-fra.html#facilit-demploi faciles d'emploi] et [http://wet-boew.github.com/wet-boew/index-fra.html#interoprabilit interopérables]
+** [http://wet-boew.github.com/wet-boew/index-fra.html#conception-optimise-pour-les-appareils-mobiles-et-ractive Optimisés pour les appareils mobiles]
 ** [http://wet-boew.github.com/wet-boew/index-fra.html#multilingue Multilingues]
-* [http://wet-boew.github.com/wet-boew/index-fra.html#personnalisable-et-rutilisable Modèles et composants réutilisables qui sont flexibles et personnalisables]
-* Logiciels libres
-** Libre d'utiliser à des fins commerciales et non commerciales (licence MIT - [http://wet-boew.github.com/wet-boew/License-fra.txt Conditions régissant l'utilisation])
+* [http://wet-boew.github.com/wet-boew/index-fra.html#personnalisable-et-rutilisable Des modèles, ainsi que des composants réutilisables, qui sont flexibles et personnalisables]
+* Un logiciels libre
+** Libre d'utilisation à des fins commerciales et non commerciales (licence MIT - [http://wet-boew.github.com/wet-boew/License-fra.txt Conditions régissant l'utilisation])
 ** [http://wet-boew.github.com/wet-boew/index-fra.html#approche-collaborative Développé ouvertement sur GitHub par la communauté]
 
 ==Ressources clés==
