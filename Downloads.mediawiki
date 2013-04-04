@@ -13,6 +13,11 @@
 |[https://github.com/wet-boew/wet-boew-dist/archive/master-dist.zip Download]
 |
 |-
+|v3.1.0 Release Candidate 1
+|[https://github.com/wet-boew/wet-boew/archive/v3.1.0-rc1-src.zip Download]
+|[https://github.com/wet-boew/wet-boew-dist/archive/v3.1.0-rc1-dist.zip Download]
+|[[v3.1.0 Release Candidate 1 release notes | Release notes]]
+|-
 |v3.1.0 Beta 2
 |[https://github.com/wet-boew/wet-boew/archive/v3.1.0-b2-src.zip Download]
 |[https://github.com/wet-boew/wet-boew-dist/archive/v3.1.0-b2-dist.zip Download]
