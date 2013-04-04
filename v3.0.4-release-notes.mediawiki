@@ -1,7 +1,7 @@
 * '''Release date:''' 2013-01-24
 * '''Downloads'''
 ** [https://github.com/wet-boew/wet-boew/archive/v3.0.4-release-src.zip Source code] ('''Git tag:''' v3.0.4-release-src)
-** [https://github.com/wet-boew/wet-boew-dist/archive-dist/v3.0.4-release-dist.zip Production files] ('''Git tag:''' v3.0.4-release-dist)
+** [https://github.com/wet-boew/wet-boew-dist/archive/v3.0.4-release-dist.zip Production files] ('''Git tag:''' v3.0.4-release-dist)
 * '''Number of commits:''' 339
 ** [https://github.com/nschonni @nschonni]: 192 commits
 ** [https://github.com/pjackson28 @pjackson28]: 76 commits
