@@ -37,15 +37,15 @@
 |Lancement de v3.0.6
 |-
 |Fin du soutien pour IE7
-|-
-|2013-04-03
-|Lancement de v3.1.0 Version candidate 1
 |}
 
 ==Jalons passés==
 {|
 ! Date
 ! Jalons
+|-
+|2013-04-03
+|[[v3.1.0 Release Candidate 1 release notes|Lancement de v3.1.0 Version candidate 1]]
 |-
 |rowspan="2"|2013-02-15
 |[[v3.1.0 Beta 2 release notes|Lancement de v3.1.0 Bêta 2]]
