@@ -33,8 +33,6 @@ If you wish to [[Creating Documentation | create or edit the existing documentat
 ** [[Developing for WET]]
 
 ===Reference===
-* [[Downloads]]
-* [[Roadmap]]
 * [[Core Framework]]
 * [[Themes and Style]]
 * [[Plugins]]
