@@ -11,7 +11,7 @@ The poly-fills are JavaScript components that mimic the behaviour of HTML5 tags 
 * [[Contenu affichable/masquable (correctif pour les éléments details/summary)]] 
 * [[Mémoire de session (correctif pour sessionStorage, Web Storage (HTML5))]] (v3.1)
 * [[Mémoire persistente (correctif pour localStorage, Web Storage (HTML5))]]
-* [[Remplissage automatique des champs de saisie (correctif pour l’élément input list + datalist)]] 
+* [[Remplissage automatique des champs de saisie (correctif pour l’élément datalist)]] 
 * [[Sélecteur de date (correctif pour input type='date', interface du calendrier)]] - Permet de produire de façon dynamique une interface de calendrier pour sélectionner une date dans un formulaire
 
 ==Correctifs en développement==
