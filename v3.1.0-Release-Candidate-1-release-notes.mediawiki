@@ -2,8 +2,21 @@
 * '''Downloads'''
 ** [https://github.com/wet-boew/wet-boew/archive/v3.1.0-rc1-src.zip Source code] ('''Git tag:''' v3.1.0-rc1-src)
 ** [https://github.com/wet-boew/wet-boew-dist/archive/v3.1.0-rc1-dist.zip Production files] ('''Git tag:''' v3.1.0-rc1-dist)
-* '''Number of commits:'''
-
+* '''Number of commits:''' 1158
+** [https://github.com/pjackson28 @pjackson28]: 711 commits
+** [https://github.com/jvanulde @jvanulde]: 90 commits
+** [https://github.com/nschonni @nschonni]: 86 commits
+** [https://github.com/jvanulde @jolevesq]: 82 commits
+** [https://github.com/LaurentGoderre @LaurentGoderre]: 62 commits
+** [https://github.com/patheard @patheard]: 39 commits
+** [https://github.com/duboisp @duboisp]: 31 commits
+** [https://github.com/cfarquharson @cfarquharson]: 19 commits
+** [https://github.com/EricDunsworth @EricDunsworth]: 14 commits
+** [https://github.com/berubs @berubs]: 11 commits
+** [https://github.com/berubs @eehret]: 8 commits
+** [https://github.com/berubs @deniszgonjanin]: 3 commits
+** [https://github.com/atlantiswebconsulting @atlantiswebconsulting]: 1 commit
+** Neo: 1 commit
 
 ==Changes from v3.1.0-b2 to v3.1.0-rc1==
 * [https://github.com/wet-boew/wet-boew/commit/4bdc9395bb519003b7c751c8a1836b5334dd24f8 Initial OpenLayers itegration]
