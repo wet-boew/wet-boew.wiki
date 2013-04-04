@@ -645,7 +645,7 @@
 * [https://github.com/wet-boew/wet-boew/commit/39cfb2bddb64bde7c570d15617ccc201a0487d84 Updates to design guide text]
 * [https://github.com/wet-boew/wet-boew/commit/a1775f70db9378ee8b0cfdd6f4bf5565ef3c6cab WET themes: Added mobile favicons for #1504]
 * [https://github.com/wet-boew/wet-boew/commit/b9cdf0f72cb5394610658152f0f0bef04604d5c5 JSHint fixes: removed unused variables]
-* [https://github.com/wet-boew/wet-boew/commit/16e7254a7614999479f583be192ed86229eb5c4b Sign in/out: updated markup and add <h2> as per #1753]
+* [https://github.com/wet-boew/wet-boew/commit/16e7254a7614999479f583be192ed86229eb5c4b Sign in/out: updated markup and add h2 as per #1753]
 * [https://github.com/wet-boew/wet-boew/commit/0c080a540f211c7934fde6e087a5964fc77d76df Sign in/out: added 'Account settings' string and updated to sentence case]
 * [https://github.com/wet-boew/wet-boew/commit/5d95ef7e0ac04397a504bdf4c60a9e9b0e2d6032 Fixes issue #1741 by moving the comments in the root element]
 * [https://github.com/wet-boew/wet-boew/commit/c1556df04454230bc44cfe26286f002da3718865 Clean up of documentation references from working examples.]
