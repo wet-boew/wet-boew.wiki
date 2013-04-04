@@ -3,13 +3,13 @@ Welcome to the Wiki for the Web Experience Toolkit (WET).
 __TOC__
 ==What is the Web Experience Toolkit?==
 * Code library for building innovative websites that are:
- * Accessible, usable and interoperable
- * Mobile friendly
- * Multilingual
+** Accessible, usable and interoperable
+** Mobile friendly
+** Multilingual
 * Flexible and themeable templates and reusable components
 * Open source software
- * Free to use for commercial and non-commercial purposes (MIT license - [http://wet-boew.github.com/wet-boew/License-eng.txt Terms and conditions])
- * Developed openly by the community on GitHub
+** Free to use for commercial and non-commercial purposes (MIT license - [http://wet-boew.github.com/wet-boew/License-eng.txt Terms and conditions])
+** Developed openly by the community on GitHub
 
 ==Documentation for Implementers==
 WET operates on the principle of progressive enhancement, and implements well established techniques increasing the accessibility and usability of web content. If you are new to WET, please begin with our ''Getting Started'' section, which contains all the information anyone new requires to access, implement or contribute to the toolkit. Otherwise, see the ''Reference'' section.
