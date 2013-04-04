@@ -11,6 +11,16 @@ __TOC__
 ** Free to use for commercial and non-commercial purposes (MIT license - [http://wet-boew.github.com/wet-boew/License-eng.txt Terms and conditions])
 ** [http://wet-boew.github.com/wet-boew/index-eng.html#collaborative-approach Developed openly by the community on GitHub]
 
+==Key resources==
+* [http://wet-boew.github.com/wet-boew/index-eng.html#benefits Benefits]
+* [http://wet-boew.github.com/wet-boew/demos/index-eng.html Working examples]
+* [[#wiki-Documentation Documentation]]
+* [[Developing for WET#wiki-Contributor_guidelines>Contributor guidelines]]
+* [[Downloads]]
+* [http://wet-boew.github.com/wet-boew/License-eng.txt Terms and conditions]
+* [http://wet-boew.github.com/wet-boew/demos/index-eng.html#version-history Version history]
+* [[Roadmap]]
+
 ==Documentation for Implementers==
 WET operates on the principle of progressive enhancement, and implements well established techniques increasing the accessibility and usability of web content. If you are new to WET, please begin with our ''Getting Started'' section, which contains all the information anyone new requires to access, implement or contribute to the toolkit. Otherwise, see the ''Reference'' section.
 
