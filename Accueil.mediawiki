@@ -41,7 +41,7 @@ Si vous désirez [[Créer des documents | créer ou modifier de la documentation
 * [[Thèmes et style]]
 * [[Plugiciels]]
 * [[Correctifs]]
-* [[Variants (fra)|Variants]]
+* [[Variantes]]
 * [[Autres composants]]
 * [[Projets externes utilisés par la BOEW]]
 * [[Matériel promotionnel]]
