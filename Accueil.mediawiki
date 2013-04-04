@@ -18,7 +18,7 @@ __TOC__
 * [http://wet-boew.github.com/wet-boew/demos/index-fra.html Exemples pratiques]
 * [[Accueil#Documentation|Documentation]]
 * [[Développer-pour-la-boew#wiki-Lignes_directrices_pour_les_contributeurs|Lignes directrices pour les contributeurs]]
-* [[Versions à télécharger]]
+* [[Téléchargements]]
 * [http://wet-boew.github.com/wet-boew/Licence-fra.txt Conditions régissant l'utilisation]
 * [http://wet-boew.github.com/wet-boew/demos/index-eng.html#historique-des-versions Historique des versions]
 * [[Feuille de route]]
