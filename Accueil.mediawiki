@@ -9,26 +9,12 @@ La Boîte à outils est conforme à la Norme sur l'accessibilité des sotes Web 
 
 Voir les [http://www.tbs.gc.ca/ws-nw/wet-boew/conditions Conditions régissant l'utilisation].
 
-==Évènements==
-Les évènements relatif à la BOEW sont listés ci-bas.
-===À venir===
-* [[WET Community Group Strategy & Governance Meeting]] (November 14, 2012)
-===Passé===
-* [http://www.gtec.ca/fr/ GTEC 2012] (5-8 novembre 2012) - the Government Technology Exhibition and Conference, this year WET is an honouree as part of Web Renewal in the Federal Awards Tier
-* [[Journée de découverte de la Boîte à outils de l’expérience Web (BOEW)]] (17 août 2012) - une session pour les dévelopeurs qui sont nouveau à la BOEW
-* Journée de découverte de la facilité d'emploi pour les CE(19 juillet 2012) - une session sur la conception axé sur l'utilisateur et autres concepts de facilité d'emploi
-* [[Journée de codage de la BOEW]] (10 juillet 2012) - un festival pour coder, contribuer et apprendre à propos de la BOEW
-* [[Calendrier d'essai des sous projets (v3.0)]]
-* [[WxT-Brainstorming-Session---new-components | Brainstorming new WxT components]]
-
 ==Documentation==
 ===Introduction===
 
 WET operates on the principle of progressive enhancement, and implements well established techniques increasing the accessibility and usability of web content. If you are new to WET, please begin with our ''Getting Started'' section, which contains all the information anyone new requires to access, implement or contribute to the toolkit. Otherwise, see the ''Reference'' section.
 
 Si vous désirez [[Créer des documents | créer ou modifier de la documentation existante]], SVP consultez les lignes directrices.
-
-* [[Sous projets]]
 
 ===Comment démarrer===
 * [[Comment démarrer avec la BOEW]]
@@ -47,6 +33,33 @@ Si vous désirez [[Créer des documents | créer ou modifier de la documentation
 * [[Autres composants]]
 * [[Projets externes utilisés par la BOEW]]
 * [[Matériel promotionnel]]
+
+==Évènements==
+Les évènements relatif à la BOEW sont listés ci-bas.
+
+===À venir===
+* planning [[WET codefest 2.0 Summer 2013]] has begun stay tuned for dates, registration and volunteer call
+
+===Passé===
+* [http://a11ymtl.org/presentation/laurentgoderre-thomasgohard La Boîte à outils de l’expérience Web : L’approche du Gouvernement du Canada en matière d’accessibilité et de facilité d’emploi et d’interopérabilité des sites Web] (23 novembre, 2012)
+* [[WET Community Group Strategy & Governance Meeting]] (November 14, 2012)
+* [http://www.gtec.ca/fr/ GTEC 2012] (5-8 novembre 2012) - the Government Technology Exhibition and Conference, this year WET is an honouree as part of Web Renewal in the Federal Awards Tier
+* [[Journée de découverte de la Boîte à outils de l’expérience Web (BOEW)]] (17 août 2012) - une session pour les dévelopeurs qui sont nouveau à la BOEW
+* Journée de découverte de la facilité d'emploi pour les CE(19 juillet 2012) - une session sur la conception axé sur l'utilisateur et autres concepts de facilité d'emploi
+* [[Journée de codage de la BOEW]] (10 juillet 2012) - un festival pour coder, contribuer et apprendre à propos de la BOEW
+* [[Calendrier d'essai des sous projets (v3.0)]]
+* [[WxT-Brainstorming-Session---new-components | Brainstorming new WxT components]]
+
+==Projets actuels==
+* [[WxT-Brainstorming-Session---new-components | Brainstorm new WxT components]] Add an idea or a request.
+* [[Calendrier d'essai des sous projets (v3.1)]]
+* [[Job Descriptions]] What are the skills and roles needed to produce usable, accessible websites? Add a sample public sector job description or help write one.
+* [[Testing]] Repository of on-going and planned testing efforts.
+*[[HTML data for basic Web page template]]
+*[[Proactive disclosure HTML data]]
+
+===Projets passés===
+* [[Calendrier d'essai des sous projets (v3.0)]]
 
 ==Historique==
 * [[v3.1.0 Release Candidate 1 release notes|v3.1.0 Version candidate 1 - notes d'utilisation]]
