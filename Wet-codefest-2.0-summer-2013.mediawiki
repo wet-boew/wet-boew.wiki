@@ -94,4 +94,7 @@ The object of this Codefest remains the same:
 * 
 
 =Contact=
-For more information [mailto:ws-nw@tbs-sct.gc.ca contact the Web Standards office].
+For more information:
+*"Watch" this page
+*Post on this issue: https://github.com/wet-boew/wet-boew/issues/1521 
+*message us on Twitter: https://twitter.com/webexptoolkit
