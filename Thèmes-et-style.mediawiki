@@ -3,7 +3,7 @@
 Il y a actuellement trois thèmes disponibles dans la BOEW. 
 
 ==Thèmes==
-* [[Thème base]] - Le thème base a été créé pour donner un modèle pour les autres thèmes.
+* [[Thème de base]] - Le thème base a été créé pour donner un modèle pour les autres thèmes.
 * [[Thème de la facilité d'emploi Web GC]] - Le thème de la facilité d'emploi Web GC a été créé pour assurer la conformité à la Norme sur la facilité d'emploi des sites Web.
 * [[Thème d'intranet de la facilité d'emploi Web GC]] - Le thème d'intranet de la facilité d'emploi Web GC modifie la thème de la facilité d'employ Web GC pour les sites d'intranet.
 * [[Thème de la BOEW]] - Le thème de la BOEW a été créé pour donner un exemple d'implémentation du thème base.
