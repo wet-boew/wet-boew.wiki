@@ -1,4 +1,4 @@
-<p align="right">''[[ Thème base | français]]''</p>
+<p align="right">''[[ Thème de base | français]]''</p>
 
 The Base theme was developed to provide a template for creating other themes. 
 
