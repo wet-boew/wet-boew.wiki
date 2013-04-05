@@ -1,12 +1,12 @@
 <p align="right">''[[ Base theme | english]]''</p>
 
-Le thème base a été créé pour donner un modèle pour la création des autres thèmes.
+Le thème de base a été créé pour donner un modèle pour la création des autres thèmes.
 
 == Vue d’ensemble ==
 '''Chef du projet&#160;:''' Paul Jackson ([[@pjackson28 | https://github.com/pjackson28]])
 
 === Description ===
-Le thème base à été créé pour conformer aux principes de la Norme sur la facilité des sites Web.
+Le thème de base à été créé pour conformer aux principes de la Norme sur la facilité des sites Web.
 
 === Avantages ===
 * Les premières tâches ont été essayées avec les utilisateurs&#160;: contactez-nous, la recherche, retourner à la page d'accueil, à propos de nous, rester connexes par les médias sociaux, naviguer le site, lire les avis, et basculer la langue officielle de choix.
@@ -63,14 +63,14 @@ Le contenu devrait se fixer sur les premières tâches des utilisateurs. Les uti
 * [http://wet-boew.github.com/wet-boew/demos/theme-base/index-fra.html#fr Exemples pratiques en français]
 
 ==Développement==
-Le code pour le thème base se trouve dans plusieurs places dans le dossier source de la BOEW&#160;: 
-* [[theme-base/js/theme.js | https://github.com/wet-boew/wet-boew/blob/master/src/theme-base/js/theme.js]] - contient le JavaScript du thème base
-* [[theme-base/sass/theme.scss | https://github.com/wet-boew/wet-boew/blob/master/src/theme-base/sass/theme.scss]] - contient le CSS pour les pages de contenu du thème base
-* [[theme-base/sass/theme-ie.scss | https://github.com/wet-boew/wet-boew/blob/master/src/theme-base/sass/theme-ie.scss]] - contient le CSS spécifique à IE7/8 pour les pages des contenu du thème base
-* [[theme-base/sass/includes/ | https://github.com/wet-boew/wet-boew/blob/master/src/theme-base/sass/includes/]] - contient les fichiers à inclure pour créer les fichies CSS du thème base
-* [[theme-base/jquery.mobile/jquery.mobile.theme.css | https://github.com/wet-boew/wet-boew/blob/master/src/theme-base/jquery.mobile/jquery.mobile.theme.css]] - contient le CSS spécifique à jQuery Mobile du thème base
-* [[theme-base/images/ | https://github.com/wet-boew/wet-boew/blob/master/src/theme-base/images/]] - contient les images du thème base
-* [[theme-base/jquery.mobile/images/ | https://github.com/wet-boew/wet-boew/blob/master/src/theme-base/jquery.mobile/images/]] - contient les images spécifique à jQuery Mobile pour le thème base
+Le code pour le thème de base se trouve dans plusieurs places dans le dossier source de la BOEW&#160;: 
+* [[theme-base/js/theme.js | https://github.com/wet-boew/wet-boew/blob/master/src/theme-base/js/theme.js]] - contient le JavaScript du thème de base
+* [[theme-base/sass/theme.scss | https://github.com/wet-boew/wet-boew/blob/master/src/theme-base/sass/theme.scss]] - contient le CSS pour les pages de contenu du thème de base
+* [[theme-base/sass/theme-ie.scss | https://github.com/wet-boew/wet-boew/blob/master/src/theme-base/sass/theme-ie.scss]] - contient le CSS spécifique à IE7/8 pour les pages des contenu du thème de base
+* [[theme-base/sass/includes/ | https://github.com/wet-boew/wet-boew/blob/master/src/theme-base/sass/includes/]] - contient les fichiers à inclure pour créer les fichies CSS du thème de base
+* [[theme-base/jquery.mobile/jquery.mobile.theme.css | https://github.com/wet-boew/wet-boew/blob/master/src/theme-base/jquery.mobile/jquery.mobile.theme.css]] - contient le CSS spécifique à jQuery Mobile du thème de base
+* [[theme-base/images/ | https://github.com/wet-boew/wet-boew/blob/master/src/theme-base/images/]] - contient les images du thème de base
+* [[theme-base/jquery.mobile/images/ | https://github.com/wet-boew/wet-boew/blob/master/src/theme-base/jquery.mobile/images/]] - contient les images spécifique à jQuery Mobile pour le thème de base
 
 ==Problèmes connus==
 * Les styles des CSS ne seront pas entièrement uniformes d’un fureteur à l’autre puisque plusieurs interpréteront différemment la syntaxe des CSS. 
