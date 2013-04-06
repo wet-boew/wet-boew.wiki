@@ -10,7 +10,7 @@ __TOC__
 ===Description===
 The archiving approach helps users identify Web pages that have been archived online. 
 
-[http://wet-boew.github.com/wet-boew/demos/archived/archived-eng.html Working example of an archived Web page]
+[http://wet-boew.github.io/wet-boew/demos/archived/archived-eng.html Working example of an archived Web page]
 
 ===Benefits===
 * This approach has been usability tested with users. 
@@ -65,7 +65,7 @@ For archived non-HTML pages, (e.g. PDFs), include the following:
 ** "ARCHIVED" in the title; and, 
 ** ARCHIVED in the link. 
 
-[http://wet-boew.github.com/wet-boew/demos/archived/archived-eng.html Example]
+[http://wet-boew.github.io/wet-boew/demos/archived/archived-eng.html Example]
 
 ==Development==
 The code for archiving content is located in several places within the '''source''' folder of WET:

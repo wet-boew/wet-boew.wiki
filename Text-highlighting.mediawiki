@@ -40,11 +40,11 @@ The text highlighting component highlights any text within a pre-defined area th
 
 '''Query string:''' <pre>?texthighlight=avian%20influenza+world+cook+flu-like%20symptoms+Don't%20Forget...+causes%20sickness%20in%20birds,%20it%20can%20also%20infect%20people.</pre>
 
-[http://wet-boew.github.com/wet-boew/demos/texthighlight/texthighlight-eng.html?texthighlight=avian%20influenza+world+cook+flu-like%20symptoms+Don%27t%20Forget...+causes%20sickness%20in%20birds,%20it%20can%20also%20infect%20people.#example Highlight example text that meets the search criteria]
+[http://wet-boew.github.io/wet-boew/demos/texthighlight/texthighlight-eng.html?texthighlight=avian%20influenza+world+cook+flu-like%20symptoms+Don%27t%20Forget...+causes%20sickness%20in%20birds,%20it%20can%20also%20infect%20people.#example Highlight example text that meets the search criteria]
 
 ==Examples==
-* [http://wet-boew.github.com/wet-boew/demos/texthighlight/texthighlight-eng.html?texthighlight=avian%20influenza+world+cook+flu-like%20symptoms+Don%27t%20Forget...+causes%20sickness%20in%20birds,%20it%20can%20also%20infect%20people. English example]
-* [http://wet-boew.github.com/wet-boew/demos/texthighlight/texthighlight-fra.html?texthighlight=influenza%20aviaire+monde+suffis+sympt%C3%B4mes%20semblables%20%C3%A0%20ceux%20de%20l%27influenza+%C3%80%20titre%20de%20rappel+%C3%80%20de%20rares%20occasions,%20des%20humains%20ont%20%C3%A9t%C3%A9%20infect%C3%A9s%20par%20ce%20virus. French example]
+* [http://wet-boew.github.io/wet-boew/demos/texthighlight/texthighlight-eng.html?texthighlight=avian%20influenza+world+cook+flu-like%20symptoms+Don%27t%20Forget...+causes%20sickness%20in%20birds,%20it%20can%20also%20infect%20people. English example]
+* [http://wet-boew.github.io/wet-boew/demos/texthighlight/texthighlight-fra.html?texthighlight=influenza%20aviaire+monde+suffis+sympt%C3%B4mes%20semblables%20%C3%A0%20ceux%20de%20l%27influenza+%C3%80%20titre%20de%20rappel+%C3%80%20de%20rares%20occasions,%20des%20humains%20ont%20%C3%A9t%C3%A9%20infect%C3%A9s%20par%20ce%20virus. French example]
 
 ==Development==
 The code for text highlighting is located in several places within the '''source''' folder of WET:

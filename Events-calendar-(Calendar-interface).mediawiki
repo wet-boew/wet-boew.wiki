@@ -41,7 +41,7 @@ Code example:
 </div>
 </pre>
 
-* [[Working example | http://wet-boew.github.com/wet-boew/demos/eventscalendar/eventscalendar-eng.html]]
+* [[Working example | http://wet-boew.github.io/wet-boew/demos/eventscalendar/eventscalendar-eng.html]]
 
 ===Details Linking===
 In this method, the calendar links to the details of the event. This is used when an event has multiple links.
@@ -139,8 +139,8 @@ Events that do not have the <code>calendar-display-onshow</code> class will alwa
 </pre>
 
 ==Examples==
-* [http://wet-boew.github.com/wet-boew/demos/eventscalendar/eventscalendar-eng.html English examples]
-* [http://wet-boew.github.com/wet-boew/demos/eventscalendar/eventscalendar-fra.html French examples]
+* [http://wet-boew.github.io/wet-boew/demos/eventscalendar/eventscalendar-eng.html English examples]
+* [http://wet-boew.github.io/wet-boew/demos/eventscalendar/eventscalendar-fra.html French examples]
 
 ==Development==
 The code for the event calendar is located in several places within the source folder of WET: 

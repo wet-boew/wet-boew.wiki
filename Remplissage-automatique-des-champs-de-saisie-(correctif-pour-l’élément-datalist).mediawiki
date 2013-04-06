@@ -33,11 +33,11 @@ To use the polyfill, the standard '''input list''' attribute and '''datalist''' 
 	<!- -[if lte IE 9]></select><![endif]-->
 </datalist></pre>
 
-[[Exemple pratique | http://wet-boew.github.com/wet-boew/demos/datalist/datalist-fra.html]]
+[[Exemple pratique | http://wet-boew.github.io/wet-boew/demos/datalist/datalist-fra.html]]
 
 ==Exemples==
-* [http://wet-boew.github.com/wet-boew/demos/datalist/datalist-eng.html Exemple en anglais]
-* [http://wet-boew.github.com/wet-boew/demos/datalist/datalist-fra.html Exemple en français]
+* [http://wet-boew.github.io/wet-boew/demos/datalist/datalist-eng.html Exemple en anglais]
+* [http://wet-boew.github.io/wet-boew/demos/datalist/datalist-fra.html Exemple en français]
 
 ==Développement==
 La remplissage automatique est dépendent sur le soutien natif pour l'attribute '''input list''' et l'élément '''datalist''' de HTML5 et le correctif pour la remplissage automatique.

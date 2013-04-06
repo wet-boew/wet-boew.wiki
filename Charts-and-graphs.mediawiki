@@ -29,15 +29,15 @@ If you do not use the chart and graph project to create your chart, please do no
 
 ===Technique for tables===
 The following technique is supported by the chart and graph
-* [http://wet-boew.github.com/wet-boew/docs/tableparser/layoutcell-techniques.html Layout cell] (only the one defined at the header group intersection)
-* [http://wet-boew.github.com/wet-boew/docs/tableparser/headerrowgroupstructure-techniques.html Row header structure]
-* [http://wet-boew.github.com/wet-boew/docs/tableparser/headercolgroupstructure-techniques.html Column header structure]
+* [http://wet-boew.github.io/wet-boew/docs/tableparser/layoutcell-techniques.html Layout cell] (only the one defined at the header group intersection)
+* [http://wet-boew.github.io/wet-boew/docs/tableparser/headerrowgroupstructure-techniques.html Row header structure]
+* [http://wet-boew.github.io/wet-boew/docs/tableparser/headercolgroupstructure-techniques.html Column header structure]
 
 You need to use the grouping table element thead and tbody. Only the first data row group can be graphed.
 
 ==Implementation==
 
-# Validate your HTML table using the [http://wet-boew.github.com/wet-boew/docs/tableparser/validator-htmltable.html HTML Table Validator] issued from the Optimal Development Tool project. For your information, by using the table validator you will get your ids/headers automaticly set correctly.
+# Validate your HTML table using the [http://wet-boew.github.io/wet-boew/docs/tableparser/validator-htmltable.html HTML Table Validator] issued from the Optimal Development Tool project. For your information, by using the table validator you will get your ids/headers automaticly set correctly.
 # Add the class "wet-boew-charts" in the table element.
 # Customize your charts by using the CSS Option Class (documented bellow)
 
@@ -47,10 +47,10 @@ You need to use the grouping table element thead and tbody. Only the first data 
 
 Working Example
 
-* [http://wet-boew.github.com/wet-boew/demos/charts/simple-eng.html Charts - English examples]
-* [http://wet-boew.github.com/wet-boew/demos/charts/simpleCustomized-eng.html Charts - Customized - English examples]
-* [http://wet-boew.github.com/wet-boew/demos/charts/complex-eng.html Complex charts - English examples]
-* [http://wet-boew.github.com/wet-boew/demos/charts/labels-eng.html Labels Chart - English examples - WxT 3.1]
+* [http://wet-boew.github.io/wet-boew/demos/charts/simple-eng.html Charts - English examples]
+* [http://wet-boew.github.io/wet-boew/demos/charts/simpleCustomized-eng.html Charts - Customized - English examples]
+* [http://wet-boew.github.io/wet-boew/demos/charts/complex-eng.html Complex charts - English examples]
+* [http://wet-boew.github.io/wet-boew/demos/charts/labels-eng.html Labels Chart - English examples - WxT 3.1]
 
 ===Parameters/Options===
 
@@ -134,7 +134,7 @@ For an implementation example, please take a look at the pie chart in the comple
 
 
 ====Working example using parameter====
-* [http://wet-boew.github.com/wet-boew/demos/charts/simpleCustomized-eng.html Charts - Customized - English examples]
+* [http://wet-boew.github.io/wet-boew/demos/charts/simpleCustomized-eng.html Charts - Customized - English examples]
 
 ==Development==
 It possible to overwrite all the default setting above by using the WET setting mechanism. The variable to use is "wet_boew_charts". However the default color can not be overwritten.
@@ -151,10 +151,10 @@ It possible to overwrite all the default setting above by using the WET setting 
 * Use the full potential of the complex table technique
 
 ===Experimental Working Example===
-* [http://wet-boew.github.com/flot/examples/datatable/categories-named-series.html Categories with named series]
-* [http://wet-boew.github.com/flot/examples/datatable/basic-usage.html Basic]
-* [http://wet-boew.github.com/flot/examples/datatable/categories.html Categories]
-* [http://wet-boew.github.com/flot/examples/datatable/annotating.html Annotating]
+* [http://wet-boew.github.io/flot/examples/datatable/categories-named-series.html Categories with named series]
+* [http://wet-boew.github.io/flot/examples/datatable/basic-usage.html Basic]
+* [http://wet-boew.github.io/flot/examples/datatable/categories.html Categories]
+* [http://wet-boew.github.io/flot/examples/datatable/annotating.html Annotating]
 
 ==Version History==
 * ''2012-09-17'' '''WET 3.0''': Current version
@@ -164,37 +164,37 @@ It possible to overwrite all the default setting above by using the WET setting 
 * ''2011-02-07'' '''1.0''': Initial release
 
 ==References==
-* [http://wet-boew.github.com/wet-boew/demos/tableparser/validator-htmltable.html HTML Table Validator]
+* [http://wet-boew.github.io/wet-boew/demos/tableparser/validator-htmltable.html HTML Table Validator]
 
 ===HTML Tables Techniques===
-* [http://wet-boew.github.com/wet-boew/demos/tableparser/keycell-techniques.html Defining a Key Cell]
-* [http://wet-boew.github.com/wet-boew/demos/tableparser/rowgrouping-techniques.html Defining a Data Row Group]
-* [http://wet-boew.github.com/wet-boew/demos/tableparser/summariesrowgroup-techniques.html Summaries a Data Row Group]
-* [http://wet-boew.github.com/wet-boew/demos/tableparser/headerrowgroupstructure-techniques.html Structuring the Header Row]
-* [http://wet-boew.github.com/wet-boew/demos/tableparser/rowheader-description-techniques.html Describing a Row Header Cell]
-* [http://wet-boew.github.com/wet-boew/demos/tableparser/rowgroupheader-description-techniques.html Describing a Row Group Header Cell]
-* [http://wet-boew.github.com/wet-boew/demos/tableparser/colgroupheader-techniques.html Defining Column Group Header]
-* [http://wet-boew.github.com/wet-boew/demos/tableparser/headercolgroupstructure-techniques.html Structuring the Header Column Cell]
-* [http://wet-boew.github.com/wet-boew/demos/tableparser/datacolgroup-techniques.html Defining a Data Column Group]
-* [http://wet-boew.github.com/wet-boew/demos/tableparser/colgroupsummary-techniques.html Summaries a Data Column Group]
-* [http://wet-boew.github.com/wet-boew/demos/tableparser/colheader-description-techniques.html Describing a Column Header Cell]
-* [http://wet-boew.github.com/wet-boew/demos/tableparser/layoutcell-techniques.html Defining a Layout Cell]
+* [http://wet-boew.github.io/wet-boew/demos/tableparser/keycell-techniques.html Defining a Key Cell]
+* [http://wet-boew.github.io/wet-boew/demos/tableparser/rowgrouping-techniques.html Defining a Data Row Group]
+* [http://wet-boew.github.io/wet-boew/demos/tableparser/summariesrowgroup-techniques.html Summaries a Data Row Group]
+* [http://wet-boew.github.io/wet-boew/demos/tableparser/headerrowgroupstructure-techniques.html Structuring the Header Row]
+* [http://wet-boew.github.io/wet-boew/demos/tableparser/rowheader-description-techniques.html Describing a Row Header Cell]
+* [http://wet-boew.github.io/wet-boew/demos/tableparser/rowgroupheader-description-techniques.html Describing a Row Group Header Cell]
+* [http://wet-boew.github.io/wet-boew/demos/tableparser/colgroupheader-techniques.html Defining Column Group Header]
+* [http://wet-boew.github.io/wet-boew/demos/tableparser/headercolgroupstructure-techniques.html Structuring the Header Column Cell]
+* [http://wet-boew.github.io/wet-boew/demos/tableparser/datacolgroup-techniques.html Defining a Data Column Group]
+* [http://wet-boew.github.io/wet-boew/demos/tableparser/colgroupsummary-techniques.html Summaries a Data Column Group]
+* [http://wet-boew.github.io/wet-boew/demos/tableparser/colheader-description-techniques.html Describing a Column Header Cell]
+* [http://wet-boew.github.io/wet-boew/demos/tableparser/layoutcell-techniques.html Defining a Layout Cell]
 
 ===Zebra striping===
-* [http://wet-boew.github.com/wet-boew/demos/zebra/columnhightlight.html Column Highlight Table]
-* [http://wet-boew.github.com/wet-boew/demos/zebra/simple.html Simple Table]
-* [http://wet-boew.github.com/wet-boew/demos/zebra/simplegrouping.html Simple Grouping Table]
-* [http://wet-boew.github.com/wet-boew/demos/zebra/invoice.html Invoice Table]
-* [http://wet-boew.github.com/wet-boew/demos/zebra/rowlevelwithsummary.html Row level with summary Table]
-* [http://wet-boew.github.com/wet-boew/demos/zebra/zebra-eng.html English working example]
-* [http://wet-boew.github.com/wet-boew/demos/zebra/zebra-fra.html French working example]
+* [http://wet-boew.github.io/wet-boew/demos/zebra/columnhightlight.html Column Highlight Table]
+* [http://wet-boew.github.io/wet-boew/demos/zebra/simple.html Simple Table]
+* [http://wet-boew.github.io/wet-boew/demos/zebra/simplegrouping.html Simple Grouping Table]
+* [http://wet-boew.github.io/wet-boew/demos/zebra/invoice.html Invoice Table]
+* [http://wet-boew.github.io/wet-boew/demos/zebra/rowlevelwithsummary.html Row level with summary Table]
+* [http://wet-boew.github.io/wet-boew/demos/zebra/zebra-eng.html English working example]
+* [http://wet-boew.github.io/wet-boew/demos/zebra/zebra-fra.html French working example]
 
 ===Complex Data Table===
-* [http://wet-boew.github.com/wet-boew/demos/tableparser/ExtendedDefinition.html Extended definition of HTML 5 table elements]
-* [http://wet-boew.github.com/wet-boew/demos/tableparser/About-the-Table-Usability-Concept.html About the Table Usability Concept]
+* [http://wet-boew.github.io/wet-boew/demos/tableparser/ExtendedDefinition.html Extended definition of HTML 5 table elements]
+* [http://wet-boew.github.io/wet-boew/demos/tableparser/About-the-Table-Usability-Concept.html About the Table Usability Concept]
 
 ===Case Studies===
 
-* [http://wet-boew.github.com/wet-boew/demos/tableparser/Table-CaseStudies.html Case Studies #1] 
-* [http://wet-boew.github.com/wet-boew/demos/tableparser/Table-CaseStudies-2.html Case Studies #2 - Nutrition Facts complex table]
-* [http://wet-boew.github.com/wet-boew/demos/tableparser/Table-CaseStudies-3.html Ottawa Senators vs. Buffalo Sabres - Game ID # 270519002]
+* [http://wet-boew.github.io/wet-boew/demos/tableparser/Table-CaseStudies.html Case Studies #1] 
+* [http://wet-boew.github.io/wet-boew/demos/tableparser/Table-CaseStudies-2.html Case Studies #2 - Nutrition Facts complex table]
+* [http://wet-boew.github.io/wet-boew/demos/tableparser/Table-CaseStudies-3.html Ottawa Senators vs. Buffalo Sabres - Game ID # 270519002]

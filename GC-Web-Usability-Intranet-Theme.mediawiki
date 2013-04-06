@@ -46,35 +46,35 @@ Content should focus on users' top tasks. Users tend to navigate through the con
 # Replace the page title (in between '''&lt;title&gt;''' and '''&lt;/title&gt;,'''), the site title, and the content title (in between '''&lt;h1 id="wb-cont"&gt;''' and '''&lt;/h1&gt;''') 
 # Correct the metadata values 
 # Correct the '''Terms and conditions/Avis''' link(s) 
-# [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-intranet/index-eng.html Additional instructions]
+# [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-intranet/index-eng.html Additional instructions]
 
 === Server Instructions ===
 Configure Custom HTTP Headers to emit '''"X-UA-Compatible" "IE=Edge"'''.  Instructions on configuring IIS ([http://msdn.microsoft.com/en-ca/cc817572.aspx English] / [http://msdn.microsoft.com/fr-ca/cc817572.aspx French]) or Apache ([http://msdn.microsoft.com/en-ca/library/cc817573.aspx English] / [http://msdn.microsoft.com/fr-ca/library/cc817573.aspx French]) can be found on MSDN.  This setting will ensure Internet Explorer 8, 9, and 10 will use their most recent rendering engine, as opposed to "Compatibility Views".
 
 === Content page-specific instructions (cont&#42;.html) ===
-# Correct the menu bar links or [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-intranet/cont-nositemenubc-eng.html remove the mega menu]
-# Correct the mega menu links or [http://wet-boew.github.com/wet-boew/demos/menubar/hsitenavbar-eng.html remove the mega menus]
-# Correct the '''English/français''' link or [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-intranet/cont-nosearchlang-eng.html remove the language selection links]
-# '''Optional:''' [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-intranet/cont-subsite-eng.html Add a sub-site title]
-# '''Optional:''' Implement either [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-intranet/cont-secnav1-eng.html secondary navigation version 1] or [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-intranet/cont-secnav2-eng.html secondary navigation version 2]
-# Correct the search field or [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-intranet/cont-nosearchlang-eng.html remove the search field]
-# Correct the breadcrumb trail or [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-intranet/cont-nositemenubc-eng.html remove the breadcrumb trail]
+# Correct the menu bar links or [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-intranet/cont-nositemenubc-eng.html remove the mega menu]
+# Correct the mega menu links or [http://wet-boew.github.io/wet-boew/demos/menubar/hsitenavbar-eng.html remove the mega menus]
+# Correct the '''English/français''' link or [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-intranet/cont-nosearchlang-eng.html remove the language selection links]
+# '''Optional:''' [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-intranet/cont-subsite-eng.html Add a sub-site title]
+# '''Optional:''' Implement either [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-intranet/cont-secnav1-eng.html secondary navigation version 1] or [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-intranet/cont-secnav2-eng.html secondary navigation version 2]
+# Correct the search field or [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-intranet/cont-nosearchlang-eng.html remove the search field]
+# Correct the breadcrumb trail or [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-intranet/cont-nositemenubc-eng.html remove the breadcrumb trail]
 # Correct the '''Transparency/Transparence''' link or remove the '''Transparency/Transparence''' link
 # Correct the site footer links
 # Correct the '''Date modified/Date de modification''' or remove the '''Date modified/Date de modification'''
 
 === Welcome page-specific instructions (sp-pe&#42;.html) ===
 # Correct the English and French language links
-# '''Optional:''' [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-intranet/sp-pe-mult-eng-fra.html Include language links for other languages]
+# '''Optional:''' [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-intranet/sp-pe-mult-eng-fra.html Include language links for other languages]
 
 === Server message page-specific instructions (serv&#42;.html) ===
 # Replace the English and/or French messages.
-# '''Optional:''' [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-intranet/serv-mult-eng-fra.html Include messages for other languages]
+# '''Optional:''' [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-intranet/serv-mult-eng-fra.html Include messages for other languages]
 
 ==Examples==
-* [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-intranet/index-eng.html All working examples]
-* [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-intranet/index-eng.html#en English working examples]
-* [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-intranet/index-fra.html#fr French working examples]
+* [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-intranet/index-eng.html All working examples]
+* [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-intranet/index-eng.html#en English working examples]
+* [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-intranet/index-fra.html#fr French working examples]
 
 ==Development==
 The code for the GC Web Usability Intranet theme is located in several places within the '''source''' folder of WET:
@@ -92,7 +92,7 @@ The code for the GC Web Usability Intranet theme is located in several places wi
 
 ==Known Issues==
 * CSS styling will not be entirely consistent across all browsers since many of them will interpret CSS syntax differently. 
-* Usability testing is required on the [http://wet-boew.github.com/wet-boew/demos/grids/grid-base-eng.html styles in the CSS grid system].
+* Usability testing is required on the [http://wet-boew.github.io/wet-boew/demos/grids/grid-base-eng.html styles in the CSS grid system].
 
 ==Future==
 Work is underway for the following scenarios:

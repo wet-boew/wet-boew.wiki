@@ -58,7 +58,7 @@ Uses a min-width media query to display different image sizes based on the user'
    <noscript><img src="large.jpg" alt="Image alt text"></noscript>
 </div></pre>
 
-* [http://wet-boew.github.com/wet-boew/demos/responsiveimg/responsiveimg-eng.html#example1 Working Example]
+* [http://wet-boew.github.io/wet-boew/demos/responsiveimg/responsiveimg-eng.html#example1 Working Example]
 
 ====Device Resolution====
 Uses two media queries to display high-resolution versions of an image to devices that will support it (i.e. Retina displays):
@@ -71,10 +71,10 @@ Uses two media queries to display high-resolution versions of an image to device
    <noscript><img src="low-resolution.jpg" alt="Image alt text"></noscript>
 </div></pre>
 
-* [http://wet-boew.github.com/wet-boew/demos/responsiveimg/responsiveimg-eng.html#example2 Working Example]
+* [http://wet-boew.github.io/wet-boew/demos/responsiveimg/responsiveimg-eng.html#example2 Working Example]
 
 ==Working Example==
-* [http://wet-boew.github.com/wet-boew/demos/responsiveimg/responsiveimg-eng.html English]
+* [http://wet-boew.github.io/wet-boew/demos/responsiveimg/responsiveimg-eng.html English]
 
 ==Development==
 The code for responsive images is located in several places within the '''source''' folder of WET:

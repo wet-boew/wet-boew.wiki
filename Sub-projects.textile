@@ -3,7 +3,7 @@
 h2. Core framework
 
 |_.Sub project|_.Lead(s)|
-|"CSS Grid System":http://wet-boew.github.com/wet-boew/demos/grids/grid-base-eng.html|"@cfarquharson":https://github.com/cfarquharson, "@markrcmp":https://github.com/markrcmp |
+|"CSS Grid System":http://wet-boew.github.io/wet-boew/demos/grids/grid-base-eng.html|"@cfarquharson":https://github.com/cfarquharson, "@markrcmp":https://github.com/markrcmp |
 |jQuery integration|"@laurentgoderre":https://github.com/laurentgoderre, "@masterbee":https://github.com/masterbee|
 |Sass integration|"@sylus":https://github.com/sylus, "@devonmitton":https://github.com/devonmitton|
 |Table Parser|"@duboisp":https://github.com/duboisp|
@@ -83,7 +83,7 @@ h2. Other
 |[[Accessibility responsibility breakdown]]|"@dboudreau":https://github.com/dboudreau|
 |GC Style Guide|"@cfarquharson":https://github.com/cfarquharson|
 |[[Language selector]]|"@jeffdavidgordon":https://github.com/jeffdavidgordon|
-|"Optimal content examples":http://wet-boew.github.com/wet-boew/demos/opt-cont/index-eng.html|"@jeffdavidgordon":https://github.com/jeffdavidgordon|
+|"Optimal content examples":http://wet-boew.github.io/wet-boew/demos/opt-cont/index-eng.html|"@jeffdavidgordon":https://github.com/jeffdavidgordon|
 |Optimal content development tools|"@duboisp":https://github.com/duboisp|
 |[[Web Accessibility Assessment Methodology]]|"@pjackson28":https://github.com/pjackson28|
 |"Web Monitoring and Management":https://github.com/wet-boew/wet-boew-wpss|"@irwink":https://github.com/irwink|

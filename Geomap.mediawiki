@@ -418,8 +418,8 @@ style: {
 
 == Working examples ==
 
-* [http://wet-boew.github.com/wet-boew/demos/geomap/geomap-eng.html English example]
-* [http://wet-boew.github.com/wet-boew/demos/geomap/geomap-fra.html French example]
+* [http://wet-boew.github.io/wet-boew/demos/geomap/geomap-eng.html English example]
+* [http://wet-boew.github.io/wet-boew/demos/geomap/geomap-fra.html French example]
 
 ==Development==
 The geomap widget is dependent on [http://openlayers.org/ OpenLayers] - [http://svn.openlayers.org/trunk/openlayers/license.txt Clear BSD License] and [http://trac.osgeo.org/proj4js/ Proj4js - LGPL license LGPL license].

@@ -55,8 +55,8 @@ Content should focus on users' top tasks. Users tend to navigate through the con
 # Replace the English and/or French messages.
 
 ==Examples==
-* [http://wet-boew.github.com/wet-boew/demos/theme-clf2-nsi2/index-eng.html English working examples]
-* [http://wet-boew.github.com/wet-boew/demos/theme-clf2-nsi2/index-fra.html French working examples]
+* [http://wet-boew.github.io/wet-boew/demos/theme-clf2-nsi2/index-eng.html English working examples]
+* [http://wet-boew.github.io/wet-boew/demos/theme-clf2-nsi2/index-fra.html French working examples]
 
 ==Development==
 The code for the CLF 2.0 theme is located in several places within the '''source''' folder of WET:
@@ -72,7 +72,7 @@ The code for the CLF 2.0 theme is located in several places within the '''source
 
 ==Known Issues==
 * CSS styling will not be entirely consistent across all browsers since many of them will interpret CSS syntax differently. 
-* Usability testing is required on the [http://wet-boew.github.com/wet-boew/demos/grids/grid-base-eng.html styles in the CSS grid system].
+* Usability testing is required on the [http://wet-boew.github.io/wet-boew/demos/grids/grid-base-eng.html styles in the CSS grid system].
 
 ==Version History==
 * [https://github.com/wet-boew/wet-boew/commits/master/src/theme-clf2-nsi2/js/theme.js Theme.js] 

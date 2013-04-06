@@ -10,5 +10,5 @@ There are currently three themes available in WET.
 * [[WET Theme]] - The WET theme was developed to provide an example implementation of the Base theme.
 
 ==Style==
-* [http://wet-boew.github.com/wet-boew/demos/opt-cont/index-eng.html Optimal Content Examples] - Provides examples and explanations for how Web pages should be coded.
+* [http://wet-boew.github.io/wet-boew/demos/opt-cont/index-eng.html Optimal Content Examples] - Provides examples and explanations for how Web pages should be coded.
 * GC style guide

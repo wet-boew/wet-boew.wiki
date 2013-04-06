@@ -28,11 +28,11 @@ Cette fonctionnalité offre un autre moyen de sélectionner une date dans un for
 </div>
 </pre>
 
-* [[Exemple | http://wet-boew.github.com/wet-boew/demos/datepicker/datepicker-fra.html]]
+* [[Exemple | http://wet-boew.github.io/wet-boew/demos/datepicker/datepicker-fra.html]]
 
 ==Exemples==
-* [http://wet-boew.github.com/wet-boew/demos/datepicker/datepicker-eng.html Exemple en anglais]
-* [http://wet-boew.github.com/wet-boew/demos/datepicker/datepicker-fra.html Exemple en français]
+* [http://wet-boew.github.io/wet-boew/demos/datepicker/datepicker-eng.html Exemple en anglais]
+* [http://wet-boew.github.io/wet-boew/demos/datepicker/datepicker-fra.html Exemple en français]
 
 ==Développement==
 Le sélecteur de date est dépendent sur le soutien natif pour l'élément '''input type="date"''' de HTML5, le correctif de sélecteur de date, et la bibliothèque '''calendar'''.

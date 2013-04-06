@@ -25,10 +25,10 @@ Ce composant fournit une barre de menu avec des sous-menus facultatifs en forme 
 </pre>
 
 ==Exemples==
-* [http://wet-boew.github.com/wet-boew/demos/menubar/megamenu-eng.html Exemple en anglais - Mégamenu]
-* [http://wet-boew.github.com/wet-boew/demos/menubar/megamenu-fra.html Exemple en français - Mégamenu]
-* [http://wet-boew.github.com/wet-boew/demos/menubar/hsitenavbar-eng.html Exemple en anglais - Barre de navigation horizontale]
-* [http://wet-boew.github.com/wet-boew/demos/menubar/hsitenavbar-fra.html French example - Barre de navigation horizontale]
+* [http://wet-boew.github.io/wet-boew/demos/menubar/megamenu-eng.html Exemple en anglais - Mégamenu]
+* [http://wet-boew.github.io/wet-boew/demos/menubar/megamenu-fra.html Exemple en français - Mégamenu]
+* [http://wet-boew.github.io/wet-boew/demos/menubar/hsitenavbar-eng.html Exemple en anglais - Barre de navigation horizontale]
+* [http://wet-boew.github.io/wet-boew/demos/menubar/hsitenavbar-fra.html French example - Barre de navigation horizontale]
 
 ==Développement==
 La barre de menu est dépendent sur les plugiciels tiers suivants&#160;:

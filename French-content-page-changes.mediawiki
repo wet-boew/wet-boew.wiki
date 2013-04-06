@@ -10,7 +10,7 @@ Below is the diff between the v3.0 release and v3.1 release versions of demos/th
 7	7	<head>
 8	8	<meta charset="utf-8" />
 9	9	<!-- Web Experience Toolkit (WET) / Boîte à outils de l'expérience Web (BOEW)
-10	10	wet-boew.github.com/wet-boew/License-eng.txt / wet-boew.github.com/wet-boew/Licence-fra.txt -->
+10	10	wet-boew.github.io/wet-boew/License-eng.txt / wet-boew.github.io/wet-boew/Licence-fra.txt -->
 11	11	<title>Page de contenu - Thème de la facilité d'emploi Web GC - Exemples pratiques - Boîte à outils de l'expérience Web (BOEW)</title>
 12	12	
 13		- <link rel="shortcut icon" href="../../build/theme-gcwu-fegc/images/favicon.ico" />
@@ -97,10 +97,10 @@ Below is the diff between the v3.0 release and v3.1 release versions of demos/th
 73	79	<nav role="navigation">
 74		- <div id="gcwu-psnb"><h2>Menu<span> du site</span></h2><div id="gcwu-psnb-in"><div class="wet-boew-menubar mb-mega"><div>
 75		- <ul class="mb-menu" data-ajax-replace="../includes/menu-fra.inc">
-76		- <li><div><a href="http://wet-boew.github.com/wet-boew/docs/index-fra.html">Projet de la BOEW</a></div></li>
+76		- <li><div><a href="http://wet-boew.github.io/wet-boew/docs/index-fra.html">Projet de la BOEW</a></div></li>
 	80	+ <div id="gcwu-psnb"><h2>Menu du site</h2><div id="gcwu-psnb-in"><div class="wet-boew-menubar mb-mega"><div>
 	81	+ <ul class="mb-menu" data-ajax-replace="../includes/menu-fra.txt">
-	82	+ <li><div><a href="http://wet-boew.github.com/wet-boew/index-fra.html">Projet de la BOEW</a></div></li>
+	82	+ <li><div><a href="http://wet-boew.github.io/wet-boew/index-fra.html">Projet de la BOEW</a></div></li>
 77	83	<li><div><a href="section2/index-fra.html">Section 2</a></div></li>
 78	84	<li><div><a href="#">Section 3</a></div></li>
 79	85	<li><div><a href="#">Section 4</a></div></li>

@@ -29,11 +29,11 @@ This feature can be used on any page where selecting a date in a form is require
 </div>
 </pre>
 
-* [[ Working example | http://wet-boew.github.com/wet-boew/demos/datepicker/datepicker-eng.html]]
+* [[ Working example | http://wet-boew.github.io/wet-boew/demos/datepicker/datepicker-eng.html]]
 
 ==Examples==
-* [http://wet-boew.github.com/wet-boew/demos/datepicker/datepicker-eng.html English example]
-* [http://wet-boew.github.com/wet-boew/demos/datepicker/datepicker-fra.html French example]
+* [http://wet-boew.github.io/wet-boew/demos/datepicker/datepicker-eng.html English example]
+* [http://wet-boew.github.io/wet-boew/demos/datepicker/datepicker-fra.html French example]
 
 ==Development==
 The date picker is dependent upon native support for the HTML5 '''input type="date"''', the date picker polyfill and the calendar library.

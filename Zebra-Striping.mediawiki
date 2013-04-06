@@ -23,10 +23,10 @@ There are '''three''' kinds of zebra striping for tables:
 
 '''See the difference between ...'''
 * A simple table and a complex table
-** [http://wet-boew.github.com/wet-boew/demos/zebra/simple.html Simple Table]
-** [http://wet-boew.github.com/wet-boew/demos/zebra/simplegrouping.html Simple Grouping Table]
+** [http://wet-boew.github.io/wet-boew/demos/zebra/simple.html Simple Table]
+** [http://wet-boew.github.io/wet-boew/demos/zebra/simplegrouping.html Simple Grouping Table]
 * A complex table and a complex table with the option "hassum" 
-** [http://wet-boew.github.com/wet-boew/demos/zebra/invoice.html Invoice Table]
+** [http://wet-boew.github.io/wet-boew/demos/zebra/invoice.html Invoice Table]
 
 '''Simple Table definition'''
 * Zero or one row used to define column headers. That row is located at the top of the table.
@@ -59,9 +59,9 @@ To implement this feature, add the class <code>wet-boew-zebra</code> to the top 
 </pre>
 
 Working Example
-* [http://wet-boew.github.com/wet-boew/demos/zebra/zebra-eng.html Zebra striping]
-* [http://wet-boew.github.com/wet-boew/demos/zebra/simple.html Simple Table]
-* [http://wet-boew.github.com/wet-boew/demos/zebra/simplegrouping.html Simple Group Table]
+* [http://wet-boew.github.io/wet-boew/demos/zebra/zebra-eng.html Zebra striping]
+* [http://wet-boew.github.io/wet-boew/demos/zebra/simple.html Simple Table]
+* [http://wet-boew.github.io/wet-boew/demos/zebra/simplegrouping.html Simple Group Table]
 
 ===Parameters/Options for list object===
 "list object" make reference to unordered list (ul), ordered list (ol) and definition list (dl)
@@ -81,7 +81,7 @@ Removes the default left margin on list objects
 This is a '''table parser option''' not related to the zebra striping. But this option may change the default zebra stilling on complex table.
 
 
-That option is to let the table parser know if the table can contains summary group, by default each group is known as a data group. An example that show this new option is the [http://wet-boew.github.com/wet-boew/demos/zebra/invoice.html Invoice Table Working Examples]. Please read the [http://wet-boew.github.com/wet-boew/demos/tableparser/index-eng.html HTML Table techniques issued from the WET Toolbox 3.0] documentation for more details.
+That option is to let the table parser know if the table can contains summary group, by default each group is known as a data group. An example that show this new option is the [http://wet-boew.github.io/wet-boew/demos/zebra/invoice.html Invoice Table Working Examples]. Please read the [http://wet-boew.github.io/wet-boew/demos/tableparser/index-eng.html HTML Table techniques issued from the WET Toolbox 3.0] documentation for more details.
 
 ====columnhighlight class====
 Applies column base striping. To get it working, your table must contain the <code>col</code> element.
@@ -101,30 +101,30 @@ Force the alternate row styling, blue and white, even on complex table
 ==Development==
 The zebra striping for table use an advance table parser to auto detect the data cell relationship. The cell (th, td) relationship is determined base on their placement, the size and on which group (colgroup, col, thead, tbody, tfoot) they belong to.
 
-* [http://wet-boew.github.com/wet-boew/demos/tableparser/About-the-Table-Usability-Concept.html About the Table Usability Concept]
-* [http://wet-boew.github.com/wet-boew/demos/tableparser/ExtendedDefinition.html Extended definition of HTML 5 table elements]
+* [http://wet-boew.github.io/wet-boew/demos/tableparser/About-the-Table-Usability-Concept.html About the Table Usability Concept]
+* [http://wet-boew.github.io/wet-boew/demos/tableparser/ExtendedDefinition.html Extended definition of HTML 5 table elements]
 
 Case Studies
-* [http://wet-boew.github.com/wet-boew/demos/tableparser/Table-CaseStudies.html Case Studies #1]
-* [http://wet-boew.github.com/wet-boew/demos/tableparser/Table-CaseStudies-2.html Nutrition Facts table]
-* [http://wet-boew.github.com/wet-boew/demos/tableparser/Table-CaseStudies-3.html Ottawa Senators vs. Buffalo Sabres - Game ID # 270519002]
+* [http://wet-boew.github.io/wet-boew/demos/tableparser/Table-CaseStudies.html Case Studies #1]
+* [http://wet-boew.github.io/wet-boew/demos/tableparser/Table-CaseStudies-2.html Nutrition Facts table]
+* [http://wet-boew.github.io/wet-boew/demos/tableparser/Table-CaseStudies-3.html Ottawa Senators vs. Buffalo Sabres - Game ID # 270519002]
 
 HTML Table Validator
-* [http://wet-boew.github.com/wet-boew/demos/tableparser/validator-htmltable.html HTML Table Validator] ''(With ids/headers/aria-describedby auto assignation)''
+* [http://wet-boew.github.io/wet-boew/demos/tableparser/validator-htmltable.html HTML Table Validator] ''(With ids/headers/aria-describedby auto assignation)''
 
 Draft WCAG 2.0 Technique
-# [http://wet-boew.github.com/wet-boew/demos/tableparser/keycell-techniques.html Defining a Key Cell]
-# [http://wet-boew.github.com/wet-boew/demos/tableparser/rowgrouping-techniques.html Defining a Data Row Group]
-# [http://wet-boew.github.com/wet-boew/demos/tableparser/summariesrowgroup-techniques.html Summaries a Data Row Group]
-# [http://wet-boew.github.com/wet-boew/demos/tableparser/headerrowgroupstructure-techniques.html Structuring the Header Row]
-# [http://wet-boew.github.com/wet-boew/demos/tableparser/rowheader-description-techniques.html Describing a Row Header Cell]
-# [http://wet-boew.github.com/wet-boew/demos/tableparser/rowgroupheader-description-techniques.html Describing a Row Group Header Cell]
-# [http://wet-boew.github.com/wet-boew/demos/tableparser/colgroupheader-techniques.html Defining Column Group Header]
-# [http://wet-boew.github.com/wet-boew/demos/tableparser/headercolgroupstructure-techniques.html Structuring the Header Column Cell]
-# [http://wet-boew.github.com/wet-boew/demos/tableparser/datacolgroup-techniques.html Defining a Data Column Group]
-# [http://wet-boew.github.com/wet-boew/demos/tableparser/colgroupsummary-techniques.html Summaries a Data Column Group]
-# [http://wet-boew.github.com/wet-boew/demos/tableparser/colheader-description-techniques.html Describing a Column Header Cell]
-# [http://wet-boew.github.com/wet-boew/demos/tableparser/layoutcell-techniques.html Defining a Layout Cell]
+# [http://wet-boew.github.io/wet-boew/demos/tableparser/keycell-techniques.html Defining a Key Cell]
+# [http://wet-boew.github.io/wet-boew/demos/tableparser/rowgrouping-techniques.html Defining a Data Row Group]
+# [http://wet-boew.github.io/wet-boew/demos/tableparser/summariesrowgroup-techniques.html Summaries a Data Row Group]
+# [http://wet-boew.github.io/wet-boew/demos/tableparser/headerrowgroupstructure-techniques.html Structuring the Header Row]
+# [http://wet-boew.github.io/wet-boew/demos/tableparser/rowheader-description-techniques.html Describing a Row Header Cell]
+# [http://wet-boew.github.io/wet-boew/demos/tableparser/rowgroupheader-description-techniques.html Describing a Row Group Header Cell]
+# [http://wet-boew.github.io/wet-boew/demos/tableparser/colgroupheader-techniques.html Defining Column Group Header]
+# [http://wet-boew.github.io/wet-boew/demos/tableparser/headercolgroupstructure-techniques.html Structuring the Header Column Cell]
+# [http://wet-boew.github.io/wet-boew/demos/tableparser/datacolgroup-techniques.html Defining a Data Column Group]
+# [http://wet-boew.github.io/wet-boew/demos/tableparser/colgroupsummary-techniques.html Summaries a Data Column Group]
+# [http://wet-boew.github.io/wet-boew/demos/tableparser/colheader-description-techniques.html Describing a Column Header Cell]
+# [http://wet-boew.github.io/wet-boew/demos/tableparser/layoutcell-techniques.html Defining a Layout Cell]
 
 WCAG 2.0 Technique
 * [http://www.w3.org/TR/2010/NOTE-WCAG20-TECHS-20101014/H51 H51: Using table markup to present tabular information]
@@ -177,4 +177,4 @@ WCAG 2.0 Technique
 
 
 ==Related Pages==
-* [http://wet-boew.github.com/wet-boew/demos/tableparser/index-eng.html HTML Tables and WET Table Parser]
+* [http://wet-boew.github.io/wet-boew/demos/tableparser/index-eng.html HTML Tables and WET Table Parser]

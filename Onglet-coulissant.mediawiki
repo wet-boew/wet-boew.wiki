@@ -30,7 +30,7 @@ Dans votre contenu, affichez un élément avec la classe '''wet-boew-slideout'''
 </div>
 </pre>
 
-* [[Exemple pratique | http://wet-boew.github.com/wet-boew/demos/slideout/slideout-fra.html]]
+* [[Exemple pratique | http://wet-boew.github.io/wet-boew/demos/slideout/slideout-fra.html]]
 
 ===Paramètres/Options===
 Utilisés les paramètres suivants dans l'attribut '''data-wet-boew''' pour changer l'image qui est utilsée par l'onglet coulissant.
@@ -78,8 +78,8 @@ Il a les mêmes propriétés que '''imgShow''' auparavant.
 </pre>
 
 ==Exemples==
-* [http://wet-boew.github.com/wet-boew/demos/slideout/slideout-eng.html Exemple en anglais]
-* [http://wet-boew.github.com/wet-boew/demos/slideout/slideout-fra.html Exemple en français]
+* [http://wet-boew.github.io/wet-boew/demos/slideout/slideout-eng.html Exemple en anglais]
+* [http://wet-boew.github.io/wet-boew/demos/slideout/slideout-fra.html Exemple en français]
 
 ==Développement==
 Le code pour l'onglet coulissant se trouve à plusieurs endroits dans le répertoire '''source''' de la BOEW&#160;: 

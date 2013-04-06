@@ -9,8 +9,8 @@ __TOC__
 ===Description===
 Secondary navigation that helps users navigate to associated content within a section. The vertical menu can be used as secondary navigation on its own, or combined with a mega menu.
 
-* [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-fegc/cont-secnav1-eng.html Working example]
-* [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-fegc/cont-secnav2-eng.html Working example with a sub-site header in the vertical menu]
+* [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-fegc/cont-secnav1-eng.html Working example]
+* [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-fegc/cont-secnav2-eng.html Working example with a sub-site header in the vertical menu]
 
 Variation (Contextual Vertical Menu): The menu can change depending on the content page being viewed, so as to always show the most relevant navigation options. Note: This behaviour is not yet available in the Web Experience Toolkit. 
 
@@ -48,7 +48,7 @@ For very small sites, the horizontal site navigation bar may be sufficient to al
 ====Appearance====
 The vertical menu appears at the far left of the content area of a page. The list is formatted to ensure that it appears distinct from page content.
 
-Vertical menus can include section headings if this can help organize content within the section. Headings must be clearly distinct from the other items in the menu. Headings must be linked to an appropriate landing page. [http://wet-boew.github.com/wet-boew/demos/theme-gcwu-fegc/cont-secnav2-eng.html Working example with a sub-site header in the vertical menu].
+Vertical menus can include section headings if this can help organize content within the section. Headings must be clearly distinct from the other items in the menu. Headings must be linked to an appropriate landing page. [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-fegc/cont-secnav2-eng.html Working example with a sub-site header in the vertical menu].
 
 The menu item for the currently displayed page is visually distinct from the other items. If sub-items are displayed in a vertical menu, they must be visually distinct from the main items. 
 

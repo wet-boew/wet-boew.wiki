@@ -46,21 +46,21 @@ Le contenu devrait se fixer sur les premières tâches des utilisateurs. Les uti
 # Remplacer les valeurs des métadonnées
 
 === Instructions spécifique à les pages de contenu (cont&#42;.html) ===
-# Corriger les liens de la barre de menu our [http://wet-boew.github.com/wet-boew/demos/theme-wet-boew/cont-nositemenubc-fra.html éliminer la barre de menu]
-# Corriger les liens des mégamenus ou [http://wet-boew.github.com/wet-boew/demos/menubar/hsitenavbar-fra.html éliminer les mégamenus]
-# Corriger les liens '''English/français''' ou [http://wet-boew.github.com/wet-boew/demos/theme-wet-boew/cont-nosearchlang-fra.html éliminer les liens de sélection de la langue]
-# '''Facultatif :''' Mettre en oeuvre [http://wet-boew.github.com/wet-boew/demos/theme-wet-boew/cont-secnav1-fra.html navigation secondaire version 1] ou [http://wet-boew.github.com/wet-boew/demos/theme-wet-boew/cont-secnav2-eng.html navigation secondaire version 2]
+# Corriger les liens de la barre de menu our [http://wet-boew.github.io/wet-boew/demos/theme-wet-boew/cont-nositemenubc-fra.html éliminer la barre de menu]
+# Corriger les liens des mégamenus ou [http://wet-boew.github.io/wet-boew/demos/menubar/hsitenavbar-fra.html éliminer les mégamenus]
+# Corriger les liens '''English/français''' ou [http://wet-boew.github.io/wet-boew/demos/theme-wet-boew/cont-nosearchlang-fra.html éliminer les liens de sélection de la langue]
+# '''Facultatif :''' Mettre en oeuvre [http://wet-boew.github.io/wet-boew/demos/theme-wet-boew/cont-secnav1-fra.html navigation secondaire version 1] ou [http://wet-boew.github.io/wet-boew/demos/theme-wet-boew/cont-secnav2-eng.html navigation secondaire version 2]
 # Corriger le titre du site
-# [http://wet-boew.github.com/wet-boew/demos/theme-wet-boew/cont-subsite-fra.html Ajouter le titre du sous-site]
-# Corriger la zone de recherche ou [http://wet-boew.github.com/wet-boew/demos/theme-wet-boew/cont-nosearchlang-fra.html éliminer la zone de recherche]
-# Corriger le fil d'Ariane ou [http://wet-boew.github.com/wet-boew/demos/theme-wet-boew/cont-nositemenubc-fra.html éliminer le fil d'Ariane]
+# [http://wet-boew.github.io/wet-boew/demos/theme-wet-boew/cont-subsite-fra.html Ajouter le titre du sous-site]
+# Corriger la zone de recherche ou [http://wet-boew.github.io/wet-boew/demos/theme-wet-boew/cont-nosearchlang-fra.html éliminer la zone de recherche]
+# Corriger le fil d'Ariane ou [http://wet-boew.github.io/wet-boew/demos/theme-wet-boew/cont-nositemenubc-fra.html éliminer le fil d'Ariane]
 # Corriger les liens dans le pied de page du site
 # Corriger le valeur pour '''Date modified/Date de modification''' ou éliminer '''Date modified/Date de modification'''
 
 ==Exemples==
-* [http://wet-boew.github.com/wet-boew/demos/theme-wet-boew/index-fra.html Tous les exemples pratiques]
-* [http://wet-boew.github.com/wet-boew/demos/theme-wet-boew/index-fra.html#en Exemples pratiques en anglais]
-* [http://wet-boew.github.com/wet-boew/demos/theme-wet-boew/index-fra.html#fr Exemples pratiques en français]
+* [http://wet-boew.github.io/wet-boew/demos/theme-wet-boew/index-fra.html Tous les exemples pratiques]
+* [http://wet-boew.github.io/wet-boew/demos/theme-wet-boew/index-fra.html#en Exemples pratiques en anglais]
+* [http://wet-boew.github.io/wet-boew/demos/theme-wet-boew/index-fra.html#fr Exemples pratiques en français]
 
 ==Développement==
 Le code pour le thème base se trouve dans plusieurs places dans le dossier source de la BOEW&#160;: 
@@ -74,7 +74,7 @@ Le code pour le thème base se trouve dans plusieurs places dans le dossier sour
 
 ==Problèmes connus==
 * Les styles des CSS ne seront pas entièrement uniformes d’un fureteur à l’autre puisque plusieurs interpréteront différemment la syntaxe des CSS. 
-* L'essai de facilité d'emploi est nécessaire pour les [http://wet-boew.github.com/wet-boew/demos/grids/grid-base-eng.html styles dans la système styles in the CSS grid system].
+* L'essai de facilité d'emploi est nécessaire pour les [http://wet-boew.github.io/wet-boew/demos/grids/grid-base-eng.html styles dans la système styles in the CSS grid system].
 
 ==Historique des versions==
 * [https://github.com/wet-boew/wet-boew/commits/master/src/theme-wet-boew/js/theme.js Theme.js] 

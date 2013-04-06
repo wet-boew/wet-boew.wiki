@@ -13,7 +13,7 @@ Below is the diff between the v3.0 release and v3.1 release versions of demos/th
 8	8	<meta charset="utf-8" />
 9	9	<!-- Web Experience Toolkit (WET) / Boîte à outils de l'expérience Web (BOEW)
 10		- www.tbs.gc.ca/ws-nw/wet-boew/terms / www.sct.gc.ca/ws-nw/wet-boew/conditions -->
-	10	+ wet-boew.github.com/wet-boew/License-eng.txt / wet-boew.github.com/wet-boew/Licence-fra.txt -->
+	10	+ wet-boew.github.io/wet-boew/License-eng.txt / wet-boew.github.io/wet-boew/Licence-fra.txt -->
 11	11	<title>Content page - GC Web Usability theme - Working examples - Web Experience Toolkit (WET)</title>
 12	12	
 13		- <link rel="shortcut icon" href="../../build/theme-gcwu-fegc/images/favicon.ico" />
@@ -98,10 +98,10 @@ Below is the diff between the v3.0 release and v3.1 release versions of demos/th
 72	79	<nav role="navigation">
 73		- <div id="gcwu-psnb"><h2><span>Site </span>menu</h2><div id="gcwu-psnb-in"><div class="wet-boew-menubar mb-mega"><div>
 74		- <ul class="mb-menu" data-ajax-replace="../includes/menu-eng.inc">
-75		- <li><div><a href="http://wet-boew.github.com/wet-boew/docs/index-eng.html">WET project</a></div></li>
+75		- <li><div><a href="http://wet-boew.github.io/wet-boew/docs/index-eng.html">WET project</a></div></li>
 	80	+ <div id="gcwu-psnb"><h2>Site menu</h2><div id="gcwu-psnb-in"><div class="wet-boew-menubar mb-mega"><div>
 	81	+ <ul class="mb-menu" data-ajax-replace="../includes/menu-eng.txt">
-	82	+ <li><div><a href="http://wet-boew.github.com/wet-boew/index-eng.html">WET project</a></div></li>
+	82	+ <li><div><a href="http://wet-boew.github.io/wet-boew/index-eng.html">WET project</a></div></li>
 76	83	<li><div><a href="section2/index-eng.html">Section 2</a></div></li>
 77	84	<li><div><a href="#">Section 3</a></div></li>
 78	85	<li><div><a href="#">Section 4</a></div></li>

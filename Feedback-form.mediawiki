@@ -22,8 +22,8 @@ __TOC__
 Migrate the '''*.html''' files to the Web site's layout and design. The '''Reason for contacting us''' field can be selected on page load by adding '''feedback=[value]''' to the query string (e.g. '''feedback=web''').
 
 ==Examples==
-* [http://wet-boew.github.com/wet-boew/demos/feedback/feedback-eng.html English example]
-* [http://wet-boew.github.com/wet-boew/demos/feedback/feedback-fra.html French example]
+* [http://wet-boew.github.io/wet-boew/demos/feedback/feedback-eng.html English example]
+* [http://wet-boew.github.io/wet-boew/demos/feedback/feedback-fra.html French example]
 
 ==Development==
 The feedback form is dependent upon the [[Form validation]] component and is styled by the CSS Grid System.

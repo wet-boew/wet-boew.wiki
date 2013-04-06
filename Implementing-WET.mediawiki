@@ -29,7 +29,7 @@ The following are the only two folders you need to take from the WET project:
 
 Plugins are created using a class-based system. In order to use a plugin in your html, just call the plugin using a class named '''wet-boew-''pluginname'''''.  For example, to use the zebra plugin, your table tag must include a class with the name "wet-boew-zebra": <pre><table class="wet-boew-zebra"></pre>  Plugins have a series of different classes that can be used to style and change the functionality.  View the sample pages in the demos folder to see how different plugins and functionality can be applied in your website.
 
-[http://wet-boew.github.com/wet-boew/demos/index-eng.html List of examples of plugins and how to use them].
+[http://wet-boew.github.io/wet-boew/demos/index-eng.html List of examples of plugins and how to use them].
 
 ==Migrating Pages from WET 2.3 to WET 3==
 
@@ -136,7 +136,7 @@ Although there isn't any code to change in the HTML for mobile support (what I'v
 
 [[https://github.com/MaddyDaigle/Wiki_Images/raw/master/mobileview.JPG|right|frame|alt=Image of the mobile view for the GC Web Usability template.  Functionality such as menu selection is also developed for mobile.]]
 
-'''Note:''' A great tool for testing Web pages for mobile is in the "test" folder included with WET.  It is also located here: http://wet-boew.github.com/wet-boew/test/responsive-emulator.html
+'''Note:''' A great tool for testing Web pages for mobile is in the "test" folder included with WET.  It is also located here: http://wet-boew.github.io/wet-boew/test/responsive-emulator.html
 
 '''Additional Note:''' The period in the folder for jquery.mobile may cause an issue, this can be alleviated by simply renaming the folder and adjusting the reference to that folder in build/js/pe-ap.min.js '''(period has been removed in v3.0.1)'''
 

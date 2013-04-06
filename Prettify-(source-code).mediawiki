@@ -12,8 +12,8 @@ Syntax highlighting of source code snippets in an html page using google-code-pr
 # Add extra language support by using '''class="wet-boew-prettify lang-*"''' (e.g., '''class="wet-boew-prettify lang-css"''') and applying '''class="lang-*"''' to each applicable '''pre''' or '''code''' element.
 
 ==Examples==
-* [http://wet-boew.github.com/wet-boew/demos/prettify/prettify-eng.html English examples]
-* [http://wet-boew.github.com/wet-boew/demos/prettify/prettify-fra.html French examples]
+* [http://wet-boew.github.io/wet-boew/demos/prettify/prettify-eng.html English examples]
+* [http://wet-boew.github.io/wet-boew/demos/prettify/prettify-fra.html French examples]
 
 ==Development==
 Prettify is dependent upon [http://code.google.com/p/google-code-prettify/ google-code-prettify]([http://www.apache.org/licenses/LICENSE-2.0 Apache License 2.0]).

@@ -18,7 +18,7 @@ The expandable/collapsible content polyfill accepts one parameter: '''open'''. T
 This parameter represent the state of the expansion/collapse of the '''details''' element. If the '''open''' parameter is present, the content of '''details''' is expanded. If the '''open''' parameter is absent, the content of '''details''' is collapsed.
 
 ===Example Code===
-[[Working examples | http://wet-boew.github.com/wet-boew/demos/details/details-eng.html]]
+[[Working examples | http://wet-boew.github.io/wet-boew/demos/details/details-eng.html]]
 
 ====Expanded details element====
 <pre>
@@ -37,8 +37,8 @@ This parameter represent the state of the expansion/collapse of the '''details''
 </pre>
 
 ==Examples==
-* [http://wet-boew.github.com/wet-boew/demos/details/details-eng.html English examples]
-* [http://wet-boew.github.com/wet-boew/demos/details/details-fra.html French examples]
+* [http://wet-boew.github.io/wet-boew/demos/details/details-eng.html English examples]
+* [http://wet-boew.github.io/wet-boew/demos/details/details-fra.html French examples]
 
 ==Development==
 Expandable/collapsible content is dependent upon native support for the HTML5 '''details''' and '''summary''' elements or the expandable/collapsible content polyfill.

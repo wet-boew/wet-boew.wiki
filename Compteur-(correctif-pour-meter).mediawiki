@@ -19,7 +19,7 @@ The meter polyfill accepts the same six parameters as the HTML5 '''meter''' elem
 
 ===Code d'exemple===
 
-[[Exemples pratiques | http://wet-boew.github.com/wet-boew/demos/details/meter-fra.html]]
+[[Exemples pratiques | http://wet-boew.github.io/wet-boew/demos/details/meter-fra.html]]
 
 ====Normal====
 <pre>
@@ -37,8 +37,8 @@ The meter polyfill accepts the same six parameters as the HTML5 '''meter''' elem
 </pre>
 
 ==Exemples==
-* [http://wet-boew.github.com/wet-boew/demos/meter/meter-eng.html Exemples en anglais]
-* [http://wet-boew.github.com/wet-boew/demos/meter/meter-fra.html Exemples en français]
+* [http://wet-boew.github.io/wet-boew/demos/meter/meter-eng.html Exemples en anglais]
+* [http://wet-boew.github.io/wet-boew/demos/meter/meter-fra.html Exemples en français]
 
 ==Développement==
 Le compteur est dépendent sur le soutien natif pour l'élément '''meter'' de HTML5 et le correctif pour meter.

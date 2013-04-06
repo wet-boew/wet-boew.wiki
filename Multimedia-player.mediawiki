@@ -32,10 +32,10 @@ The media player supports several formats, listed below; however, we recommend a
 '''Note:''' To take advantage of responsive-design, ensure that the video is placed in a container that leverages the grids functionality.
 
 ====Example Code====
-The working examples are located [[here | http://wet-boew.github.com/wet-boew/demos/multimedia/multimedia-eng.html]].
+The working examples are located [[here | http://wet-boew.github.io/wet-boew/demos/multimedia/multimedia-eng.html]].
 
 =====Video=====
-''[http://wet-boew.github.com/wet-boew/demos/multimedia/multimedia-eng.html Video Example]''
+''[http://wet-boew.github.io/wet-boew/demos/multimedia/multimedia-eng.html Video Example]''
 <pre>
 <div class="wet-boew-multimedia span-4">
 	<video width="480" height="270" poster="http://31591.vws.magma.ca/sct-tbs/wet-boew/thumbnail.png" title="Video Example">
@@ -47,7 +47,7 @@ The working examples are located [[here | http://wet-boew.github.com/wet-boew/de
 </pre>
 
 =====Audio=====
-''[http://wet-boew.github.com/wet-boew/demos/multimedia/multimedia-audio-eng.html Audio Example]''
+''[http://wet-boew.github.io/wet-boew/demos/multimedia/multimedia-audio-eng.html Audio Example]''
 <pre>
 <div class="wet-boew-multimedia span-4">
 	<audio title="Audio Example">

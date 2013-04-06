@@ -19,8 +19,8 @@ sessionStorage.setItem('variable', value);
 </pre>
 
 ==Examples==
-* [http://wet-boew.github.com/wet-boew/demos/webstorage/sessionstorage-eng.html English example]
-* [http://wet-boew.github.com/wet-boew/demos/webstorage/sessionstorage-fra.html French example]
+* [http://wet-boew.github.io/wet-boew/demos/webstorage/sessionstorage-eng.html English example]
+* [http://wet-boew.github.io/wet-boew/demos/webstorage/sessionstorage-fra.html French example]
 
 ==Development==
 Session storage functionality is dependent upon native support for the HTML5 Web Storage '''sessionStorage''' object or the '''sessionStorage''' polyfill.

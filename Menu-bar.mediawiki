@@ -22,10 +22,10 @@ Primary site navigation implemented as links in a horizontal menu bar. The menu 
 
 
 ==Examples==
-* [http://wet-boew.github.com/wet-boew/demos/menubar/hsitenavbar-eng.html English example - Horizontal site menu bar]
-* [http://wet-boew.github.com/wet-boew/demos/menubar/hsitenavbar-fra.html French example - Horizontal site menu bar]
-* [http://wet-boew.github.com/wet-boew/demos/menubar/megamenu-eng.html English example with a Mega menu]
-* [http://wet-boew.github.com/wet-boew/demos/menubar/megamenu-fra.html French example with a Mega menu]
+* [http://wet-boew.github.io/wet-boew/demos/menubar/hsitenavbar-eng.html English example - Horizontal site menu bar]
+* [http://wet-boew.github.io/wet-boew/demos/menubar/hsitenavbar-fra.html French example - Horizontal site menu bar]
+* [http://wet-boew.github.io/wet-boew/demos/menubar/megamenu-eng.html English example with a Mega menu]
+* [http://wet-boew.github.io/wet-boew/demos/menubar/megamenu-fra.html French example with a Mega menu]
 
 ==Implementation==
 # Create a '''div''' element with the '''wet-boew-menubar''' class

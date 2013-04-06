@@ -8,7 +8,7 @@ __TOC__
 ===Description===
 Mega menus are usually displayed as large panels divided into groups of navigation options structured through layout, typography, and (sometimes) images. All options are visible at once without scrolling. Secondary navigation is presented in large, structured menus that are triggered by users in relation to primary menu items. 
 
-[http://wet-boew.github.com/wet-boew/demos/menubar/megamenu-eng.html Working example of the mega menu]
+[http://wet-boew.github.io/wet-boew/demos/menubar/megamenu-eng.html Working example of the mega menu]
 
 ===Benefits===
 * Allows users to develop a complete mental model of a site very quickly.

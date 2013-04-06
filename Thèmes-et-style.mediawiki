@@ -10,5 +10,5 @@ Il y a actuellement trois thèmes disponibles dans la BOEW.
 * [[Thème de la NSI 2.0]] - Le thème de la NSI 2.0 a été créé pour assurer la conformité à la NSI 2.0.
 
 ==Style==
-* [http://wet-boew.github.com/wet-boew/demos/opt-cont/index-eng.html Exemples optimaux de contenu] - Provides examples and explanations for how Web pages should be coded.
+* [http://wet-boew.github.io/wet-boew/demos/opt-cont/index-eng.html Exemples optimaux de contenu] - Provides examples and explanations for how Web pages should be coded.
 * Guide de style du GC

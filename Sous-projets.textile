@@ -3,7 +3,7 @@
 h2. Cadre fondamental
 
 |_.Sous projet|_.Chef(s)|
-|"Système de grille de CSS":http://wet-boew.github.com/wet-boew/demos/grids/grid-base-fra.html|"@cfarquharson":https://github.com/cfarquharson, "@markrcmp":https://github.com/markrcmp |
+|"Système de grille de CSS":http://wet-boew.github.io/wet-boew/demos/grids/grid-base-fra.html|"@cfarquharson":https://github.com/cfarquharson, "@markrcmp":https://github.com/markrcmp |
 |Intégration jQuery|"@laurentgoderre":https://github.com/laurentgoderre, "@masterbee":https://github.com/masterbee|
 |Intégration Sass integration|"@sylus":https://github.com/sylus, "@devonmitton":https://github.com/devonmitton|
 |Analyseur de tableaux|"@duboisp":https://github.com/duboisp|
@@ -81,7 +81,7 @@ h2. Documentation
 h2. Autres
 
 |_.Sous projet|_.Chef(s)|
-|"Exemples optimaux de contenu":http://wet-boew.github.com/wet-boew/demos/opt-cont/index-fra.html|"@jeffdavidgordon":https://github.com/jeffdavidgordon|
+|"Exemples optimaux de contenu":http://wet-boew.github.io/wet-boew/demos/opt-cont/index-fra.html|"@jeffdavidgordon":https://github.com/jeffdavidgordon|
 |Fonctionnalité de détection de la BOEW|"@andrewnordlund":https://github.com/andrewnordlund|
 |Guide de style du GC|"@cfarquharson":https://github.com/cfarquharson|
 |[[Méthodologie d’évaluation sur l’accessibilité des sites Web]]|"@pjackson28":https://github.com/pjackson28|
