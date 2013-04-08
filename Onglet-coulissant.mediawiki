@@ -35,34 +35,16 @@ Dans votre contenu, affichez un élément avec la classe '''wet-boew-slideout'''
 ===Paramètres/Options===
 Utilisés les paramètres suivants dans l'attribut '''data-wet-boew''' pour changer l'image qui est utilsée par l'onglet coulissant.
 
-====imgShow====
-Contient les propriétés de l'image quand le panneau de l'onglet coulissant est fermé.
+====txtShow====
+Contient le texte montré quand le panneau de l'onglet coulissant est fermé.
 
-=====Propriétés=====
-'''src:''' ''cha&icirc;ne''<br />
-URI de L'image à afficher quand le panneau de l'onglet coulissant est fermé.
-
-'''height:''' ''intègre''<br />
-Hauteur (en pixels) de l'image qui est référencée par '''imgShow.path'''<br />
-C'est une hauteur de '147' par défaut qui est l'hauteur de l'image par défault.
-
-'''width:''' ''intègre''<br />
-Largeur (en pixels) de l'image qui est référencée par '''imgShow.path'''<br />
-C'est une largeur de '30' par défault qui est la largeur de l'image par défault.
-
-'''alt:''' ''cha&icirc;ne''<br />
-Le text d'afficher dans l'attribute '''alt''' de l'image qui est référencée par '''imgShow'''.<br />
-Par défault c'est '''Show table of contents''' en anglais et '''Afficher la table des matières''' en français.
-
-====imgHide====
-Contient les propriétés de l'image quand le panneau de l'onglet coulissant est ouvert.
-
-Il a les mêmes propriétés que '''imgShow''' auparavant.
+====txtHide====
+Contient le texte montré quand le panneau de l'onglet coulissant est ouvert.
 
 === Exemple ===
 
 <pre>
-<div class="wet-boew-slideout" data-wet-boew='{"imgShow": {"src": "images/show-afficher.png", "height": 62, "width": 17, "alt": "Afficher la table des matières"}, "imgHide": {"src": "images/hide-cacher.png", "height": 62, "width": 17, "alt": "Cacher la table des matières"} }'>
+<div class="wet-boew-slideout" data-wet-boew='{"txtShow": "Afficher la table des matières", "txtHide": "Cacher la table des matières"} }'>
     <h2>Table of Contents</h2>
     <ul id="list">
         <li><a href="#">Context</a></li>
