@@ -124,7 +124,7 @@ The code for form validation is located in several places within the '''source''
 * [https://github.com/wet-boew/wet-boew/commits/master/src/js/dependencies/validateAdditional.js validateAdditional.js]
 
 ==Related Pages==
-* [[Date Picker]]
+* [[Date picker (input type='date' polyfill, calendar interface)]]
 * [http://wet-boew.github.io/wet-boew/demos/grids/grid-base-eng.html CSS Grid System]
 
 ==References==
