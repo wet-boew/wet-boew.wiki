@@ -6,15 +6,15 @@
 ** [https://github.com/pjackson28 @pjackson28]: 712 commits
 ** [https://github.com/jvanulde @jvanulde]: 90 commits
 ** [https://github.com/nschonni @nschonni]: 86 commits
-** [https://github.com/jvanulde @jolevesq]: 82 commits
+** [https://github.com/jolevesq @jolevesq]: 82 commits
 ** [https://github.com/LaurentGoderre @LaurentGoderre]: 62 commits
 ** [https://github.com/patheard @patheard]: 39 commits
 ** [https://github.com/duboisp @duboisp]: 31 commits
 ** [https://github.com/cfarquharson @cfarquharson]: 19 commits
 ** [https://github.com/EricDunsworth @EricDunsworth]: 14 commits
 ** [https://github.com/berubs @berubs]: 11 commits
-** [https://github.com/berubs @eehret]: 8 commits
-** [https://github.com/berubs @deniszgonjanin]: 3 commits
+** [https://github.com/eehret @eehret]: 8 commits
+** [https://github.com/deniszgonjanin @deniszgonjanin]: 3 commits
 ** [https://github.com/atlantiswebconsulting @atlantiswebconsulting]: 1 commit
 ** Neo: 1 commit
 
