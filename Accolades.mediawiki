@@ -17,16 +17,6 @@ The goal of this page is to compile a list of accolades and positive mentions fo
 | Robert McMillan
 | Wired
 |-
-| [http://www.canadiangovernmentexecutive.ca/e-government/ict/item/1027-the-right-solutions-%E2%80%93-by-design.html The right solutions – by design]
-| 2012-10-09
-| Laura Wesley
-| Canadian Government Executive
-|-
-| [http://theotherharper.wordpress.com/2012/07/11/usability-for-canadian-government-websites/ Usability for Canadian Government Websites]
-| 2012-07-11
-| Lucia Harper
-| The Other Harper
-|-
 | [http://roberto-montero.com/blog/web-experience-toolkit-distribution The day I discovered Web Experience Toolkit Distribution ]
 | 2012-11-30
 | Roberto Montero
@@ -37,15 +27,20 @@ The goal of this page is to compile a list of accolades and positive mentions fo
 | Robin Galipeau
 | OpenPlus.ca
 |-
+| [http://www.canadiangovernmentexecutive.ca/e-government/ict/item/1027-the-right-solutions-%E2%80%93-by-design.html The right solutions – by design]
+| 2012-10-09
+| Laura Wesley
+| Canadian Government Executive
+|-
 | [http://de.reddit.com/r/programming/comments/yra8u/the_canadian_government_published_their_first/ The Canadian Government published their first Github Repo months ago]
 | 2012-08-24
 | Various
 | Reddit programming discussion
 |-
-| [http://www.myplanetdigital.com/article/wetkit-steals-show-drupalcamp-ottawa WetKit steals the show at DrupalCamp Ottawa]
-| 2013-03-04
-| Patrick Connolly
-| My Planet Digital blog
+| [http://theotherharper.wordpress.com/2012/07/11/usability-for-canadian-government-websites/ Usability for Canadian Government Websites]
+| 2012-07-11
+| Lucia Harper
+| The Other Harper
 |}
 
 ==Videos==
