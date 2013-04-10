@@ -45,7 +45,7 @@ If you wish to [[Creating Documentation | create or edit the existing documentat
 
 ==Upcoming Events==
 Upcoming events related to WET are listed here with links to more information where available.
-
+* Toronto Accessibility & Inclusive Design User Group: About the Web Experience Toolkit (WET): http://www.meetup.com/a11yTo/events/112890022/ (April 16, 2013)
 * planning [[WET codefest 2.0 Summer 2013]] has begun stay tuned for dates, registration and volunteer call
 
 ===Past Events===
