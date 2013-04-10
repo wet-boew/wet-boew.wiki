@@ -3,737 +3,737 @@
 ** [https://github.com/wet-boew/wet-boew/archive/v3.1.0-release-src.zip Source code] ('''Git tag:''' v3.1.0-release-src)
 ** [https://github.com/wet-boew/wet-boew-dist/archive/v3.1.0-release-dist.zip Production files] ('''Git tag:''' v3.1.0-release-dist)
 * '''Number of commits:'''
-* 4bdc9395bb519003b7c751c8a1836b5334dd24f8 Initial OpenLayers itegration
-* 0efe8cded521691e5ff052694bb90af35d4a93e7 Integration of existing Geomap
-* 03fe3fe099330730f04d361f1e9aff4768051678 Added support for wms and kml layers.
-* 2c04bca74dca300111761c534d1a62b75b2d3ab6 Added query capability for KML overlays
-* 7e73c3dabbbc50952d628aee6ca67fed2f2ae5e4 Added support for GeoRSS layers.
-* c63619e506ad45dd0bcfb2195e26415f5010e6e0 Accessibility enhancements
-* cbe9c40f95f0b432c4aba2c141410e8b08d20890 Added support for html table based features
-* ed23374b41b72ed5dbd88455d16b8c1139b7c26b Added support for bbox features
-* 0bf63e0a978b6481723619fc98849b2e9d43bc07 Tables link to map
-* 79660cb485800c0b3e6b6eec3f1073dc05da5ca0 Table link to map (second try)
-* 7eda20f2d352c495b29cc6caaaf0b2fa2e85fa05 Added support for overlays
-* feca3329bea3465fff543a08d0d33a272e3c13ed Revised class names, fixed random color generator, re-added support for lat/lon bbox, and minor markup changes.
-* e5cc79b082aba8a3d030129f593f330f03206dc3 Expanded overlay support
-* a01d87a8f457b56e40303697eabb513d7c5026b2 Overlays file sample
-* 0016fa7e599647676f156f607122349f06b15ca1 Added legend
-* 7f1f5dbd9830603023fa30a7782417323f03ff5e Testing merge
-* 62d7166de8c30b4248e3eed89faa045973ae6efb Added legend
-* 9398f489108982a554ec6a37ed8fb0096c9c5a22 Linked inline table row map features to table rows.
-* 6c2c87272fa2ecbf979d1ffe2559996f9bbb9e6c Wired up inline and external features
-* 964b46241e2ef4458c172e8b88e528044e77edcc Add load base map and overlays from a file.
-* 4e19d1a899378f68e954eaf153e9e3a03d7e6c32 Added hooks for JSON layer, Debug mode and layer tab enhancements.
-* b8227bd0832610a75fd1a50c57f857d6d558fb2f Added inline warning for missing legend container
-* bbe1ef21bf41400574ab9b9b3defb293f84b83d2 Minor markup change
-* 7b83b5211b528b7424fc8db23c0c033d9cd9680d Added JSON sample overlay
-* c0604306f055a71190150b76943d9631a5adb503 Removed overlays
-* fe65dc3959a2970c24c600a894f8a5ee26fac5a4 Add colour selection from HTML table and layer file. Add focus and blur on tab.
-* 24cbb51f922377ece250389f3675e756524050e3 focus on tab, overlays and HTML color
-* dca92cb0d28dd68b763f2659f83a9204322ed79e focus on tab, overlays and HTML color
-* bf2561dc9c20158f7530ac4e1c5d0505d39b799d Working edits to JSON plugin
-* bf1b37a158a08a902a1c43bd4d1f1fc47e1719d4 Added support for JSONP layers
-* 85ab374d5e5694859c4ac972f6ad459540ac3342 Moved table layer colors to data element from table markup.
-* 6c47ba06981dd6ab0e37b63d72b2aa9811667d12 Fixed bug where JSON layer wasn't loading on initialize.
-* 403e49e3a30a96fbcd1a5961ba91516bcc1133b7 Added strokeColor and fillColor configuration support for JSON
-* 26f2f6bdfce98f58cc173dae1d854c2a2e5e3e10 Added support for configuring root element of JSON collection
-* 99d5b8b7ec45b2aeeff3e6a955d8858cf9853661 Added GeoJSON support
-* fc08b4aaa441fb0a167021b132e0bee7a65cc488 Feature table columns displayed default to feature attributes and minor markup changes.
-* a81c4a08b5638fe9392d325523f5dbb78e82c2ac Added missing thead and tbody elements to feature tables.
-* 7a2958fe85c37a4220cbb95d927fc85a908c6c21 Added attribute mapping in JSON format
-* 28f05fe97a0502c815d0e3994d4fb8f4e2078bd3 Added attribute mapping (alias's) to GeoJSON format.
-* 1d47f783fbabfacc4bd8b003d8e18f4e4f1802d1 Added attribute mapping in GeoRSS format
-* bc1ff449b40abef85589cd4b9342e3d584a24975 Minor code optimizations and added attribute mapping (alias's) to ATOM format
-* 32ad40b9b44fa20191e72c33d777af3f8a44a74c Made layer tabs are optional
-* eefeb9972d7f37a569eadca3971ed98934af5df8 Minor markup changes
-* 79d5a4946ce555e519d9934a45c2349fcbe94807 Add symbology support
-* ffdf073327fcfe300964a7104cf975adfaba9fc8 Added style override for KML format
-* 2efa62e6f46b0a47efe6a2637a501a1a9b99146a Merged style and rule additions.
-* 2e1c5a94d20f9af079a315f03ac07e5da44163f9 Minor markup changes
-* 1727cff95a8f6cd39f712ba9a5dae0ce764ee26a Add localization function
-* 0828e815143ac435f6b49bba92cd43615d8ae752 Minor edits.
-* 7383278dbdfbbb7d100f3b13bd5bb79eef98c50e Minor edits to debug mode message localization
-* 64c98476fa4a471e2c410ab985f979db63027746 Formatting edits
-* 5b764d0e642d7b8bacaea646aeffbb2756395a4f Minor markup changes
-* db68f54da1d95db39c8176fc65e344bc7e8945f3 Cleanup: Combine IE7 and 8 JS SCSS Merged sheets, but no real optimization done at this point. Tagged follow up issue with thte tabbed interface and opacity mixins
-* cb780a887c7c984ecc534d0ba94c88d8f796899d Updated working version to v3.1.0-rc1.
-* 723d7de18588b16ffe06fa096b6a823a56822688 Updated to version v3.0.5 for release.
-* 8afb7563937879cd56fff0c05b95936117654022 Updated build version to v3.1.0-rc1-development
-* fa9cf709f1fb381c70353a2638529dea7d3e996d Changed v3.0 branch version to v3.0.6-development.
-* 18130cccd640f7891353e9e0e9cef9f29ae044d4 Corrected padding and font-weight issues with the GC Web Usability intranet theme site title and sub-site name.
-* 2e9d47e3b9fa5bb29e990359632110b4c8323744 Corrected mobile view breadcrumb padding.
-* c99dbc7c66033bf7a57613ae2c73866bf13cd07f Fixed RTL padding issues with mobile subsite and breadcrumb.
-* 2181ed0e40cfd8e1c8b16ec0a13713515961ed26 Fixed padding on last-child of mobile view breadcrumb.
-* 9393b2bdc678e8113441e58ca3c641f91f38d545 Fixed CSS parsing error.
-* 58d92782422a1f436a72a57b217f3a9dc3b4d412 Fixed loading of tablet view in Base and WET themes.
-* 750859f86a20f62675053765650119b52712056c Demos: Add grid instructions for clearing floats
-* 712e92f96309c5218dc0bd0fc11b40b540f72a4e Intranet Theme: Fix splash page header placement
-* 127c54d125fcfea1fa80e972a3e9e3cd55e632f8 Tabbed Interface: Remove opaciticy mixin in IE
-* 45512bae762be2f19c3b0339314da8b3de950d5c Cleanup: Use @while to emit opacity-* and width-*
-* 81a5ff52dc2817cccd69dd9c4f088125d8f7cc3f Cleanup: 6 character hex colours to 3 charact shorthand
-* fcd5ae83d410bdfbd5769b388f3a23006155f770 Use mixin for clip properties
-* cc68384d75c54c6c629346a5e8c6e6e7be063aab Grids: Fix placeholder naming
-* 4aeb4474427bf56ff4ba7fedd89b972041d369a2 Fixed initial execution of details/summary polyfill.
-* 000c23fe72eb4a647bfba56cb8b9210f8c8545bb Fixed FIP SVG fallback image URLs in French working examples.
-* d24c9b6db596773e9db0d14561b5e5045d46b54f Rebraced and extended li:last-child in GCWU theme _default-mobile.scss.
-* 8c48e63d9fb38c6719fbabe1029ce1d355d13b0f Combined sibling lis in GCWU theme _default-mobile.scss.
-* 3b650abbc02cf9de98d2bb665394e574ccb685af Excluded *-dist branhces through regular expressions and excluded gh-pages
-* b2faaf8e22142b5775ea09a1adba3874c6f567fe Fixed issue #1288 and fixed duplicated styles
-* 485884711389352a9630bd167c8b0cbd1a7e11fc Move fuge-icon mixin to where it is used
-* 3ff5d84d8477d379a65697f2f9c56ce982447f09 Test multiple computer
-* 484adf212cffd15698eb5bf7c66415aff69e7da7 Pull from jvanulde
-* aef9094332c7a462377d77d1fee5b76b164104f2 Move the mixins include to the list include
-* 975e36bc0db35e1c0c3d20c46fe59ecf6d2268e6 Charts: Concat Flot and plugins during build
-* 3fdb4fee338c8ce04e1337549aa03954513fcc40 Add mixin for :focus and :active IE7 compatibilty
-* fc2f5763dc86b3e24f34d4e430586eca3d70ab97 Cleaned up demonstration files
-* e6d2a349b8a68189f3cc00ea5a04a2480cea0491 Added demonstration files
-* ff180b36e86b421bce6894a113e625a4ec91b2ed Additional cleanup of focos/active pseudo events
-* 112f0767b6ae302ecc833fc55205ff83c1a1adf8 Synced with English markup
-* 2eda2a704419e3435d5e3ab338173c48093d817a Zoom to feature function
-* 11bd87b189e389a40482c1a760e0388e67cca0d2 removed margin L&R  on button-group in mobile
-* d95719fd4f49ff297f439d61a1fb95e18e6eee1d fixed alignment of form elements in mobile
-* b07d545b38b8c703f3361813b6637932d5e3113d Pull from home
-* fbedd5d5d2402e9c0e13bb0009c3d365733d3403 Calendar: Fix .date-day gradient background
-* bb651ace375fdba1a5e9589f022ebe16c399fbb4 Removing 'top' direction for linear gradient
-* 8018daf5dd8ae67126fbdf0430af9c7fb43ead2c [slideout] Replace image with CSS Transform
-* 317d7cb43716d6406488452fbbe0e02adfb14a45 [slideout] CSS transform: IE7 and IE9
-* eed8e742733d02d08a11605c763253f2c3d1b512 [slideout] IE8 rotation
-* 294fe7ddfe35c6417965e81e2e45d9fffd0d16ea Slideout: Rebase and merge IE8 sheet
-* e50e3aa4f872cd37a54b615bf29d4558c2dc093b Changed remainder of :active focus fallbacks to pseudo-focus mixin.
-* b50e0dbb5bf6b815e58365de7758eaf45d93c01c Smoothed out loading of mobile view black bar in GCWU and GCWU Intranet themes.
-* 0f37c7a8e32b3c885f2498eddd821678a93e1b7f Smoothed out loading of Base and WET themes. Incrased mobile view padding from 3px to 5px.
-* 0a2f7a2167d2a0dc261070e24ef8ac63e7773041 Fixed contrast issue with WET theme content area visited links.
-* 95f4bffe4e0b52769652a9db9af6fc219a962388 Improved loading of SVG branding special cases (hide image initial until fixes are in place).
-* c5f83b2d08ab265fd6488480fe1c17cd7cd80d4b Clean up of demo folder
-* ac6ccb7f87705ccd18a1cbad17e4158e00af41e4 Upgraded to jQuery Mobile 1.3.0.
-* ce3f9f6f8aa125126bc18c77f0b32b623dba1dd1 Replaced all .gif versions of FIP signatures and the Canada Wordmark with higher quality PNG versions generated from the SVG files (resulting in equivalent or lower file sizes).
-* fe17249e5df6cd389343a9dcf24523bf2dcdaf4b Corrected the height of wmms.png.
-* e36bc9ab2709da3aa4f4ec591dad5581f75c391d Restored gif files for the FIP symbols (for transitional purposes) and removed CSS that was interfering with initial loading.
-* 7b3a88ff7ba19e12359e25bf6145efc601f7dc70 Fixed JS error with SVG images fallback fix.
-* 801ecf75c345995df761dff0d7b71b1bcc1d0baa Fixed old Webkit detection and SVG fallback handling.
-* 7698547bf8f6b5edc3bf7247b5873013386fd7a8 Delayed display of SVG FIP images to avoid white box flicker.
-* dce8a27290157da4bb25c653b7b5be537617ea24 Removed jQuery Mobile CSS imports from non-JavaScript SCSS files. Only needed in regular theme SCSS files.
-* 477fc15296d849b3730fcdf3bb4dfcd68b417168 Removed mobile view CSS and changed prefix to oldie for theme-ns-ie.scss in each of the themes.
-* ee5b75e3d7cefb16a21e154cc82e83f218e0b4c6 Changed prefix to oldie for theme-ns-ie.scss in the CLF 2.0 theme.
-* c31f82cdff3d8e6896ae238dc2d5395097bc4b42 Fixed no JS and pe-disable scenarios for loading of SVG FIP images.
-* 40f7fc5bea92b98fc6388bbaa155a7eac26684ed Fixed missed font reference for select element in base. Changed placeholder prefix for base from base- to wb-.
-* fd3139b7cb6100fdbe6f0be552d653095a04783a Removed FIP images from the GCWU theme demo folder (only needed in src folder).
-* 41cd737a4ff699c7be564fdd1c63318de457ab1a Removed test case.
-* 3cdd6adaffa90857df1b3a7f34930200351b5eff Sped up display of SVG FIP images on browsers that don't display a white box initially (delay only meant to hide the white box).
-* 0dcfa1e591d03a125e653e6953ba60c0fdae2970 Cleaned up loading of SVG FIP images.
-* 7233bab3bff870825c0acc712e01235b686ce704 Cleaned up Safari, no-js and pe-disable support for the FIP SVG images in both the GCWU and GCWU Intranet themes.
-* b475a520680d517a4d79016f0659098827190a18 Added missing space to mobile view media query.
-* 95f9d0395bece3778744de65f3e0229d7b16ca30 Added missing period to ie8 in default-screen-ie.scss.
-* 2186b80643d38644688073b48e50c501c023c3d9 Cleanup: Remove remaining links to JQM CSS
-* 44df6f01f683eb3c027b280f8e13374ca275cf1f Added svgfix to the list of conditions for changing hte image file path for the SVG FIP images in mobile view.
-* d8dbb5a1014aab492076d8a77562d5a68f438801 Now hiding second skip link when in mobile view since neither the secondary navigation or footer are reachable by skip link in that view.
-* 167b4ad4fdd46272d45ef819d5eabe63dc585d87 Removed file that shouldn't be part of the pull request.
-* 82101081379ee83b8b7dc33822d4f6e2212645d5 Added missing clear to full-width Grid system page. Changed name in working examples from CSS Grid System to Grid System.
-* bc0a2f74d886850247fc7d4d21fcf419019afa45 Added missing clear to working examples page.
-* a99118f464d3c393637b6f8359423ac400e0a7a1 Extended desktop grid system to tablet view.
-* f0ade6b2a89117d1b16cd9e27a77d9dcac0a9596 Code cleanup (rebracing, extending)
-* 23494a413f1accfdbba89b23e9c59cc3ba62488f More code cleanup (rebracing, extending)
-* 5f7db48e1751dab249cb4121eb5f254bce99a932 Fixes #1333 by consolidating multiple wb_load calls into one
-* c829f7a04250b7b06a43060270cdbaeecfed2415 Removed upper IE check (wait until browser release to determine support)
-* 68cf856b63f3e56e929171ba6f8efa0b4521d791 Fixes #1302: css only equalize and CLF2.0 theme
-* 66e9960d45ad921ec50ba9c538681ad3c81db40e Added check for previously loaded equalize plugin
-* 3f57309d5e407abff4fd45f23c99327696439327 Fixed centre alignment of #gcwu-bnr-in for desktop view
-* caa2574823bbba604d6a12ee37dbc0f276d956ac GCWU Theme: wb-invisilbe hide border in IE8
-* 9b5dbd133db9e5133002555311e38d4702058d03 Added simple Table Zebra Stripping with CSS3 for supported browser
-* 95b0c1e0c9448257d48987c79b3a63e0d0535588 Working Example - Simple Table Zebra Striping combined with different table style
-* 59b8d85186f0f9c0da3f4ac5c210a3d8086d937a Resolved history.
-* e3a4190dc223af9c1c24f2ca05818e2ec79070d2 Added underlining to mega menu headings to resolve #1353.
-* 1dea323731ff16d083719df2d2eeda1da0664111 Added working zebra hover effect with table row group
-* 1f0008ef12040571a649c4eef392cfaf184eb374 Fixed rendering of nested lists in the secondary navigation in mobile view. Added example of nested lists in the secondary navigation. Added missing FIP gif images for GCWU theme.
-* db37acdbaadac2c9a17749738627a0f1a3943d4b Removed old GCWU theme FIP gif files because the theme.js script will break in the new mobile view if the FIP gif files are used instead of the new GIF png files.
-* 2d2d5e65112a4f8bf8590658351b5cd100868f15 Removed old GCWU theme FIP gif files because the theme.js script will break in the new mobile view if the FIP gif files are used instead of the new GIF png files.
-* 3636a5139f77cbf236b22c658d9f79454096c089 Removed old GCWU theme FIP gif files because the theme.js script will break in the new mobile view if the FIP gif files are used instead of the new GIF png files.
-* f3fcf979484be5f3c05f06b6f619f5d1933d9c01 Restored minimum width for GCWU theme popup headers to minimize risk of truncation.
-* 20f2ddc4cd331d0cfa9c86821672b8cf9a8e7d93 Added class='{validate:{}}' to data-rule='{}' bridge for Form validation to smooth future migration to v1.11.0.
-* 5a9499224723ddf343335ca4be8af1ab9b306154 Removed ' (WET)' from site titles in Arabic working examples to avoid an LTR and RTL mismatch issue with the currently English placeholder text.
-* f87befa747c16ba809260e896004cb86c4b2c036 Made blockquotes appearance match
-* 4523b975e071ca731afb606338cfd4693830ed81 Fixed placeholder names in GCWU theme.
-* c6dcbbb7f085f3618921ef421406862178a9b5a7 Updated text in design guide
-* 201da476fb24818427157938b0b5a92fba9c659a Fixed RTL display issues for skip links in #1355, #1362 and #1363.
-* 678c173f9008365de7f7f9e68b2ace5787bbdcb8 Corrected link text for links withing tab panels that link to other tabs.
-* f896752fea636b7494ac9c98e5362d2fa56f261b Fixed contrast issues with tab interface hover colours.
-* bacecfddd38ca67e4cf62f0482bbe1d6091eecb1 Added additional English links to the Arabic working examples in the base theme. Corrected the native Arabic language name in the i18n files.
-* 10ea493e176f2eeac9c7a92792621822514e3273 Added Arabic working examples (with English placeholder text) for the WET theme (for WET v3.1 testing purposes of RTL language support).
-* 0e3e275b176a43b830e8d7d2e224aba5328ecddf Corrected file names of WET theme Spanish and Arabic working examples.
-* 2f5be34f05c00a4fade68c4e23b81f0907aced6b Fixed SVG fallback transformation for mobile view in GCWU and GCWU Intranet themes.
-* 781bfd69f316da56517499b2045b0bbe043b7393 Fixed display of FIP symbols in print view for GCWU theme.
-* 1093f55756ccccda79327b27cc20a0cd58cadd95 Fixed LTR and RTL display of breadcrumbs in print view.
-* 9b1553b7b2e9b52b45b2877c8eeb152f06d73a76 Corrected href paths in Arabic WET theme examples.
-* 697ccd9b7e442363a1f8a41b489f5033a19cf37a Fixed RTL display of language links in WET theme.
-* 9c3e72ca303b44922e7d1c1fb7e3c34b815fb9a3 Set Grids 'width-' classes to auto in mobile view since not appropriate for mobile view.
-* 370214ef43109c5d38995c0a35a4732fc85ad23f Corrected width- selector.
-* 08db0cf058ab77bd452fe929e1cc1076b2272b58 Added smartphone and tablet SCSS include files for Grids. Also put WET theme working examples into two columns.
-* 1fd8710de3819745ad7207587f9607f0ef5962bc Put WET theme working examples into two columns.
-* 17b4f229998859522690d6523920aee6ba7cbd8f Standardized arabic working examples file names.
-* 947ab7c19e5c2b8f098c66ce3858911c4b6cf19e Fixed WET and Base working examples index pages.
-* c96b114497aa804947f88a5c8280513c58f3a12f Fixed validation errors in WET theme files.
-* b256c8dc8c805b75bac24d0000bdce6e01348d72 Removed tweak for correcting content area border in RTL display for GCWU theme as it wasn't cross-browser.
-* f415952ec690f0c8ffdb509aff63356985947306 [slideout] Don't use $.metadata.setType
-* 8814763a3eae25613a973f68f6181f5cc63ac040 Moved map configuration options to basmap configuration.
-* b7268b331149d410fe758120f8c1f35bdfe7ebde Add keyboard highlight support, border on focus for the map, keyboard navigation on focus on the map and start to implement bilingual config file
-* d7a739bb42d8fd8146d9b61b514aca36cc502be7 Added smartphone and tablet SCSS files to Grids
-* 25c006a7e3dd66d01ef306b32a225a129ab10a1a Fixed RTL mega menu clipping issues identified in #1383.
-* fa7e409c8feaadd1d0b7dd3d1ad2fc4aa8ef5bc9 Cleaned up theme working example index pages.
-* 83f53c6b140ec482d81d5a5471732eb044e8a726 $.metadata() fixes across plugins
-* 0d9fb0c3dd31ab36bd80ed1af5a131ba2fa481f6 Fixed map resize bug and minor formatting edits.
-* 535bee802a7d6c071f8e027fffac07c6730f6968 Deleted deprecated overlays.js file.
-* 1a943304ad2b2a95700359b1f9e24d30892e3b71 Code cleanup of Grids smartphone CSS and addition of increased specificity for float override and blockquotes.
-* e456764582d1c9c248a8e70052a21d68c9e69a92 Addition of increased specificity for float override and blockquotes in Grids mobile CSS.
-* 6610b0cb2cf93c047aab4e91f359bf3554cc9bb4 Addition of increased specificity for float override and blockquotes in Grids mobile CSS.
-* 79c8d33f38c2929d0ebf6b1ebb44599dfb4a9e39 Code cleanup for Grids mobile SCSS.
-* 36f90c39e289d65d42d01d2a58ea44e5b571f4ee Added Spanish working examples to the GCWU theme.
-* 9ffa81ec68a925b4bec1a65fc0c9948d8169265a Added multilingual content page examples to the GCWU theme.
-* 027d93acb8fdba4383e4c59a622108b469a03c1b Reversed order of languages in mobile view to better reflect the priority.
-* b04480e05845f70fd695c129ab22050751455edd Corrected i18n.csv file.
-* 931a83d9b116c831cb3adff080cf824969403679 i18n: Trim spaces
-* 799e80fefc1ccca07f9a6748b15a5fa47b64175a Fixed error with language looping in mobile view.
-* 08527a6f0196453e90ee8c7a8b8d673c9155e44f Fixed captialization of links in language popup of mobile view.
-* 2c445732f73d9368b5161af7e2e018ed14b2679c Add attributes to feature for HTML table and correct error when no overlay file specify
-* a5fb705490e5977c1c82cd20ccac1665187ad67f Cleanup: Remove CSS refrences in root HTML files
-* 68bcd597d8eeb27725ea2ecc87d2ed21e204b6ed Fixed selector for Grids blockquote float overrides.
-* bc83b4ba8525142d17cb2529615d02679cd40c9a Fixed display of language links in mobile view (#1405).
-* bfe54fd66e6087765ade35e4a2f19e779c3c91fb Fixed order of languages in GCWU theme RTL working examples. Removed most of gcnb and gcft links for non-en/fr languages.
-* 51847c32ac03ca15f257c325b3ef3ac882b6c232 Removed RTL border overrides to address issue #1400.
-* 93bd8322f18490d38c4d0411c9d9eed24aaa6485 Corrected link colour specificity for background-accent and similar classes to address issue #1316.
-* 0c35b664d79c4d30cf60b665920b393c5c2b583a Added i18n support for new Table column toggle feature added in jQuery Mobile 1.3.
-* 1e52bf5bf46aadc55de50132cd1bce9614077b09 Added no site menu and breadcrumb application examples to GCWU theme and removed secnav1 and secnav2 no searl/lang links examples.
-* db8a8615c142113c523c490abcb89f142a9c9972 Updated GCWU and GCWU intranet theme index pages with new categorization approach.
-* 4258957ef2bb620a1fcc8868cd0695ba601870fe Updated i18n file with new template placeholders/filler text.
-* 88c10b8486a1f3e409aa6e355abdbc94c4969f89 Fixed loading of site menu heading in mobile view menu.
-* 78ee56ea4ec0404c2a55d294300bf059c3627d4d Removed .wet-boew-tooltip CSS since it is part of a solution that was not ported over from WET v2.3 (and never will be).
-* 2d46c2ef6d51fd93d5b0228d89d1fb4c8c9f321b Changed height/min-height combo on gcwu-gcnb to a min-height on gcwu-gcnb and min-height on gcwu-gcnb-in to avoid a clipping issue with extra large text.
-* 6d19019dd62365766447b4b998d3d29079fe2040 Removed duplicated min-height for gcwu-gcnb.
-* 697665438a5ced068fda14cd13a7f5969b48983f Added nav-current support for .module-menu-section (#967).
-* 4f77912c7b0a4575bf3b69282e55c17b8d5532f3 Update Workstation
-* 8f8ac2f8e6acce5fddc04706762d476ac65e111e Solve Cannot read property 'selectedFeatures' of undefined for tabular layer when we zoom.
-* 120e7ef35a90f70eaf7b509ce3f5565caad5b8a0 Minor markup changes
-* 9b5b7edeb19853f3df78bc88d370879e8bdb6e85 before new markup
-* 1eeee4ae76f9961b0b1bcc85a66f142962dee49c Removed unnecessary equalheights dependency from menubar.js.
-* 81c5088507dcb4d46a3e1afeff7815b5b2bdcce0 Markup modification for table style
-* f8a39824d98e26e7bc4d6a4748f65e71d6096d9c Removed loading of equalheights.js for all non-IE browsers, except for Tabbed interface which still has a dependency.
-* c3ad7342580b2e98bd58d00fb44fe75f8439e5c6 Removed css override for legend checkboxes.
-* 87d3ae9e1a60d481a13fedda5f5c322c5f3cf9c4 Minor formatting edit.
-* d7f8c4d05d3614def724cb0361a55e2d8fa0bca1 Added missing event trigger when there are no dependencies to load.
-* 10deb2902ad4cd6dd2260d1a88e88f5c9c3662ab Minor markup changes and class additions for legend.
-* c206b9d246e4e08c1b3c8b5d1cc003896b53551f Convert code to functions
-* 61df4f2a8375e70805aedaf125071c7cc020e765 Minor markup changes and class edits for debug panels.
-* 616b9130eb126d21cfe587c7c949418a682115ec Added th for zoomTo column.
-* 38a263e395dc110d4451c3e35e94a4952e72b4ce Added tables plugin to demonstration inline table.
-* 976984482324b27b148196bea7f56f66a61381c0 Added configuration for tables plugin.
-* cdcf7d080493933c0bcbbd391efc917dd4a8846e Optimization of the zebra stripping for simple table and simple grouping table. Related to #1123
-* ba81616b5efbd5acbe2014d04e6ca0a35b2f6678 Replaced resize.js (Resize Events) with custom alternative (new code) integrated into pe-ap.js to resolve #974 and reduce the number of http transfers.
-* e3e138bd7469af61ad48a2ff14c55c627612af83 Fixed JSHint issues.
-* 7bd88722990415c0965cb55b01c0df6d8f125243 Removed resize dependency entries.
-* a13c98bc7c127d982c07bdf26b36e12cdc781309 Removed remaining resize dependency entries and reduced the number of  calls.
-* e06b4607e92ccba2d903cdcf41a8250ee02e50dd Reduced the number of jQuery object creations for html, document and window.
-* 81990e8afb1697bef785f7f4fa5c58416ee08c75 Fixed JSHint error.
-* 39aeea8cfe19c8c97a63dc845556402a126699d8 Fixed issue with use of setInterval in pe-ap.js.
-* 739aee61d2ca1b85af744063bdd95c7ae3511cf7 Included event object in custom resize event callback.
-* 04aa69f2e9a8092eeb5fec64333badb0dc86bf78 Removed outside events dependency from datalist polyfill since not needed.
-* c04cb0f0001df2eeae33a6a1bb401a728b162bb3 Optimized menubar.js hideallsubmenus function.
-* 2aadcf3c03395f871543950709adb89e55d2c089 Remove Share widget dependency on outside events.
-* 1a68c7e77947cdc57e544d4c371d0e5fa8ac4f4f Add th from geomap.js for zoom column in HTML table
-* f2a1a1db5b036f83225e4ffa7ec471fe9c9e1f4e Optimized share widget (removed unnecessary jQuery calls).
-* b401d13e6a1b63c852ec754de3464ff310515bd1 Optimized menubar.js a bit.
-* b44f8b943ad389e5693857246e1d17b50b947dea Removed outside events dependency from date picker.
-* a084c9f797f8bbc213bd7b456f2de90eeeb3c494 Corrected minor Share widget comment
-* 1d142eacebc1233e663ecbd7ffc6cc9af92ce469 updated code for column-count
-* 74c1bd26debd1bd1f84cb5298e0b817738a65d31 Add datatable functionalities in geomap.js. It is not finish yet.
-* d7ea59c7a18a2dc46fbdbe7e4fe4fbc2ff63e5d7 Column count CSS changed to match naming conventions
-* d2f549a53733c83c44bbbf2f84980e47cf0bb452 Added missing clear in tabbed interface working examples.
-* 1c3d87ec9d5b9322bc83c38f9f65e03a7a8085f6 Zebra - Simplifying and Optimization - Complex table and list. Related to #1123
-* 3d7c3c5d33830d4f876b5d77f705aacd364555ea Moved tablet view to a fluid grid. Moved generic mobile CSS to the Grids util mobile. More placeholders/extends for Grids responsive.
-* 57786d5d38111519a10bcfdf833de98a01920950 More placeholders/extends for Grids responsive.
-* 658a0b2cc5fbabd8024440793942a34cf37d2b0e Corrected padding in tablet view and moved mobile wb-main-in padding specification from theme CSS to Grids CSS.
-* 4d036570bab7d7f68f69b9bdaf6da138b4493cde Removed event handler nesting in multimedia.js to resolve #1428.
-* 1a47582bc8b8f93a8bedd1c963fe40df609e9ccb Corrected nesting issues in Grids.
-* 8cff588f4b39fb69d3fe8ed7eebc56040b1a9262 Corrected nesting issues in Grids.
-* a4cc03796d3a62d96582a76ec6c1b678f78dda66 Removed h1 left/right margins in tablet view.
-* 3dd19a67c890d455abb76388a9b38cfd5d6a77b8 Fixes #1404: Re-equalize heights when equalize plugin is active on #wb-main
-* 18804fdfbb003104567f4050b34462fca22cd165 Page break classes for print
-* 7d7c62c07e45c6504d8fb2b2c4e9fa0ce6854b8d Added language direction row to i18n.csv file.
-* 92adf0f5e42c0be345257ab2e7dfc5abbd172a08 Added margin-left to float-right span-* grid elements in tablet view.
-* 10ed0bc5110acbd6aca725f330029b4ee4643350 Changed print font to Times New Roman.
-* 8b4f5216924352948374fd9fcea71684dcd06926 Fixed bracing issue from print fix.
-* 9a28ba035efe9cdcd13db3256dce6eaa6c16fb20 Removed Optimal Content Example with details/summary in the table caption. Added side menu to Optimal Content Example Table Simplification page.
-* 0d89b83932222cdee0cfb23f88d1c803cd12d296 Split Web Accessibility Assessment Methodology CSS and JS out of pe-ap and included as custom CSS and JS referenced from the HTML since not reusable on any other type of page.
-* 00ea09cccd5b4acd73bd33eb746a011a6edebd25 Remove dangling wamethod sass references.
-* 66413f60e9c03867bc4e7545ff692a1e18a07016 Created custom scripts section at the end of the body of each HTML file and changed CustomsScriptsCSSStart/End comments to just CustomsCSSStart/End to reflect that scripts should only be at the end of the body.
-* 8dc3ab812ea727a4bdc42719d07af4775a1b8cfd Added line between template script section and custom script section.
-* bd31ea7d4fe4f98d809483067e167009ed1bb773 Fixed validation error with Table simplification HTML.
-* ad76219daa0f41fe30fc41b7795e2dc390de39c5 [datepicker] Reuse same calendar for all datepickers
-* 7cbd6e1981d2b6b28265cb0320586d26f4f5163e Cleanup: Extend/placeholder pagebrake SCSS
-* 0f758ae305c5243dd0e57f1bf5a1b1ed49eb3510 Cleanup: Extend/placeholder default-print SCSS
-* 44c96ce2ac6f62fed443f8f18d567299c4d2d408 CSSLint: Suppress some currenlty unfixable rules
-* 0e211d9b00ca487bff837e7f265da2283b38cb31 Cleanup: Change comment type for SCSS compat
-* 2fee84e32ddd7ea4aae9111758d1f0348daef4fa [datepicker] Fix 'selected date' indicator
-* 9ef51bd63a70a6a20d6ac185d880d7dde9e3b1ce Build: Bump jRuby version for security patch
-* 6c73c394083883373b5de53880b9759f166e3db4 Removed Tabbed interface dependency on equalheights.js as per issue #1431. Also corrected spacing in theme.js files.
-* 197fc926500045e642f2b6e0135649c9af43a9b6 Corrected spacing in theme.js files.
-* 53684c47e9e16eb918039668e98d2c2d07c1933c Added check for sessionStorage to make sure defined before using in Tabbed interface (for using IE locally where the sessionStorage polyfill can't work).
-* 8a93fa46043a603d90eb0118b291e1829865d8b4 Fixed RTL breadcrumb display.
-* bfc4e8b882a001b3dd76b482c52c26e0af359553 Add load config file from outside the domain. Add legend and tab class to wet-boew-geomap. Those item are now created dynamically
-* 783462b6e631edee31fa01397b8b748c6861e422 Mnor markup changes
-* f4a5d193443875e41dca554f287fd40aae17c33a Class changes to simplfy optional tabs and legend configuration
-* 44ee171a3f2a896973cb6cb919a47aebc87e5c40 Fixed path to megamenu content
-* feb8a5df70e3def7608b5d493169cd40bd72cd06 Fixes #1469 by stopping build if any step fails
-* 88af896a55fdb073dbde8eba1999257b5d8438c2 Fixes #1457: set hidden popups to hide right instead of left
-* 7aa0228afc5f27b43b09f09ec76ab8caab3a58bc Add wheel zoom on mao focus, debug message and zoom column header
-* cdb52b96b84d3585f2e15a4c4163c8cc76a57c8f new icons, add datatables on HTML
-* f36582fe76e5434c142f70ef873a984ea7a7ace7 Add data-geometry and data-type on tr element and remove the geometry we-invisible column
-* 588225b9a1b4a8d790a5bbbf723fea543dad3ed8 Added a space between the slide out tab's state and name strings (prevents words from sticking together).
-* d4806ca11ecad90b36dd17aaa3a384d354efc182 Fixed HTML validation errors.
-* dde77dda689ea5d15d3030f25df2b3be0d0c5bfd Zebra - Optimization - List  and complex table. Related to #1123
-* d3cb1657b966e694e27cdc5bcee8b974e616ae1b Fixed pseudo-focus mixin support for IE8.
-* 09429045d47f05d9c6b58600d1886472a23d3234 Printing: Prefix print page break classes
-* e970aa7c0abe718a1a860ea9fe59a0dfca797791 Fixed support for query strings in nav-current matching.
-* d3f38a4a5a1da2d13f6da8bb7b4778289aee9f27 Removed console references
-* 0ce0fefeb477e17526f494c30ae776c42dc75745 Added ISO 639-2/T codes to i18n in addition to the ISO 639-1 codes (to support requirements for dcterms.language).
-* f0208667342a18a16da2dead167f876490a9ef07 Change i18n code for ISO 639-2 lang codes to %lang-code-iso-639-2.
-* 7d353241070bcad25cdf14cf25dd5413b0a773cc Added an option to set the accessibility coding #722, Added the option auto generate id prefix and Added the possibility to paste the table element
-* 1333fd1fdba794b9cbefad514e315b11d482bc53 Markup changes and issues #1487 & #1488 addressed.
-* d66b55effe4fd0b748b049b82fb72d87c7de85c0 Minor markup changes
-* 1073aa87a3547eb3a54c1eb387eb23f077d59cbe Minor markup changes.
-* ac2477715b26f1a0f2b3f68db4009ea1891b91bc Fixed legend float and map width issues.
-* 08b69a151009e276ed3177dca31474d1eadfdf44 Minor markup changes.
-* b2cc257bbade10f5c7a75ffde000d7e0350ef7c6 Aligned WET theme with SVG approach of GCwU theme. Cleaned up SVG logo loading and fallback.
-* 74a18a946948129821011ea7e66cb15d228d26f2 Fixed SVG loading in IE7/8 (#1314).
-* 43d630222013f29fa4eb422c6d941819c70f246b Script optimization and clean up.
-* e94ccf6de16e1ab2bf66481894a7c57cb17aa87a Before merge with latest
-* cd05f2bd586aac2f89ee054f7370f6d0e2f95e0e Commit bug
-* dfa316499e7133f972a7298411ffabc0ac2bfecb [calendar] Replace .attr('value') with .val()
-* 26c5c5447b6d2a2e35dcad4d014917b1bb8fbe58 Added plugin refresh method and optimized.
-* 04a6b8a636ed339eb7c7ada1dadd2fb345748e12 Added missing spaces to i18n file for form validation error message summaries.
-* 4b19810e1620b2b8425e365b8dbf1eb8313fd56e Removed commented out code from Base theme JS.
-* fa1d4862a10a6d7b30e733668e8b89eb83946b3f Charts: Added back the parsedirection support #1519; Added a working example that use the option parsedirection; Fixed wrong label offset for bar chart with one set of data;
-* ca919e322deff54209fa17924df76e887033354b jshint charts.js
-* 32adfabfce84dccc4bd81a5d3938dc7f69138d64 Table in mobile mode
-* 855c240e88ee1f7f0c83f1147012fbd433c41907 Removed point radius restriction on selected feature
-* d6e45b89340a0c576dde2ed0a541f10686bb9786 Fixed SVG logo issues and some CSS issues with GCWU splash and server message pages.
-* ed5bd059c014ed5a8a40eace21bba8f31050d018 Updated to hoverIntent r7
-* 2e6e2e8f2f050ab08c822d50297583f5f7ecf0fb Add tabs and datatable for mobile. Launch tables/tabbedinterface plugin in onFeatureAdded.
-* 9cf60335e98118d2940e0f59780a30ab3777ae28 Latest release from source: Reduced header comment for minified file
-* 75bde48f5c88703c865d5b341721a57a4c69e587 Button: is now red for .button-none when focused
-* 7c359a6c05b5a7d9e82e9d484b661cdbced71139 Fixed French characters in the terms and conditions comment of _button.scss.
-* 16d1c35c9becaef8f3d1d7bde6d71f982a676181 Forms: attention classes colour now use $red
-* 43e6ced63ef279ab57bd2008022384af0d7e7242 Repair tabs and data tables for mobile.
-* 0791b7858b48b9ed581736b735aacb0c29490705 Removed dependency on metadata plugin for all but formvalid.js. Corrected a few typos in session timeout i18n strings.
-* 9aa0833fa0235d42368a9cb0640add5654eed2f8 Fixed JSHint issues in tabbedinterface.js
-* 847d28b1f9c4542a563291a195fabcc342b80f87 Labels Charts working example (uniformtick and labelposition options)
-* 0824e56cbec820b69ebd27febb24c8363d1eeb0b Set default table background colour to white in Grids SCSS. Prevents outer visual properties from appearing behind cells in extremely wide tables.
-* e6d2b717ea8556c3ae1ea0ee89ddbe155ec6fb06 Upgraded PE getData function to use JSON parsing where data- includes JSON and a fallback where malformed (for backwards compatibility with metadata.js). Also updated working examples to use JSON strings.
-* f9eabd4809da9a00d59b193ee4d5121ce0de6d76 Corrected working examples.
-* ac54f0d743fd8f256513bb182772acf9299b4974 Fixed JS error from use of now private $.colorbox.launch().
-* e64b9ed92e4c9e09a792ca2d0dbec817c9f609de Updated to ColorBox 1.4.4.
-* cc8b81c27b92dc1b2caded92d5503f151393497f Added tabindex='-1' to objects for SVG logos to prevent them from getting keyboard focus.
-* 98a0762a0e2ab1ff4b95ba477d967d124b41d7dd Correct JSHint errors
-* b71aa262f9aaafbb56ab98f7b1a56b1061db8a39 Fixed JSHint issues. Moved all but debug strings over to i18n approach (added Spanish translations). Cleaned up several jQuery 1.9 compatibility issues. Optimized the code a bit (mainly caching object calls).
-* 034e20aecd70c00e68b07a9da4b9804bac057913 Fixed a few bugs left over from merging.
-* 2395e405013ab210ffe3fa281986ac44bc50c233 Geomap: Remove console debugging call
-* 484ce55887ea47b9b90f2b5cb9ee04174a84c86b Fixed encoding of i18n.csv.
-* 289de29ced5a77decffa98d1ef4ad3f3e1221de6 Minor code fixes.
-* dda07af1e9b751bbbbec2b006a1003ef0d73f3cb Minor JS fixes.
-* 87a09f447b05a23d6fb544c6b61a9bd5dbb46908 Fixed display of WET theme SVG logos for RTL. Fixed display of SVG logos in GCWU intranet mobile view. Implemented extends/placeholders for multiple SCSS files.
-* 378ebc08f63e3d0a591dd643d535006ee895f07d Fix to GCWU intranet SVG icons in mobile view. More extends/placeholders in SCSS. Changed pe. to _pe. where feasible.
-* a3105219107e7d6da2609bd6378df099093d077e Converted data-wet-boew values to proper JSON.
-* 04681f9e02858569c1146ada6e2d20f0e556f932 Corrected headings in HTML markup.
-* 49ea7b9fc092ae4eb9ee1e542a5949c33d83cf73 Minor code optimizations and used colour shorthand.
-* 690d922675b69126e9657598b7a1cd6933f197be Changed window.OpenLayers and window.Proj4js to OpenLayers and Proj4js. Changed pe. to _pe.
-* 02a36c58b1d4733f5cc6ce322d849b61803f084f Changed window.Proj4js to Proj4js.
-* 6fc55c7402f3bbb7bfc013bced841964ad0e9360 Regenerated FIP PNG for better quality
-* ef7cf4c9fa501a57b92306f14ad86666dd5bc54f Cleaned up SCSS.
-* 290ced9e65a6d5fb1897b8bd96520836b770595f Removed test HTML.
-* 657e1a618cb184683fa3bb8e98018f3878729ce2 Removed double space
-* 7b304267db08402f71531ff3f8fa158565a51a3a Clear the demos and dist folders in *-dist to avoid residual files
-* 1307298fdc30d00aeee0517c94aa436ec799e55e Use git rm instead of rm to remove residual files
-* 66edb1cf1587637b68040c73b1380b389ab4a9e5 Fixed grids margin issue in desktop view.
-* ffb41cbe7b54c55347b685e2a35216617fc42b8b Cleanup of some of the minor issues arising from #1551.
-* ff3c257bcc6eb1e580ca10cca35ecee2fec7cc78 Archive: Remove background placeholder
-* 55d88908d56b4b012bd99d18b70c13c2bac41d5b Validated zebra for IE by simulation. JSLint files, applied fixes e6d2b717ea8556c3ae1ea0ee89ddbe155ec6fb06 and ba81616b5efbd5acbe2014d04e6ca0a35b2f6678 , Related to #1123
-* 0b348253f4dcd3244de31704d4be5b74009c1891 Adapted and applied fix 378ebc08f63e3d0a591dd643d535006ee895f07d about extends/placeholders in SCSS. Related to #1123
-* 7e1743fabfee5f5f2172314d1f51aa508f5697da Moved Geomap exec function to the top. Merged wet_boew_geomap generated by config file into opts so don't have to refer directly to wet_boew_geomap any more. Separated debug into a separate dependency that is only loaded when the debug class is applied.
-* a13a5896f420848463f59047c0583aa918a4e517 Removed trailing space.
-* 2f4f1857f8baa2ff19f1e3fb5553db6e63ffc38f Removed trailing spaces and extra tabs.
-* 8df87bdf7156bb09bd3f725352dac151bfe77476 Removed commented out debug block from Geomap HTML files.
-* 840075cc1e8faf0777cef57cd3369fea5d33567c Aligned ARIA attributes with jQuery UI Tabs
-* 1c106b69004b44618f9549404005270909946c96 Updates to Design guide documentation
-* a843732b1c2368ff924236e7342f81f82397d656 Removed space from the language direction id
-* 9a37d991f12e4ba4f40bed6d932188c3f92817f2 Fixed HTML validation errors. Fixed WCAG issues with KML file.
-* cc9ab71c53003ea1662aa6f278f819e3fbc585af Restricted mobile css to mobile view, fixed legend overlap in Chrome
-* 473ac841702bf09f5bc4eda84d835c990f5576bb Fixed missing alt attributes with overrides. Need to fix in OpenLayers directly in the future (left TODO comments).
-* f2def58617644fdf3f45a084f15e8587bf2f3c34 Removed unused evt variable.
-* e0eca87f98f43e8af348664a1a8ad92bc4e74582 Added files missing from pull request.
-* 650d21af1c3336d8d42d6366e28315d8b8ee0244 Fixed issue in logo image switching in IE7.
-* ed1ea6693cb146d09268fb97917f95a2c84d40ed Enhanced legend checkboxes in mobile view with jQuery Mobile.
-* 01cc521ad23b5de35d6366262c12b0757fe047ed Fixed visual display in mobile view.
-* b3a609d4937e0c1607df54fe18aa64be1c5c6d03 Fixes replacement of SVG images in IE7
-* 31e501c788361304c816e41df4fb33ffd1956df8 Use base64 for pan zoom bar image. Added a transparent png to use to load button (need an image). Slider is still an mage because the call is in openlayers.js.
-* 961090603887f9e97f8de6afccfb6abb538b3657 Prevented overriding of .width-100 in mobile view.
-* 2862a13eb2f95c990fbd547e021bb58de5a68e09 Use of the latest markup change on zebra working example
-* 8a608c201648c1092fa309f8c82ffd718ae67ead Fixed loading of data tables in mobile view.
-* e14ac0c171607ab6983e21275f90ca77bd1f680a Added working example (Chart and  Zebra) to the index pages
-* bfc854eb5ca0e7a39b123187b46273823209b07f Fixed display in tablet view and removed unnecessary code.
-* 35b11c47cce627bc70e7c8c4e51cc8e39f4cc891 Added missing event handlers for fixing missing alt attributes on tile images.
-* 3ca7d85178c5c20753a711e40713b4ae16224782 Zebra Stripping - Try to fix IE issue
-* 4b73be5f7468428db683ea6f305964f527f5c122 Changes related to issue 1539
-* 601a8dc05816115f6df735a304db3e46012415a2 more text edits to design guide
-* d40b8f729de13965c96e17ac1dccdb8bf38b0405 Implemented more efficient way of fixing layout issues for data tables.
-* 475659020004b27fa93ca05898c19d774c87549b Improved keyboard outline for map buttons. Cleaned up config files.
-* d1334c300bc975cec22cb74b1ac25c600884f839 Cleaned up config files.
-* 48e41cfd6cd598ea41b17b5ae75a0e9ea73007cd Added missing semi-colon.
-* bc503f360b2905a1226e55b43f2d1257631c0515 Fixed zoom to buttons. Now display correctly and shift focus to the map.
-* a5e0f1905a7c66cc519ead7bc6af1b8a71a59b03 Moved a = layer.attributes out of the loop and made more meaningful.
-* fa271fdb70127bdc05d8ad8276868384018388e6 Changed overlay handling so failed layer retrieval doesn't prevent anything else from displaying.
-* 12dff6fc40325002962fccbea2b455667a59a740 Removed console reference.
-* 187eb646750500935306feb15da4ed51109c95c4 Fixed applying of alt text to controls.
-* 3049c2083e51359b4e21b70c54fefcd82b1a0fb9 Fixed GCWU Intranet theme :hover, :visited and :active link colour.
-* f2387c39a07523893b80025c10a3a14a77a358a8 Removed ! from geomap.js comment and cached row.
-* 8693e0522953e527c6f73c0edaade2b5d8406276 Explicit check for elements from getElementsByTagName
-* 174731606b8849da36bf6823d30b03c46444072d Fixed recursion error for vclick and touchstart events
-* 9f2704f89e408e7e496ba3b3f0876db32ddfe162 Binding vclick/touchstart events to lightbox links only
-* a647cba32062ceebea4a30b6b7fc96c2229b64f3 minor edit to intranet theme documentation
-* bffd65676d3d64b5caefa47fdacf3330ff9c4f68 Resolve issues raise by 1539
-* f1328a11b76defb9a276488defc824b7dd7fae7f Remove blank href need. Put event on tr.
-* 90188a834cb25de9cfddb76f1de4563b35e2c36b Add French basemap service.
-* 05cc36b95ceab0a97762c39037b2bf09ce20ebdc Resolve Base 64 images issues
-* b049545c18c93299a35470d8315d27f972421af8 Changed _pe reference to pe in datalist.js to resolve JavaScript error.
-* e55b2e8679ccf5ea22cd080cafc7df9d1d8d7c9d Remove unused variables
-* c41b7a1597fa16e05790e2932d227fa68768352e Fixed metadata languages in theme-gcwu-fegc and theme-wet-boew
-* 497c3f90d540dfb38b7fe17e4ba72f86499d60b8 Fixed bad character
-* b68c507abefdb87bcdc601b54e7a571295ea912b Fixed numerous display issues related to the SVG logos in the GC Web Usability theme and the GC Intranet theme.
-* d6a94770f89925cb584183f12b22fe94dc3b62bf Removed dead code in theme.js.
-* ba5fd20d5e965f4e20528c990c84684d22489cc6 Fixed WET theme SVG logo display issues. Fixed display of FIP images in IE7/8 in Splash pages of GC Web Usability theme and GC Intranet theme.
-* 911493d865a05a911265b71e9f0971cea7a63c79 Corrections to JS-based SVG loading logic for GC Intranet and WET themes.
-* 1b79dae1db030a5ba32b8238b0307fe38c3fe6c0 Added i18n strings needed for #987.
-* c18c18cd6745e9694e9f86a06a99a0491606635a Fixed display issues when printing RTL pages that are in mobile view.
-* 4b1b42117f7e89c0df56fbe2a2a22b9b82546b37 Fixed potential RTL issues in Lightbox because of use of text-indent: -9999px.
-* e11433df4313ab286ed593983511c580c487e776 Mobile view fix for ul.button-group.
-* 67601f9f787e06cbd739272e8eb5feb92d7d9ca6 Disabled Geomap KML example because it is causing a JavaScript error that prevents other overlays from loading.
-* 2a5fbc78353de33cbe884c3ee7fd14b5eabe0c88 Fix getElementByNameTag error
-* 443fc08f7e1f7055934d3a3a166e76afbd60ee5f Add a test to see what type of object is read
-* f901da6995099b88844010c9f8ae73ac1bee63ec Changed the order of the post build tasks
-* 77b45044a495a8ae67d0faaf1a42c47dd9644f29 Fixes #1598: added IE9 targeted fixes to .tabs-style-2/3
-* dcea07a563f72f20df6cf7c3dd934b028ccd6fe0 Zebra SCSS - Removed extends instructions, that fixed small bug in Firefox and half of bug in IE.
-* ef76bdf28990fd774dab3f5415672190251db40e [event-calendar] Fix hover contrast issue
-* 1a24ed9620233727dd41fe9c97bd4ede68c72b91 Re-added missing Transparency section into French 3 column CLF2 page template.
-* 3f4484756ce71f8c64942c4ba8f83c0af3cc4fff Added soft hyphen to Transparency headings in 3 column CLF2 page templates. Prevents heading from overflowing at 200% text zooming.
-* d9a143b493e854fbcbd4917d10f6ce20d4e12c92 Updated to jQuery Validation 1.11.1.
-* 508742a76331b67a9458b1d70797302ad094dfaf Fixed jQuery Validation 1.11.1 compatibility issues. Added bridge for supporting the old class={validate:{}} method.
-* a6b050d2e072acd667fc4be0a39df9c0c15cd811 Updated form validation working exampes to the new data-rule-* approach.
-* 86ac2e9ad27365081198a551467ab043adc19d2e Updated jQuery Validation localization files.
-* 26a6d0e38be083402cdba18bda2a23be4d06e1ee Updated jQuery Validation localization files.
-* b3dddec960f441fc4d02bc96867767edd61e76e6 Added aria-live region to report any changes in inline error messages.
-* a2add2ed4d5b28a16402e277068517aefded3ceb Added missing semi-colon.
-* 504abf34200230204b0454fa66372463183be652 Fixed JSHint issue,
-* a57139f62a098f2f8d62615f638eb6cefece1d11 Fixed various links that were broken, mislabeled, and/or pointed to wrong destinations.
-* 98956a323259cd3f331f9ac0c9d7d8600ccd62aa Build: Include test folder in dist branches
-* ff60c578e69aa4473853f6108d707557ba8e6ebf Fixed various broken links.
-* 3cf92ef05df45413c19bc967d531f4fb8e7b332c Renamed French/English versions of cont-nositemenu-*.html to cont-nositemenubc-*.html for consistency (and to resolve broken links to them).
-* 3ade60b91075d71214072ebf461159a5064aae36 Reversed order of plugin and polyfill loading to better deal with nested plugin and polyfill calls.
-* 15fa1331a7332040229a2ca7fcaeaf7faa0ff3ca Reversed order change for one of the polyfill calls to avoid undoing an early reverse ordering.
-* 3e92ddcad02c751b0b6506c6c7d975b608823391 Corrected an incorrect variable being used for an array index of the manual polyfill init.
-* 243e11e04a0550d2d4ec3d88dde9d4e0516e4382 Eliminated the need for separate wb_load calls for data tables and tabbed interface since wb_load now deals much better with nested calls.
-* d09ccef08695ebc82245bfd884788e6bcaaf1720 Added .tablet-show, .tablet-hide, .smartphone-show and .smartphone-hide classes.
-* e2c8f9876cdb577d5ccd85eb5531a11457fc2972 Manually merged in #1619, correcting the issues.
-* 31b22b6cbb8d245a3df6c84736113cf42a3ee57e Re-enabled Geomap KML examples.
-* 698a75f196d98cd3774502fb15a4819de540ea5e Corrected ordering of Geomap KML fixes.
-* e251d8f6089edd1092569eef586cef76265f19ff Form Validation: Basic radio/checkbox demo
-* 2d7086cf7cfc066063d77d5f26a8879a8e14325d Removed encoded comma for template string
-* 004f0f8e030cb6c44e90c39c8d919bcdc5276e49 [datepicker] Move calendar after input field
-* 7288531df81017d16f9831dbdfa5356c1c0826c7 Removed more encoded commas from the i18n file
-* 2aca6b474515dc17171f558330b2597bc5a8bfc2 Fixed up discrepencies in RTL base theme examples.
-* 08f027ea8db991cc55abcdf4d32cc09b6592bee9 Cleaned up pull request.
-* 6b5c8541ffc4d38cb3b513aaaf947c6e8d1b6c51 Cleaned up pull request.
-* f212b5f341a699bd856a9a6e57ad15618a2aeedd Fixed legend wrapping as per #1641.
-* f1e3515d594c0d15a843840e407fd1a4b2c64b14 Fixed legend wrapping as per #1641.
-* 85ebca6cdcafc0a4461817464f87f32b178a912c Changed menu-ara.txt to menu-ar.txt to align with other i18n examples.
-* 92f8955290b967727a25e9de0a0a54d600f22a73 Changed file name of menu-ara.txt to menu-ar.txt.
-* b690d38d73a1eb0d6b3e7b0bcf4587ddad642a2f Zebra - IE Styling issue fixed
-* 4a91744a0559b34d15f4a3dbf5cbd6ba8ecfb49e Fixed example site title in i18n.csv.
-* f5d79a9c1e7c0036f940c4df05099b640e96b223 Fixes #1653: prevents both click and vclick from firing
-* 8fed28ea20a1e52affa71c0029fb61922b278e19 Moved e.stopPropagation to top of event handler
-* b1098f617c3d85010b9f9c201c3a1d6db4c6347b Updated the HTML files to the latest v3.1 markup
-* a9cc771a7cf10ae72db1b4f9a700997c8ad89304 Fixes #1062: end of tab panel message for screen readers
-* 2ef17918e99be70a887b7ddcfc4e8c97cd378473 Fixed form validation tab demo and added to french working example
-* ce99c5fb1c5e6f0d89adc427e78997ef0cf89c79 Fixes display size of svg FIP and Wordmark in Safari on Windows
-* d671b2c84a837150702ef7362afd11ab6fcaf4c5 Changed end of tab panel notice so the link and the remainder of the text is excluded when the tab list is after the tab panel. Also made the end of tab panel link visible on focus. Tweaked wording in notice so uses tab panel instead of section, tab list instead of list of links and removed reference to viewing.
-* c1e5a775b467375f351310dd897730429b84d065 Charts - Added support for specifying top and bottom value, Added new ticks parameter, Added support for graph container styling
-* 8cb1ea834cf189466e379b21f7b00bc92acd4a99 Fixes width of legend underline in IE9
-* 58cfb8e89652ad07886d81d4e2e58e97d86d1585 Added working examples for form validation of checkbox and radio button groups.
-* fa122f88c88ff535d41e70838059b342bbbfcf79 Added working examples for form validation of checkbox and radio button groups.
-* 68c8e511079259e783b32159d0184ab4ae7f2456 Fixed character encoding issue with i18n CSV file.
-* 2a584b2709c44eaa4d26d9bd821bdcfb1dc2be60 Removed unused jQuery argument
-* 77176fdc9e65fcf91adacab82ca3ad388a73fa5c Remove classList
-* bd09568913b85516d1ecffabaf683bba5dbfa2ec If IE, use activeXObject instead of DOMParser
-* be947ba0bd29f22ea35bbebaf9ff72d960286943 Removed overflow:hidden from checkbox and input
-* f971f9d2606fc476ec7927dff7ec4b805bcc8855 Use png images instead of base64 because we need to provide an image to OpenLayer to avoid Javascript error
-* 9cb20148b7b1d711f113063dff288c295f4f0792 Remove unused Geomap images
-* f2077a9c82479b7ea36daacfa322d23a7f59da18 Fixed spanish strings in english column
-* 0183a0c468ff269ebcf558c73cb2947becfbc659 Added rel="external" icon
-* 2479e6b4ab955271878b88977d7652bc9e6ea9dd Making sure rel="external" icon doesn't bleed into share widget
-* c8b8c61098658f248b8a8fa556534629c33a8bd2 Icon sprite updated
-* 34b47930764d4b26ff97adecdac4c1b12505f297 Added missing i18n strings for GCWU intranet theme. Fixed a couple of mistranslations.
-* 2e22770e71778c6f3fc7b4c425bb6a12cbf1af72 Fixed conflict residual content from i18n.csv
-* a8d8ddf3b9dc039848bc880524d9819e82887fd9 Fixed i18n.csv file.
-* 4ebec1bbb1a608d0e8a9baa419995b64bc712045 Make sure external icon doesn't appear in header, footer or left menu
-* ed0da278f7a87214c62b1dd4aa9be98b9d6d01b8 Added 'Custom link' to i18n.csv.
-* 4cfe16ebc66811062265bd89dec58c7da1d3eccd Capitalized Intranet in the GCWU Intranet theme i18n string.
-* 73bc03648449ac72dd84ec3e85542204c45434be Removed %show-image and %hide-image from i18n since no longer needed.
-* 633487b22ed85be389b08281106a8541c0d1d21d Zebra - CSS Optimization as discussed #1656
-* b4b054604a650c9f408f368c229fbfd22d39e957 Zebra - Applied js fixes proposed by @nschonni, see #1656
-* 0f762fe6c56293e6932116428493ce887590b103 WET theme: Replace PNG with gradient
-* 7b1ecb50f9b2aa254b357aceb406e2d0523c5da7 WET theme: Remove unreferenced search images
-* c40a878d65939a9ba1a4e451e02b768a961ca31d Base theme: Replace gradient images with CSS
-* 6779121c20cc59b387ee065117fedafa76426cf3 Fixed SVG images not displaying in IE10 (#1679).
-* 8e1e980fa463793ab260305d902a1b220939b88c Smoothed out loading of SVG images in IE10.
-* a417376d72c3c94f36c54e80f447c781caa3e116 Custom Pie Chart  - custom labeling and added a few options available from flot
-* 734857dccc790a8aa46d816ba14819057fb65fd0 Fixed broken links.
-* 71fff5a6cd296e048b6cc1dbeba51cbec4c10923 Sign in/out CSS code
-* 4d4a83b3ddee57eb951e801dac08dd31acd1457d HTML working examples for sign in/out
-* c95c75cd324c60f84de56ae2cb515563e6ccfa7e Changed #embedded and #toc example links into placeholder ones (#).
-* 3b642b51ed33619c1282edb5df455a74af1675d1 Re-added an accidentally-changed #toc link.
-* 2ab5ba1b9df9d7193ee2e5106ec3e56bc860c812 Added overlay timeout to Geomap to allow plugins to continue loading when one or more data sources fail.
-* aa161f872c23f8bb74aedfdcb7b74653f3175691 Added i18n strings for terms for sign in/sign out.
-* bdecfd41319625a9b6f8595b4f25b9b3f864afe4 Extended Sign In/Sign Out to mobile view. Added Spanish examples. Added GC Web Usability Intranet theme examples.
-* e53373d8c3461a06756d35c6ed2a7e9122655c23 Added Sign In/Sign Out examples to the WET and Base themes.
-* d924c8f26f9ae28067d1df38ce971612fe3f9bfa Put tabIndex on div instead of img
-* c4e7efefa6543f4406a700001f55c5c395aa7f34 Added space after :
-* 113af2e60de1e50c31abd705bf9fc12dee68d9f6 Extended keyboard support for Geomap to where focus is within the map container and not just when focus is on the container itself.
-* 3c6fd78889639544f53c168c5d542c2b743906e8 Enabled/disabled keyboard and mouse support for mouseenter or focusin and mouseleave or focusout. Ensures that both are active at the same time versus being input dependent.
-* e0a3dcaf78b6b06298d71483d24e2ea68363abc1 Fixed focus outline of div elements to improve appearance of change in #1690.
-* c25ffb69fe7c6fc9f4b72f4e1c2f1a10d15f2d1e Clean _geomap.scss
-* 44e4d2c6d62a3932dc8c5a6365df5f65e429e89c Add a static mode with no controls
-* 58559e8e4ff93c96c87ae63a66c84eeb21e7a832 Remove KeyboardActive (unused variable)
-* 24f002e1b84c1d59b6584de1a073d98845c253a7 Corrected tabbed interface bugs that prevented links nested in the tab panel from working.
-* 5dbaf232a6c8a663f9bdc3ad85331ab85d3af6f0 Added role='toolbar' the map button container and role='button' and aria-label to the map buttons.
-* cbb198589d285c2b9245dd01a2f01eb6ceb5b479 Added 10px bottom margin to create horiztonal gutter
-* f766ab314cab5a7b3adb4163139339d8e7a3c716 Updated content in Arabic versions of Grids Buttons and Modules pages.
-* 2d3de3219c79a750780ef13e18587cd114128a33 Changed certain example #toc links to placeholder (#) ones in Design components page.
-* 93032d142b47cd786e3e3cffc2fd4ef00c532425 Corrected keyboard message strings for Geomap. Added i18n translations for some of the Geomap components.
-* 227e7b193ab14336b6cda8e5219f27b8ebc50fc5 Added title, aria-label and alt for zoom slider in Geomap.
-* 1ef67ed72ed9810a8361d21f3ed9114b85edad70 Removed div from olControlPanZoomBar selector.
-* 6f81b34cb227b66702193e5379a6d59f32ab4e80 Made i18n changes requested in #987.
-* 91f3494661fd48213068ede08422b7869bc8ffb1 Multiple fixes to the Grid System for tablet view.
-* bf414cfa8cefd3ffd996ceb504a6ac68ce8850a3 Call function with merge of 2 booleans
-* b4322d220df57edbead3e1678e0a135a1ed618ef Modified French keyboard user message and put in expandable/collapsible content
-* c09239406270f7aebb1b0fcb9137259ec4aea0aa Remove need of select class on td (remove debug message as well)
-* 29c37ebe2bed463e72facf1485cad3c6e457d63a Add checkbox to select feature on map. Remove mouseover, focus and blur event.
-* 893bd360741da781bb01633a0f5028b47226c743 Modification for PR modified i18n geomap
-* d72217bfded52fcc91b30857cf9f4548778155f0 Add Spanish column title
-* 0769a766e6b5a814f71525b886807feae277f5f5 Add label element for input
-* f1486a679da2724e275960fda43350287958aae4 Chart - jslint and tested the working example in IE and Firefox
-* 025d60927587749138327151e45ee0ac40b60b9d Zebra - SCSS use placeholder/extend - tested and work on IE8 and firefox
-* 7248b020d14c254bddc7973086668490c7a52fa7 Chart - Added space between + signs And removed commented out code
-* 71631cb99cc05e4bc8c3b352de0d059da9f5db30 Chart - fixed space before closing curly brace
-* 4ad71c575fbcead3f6f5bea52e43869864e6b787 Fixed broken link in WET theme's Arabic Sign Out page.
-* 3e9c70bbeb65bc4979c2b6ea904edd18fc70fa5c Fixed broken link in WET theme's Arabic Sign In page.
-* 8079934a4834a28e47ef4151f257fbe2c391193d Added the additional fixes to tablet view recommended in #1529.
-* 7b868425b28c5ac00d3ad16ae8f6b9137985608f Fixed validation error in design guide.
-* d6caaa0764bf4e4fdd7b3970a6b2df6dcd78a4f3 tabbedinterface: fixes tabs-style-6 and added padding to hidden button
-* 4ac9cd24c773e0993147096146f005a491305ab5 Zebra - Fixes as discussed in the diff with @nschonni
-* 6af2ebf386e2f6e5f83b157cd241891423a9404e Removed div:not added for #1529 because of unintended side-effects.
-* 579d2ab0b67e119b7306284f52b00a7da77168f4 GCWU: Change menu images to gradients
-* 0520af654e4cf4e67af2d16d89e7360c4418d2b1 Fixed double nav-current issue in #1722.
-* 0ed35905df180e7ca13fa9150b7379458c7b46c4 Removed duplicate code for nav-current fix.
-* 315c14484d94c0567813fdbea94f15daf4afd5c4 Extended fix for #1722 to Base and WET themes.
-* 94b6af2f9b21024a5365b765c1119274d5b70721 GCWU: Change search button image to gradients
-* 48043ba07065138c1677dc0efe24582263bae808 Charts - Fixes as discussed in the diff with @nschonni
-* 63778c753d9ba42e93d0858f645f8fcef67e4a3b GCWU: Change splash page buttons to gradients
-* 49652930a75d091440a46e7f1fe283ac791ce772 Fixed Multimedia Player display issues in #1160.
-* 0a50e685d25c06f4656674a1cdaa08b73f1d2cc3 GCWU: Remove unused icons from Intranet theme
-* 67411e0922565b3ea73b3e2be27623b95c633c77 Fixed display of v3.1 multimedia player in IE7.
-* 8d70d063506aa17aef568f4aa8c7a692b338783d Fixed top margin for multimedia player controls in IE8/9.
-* 402d4c2120786c543fc87622958fcdf74248a571 Fixed remaining 404 errors identified in #1635.
-* 2dacb1477d8aa30f7c1486bf87f45a23fdc987cf Added item number to Lightbox alt text.
-* 75d3671378a3a44f005a356793195df20cc73d6a Content updates to design guide
-* a408ab2461d15dafd39df1d3fb902e2d5189b75c GCWU: Add back menu background image for IE8
-* b3d94c8e4b4fe08dddf09b52e0d641a8ce92b972 minor CSS edit to design guide
-* ec6a2a27d9d2148debd14fe55734bd0318ceb260 Formatting changes to SCSS files re: external icon
-* 5217a887f9c079a50b62ee5f645f0cba48d663dd spacing issues fixed in scss file
-* 2ce805b3d391fc0534bf938de6fdd698886e7770 Moved the generation of working examples before the fetch to ensure a clen branch
-* efe6c0b367a08cd3ccd1755aab28a09bf259f409 Diverted the build output to the wet-boew-dist repo
-* d5c271e0ccded0cace9781e72b02d7fde306b325 Added missing div clear to grids working examples.
-* 4bdfd46d7f2f1b72666a4aaae2ba32d9e0b02bfe Fixed wrapping issue identified in #1703 for module-spotlight.
-* 7ab903e55c5ad17d576523548bcfe7799501351a Corrected fix for #1703.
-* d09bb32811bc2276776e32ed63404a9bd66befdd Only fetch when creating the dist output
-* ee606c37936b0efab6ef93338c7be9474b9014d7 Aligned with upcoming GC policy requirement update by replacing desktop, tablet and smartphone views with large screen, medium screen and small screen. Updated JS and SCSS files accordingly.
-* 8909d051746017e09bb849f243985c7e9127cc16 Changed background-repeat to repeat-x for module-billboard to prevent background colour from bleeding in at larger widths.
-* bbdf5216c3eb8919ddaabc997e7d6dd434c03ffc Added requested i18n strings from #987.
-* 6cc991e00b1065c8e8361d117ee64252477cc1e5 Moved maven stuff under the build folder
-* 1212f7d08696b6bdf63ddc48c4d96d7257d7cd72 New scripts, instructions, and some changes to the Maven POM files to make them more flexible.  Also added the two new themes, base and wet
-* b3aab1d3a73ca6ddf20e67d6100aad6ca7ce7235 Streamlined a few things, added setVersion.cmd helper script
-* d2f91e6bcb1b053648b4bb2d8e302e18cc2529f5 Pre 3.0.6 cleanup.  Removed empty directories, .gitignores. Changed maven scripts and config to pull in license files from dist, and changed the README so it just points to the wiki
-* d698b2c53d2c60aa43f38d3836ffbfc85cdb612e Pre 3.0.6 cleanup.  Removed empty directories, .gitignores
-* 8121fa23887d55d085ccca3ab3bcd0b72ce32110 Updated artifact version to SNAPSHOT, cleaned up some things that aren't presently used.
-* 84fda41d5a09ced44abd3d4b04eba487cc8648e1 Updated artifact version to SNAPSHOT, cleaned up some things that aren't presently used.
-* 255c8c95963f42e8864fe86b2fe412fa0aa9170b Fix the character encoding
-* b13f28c930105816c6b56f9752d9e6d4b131d3e0 EditorConfig: Add common settings for IDEs
-* d3039aa99664d2dd63db8150e0cacca6f7212a0f Fixed nav-current-nocss issue with menu bar identified in #1740.
-* c4d77f3ded0f7f4d3d0617ac2726e207554e9dbe Fixed module-billboard images and related guide references.
-* eee112b3d7951405cb179e5688bfce1ad6c0d40f Minor fixes the HTML in grid-base-eng.html (and -ara.html).
-* f659bee16f2231204bc017e870e696ef2ce8ef12 Minor fixes the HTML in grid-base-eng.html.
-* 7c7f1a9f3690561e9d8c1f346c432b63ea9e71bf Minor code cleanup from comments in pull request #1736.
-* 5873ad52eb78a4d53ef42f81e3dbd17131b18880 Minor code cleanup from comment in pull request #1748.
-* 14ef4a32a2cb528b3952d76e1641174e4bb4b16f More minor code fixes from comments in pull request #1736.
-* a6cd5c1d3a9691844b55222638e2849b526a8ccb Fixed redundant top border on nav-current link in GCWU theme menu bar.
-* 6bd4951a5cf710996882c10e5b51d92ee41b6b78 formvalid: fixes working example margins
-* 627770c94c51468eb25f82b68e8afdb021134234 Fixed display of grids span-* elements within border-* elements for medium screens.
-* 70f00c0a37eaa37f2533c00ffeff95f5074ef523 Fixed issue #1739 related to the thickness of GCWU theme menu bar bottom border so consistent pre and post load.
-* e17a7feb595e068caedb93964c6ebae19d8076b5 Limited scope of external icon to wb-main (instead of applying everywhere and overriding for certain sections). Fixed support for grids button (all four sizes). Fixed external icon working example.
-* 79881ad68f69b1fb5eaeaa036be265c899e9e376 Added aria-describedby support for images to Lightbox.
-* 2703e1ed26f0c7cc22fece9e4e45bd43675c284e Added aria-describedby examples for images to Lightbox.
-* 56fea44798028c1306e0bd2c121ebd3c5eb4a4bd Extended Lightbox aria-described by examples to alternate title examples.
-* f6386207ae1cdacd945619281927ed168ea1c367 Sign Out: Changed 'Your account' link to 'My account'
-* 99b999096cfbdd0cb9afe6ffa2dbcd445090b9b9 Build: Update JSHint task to use JSHint v1.1.0
-* ce14772c742c1a69b39b97f6e32e83eda3145af8 Demos: Update details to remove inline styles
-* b0fb002342cd62ee171cb08f93f8879fd696b98f Colours: Fix padding for nested Summary background and tables
-* cb7af5e59aa7cc4f1efbec8dccafbde628ff35c1 Removed code that applied longdesc attribute to Lightbox cboxLoadedContent div (not permitted on non-image elements).
-* 71c800b592ff281c07d518a4337c45775f50835e Implemented workarounds for #1432 and #1699.
-* dad02dd3cd24bfbd52c14118b6e2bb5695c427d1 Fixed a loading issue in IE with the controlgroup widget in mobile view navbar.
-* 50d96cfb0a6d4a85e030c3ec832271815325a4b8 Fixed site menu icon in mobile view in IE9.
-* d21fd9c2c2ecd749be4e72e74ad60f91de158d7d Fixed width of grids billboard images.
-* f8ed00c34360cb1f3e8c4ec6b685a151d7ec4e77 Use a clone of the dist repo instead of a detatched remote
-* f20ffbbe241c2cc615cbd11f099f6961eaf672d9 Added a time tracker for the post build script
-* d4780675181cedea159de3ec67f339777ab9377c Tabbedinterface: removed [rel='external'] icon from .tabs-style-4/5
-* 4ac018ede77117d28910dd2508e040d757644aac Tabbedinterface: matched height of thumbnails to stop height jump on tab change
-* b59d766ac8c588c3dd6a79632507dfc3dea594a4 Tabbedinterface: rebraced %tabbedinterface-rel-external
-* e8bd7c9c4f9f6909e18b1c59b9c82830d9b31f72 Added the missing sha-bang to the post build script
-* bdebaefa0239ff82697495b96697b8cc101ffbd6 Update post_build.sh
-* ae6149d739c305eae211213c090274b8dd0ece6a Improved workaround #1699 to protect against race conditions. Now restores the scroll immediately after the event triggered when jQuery Mobile scrolls to the top (silentscroll event).
-* da35bb0d0d4b7e193646adf031ab83a4d47f4b87 Geomap demo data in English (1724)
-* 80960a5bc44fcef335cbd244db284f8ac5f0af5e Fix mobile initialization bug
-* 59621ff6a9295cd0139dd124dba8ef10289c9233 Updated the post build execution time to work in travis
-* 71ac5a291c093259fe9c8c25e66e68ee55439bbf copy mobile initialization fix for the other WET themes
-* fd66f628ce75c5fb2e59d170a797f83beff20f88 Added the code to updated the generic dist branch
-* babf71db42d4177f5f6db65c44a3a45df6439fdb Added scrollTop polling for the workaround for #1699 to handle quirks in Chrome that can lead to scrollTop initially having a scrollTop of 0 even when scrolled halfway down the page.
-* 8a98977b848f270e705c703e88ee25d666b8f68d Resolved tabbed interface merge conflict.
-* 4f08f801e138fca86bffff60b816c0692cc227d5 Added the code to updated the generic dist branch
-* 5116d3b3ce8c6ee08a7f13fa49005d94afc077d6 Silence rm and added the missing push for the base dist
-* df0b7b6283dd4964b6dc6c990f348959e2e21e19 Build: Update Travis logging message for packaging
-* 6d534f563f3332b6d583b33a364625cf81b33598 Zebra: Rebrace selectors
-* 8981e5a32a730189b7c5f44f491c0131bab73eac Implemented a different #1699 workaround for v3.1 to handle jQuery Mobile being loaded at the end of the body element versus being loaded through pe-ap.js. jQuery Mobile being loaded at different stages has a significant impact on how to get the initial page scroll value.
-* 5362161144c10a785d1367096fcff2f1c3138430 Silence more post build output and fixed the master-base-dist
-* 757a0e81bd99c706e1f064960dab4a18b2216d6e Removed the invalid quiet falg for git add
-* 98bebfb18e38aae541ab272484c941f47b8028ed Suppressed the git commit output from post build
-* cecaeba7706caa98250cb5efddf6389aa575e430 Switched mobile initialization bug fix to vanilla JS for better performance.
-* e014758a9b5cdb0fffec776c5377bc9a2dbefe91 Removed another incorrect quiet flag
-* 03220b0074febc071abb0ba374fb35d7be001bd9 Fixed syntax error with the build script
-* 08d632d8ea3b4d1dee9a65ba55f2fe9be5e8b59a Corrections to the Geomap French KML demo.
-* 8770457255498565634184f20cc15a9a744a17c8 Fixed conflicts when creating master-base-dist
-* 83b6165f84dfd8e26addad1be95fae8ec652134d Updated the GitHub token
-* 4d6050e3e6e176c521509276a2858485a4c28d95 Suppressed the not file matched error in post build
-* 70bbc9d4f8cbfb857042afd543171119e2db178f Set min-widths for 100% wide containers to resolve #1530.
-* 53b7d7220814f8efae8159bb3aa5f512420b4d1d Increased specificity of placeholder names.
-* 78f50af78135d03a07aaec19d27db36565e3feb5 Fixed issues raised in pull request #1780.
-* c8388a89fbca6bba4a5272ffcb773d050e1f9a32 Set min-widths for 100% wide containers to resolve #1530.
-* 8a05e43075a35dbe75ada47ddff6d0c7e61bc19c Corrected placeholder name in Base theme.
-* 322d20d2bb183004de318a1599b62e836c18f6be Increased specificity of a Base theme placeholder to avoid overlap.
-* 2dd8d6f1db429097c7d884659582359d624eeab0 Updated feedback form with checkboxes and updated labels for the two contact questions as per #1492. Maintained backwards compatibility with old select approach.
-* 05abb65bbdc1c18d20ab4da92fe123cefbf3d70d Updated English feedback form example to new approach.
-* 635650f9c9c6e2c33353a315b7fb7450625448e1 Updated date for French feedback form working example.
-* d155557250868772c1b9584beaf5adb220fc9df5 Added padding-bottom: 10px to module-spotlight in mobile view.
-* c7f6a7f8ecf64f6f574ef4783f3d8ae6144339a9 Moved table enhancement CSS and images from dependencies folder to js/images and js/sass folders. Changed CSS to SCSS and Base64 encoded the images.
-* 731b764d884395a65a620a0afc961942a4c9182e Removed dependscss array from tables.js since no longer needed.
-* 39cfb2bddb64bde7c570d15617ccc201a0487d84 Updates to design guide text
-* a1775f70db9378ee8b0cfdd6f4bf5565ef3c6cab WET themes: Added mobile favicons for #1504
-* b9cdf0f72cb5394610658152f0f0bef04604d5c5 JSHint fixes: removed unused variables
-* 16e7254a7614999479f583be192ed86229eb5c4b Sign in/out: updated markup and add <h2> as per #1753
-* 0c080a540f211c7934fde6e087a5964fc77d76df Sign in/out: added 'Account settings' string and updated to sentence case
-* 5d95ef7e0ac04397a504bdf4c60a9e9b0e2d6032 Fixes issue #1741 by moving the comments in the root element
-* c1556df04454230bc44cfe26286f002da3718865 Clean up of documentation references from working examples.
-* d1762b0ecb2622043f5f8098856a31527dd004ee Manually create the master-base-dist branch
-* 4d52d79b83248ace6f681d3bef44ee048d4a03bc Fixed post build missing copy destination
-* 2989aad934041b6b673c09ad5e201121d36791dd Changed references to v3.1 beta to v3.1.
-* 8da92c7a9e01945481d32b2de51474d6d5d13925 Updated dates to 2013
-* 570dcea425a3110a5414938bb8f36eb42e3ea702 Updated to 2013.
-* 632de2fc14aebb646a1018a95a1d4ec6f49e8a56 Updated to 2013
-* 4159b6f24eb361d543c00918830b7b61296d045f Corrected minor typos.
-* 90f5db0619ae0c485a2709c70bf529d495e0d17c Added French examples for Charts and Graphs.
-* 293730497ab912cd1acd6cd944f5fa8a71617aee Corrected Charts and Graphs English links in French working examples.
-* d1c86c68c643432705ab27fec7d837f54ff5c374 Added French labels example for Charts ang graphs.
-* 2998750b3dc952701cb79bf8861b18d0f09b0b16 Changed Q1/Q2/Q3/Q4 to T1/T2/T3/T4 in French Charts and graphs working examples.
-* 0e715dd237e84be373302be9b37c9a59c6849c3b Corrected French issues in the Charts and graphs labels French examples.
-* 1f795b994f164abfa2a199ee21277e7ad7186b82 Corrected documentation links for Auto-complete and Zebra striping.
-* 097e2d6a99e3309d485996b7c24a96f54084cd6e Added documentation links to the WET and Base theme working examples pages.
-* 2fe9dce667cdfaee31be979e1a9f7f17e27df1aa Moved zebra striping example references to index pages.
-* 439b92eafaaafc1a57089d74c161c5953c99f029 Updated README.md and home pages with reference to the v3.1.0 Release Candidate 1.
-* 07388a4329f9cc696b9b6c496ab14e71e24be03f Updated build version to -rc1 for the rc1 release.
-* 3820c2d1fdeff43cc328c6b42ecbf5461206c436 Updated build version to v3.1.0-release-development in preparation for the full release.
-* 57505c189af53c6e89a30be3ba4aa99dc25bcdf9 Reconfigured README.md and home pages.
-* 3fbe7829b71b2109b61d9a62220472b8ac8ede5d Removed errant heading from README.md
-* 19fffdd3da489e61d642fcf8b74cd6755943ce09 Removed second paragraph from README.md since duplicates content in the Benefits section.
-* 17da6940ba22c2198b17e8203efb341f5954061c Updated README.md
-* 8241cedb868f1600ad166362bfee1ca983698428 Corrected broken link in README.md
-* c87bb54ccd55d5f33e066054e52256c73f9b228a Corrected same-page links in French part of README.md and French home page.
-* 44954b34769a1e5ac4821bd42247ecb4b26f7aa1 Added the missing git add to the post build
-* c7fde6ba057faa30ceb6659a5fe70966dd22909d Fixed a minor problem with the post build
-* 1a882ff05cc633228dc0ca374857345402dbe1db Charts Labels working example - Fix typos in French and English and Fix for #1800
-* 12686add9cb68f3ec168d37df68faf5b7f9e401c fix for mobile initialization failing if there is a Mega Menu heading with no sub-items
-* 850adf75def969ebb3efb83e1e493b9bfb85a8a8 more robust fix for mobile init failing at Mega Menu headings
-* c10ee8344a96bee5b5f16cad80a91c15259a1f2b fix another mobile init fail point, this time when a menu node is empty but we try to fix it's bottom corners
-* 7218b8548a04008ef60ea693cd31882710399979 propagate the previous fix to other WET themes
-* ad514071da4f841d10135778ea2bef1dcba6456e Fixed IE7 navcurrent bug with retrieving the href attribute.
-* bd039411324a454c0f6fcf45028ab37de8933abf Fixed broken placeholder/extend reference in the GCWU theme.
-* 4d14c845959aec858312be273d281390861d01f6 put back hard tabs into the javascript. ran through jshint
-* 24c2e03308d37dfc1d31a1ca67dab3fd55ed8883 Fixed overlapping issue with active menu bar links in GCWU theme. Cleaned up French text in README.md and the French home page.
-* 56277acac2a84d0b8e974ba0138637806599a92d more jshint goodness
-* 6d6e13c6a0f3e6fb9c463451e9d4964a2aa6223e fix typo
-* 666390b6de071b45f0d9c4cb85dbb6c11218d057 Corrected French name of the Base theme (add missing 'de'). Corrected character encoding issue with one of the i18n translations.
-* 917aa69849aef5f77b986d4cc7ec9b488ae28855 Corrected French typo with Session Timeout i18n strings.
-* 61c3bb8603283b3f32d43b61d0cf90efde548763 Fixed broken links in Zebra striping demo pages.
-* b972475946070585cdfe4ae7c6ef82ae7bc63cf1 Fixed various broken links in main index pages.
-* 8faefe5ff126eb84f5cc836230c4299b9bfdea5a Removed leftover references to deleted images in GCWU Intranet theme's SCSS.
-* a6b0445db05beb6595ae3c63a24e9ec90b6112ba CSS: fixed :visited style for #wb-main-in links
-* d506b4b7e562fd29bcd1c296946c544671118725 Fixed French typo in i18n file for one of the Session Timeout strings.
-* aec95d15a779993bd7d87b436b3c229fe12de921 Footnotes: Fix Sass import path
-* fdca5a636e1b54b833bbeb8830c97fa75adbe13d CLF Theme: Fix minin import path
-* b121c0c15c8febdcd1f999b8490e255c9c786d5d Mobile Favicon: fixes #1504 BlackBerry support
-* 16fee390eb23affea70d69016781300770eccd6b Fixed #1818 related to an overlapping issue on ultra-narrow mobile devices. Also cleaned up the naming of SCSS include files so they properly identify the screen media type in the file name (rather than being inconsistent).
-* 5aa4a40a5bf8fa731a3607222a71dfc6bf17824b Added spaces between if and opening brackets within pe-ap.
-* 754b531d395d767fdd5d606c86bdce57b5453b31 Implemented Table enhancement on the Accessibility Responsibility Breakdown.
-* 682ef36db8099406f6e8db4ae1507e8faea0a049 Adde jQM Table Column Toggle to Accessibility Responsibility Breakdown.
-* 2ad9471e05c967f2ee7cfa534f31e4786a371e9b Changed all references to wet-boew.github.com to wet-boew-github.io to align with the new GitHub change.
-* 707be9ccf6c79e533226a62e39aff2e471e3063d Changed all references to wet-boew.github.com to wet-boew-github.io to align with the new GitHub change.
-* 3a2d4ff2134bbd1d2fdb92b8de5cdfb9d8b7e358 Corrected encoding of Table parser demo JS files.
-* cf4c471879923d0e1f9d1700a5775be43f14f6de Changed all references to wet-boew.github.com to wet-boew-github.io to align with the new GitHub change.
-* 4b513467520da1f245229fe35219f5ab03f5465d Fixed character encoding issues in a few demo files.
-* bdb5728f13a371e82002d393e46f282b5c5795a8 Added generated Afrikaan translations to i18n.csv.
-* fe0594ff9e69c5b3eda81dba2e041d1631a5abf4 Added generate Albanian translations to the i18n CSV file.
-* 433714ce56fdb2e7c2975babd070576e15cf75b0 Corrected character encoding issues with Albanian strings in the WET nav bar.
-* fb88e1371944836b00ab453a90ffef971acb06c0 Deleted transitional i18n csv file.
-* 3f047d2f95a30808b6e84f18b6b1c4bbfb0e2eef Partial generated translation of i18n strings into Arabic (more work to do).
-* 203395c8f376bdbb2d643ead2303ece8e99ff2c4 Corrected minor typos in the i18n file.
-* e693e0d0a1e0aab60fdcb85a93b005aa79cd75d9 Added remaining generated Arabic strings to i18n.csv.
-* 62b4d59051e8829b34ae21593f4f0675342661c8 Added generated Armenian translations to the i18n.csv file.
-* 2ec98337d3bd092a6242c2e3097043c1ac084a7f Added generated Italian translations to i18n.csv.
-* 203b087e46dbf92b16f25741f4792859b87edf48 Added remaining generated Portuguese translations to the i18n.csv file. Reused most of the Portuguese string for Brazillian Portuguese.
-* 2bbbfd7e72e2f7c47928fcf1d6db6c0dd91a09d3 Escaped single quotes in Italian i18n strings to prevent build errors.
-* ba996be8189f706778a18b3b5d0a1fdec5146c83 Formvalid: fixed top error anchor links to field in error
-* 73c4a2fcc81f16243cb1568be9242a5b29ca351f Formvalid: fixed error link click in IE7, emptying ariaLive on reset
-* bce1313d52dcdafaff783d625ab122926edb6c27 Switching i18n.csv to UTF-8 with BOM so compatible with Microsoft Excel and Notepad++ opens in the correct character encoding every time. Way too much work to work with Excel with no BOM then clean up the mess after.
-* 85d997de3af2e8147437698ef0258d69ee3291a6 Reverting i18n.csv file back to UTF-8 no BOM as encourtered increased risk of corruption when handled by multiple tools. Need to find a way to make this much easier for people to contribute and edit translations as it is problematic to deal with the encoding issues between Excel and other programs. Seems many are using Google Docs as a workaround.
-* fd03aab470bbe47c5ddc98db0abfeb82d082b2e1 Added JQM background override to base print SCSS. Resolves print background colour issue.
-* d15194fe79d00ec209bfda401ba7f72ba6af78d4 Reverted i18n.csv to UTF-8 no BOM.
-* c24ec1e8bd4a7a6afc5f1dafe557703c7daba712 Charts - Custom Pie working example
-* ca252269ff6a64d658d0a4bbc1b4456039e6fc06 Added generated Bulgarian translations to i18n.csv.
-* 7430384bb6c495ae1cb9238e63876759143d06fe Removed floater and migrated updates as per #1848.
-* 6d6deeaa0b084a270907d14b2099c0c816f5a023 Linting: move comment blocks
-* 8dcfbfe4c492fd4d512d4e4fa46c1ee9004a7df5 Added generated translations for the missing Chinese and Chines simplified translations in the i18n.csv file.
-* fbcb7396500cf8d6755d8ea544419d8143c69b43 Added Czech generated translations to i18n.csv.
-* da12e5a095e11151641ae00d4c527aa7a5bc7dee Added generated Dutch translations for missing translations in i18n.csv.
-* 41e4a518eec8b83d034679cf7f2a43d660b861ae Added generated Estonian translations for the missing translations in i18n.csv.
-* c968d9501825703dc75992a4c930a1eee170791e Fixed focus colours for autocomplete to address contrast issues brought on by jQuery Mobile .ui-link.
-* 9938eb5ec7d8ca8818a428a00b52ba2df390c7f5 Added generated German translations to i18n.csv.
-* 1d1de2c90b9ef0d7f49bcc0c1936970d32510c39 Added generated Greek translations to i18n.csv.
-* 335ac496f5cdb5adf22490e7d7c1df9ae69c7d2c Added generated Hungarian translations for missing translations in i18n.csv.
-* e406ddc9dddd45d0f22625f8ab12852f5966638b Added generated Icelandic translations to i18n.csv.
-* 7c8174344a453751e631b10133a27750183aa1c4 Added generated Indonesian translations to i18n.csv.
-* e73f05af75dc01f149084c1540ab98bd56230b11 Corrected a few typos in the Indonesian generated translations.
-* 392643d7c4595035cfab4c8b581589c466810b08 Added generated Japanese translations for missing translations in i18n.csv.
-* d80daf5da4c1cb2f2ddb7cacd59686b797b8e9cf Added generated Korean translations to i18n.csv.
+* 4bdc939 Joost van Ulden, 2012-12-11 10:03:40 -0800, Initial OpenLayers itegration
+* 0efe8cd Joost van Ulden, 2012-12-11 14:02:05 -0800, Integration of existing Geomap
+* 03fe3fe Joost van Ulden, 2012-12-12 10:02:23 -0800, Added support for wms and kml layers.
+* 2c04bca Joost van Ulden, 2012-12-12 13:14:52 -0800, Added query capability for KML overlays
+* 7e73c3d Joost van Ulden, 2012-12-12 14:36:57 -0800, Added support for GeoRSS layers.
+* c63619e Joost van Ulden, 2013-01-04 08:38:20 -0800, Accessibility enhancements
+* cbe9c40 Joost van Ulden, 2013-01-10 11:17:52 -0800, Added support for html table based features
+* ed23374 Joost van Ulden, 2013-01-10 16:30:46 -0800, Added support for bbox features
+* 0bf63e0 Johann Levesque, 2013-01-24 08:57:34 -0500, Tables link to map
+* 79660cb Johann Levesque, 2013-01-24 09:41:05 -0500, Table link to map (second try)
+* 7eda20f Joost van Ulden, 2013-01-24 14:33:14 -0800, Added support for overlays
+* feca332 Joost van Ulden, 2013-01-24 16:59:26 -0800, Revised class names, fixed random color generator, re-added support for lat/lon bbox, and minor markup changes.
+* e5cc79b Joost van Ulden, 2013-01-30 08:23:00 -0800, Expanded overlay support
+* a01d87a Johann Levesque, 2013-01-30 14:55:36 -0500, Overlays file sample
+* 0016fa7 Joost van Ulden, 2013-01-30 13:02:21 -0800, Added legend
+* 7f1f5db Joost van Ulden, 2013-01-31 13:11:47 -0800, Testing merge
+* 62d7166 Joost van Ulden, 2013-01-31 13:16:09 -0800, Added legend
+* 9398f48 Joost van Ulden, 2013-02-01 07:46:04 -0800, Linked inline table row map features to table rows.
+* 6c2c872 Joost van Ulden, 2013-02-01 15:08:33 -0800, Wired up inline and external features
+* 964b462 jolevesq, 2013-02-04 15:52:15 -0500, Add load base map and overlays from a file.
+* 4e19d1a Joost van Ulden, 2013-02-05 08:30:43 -0800, Added hooks for JSON layer, Debug mode and layer tab enhancements.
+* b8227bd Joost van Ulden, 2013-02-05 08:59:37 -0800, Added inline warning for missing legend container
+* bbe1ef2 Joost van Ulden, 2013-02-05 09:00:43 -0800, Minor markup change
+* 7b83b52 Joost van Ulden, 2013-02-05 09:57:48 -0800, Added JSON sample overlay
+* c060430 Joost van Ulden, 2013-02-05 09:58:33 -0800, Removed overlays
+* fe65dc3 jolevesq, 2013-02-05 16:24:58 -0500, Add colour selection from HTML table and layer file. Add focus and blur on tab.
+* 24cbb51 jolevesq, 2013-02-05 16:45:08 -0500, focus on tab, overlays and HTML color
+* dca92cb jolevesq, 2013-02-05 16:52:34 -0500, focus on tab, overlays and HTML color
+* bf2561d Joost van Ulden, 2013-02-06 08:15:50 -0800, Working edits to JSON plugin
+* bf1b37a Joost van Ulden, 2013-02-06 14:50:07 -0800, Added support for JSONP layers
+* 85ab374 Joost van Ulden, 2013-02-07 07:32:34 -0800, Moved table layer colors to data element from table markup.
+* 6c47ba0 Joost van Ulden, 2013-02-07 07:51:28 -0800, Fixed bug where JSON layer wasn't loading on initialize.
+* 403e49e Joost van Ulden, 2013-02-07 08:02:25 -0800, Added strokeColor and fillColor configuration support for JSON
+* 26f2f6b Joost van Ulden, 2013-02-07 08:41:07 -0800, Added support for configuring root element of JSON collection
+* 99d5b8b Joost van Ulden, 2013-02-07 12:41:26 -0800, Added GeoJSON support
+* fc08b4a Joost van Ulden, 2013-02-07 19:28:07 -0800, Feature table columns displayed default to feature attributes and minor markup changes.
+* a81c4a0 Joost van Ulden, 2013-02-07 19:45:32 -0800, Added missing thead and tbody elements to feature tables.
+* 7a2958f Joost van Ulden, 2013-02-08 09:18:06 -0800, Added attribute mapping in JSON format
+* 28f05fe Joost van Ulden, 2013-02-08 10:50:44 -0800, Added attribute mapping (alias's) to GeoJSON format.
+* 1d47f78 Joost van Ulden, 2013-02-11 11:21:48 -0800, Added attribute mapping in GeoRSS format
+* bc1ff44 Joost van Ulden, 2013-02-13 14:35:27 -0800, Minor code optimizations and added attribute mapping (alias's) to ATOM format
+* 32ad40b Joost van Ulden, 2013-02-15 05:40:50 -0800, Made layer tabs are optional
+* eefeb99 Joost van Ulden, 2013-02-15 05:57:53 -0800, Minor markup changes
+* 79d5a49 jolevesq, 2013-02-15 10:09:15 -0500, Add symbology support
+* ffdf073 Joost van Ulden, 2013-02-15 08:42:17 -0800, Added style override for KML format
+* 2efa62e Joost van Ulden, 2013-02-15 10:17:43 -0800, Merged style and rule additions.
+* 2e1c5a9 Joost van Ulden, 2013-02-15 10:18:48 -0800, Minor markup changes
+* 1727cff jolevesq, 2013-02-15 13:57:44 -0500, Add localization function
+* 0828e81 Joost van Ulden, 2013-02-15 11:40:10 -0800, Minor edits.
+* 7383278 Joost van Ulden, 2013-02-15 11:51:25 -0800, Minor edits to debug mode message localization
+* 64c9847 Joost van Ulden, 2013-02-15 11:55:02 -0800, Formatting edits
+* 5b764d0 Joost van Ulden, 2013-02-15 12:27:41 -0800, Minor markup changes
+* db68f54 Nick Schonning, 2013-02-15 16:59:08 -0500, Cleanup: Combine IE7 and 8 JS SCSS Merged sheets, but no real optimization done at this point. Tagged follow up issue with thte tabbed interface and opacity mixins
+* cb780a8 Paul Jackson, 2013-02-15 17:01:00 -0500, Updated working version to v3.1.0-rc1.
+* 723d7de Paul Jackson, 2013-02-15 17:01:53 -0500, Updated to version v3.0.5 for release.
+* 8afb756 Paul Jackson, 2013-02-15 17:06:17 -0500, Updated build version to v3.1.0-rc1-development
+* fa9cf70 Paul Jackson, 2013-02-15 19:46:02 -0500, Changed v3.0 branch version to v3.0.6-development.
+* 18130cc Paul Jackson, 2013-02-16 23:27:30 -0500, Corrected padding and font-weight issues with the GC Web Usability intranet theme site title and sub-site name.
+* 2e9d47e Paul Jackson, 2013-02-16 23:37:13 -0500, Corrected mobile view breadcrumb padding.
+* c99dbc7 Paul Jackson, 2013-02-17 00:42:14 -0500, Fixed RTL padding issues with mobile subsite and breadcrumb.
+* 2181ed0 Paul Jackson, 2013-02-17 00:54:26 -0500, Fixed padding on last-child of mobile view breadcrumb.
+* 9393b2b Paul Jackson, 2013-02-17 01:06:03 -0500, Fixed CSS parsing error.
+* 58d9278 Paul Jackson, 2013-02-17 02:23:51 -0500, Fixed loading of tablet view in Base and WET themes.
+* 750859f Nick Schonning, 2013-02-17 14:49:44 -0500, Demos: Add grid instructions for clearing floats
+* 712e92f Nick Schonning, 2013-02-17 14:56:16 -0500, Intranet Theme: Fix splash page header placement
+* 127c54d Nick Schonning, 2013-02-17 15:46:05 -0500, Tabbed Interface: Remove opaciticy mixin in IE
+* 45512ba Nick Schonning, 2013-02-17 16:32:04 -0500, Cleanup: Use @while to emit opacity-* and width-*
+* 81a5ff5 Nick Schonning, 2013-02-17 16:44:59 -0500, Cleanup: 6 character hex colours to 3 charact shorthand
+* fcd5ae8 Nick Schonning, 2013-02-17 17:39:58 -0500, Use mixin for clip properties
+* cc68384 Nick Schonning, 2013-02-17 18:14:06 -0500, Grids: Fix placeholder naming
+* 4aeb447 Paul Jackson, 2013-02-17 20:55:00 -0500, Fixed initial execution of details/summary polyfill.
+* 000c23f Paul Jackson, 2013-02-17 22:26:17 -0500, Fixed FIP SVG fallback image URLs in French working examples.
+* d24c9b6 Paul Jackson, 2013-02-17 22:44:35 -0500, Rebraced and extended li:last-child in GCWU theme _default-mobile.scss.
+* 8c48e63 Paul Jackson, 2013-02-17 23:48:23 -0500, Combined sibling lis in GCWU theme _default-mobile.scss.
+* 3b650ab Laurent Goderre, 2013-02-18 10:44:32 -0500, Excluded *-dist branhces through regular expressions and excluded gh-pages
+* b2faaf8 Laurent Goderre, 2013-02-18 11:15:24 -0500, Fixed issue #1288 and fixed duplicated styles
+* 4858847 Nick Schonning, 2013-02-18 11:37:48 -0500, Move fuge-icon mixin to where it is used
+* 3ff5d84 jolevesq, 2013-02-18 11:50:04 -0500, Test multiple computer
+* 484adf2 Neo, 2013-02-18 11:58:59 -0500, Pull from jvanulde
+* aef9094 Laurent Goderre, 2013-02-18 12:03:03 -0500, Move the mixins include to the list include
+* 975e36b Nick Schonning, 2013-02-18 12:16:41 -0500, Charts: Concat Flot and plugins during build
+* 3fdb4fe Nick Schonning, 2013-02-18 14:11:24 -0500, Add mixin for :focus and :active IE7 compatibilty
+* fc2f576 Joost van Ulden, 2013-02-18 11:35:17 -0800, Cleaned up demonstration files
+* e6d2a34 Joost van Ulden, 2013-02-18 11:36:01 -0800, Added demonstration files
+* ff180b3 Nick Schonning, 2013-02-18 15:01:59 -0500, Additional cleanup of focos/active pseudo events
+* 112f076 Joost van Ulden, 2013-02-18 12:31:10 -0800, Synced with English markup
+* 2eda2a7 Johann Levesque, 2013-02-18 15:40:49 -0500, Zoom to feature function
+* 11bd87b Chad Farquharson, 2013-02-18 15:47:48 -0500, removed margin L&R  on button-group in mobile
+* d95719f Chad Farquharson, 2013-02-18 15:48:07 -0500, fixed alignment of form elements in mobile
+* b07d545 jolevesq, 2013-02-18 15:48:45 -0500, Pull from home
+* fbedd5d Nick Schonning, 2013-02-18 16:27:01 -0500, Calendar: Fix .date-day gradient background
+* bb651ac Nick Schonning, 2013-02-18 16:55:59 -0500, Removing 'top' direction for linear gradient
+* 8018daf berubs, 2013-02-18 20:34:11 -0500, [slideout] Replace image with CSS Transform
+* 317d7cb berubs, 2013-02-18 20:34:35 -0500, [slideout] CSS transform: IE7 and IE9
+* eed8e74 berubs, 2013-02-18 20:34:36 -0500, [slideout] IE8 rotation
+* 294fe7d Nick Schonning, 2013-02-18 20:37:19 -0500, Slideout: Rebase and merge IE8 sheet
+* e50e3aa Paul Jackson, 2013-02-19 20:41:10 -0500, Changed remainder of :active focus fallbacks to pseudo-focus mixin.
+* b50e0db Paul Jackson, 2013-02-20 00:58:58 -0500, Smoothed out loading of mobile view black bar in GCWU and GCWU Intranet themes.
+* 0f37c7a Paul Jackson, 2013-02-20 01:42:44 -0500, Smoothed out loading of Base and WET themes. Incrased mobile view padding from 3px to 5px.
+* 0a2f7a2 Paul Jackson, 2013-02-20 01:51:40 -0500, Fixed contrast issue with WET theme content area visited links.
+* 95f4bff Paul Jackson, 2013-02-20 03:08:05 -0500, Improved loading of SVG branding special cases (hide image initial until fixes are in place).
+* c5f83b2 Joost van Ulden, 2013-02-20 06:37:25 -0800, Clean up of demo folder
+* ac6ccb7 Paul Jackson, 2013-02-20 21:32:37 -0500, Upgraded to jQuery Mobile 1.3.0.
+* ce3f9f6 Paul Jackson, 2013-02-21 00:17:03 -0500, Replaced all .gif versions of FIP signatures and the Canada Wordmark with higher quality PNG versions generated from the SVG files (resulting in equivalent or lower file sizes).
+* fe17249 Paul Jackson, 2013-02-21 00:31:14 -0500, Corrected the height of wmms.png.
+* e36bc9a Paul Jackson, 2013-02-21 21:59:54 -0500, Restored gif files for the FIP symbols (for transitional purposes) and removed CSS that was interfering with initial loading.
+* 7b3a88f Paul Jackson, 2013-02-22 00:42:54 -0500, Fixed JS error with SVG images fallback fix.
+* 801ecf7 Paul Jackson, 2013-02-22 01:24:01 -0500, Fixed old Webkit detection and SVG fallback handling.
+* 7698547 Paul Jackson, 2013-02-22 02:09:44 -0500, Delayed display of SVG FIP images to avoid white box flicker.
+* dce8a27 Paul Jackson, 2013-02-22 02:13:56 -0500, Removed jQuery Mobile CSS imports from non-JavaScript SCSS files. Only needed in regular theme SCSS files.
+* 477fc15 Paul Jackson, 2013-02-22 02:22:45 -0500, Removed mobile view CSS and changed prefix to oldie for theme-ns-ie.scss in each of the themes.
+* ee5b75e Paul Jackson, 2013-02-22 02:23:57 -0500, Changed prefix to oldie for theme-ns-ie.scss in the CLF 2.0 theme.
+* c31f82c Paul Jackson, 2013-02-22 02:34:37 -0500, Fixed no JS and pe-disable scenarios for loading of SVG FIP images.
+* 40f7fc5 Paul Jackson, 2013-02-22 02:47:02 -0500, Fixed missed font reference for select element in base. Changed placeholder prefix for base from base- to wb-.
+* fd3139b Paul Jackson, 2013-02-22 02:53:00 -0500, Removed FIP images from the GCWU theme demo folder (only needed in src folder).
+* 41cd737 Paul Jackson, 2013-02-22 02:55:12 -0500, Removed test case.
+* 3cdd6ad Paul Jackson, 2013-02-22 03:21:46 -0500, Sped up display of SVG FIP images on browsers that don't display a white box initially (delay only meant to hide the white box).
+* 0dcfa1e Paul Jackson, 2013-02-22 04:21:07 -0500, Cleaned up loading of SVG FIP images.
+* 7233bab Paul Jackson, 2013-02-22 12:03:46 -0500, Cleaned up Safari, no-js and pe-disable support for the FIP SVG images in both the GCWU and GCWU Intranet themes.
+* b475a52 Paul Jackson, 2013-02-22 12:05:58 -0500, Added missing space to mobile view media query.
+* 95f9d03 Paul Jackson, 2013-02-22 15:55:42 -0500, Added missing period to ie8 in default-screen-ie.scss.
+* 2186b80 Nick Schonning, 2013-02-22 17:56:58 -0500, Cleanup: Remove remaining links to JQM CSS
+* 44df6f0 Paul Jackson, 2013-02-23 21:34:24 -0500, Added svgfix to the list of conditions for changing hte image file path for the SVG FIP images in mobile view.
+* d8dbb5a Paul Jackson, 2013-02-23 22:03:40 -0500, Now hiding second skip link when in mobile view since neither the secondary navigation or footer are reachable by skip link in that view.
+* 167b4ad Paul Jackson, 2013-02-23 22:04:42 -0500, Removed file that shouldn't be part of the pull request.
+* 8210108 Paul Jackson, 2013-02-24 00:29:21 -0500, Added missing clear to full-width Grid system page. Changed name in working examples from CSS Grid System to Grid System.
+* bc0a2f7 Paul Jackson, 2013-02-24 00:34:34 -0500, Added missing clear to working examples page.
+* a99118f Paul Jackson, 2013-02-24 05:22:30 -0500, Extended desktop grid system to tablet view.
+* f0ade6b Paul Jackson, 2013-02-24 22:37:20 -0500, Code cleanup (rebracing, extending)
+* 23494a4 Paul Jackson, 2013-02-24 23:01:19 -0500, More code cleanup (rebracing, extending)
+* 5f7db48 Pat Heard, 2013-02-25 10:49:20 -0500, Fixes #1333 by consolidating multiple wb_load calls into one
+* c829f7a Pat Heard, 2013-02-25 10:50:52 -0500, Removed upper IE check (wait until browser release to determine support)
+* 68cf856 Pat Heard, 2013-02-25 12:09:39 -0500, Fixes #1302: css only equalize and CLF2.0 theme
+* 66e9960 Pat Heard, 2013-02-25 12:09:40 -0500, Added check for previously loaded equalize plugin
+* 3f57309 Pat Heard, 2013-02-25 12:43:02 -0500, Fixed centre alignment of #gcwu-bnr-in for desktop view
+* caa2574 Nick Schonning, 2013-02-25 13:27:55 -0500, GCWU Theme: wb-invisilbe hide border in IE8
+* 9b5dbd1 Pierre Dubois, 2013-02-25 21:28:10 -0500, Added simple Table Zebra Stripping with CSS3 for supported browser
+* 95b0c1e Pierre Dubois, 2013-02-25 21:29:29 -0500, Working Example - Simple Table Zebra Striping combined with different table style
+* 59b8d85 Paul Jackson, 2013-02-25 21:48:07 -0500, Resolved history.
+* e3a4190 Paul Jackson, 2013-02-25 21:51:02 -0500, Added underlining to mega menu headings to resolve #1353.
+* 1dea323 Pierre Dubois, 2013-02-25 21:51:03 -0500, Added working zebra hover effect with table row group
+* 1f0008e Paul Jackson, 2013-02-25 23:09:37 -0500, Fixed rendering of nested lists in the secondary navigation in mobile view. Added example of nested lists in the secondary navigation. Added missing FIP gif images for GCWU theme.
+* db37acd Paul Jackson, 2013-02-25 23:17:06 -0500, Removed old GCWU theme FIP gif files because the theme.js script will break in the new mobile view if the FIP gif files are used instead of the new GIF png files.
+* 2d2d5e6 Paul Jackson, 2013-02-25 23:23:07 -0500, Removed old GCWU theme FIP gif files because the theme.js script will break in the new mobile view if the FIP gif files are used instead of the new GIF png files.
+* 3636a51 Paul Jackson, 2013-02-25 23:44:54 -0500, Removed old GCWU theme FIP gif files because the theme.js script will break in the new mobile view if the FIP gif files are used instead of the new GIF png files.
+* f3fcf97 Paul Jackson, 2013-02-26 00:05:29 -0500, Restored minimum width for GCWU theme popup headers to minimize risk of truncation.
+* 20f2ddc Paul Jackson, 2013-02-26 01:53:35 -0500, Added class='{validate:{}}' to data-rule='{}' bridge for Form validation to smooth future migration to v1.11.0.
+* 5a94992 Paul Jackson, 2013-02-26 09:44:20 -0500, Removed ' (WET)' from site titles in Arabic working examples to avoid an LTR and RTL mismatch issue with the currently English placeholder text.
+* f87befa Chad Farquharson, 2013-02-26 07:40:18 -0800, Made blockquotes appearance match
+* 4523b97 Paul Jackson, 2013-02-26 13:08:20 -0500, Fixed placeholder names in GCWU theme.
+* c6dcbbb Chad Farquharson, 2013-02-26 10:58:32 -0800, Updated text in design guide
+* 201da47 Paul Jackson, 2013-02-26 14:25:38 -0500, Fixed RTL display issues for skip links in #1355, #1362 and #1363.
+* 678c173 Paul Jackson, 2013-02-26 21:56:13 -0500, Corrected link text for links withing tab panels that link to other tabs.
+* f896752 Paul Jackson, 2013-02-26 22:17:18 -0500, Fixed contrast issues with tab interface hover colours.
+* bacecfd Paul Jackson, 2013-02-26 22:57:05 -0500, Added additional English links to the Arabic working examples in the base theme. Corrected the native Arabic language name in the i18n files.
+* 10ea493 Paul Jackson, 2013-02-26 23:18:37 -0500, Added Arabic working examples (with English placeholder text) for the WET theme (for WET v3.1 testing purposes of RTL language support).
+* 0e3e275 Paul Jackson, 2013-02-26 23:21:41 -0500, Corrected file names of WET theme Spanish and Arabic working examples.
+* 2f5be34 Paul Jackson, 2013-02-26 23:35:45 -0500, Fixed SVG fallback transformation for mobile view in GCWU and GCWU Intranet themes.
+* 781bfd6 Paul Jackson, 2013-02-27 00:19:04 -0500, Fixed display of FIP symbols in print view for GCWU theme.
+* 1093f55 Paul Jackson, 2013-02-27 01:51:42 -0500, Fixed LTR and RTL display of breadcrumbs in print view.
+* 9b1553b Paul Jackson, 2013-02-27 01:57:48 -0500, Corrected href paths in Arabic WET theme examples.
+* 697ccd9 Paul Jackson, 2013-02-27 02:04:55 -0500, Fixed RTL display of language links in WET theme.
+* 9c3e72c Paul Jackson, 2013-02-27 02:18:20 -0500, Set Grids 'width-' classes to auto in mobile view since not appropriate for mobile view.
+* 370214e Paul Jackson, 2013-02-27 02:20:16 -0500, Corrected width- selector.
+* 08db0cf Paul Jackson, 2013-02-27 02:38:52 -0500, Added smartphone and tablet SCSS include files for Grids. Also put WET theme working examples into two columns.
+* 1fd8710 Paul Jackson, 2013-02-27 02:40:45 -0500, Put WET theme working examples into two columns.
+* 17b4f22 Paul Jackson, 2013-02-27 02:49:19 -0500, Standardized arabic working examples file names.
+* 947ab7c Paul Jackson, 2013-02-27 09:50:54 -0500, Fixed WET and Base working examples index pages.
+* c96b114 Paul Jackson, 2013-02-27 10:01:19 -0500, Fixed validation errors in WET theme files.
+* b256c8d Paul Jackson, 2013-02-27 10:32:10 -0500, Removed tweak for correcting content area border in RTL display for GCWU theme as it wasn't cross-browser.
+* f415952 berubs, 2013-02-27 12:08:39 -0500, [slideout] Don't use $.metadata.setType
+* 8814763 Joost van Ulden, 2013-02-27 13:03:39 -0800, Moved map configuration options to basmap configuration.
+* b7268b3 Johann Levesque, 2013-02-27 18:35:29 -0500, Add keyboard highlight support, border on focus for the map, keyboard navigation on focus on the map and start to implement bilingual config file
+* d7a739b Paul Jackson, 2013-02-28 01:15:09 -0500, Added smartphone and tablet SCSS files to Grids
+* 25c006a Paul Jackson, 2013-02-28 01:42:49 -0500, Fixed RTL mega menu clipping issues identified in #1383.
+* fa7e409 Paul Jackson, 2013-02-28 03:52:16 -0500, Cleaned up theme working example index pages.
+* 83f53c6 berubs, 2013-02-28 11:51:04 -0500, $.metadata() fixes across plugins
+* 0d9fb0c Joost van Ulden, 2013-02-28 09:32:08 -0800, Fixed map resize bug and minor formatting edits.
+* 535bee8 Joost van Ulden, 2013-02-28 12:56:46 -0800, Deleted deprecated overlays.js file.
+* 1a94330 Paul Jackson, 2013-02-28 22:06:18 -0500, Code cleanup of Grids smartphone CSS and addition of increased specificity for float override and blockquotes.
+* e456764 Paul Jackson, 2013-02-28 22:10:00 -0500, Addition of increased specificity for float override and blockquotes in Grids mobile CSS.
+* 6610b0c Paul Jackson, 2013-02-28 22:16:49 -0500, Addition of increased specificity for float override and blockquotes in Grids mobile CSS.
+* 79c8d33 Paul Jackson, 2013-02-28 22:26:45 -0500, Code cleanup for Grids mobile SCSS.
+* 36f90c3 Paul Jackson, 2013-03-01 01:04:09 -0500, Added Spanish working examples to the GCWU theme.
+* 9ffa81e Paul Jackson, 2013-03-01 01:14:33 -0500, Added multilingual content page examples to the GCWU theme.
+* 027d93a Paul Jackson, 2013-03-01 01:30:16 -0500, Reversed order of languages in mobile view to better reflect the priority.
+* b04480e Paul Jackson, 2013-03-01 01:51:02 -0500, Corrected i18n.csv file.
+* 931a83d Nick Schonning, 2013-03-01 02:06:18 -0500, i18n: Trim spaces
+* 799e80f Paul Jackson, 2013-03-01 07:38:11 -0500, Fixed error with language looping in mobile view.
+* 08527a6 Paul Jackson, 2013-03-01 08:01:15 -0500, Fixed captialization of links in language popup of mobile view.
+* 2c44573 Johann Levesque, 2013-03-01 13:37:30 -0500, Add attributes to feature for HTML table and correct error when no overlay file specify
+* a5fb705 Nick Schonning, 2013-03-01 13:51:56 -0500, Cleanup: Remove CSS refrences in root HTML files
+* 68bcd59 Paul Jackson, 2013-03-01 21:45:00 -0500, Fixed selector for Grids blockquote float overrides.
+* bc83b4b Paul Jackson, 2013-03-01 22:17:40 -0500, Fixed display of language links in mobile view (#1405).
+* bfe54fd Paul Jackson, 2013-03-01 23:07:18 -0500, Fixed order of languages in GCWU theme RTL working examples. Removed most of gcnb and gcft links for non-en/fr languages.
+* 51847c3 Paul Jackson, 2013-03-01 23:25:44 -0500, Removed RTL border overrides to address issue #1400.
+* 93bd832 Paul Jackson, 2013-03-01 23:47:05 -0500, Corrected link colour specificity for background-accent and similar classes to address issue #1316.
+* 0c35b66 Paul Jackson, 2013-03-02 21:31:36 -0500, Added i18n support for new Table column toggle feature added in jQuery Mobile 1.3.
+* 1e52bf5 Paul Jackson, 2013-03-02 22:42:24 -0500, Added no site menu and breadcrumb application examples to GCWU theme and removed secnav1 and secnav2 no searl/lang links examples.
+* db8a861 Paul Jackson, 2013-03-03 02:09:13 -0500, Updated GCWU and GCWU intranet theme index pages with new categorization approach.
+* 4258957 Paul Jackson, 2013-03-03 03:10:44 -0500, Updated i18n file with new template placeholders/filler text.
+* 88c10b8 Paul Jackson, 2013-03-03 03:16:06 -0500, Fixed loading of site menu heading in mobile view menu.
+* 78ee56e Paul Jackson, 2013-03-03 23:57:32 -0500, Removed .wet-boew-tooltip CSS since it is part of a solution that was not ported over from WET v2.3 (and never will be).
+* 2d46c2e Paul Jackson, 2013-03-04 00:52:35 -0500, Changed height/min-height combo on gcwu-gcnb to a min-height on gcwu-gcnb and min-height on gcwu-gcnb-in to avoid a clipping issue with extra large text.
+* 6d19019 Paul Jackson, 2013-03-04 01:13:27 -0500, Removed duplicated min-height for gcwu-gcnb.
+* 6976654 Paul Jackson, 2013-03-04 01:36:36 -0500, Added nav-current support for .module-menu-section (#967).
+* 4f77912 jolevesq, 2013-03-04 07:35:58 -0500, Update Workstation
+* 8f8ac2f jolevesq, 2013-03-04 10:55:14 -0500, Solve Cannot read property 'selectedFeatures' of undefined for tabular layer when we zoom.
+* 120e7ef Joost van Ulden, 2013-03-04 09:56:38 -0800, Minor markup changes
+* 9b5b7ed jolevesq, 2013-03-04 12:58:39 -0500, before new markup
+* 1eeee4a Paul Jackson, 2013-03-04 13:49:54 -0500, Removed unnecessary equalheights dependency from menubar.js.
+* 81c5088 jolevesq, 2013-03-04 13:50:58 -0500, Markup modification for table style
+* f8a3982 Paul Jackson, 2013-03-04 14:30:54 -0500, Removed loading of equalheights.js for all non-IE browsers, except for Tabbed interface which still has a dependency.
+* c3ad734 Joost van Ulden, 2013-03-04 12:19:46 -0800, Removed css override for legend checkboxes.
+* 87d3ae9 Joost van Ulden, 2013-03-04 12:20:02 -0800, Minor formatting edit.
+* d7f8c4d Paul Jackson, 2013-03-04 15:25:56 -0500, Added missing event trigger when there are no dependencies to load.
+* 10deb29 Joost van Ulden, 2013-03-04 12:35:04 -0800, Minor markup changes and class additions for legend.
+* c206b9d jolevesq, 2013-03-04 16:01:56 -0500, Convert code to functions
+* 61df4f2 Joost van Ulden, 2013-03-04 13:10:25 -0800, Minor markup changes and class edits for debug panels.
+* 616b913 Joost van Ulden, 2013-03-04 16:45:51 -0800, Added th for zoomTo column.
+* 38a263e Joost van Ulden, 2013-03-04 16:56:16 -0800, Added tables plugin to demonstration inline table.
+* 9769844 Joost van Ulden, 2013-03-04 18:23:00 -0800, Added configuration for tables plugin.
+* cdcf7d0 Pierre Dubois, 2013-03-04 23:00:27 -0500, Optimization of the zebra stripping for simple table and simple grouping table. Related to #1123
+* ba81616 Paul Jackson, 2013-03-04 23:29:40 -0500, Replaced resize.js (Resize Events) with custom alternative (new code) integrated into pe-ap.js to resolve #974 and reduce the number of http transfers.
+* e3e138b Paul Jackson, 2013-03-04 23:53:50 -0500, Fixed JSHint issues.
+* 7bd8872 Paul Jackson, 2013-03-04 23:58:16 -0500, Removed resize dependency entries.
+* a13c98b Paul Jackson, 2013-03-05 00:00:58 -0500, Removed remaining resize dependency entries and reduced the number of  calls.
+* e06b460 Paul Jackson, 2013-03-05 00:06:32 -0500, Reduced the number of jQuery object creations for html, document and window.
+* 81990e8 Paul Jackson, 2013-03-05 00:21:00 -0500, Fixed JSHint error.
+* 39aeea8 Paul Jackson, 2013-03-05 01:00:42 -0500, Fixed issue with use of setInterval in pe-ap.js.
+* 739aee6 Paul Jackson, 2013-03-05 09:35:13 -0500, Included event object in custom resize event callback.
+* 04aa69f Paul Jackson, 2013-03-05 09:53:01 -0500, Removed outside events dependency from datalist polyfill since not needed.
+* c04cb0f Paul Jackson, 2013-03-05 10:15:47 -0500, Optimized menubar.js hideallsubmenus function.
+* 2aadcf3 Paul Jackson, 2013-03-05 10:24:31 -0500, Remove Share widget dependency on outside events.
+* 1a68c7e jolevesq, 2013-03-05 10:56:18 -0500, Add th from geomap.js for zoom column in HTML table
+* f2a1a1d Paul Jackson, 2013-03-05 12:28:39 -0500, Optimized share widget (removed unnecessary jQuery calls).
+* b401d13 Paul Jackson, 2013-03-05 12:34:14 -0500, Optimized menubar.js a bit.
+* b44f8b9 Paul Jackson, 2013-03-05 12:47:54 -0500, Removed outside events dependency from date picker.
+* a084c9f Paul Jackson, 2013-03-05 13:19:42 -0500, Corrected minor Share widget comment
+* 1d142ea Chad Farquharson, 2013-03-05 12:41:01 -0800, updated code for column-count
+* 74c1bd2 jolevesq, 2013-03-05 16:05:46 -0500, Add datatable functionalities in geomap.js. It is not finish yet.
+* d7ea59c Chad Farquharson, 2013-03-05 14:15:04 -0800, Column count CSS changed to match naming conventions
+* d2f549a Paul Jackson, 2013-03-05 21:22:57 -0500, Added missing clear in tabbed interface working examples.
+* 1c3d87e Pierre Dubois, 2013-03-05 22:24:04 -0500, Zebra - Simplifying and Optimization - Complex table and list. Related to #1123
+* 3d7c3c5 Paul Jackson, 2013-03-05 23:05:36 -0500, Moved tablet view to a fluid grid. Moved generic mobile CSS to the Grids util mobile. More placeholders/extends for Grids responsive.
+* 57786d5 Paul Jackson, 2013-03-05 23:08:24 -0500, More placeholders/extends for Grids responsive.
+* 658a0b2 Paul Jackson, 2013-03-05 23:27:17 -0500, Corrected padding in tablet view and moved mobile wb-main-in padding specification from theme CSS to Grids CSS.
+* 4d03657 Paul Jackson, 2013-03-05 23:58:48 -0500, Removed event handler nesting in multimedia.js to resolve #1428.
+* 1a47582 Paul Jackson, 2013-03-06 00:17:44 -0500, Corrected nesting issues in Grids.
+* 8cff588 Paul Jackson, 2013-03-06 00:18:21 -0500, Corrected nesting issues in Grids.
+* a4cc037 Paul Jackson, 2013-03-06 00:26:01 -0500, Removed h1 left/right margins in tablet view.
+* 3dd19a6 Pat Heard, 2013-03-06 09:06:30 -0500, Fixes #1404: Re-equalize heights when equalize plugin is active on #wb-main
+* 18804fd Gabriel Vautour, 2013-03-06 09:42:47 -0500, Page break classes for print
+* 7d7c62c Paul Jackson, 2013-03-06 10:33:09 -0500, Added language direction row to i18n.csv file.
+* 92adf0f Paul Jackson, 2013-03-06 10:40:28 -0500, Added margin-left to float-right span-* grid elements in tablet view.
+* 10ed0bc Paul Jackson, 2013-03-06 11:45:30 -0500, Changed print font to Times New Roman.
+* 8b4f521 Paul Jackson, 2013-03-06 12:03:41 -0500, Fixed bracing issue from print fix.
+* 9a28ba0 Paul Jackson, 2013-03-06 13:06:05 -0500, Removed Optimal Content Example with details/summary in the table caption. Added side menu to Optimal Content Example Table Simplification page.
+* 0d89b83 Paul Jackson, 2013-03-06 13:59:41 -0500, Split Web Accessibility Assessment Methodology CSS and JS out of pe-ap and included as custom CSS and JS referenced from the HTML since not reusable on any other type of page.
+* 00ea09c Paul Jackson, 2013-03-06 14:06:13 -0500, Remove dangling wamethod sass references.
+* 66413f6 Paul Jackson, 2013-03-06 14:15:52 -0500, Created custom scripts section at the end of the body of each HTML file and changed CustomsScriptsCSSStart/End comments to just CustomsCSSStart/End to reflect that scripts should only be at the end of the body.
+* 8dc3ab8 Paul Jackson, 2013-03-06 14:18:29 -0500, Added line between template script section and custom script section.
+* bd31ea7 Paul Jackson, 2013-03-06 15:19:01 -0500, Fixed validation error with Table simplification HTML.
+* ad76219 berubs, 2013-03-06 16:21:23 -0500, [datepicker] Reuse same calendar for all datepickers
+* 7cbd6e1 Nick Schonning, 2013-03-06 16:33:51 -0500, Cleanup: Extend/placeholder pagebrake SCSS
+* 0f758ae Nick Schonning, 2013-03-06 16:41:56 -0500, Cleanup: Extend/placeholder default-print SCSS
+* 44c96ce Nick Schonning, 2013-03-06 17:07:42 -0500, CSSLint: Suppress some currenlty unfixable rules
+* 0e211d9 Nick Schonning, 2013-03-06 17:19:52 -0500, Cleanup: Change comment type for SCSS compat
+* 2fee84e berubs, 2013-03-06 17:45:18 -0500, [datepicker] Fix 'selected date' indicator
+* 9ef51bd Nick Schonning, 2013-03-06 17:47:58 -0500, Build: Bump jRuby version for security patch
+* 6c73c39 Paul Jackson, 2013-03-07 02:40:47 -0500, Removed Tabbed interface dependency on equalheights.js as per issue #1431. Also corrected spacing in theme.js files.
+* 197fc92 Paul Jackson, 2013-03-07 02:41:50 -0500, Corrected spacing in theme.js files.
+* 53684c4 Paul Jackson, 2013-03-07 03:10:09 -0500, Added check for sessionStorage to make sure defined before using in Tabbed interface (for using IE locally where the sessionStorage polyfill can't work).
+* 8a93fa4 Paul Jackson, 2013-03-07 03:20:53 -0500, Fixed RTL breadcrumb display.
+* bfc4e8b Johann Levesque, 2013-03-07 07:05:19 -0500, Add load config file from outside the domain. Add legend and tab class to wet-boew-geomap. Those item are now created dynamically
+* 783462b Joost van Ulden, 2013-03-07 06:00:49 -0800, Mnor markup changes
+* f4a5d19 Joost van Ulden, 2013-03-07 06:14:03 -0800, Class changes to simplfy optional tabs and legend configuration
+* 44ee171 Pat Heard, 2013-03-07 10:02:01 -0500, Fixed path to megamenu content
+* feb8a5d Laurent Goderre, 2013-03-07 11:01:09 -0500, Fixes #1469 by stopping build if any step fails
+* 88af896 Pat Heard, 2013-03-07 11:35:10 -0500, Fixes #1457: set hidden popups to hide right instead of left
+* 7aa0228 Johann Levesque, 2013-03-07 11:49:35 -0500, Add wheel zoom on mao focus, debug message and zoom column header
+* cdb52b9 Johann Levesque, 2013-03-07 15:17:04 -0500, new icons, add datatables on HTML
+* f36582f Johann Levesque, 2013-03-07 17:14:02 -0500, Add data-geometry and data-type on tr element and remove the geometry we-invisible column
+* 588225b Eric Dunsworth, 2013-03-07 19:21:36 -0500, Added a space between the slide out tab's state and name strings (prevents words from sticking together).
+* d4806ca Paul Jackson, 2013-03-08 01:52:13 -0500, Fixed HTML validation errors.
+* dde77dd Pierre Dubois, 2013-03-08 07:22:03 -0500, Zebra - Optimization - List  and complex table. Related to #1123
+* d3cb165 Paul Jackson, 2013-03-08 09:37:50 -0500, Fixed pseudo-focus mixin support for IE8.
+* 0942904 Nick Schonning, 2013-03-08 15:14:30 -0500, Printing: Prefix print page break classes
+* e970aa7 Paul Jackson, 2013-03-09 00:23:27 -0500, Fixed support for query strings in nav-current matching.
+* d3f38a4 Paul Jackson, 2013-03-09 00:29:27 -0500, Removed console references
+* 0ce0fef Paul Jackson, 2013-03-10 22:04:29 -0400, Added ISO 639-2/T codes to i18n in addition to the ISO 639-1 codes (to support requirements for dcterms.language).
+* f020866 Paul Jackson, 2013-03-10 22:07:05 -0400, Change i18n code for ISO 639-2 lang codes to %lang-code-iso-639-2.
+* 7d35324 Pierre Dubois, 2013-03-10 23:20:49 -0500, Added an option to set the accessibility coding #722, Added the option auto generate id prefix and Added the possibility to paste the table element
+* 1333fd1 Joost van Ulden, 2013-03-11 07:34:57 -0700, Markup changes and issues #1487 & #1488 addressed.
+* d66b55e Joost van Ulden, 2013-03-11 07:42:28 -0700, Minor markup changes
+* 1073aa8 Joost van Ulden, 2013-03-11 08:54:09 -0700, Minor markup changes.
+* ac24777 Joost van Ulden, 2013-03-11 11:41:51 -0700, Fixed legend float and map width issues.
+* 08b69a1 Joost van Ulden, 2013-03-11 15:04:08 -0700, Minor markup changes.
+* b2cc257 Paul Jackson, 2013-03-12 02:13:23 -0400, Aligned WET theme with SVG approach of GCwU theme. Cleaned up SVG logo loading and fallback.
+* 74a18a9 Paul Jackson, 2013-03-12 02:27:07 -0400, Fixed SVG loading in IE7/8 (#1314).
+* 43d6302 Joost van Ulden, 2013-03-12 07:03:01 -0700, Script optimization and clean up.
+* e94ccf6 Johann Levesque, 2013-03-12 10:59:53 -0400, Before merge with latest
+* cd05f2b Johann Levesque, 2013-03-12 11:26:10 -0400, Commit bug
+* dfa3164 berubs, 2013-03-12 11:55:12 -0400, [calendar] Replace .attr('value') with .val()
+* 26c5c54 Joost van Ulden, 2013-03-12 14:00:20 -0700, Added plugin refresh method and optimized.
+* 04a6b8a Paul Jackson, 2013-03-12 21:53:10 -0400, Added missing spaces to i18n file for form validation error message summaries.
+* 4b19810 Paul Jackson, 2013-03-12 22:14:12 -0400, Removed commented out code from Base theme JS.
+* fa1d486 Pierre Dubois, 2013-03-12 21:58:56 -0500, Charts: Added back the parsedirection support #1519; Added a working example that use the option parsedirection; Fixed wrong label offset for bar chart with one set of data;
+* ca919e3 Pierre Dubois, 2013-03-12 22:20:29 -0500, jshint charts.js
+* 32adfab Johann Levesque, 2013-03-13 07:21:55 -0400, Table in mobile mode
+* 855c240 Joost van Ulden, 2013-03-13 08:03:58 -0700, Removed point radius restriction on selected feature
+* d6e45b8 Paul Jackson, 2013-03-13 12:09:56 -0400, Fixed SVG logo issues and some CSS issues with GCWU splash and server message pages.
+* ed5bd05 Pat Heard, 2013-03-13 15:22:09 -0400, Updated to hoverIntent r7
+* 2e6e2e8 Johann Levesque, 2013-03-13 17:44:58 -0400, Add tabs and datatable for mobile. Launch tables/tabbedinterface plugin in onFeatureAdded.
+* 9cf6033 Pat Heard, 2013-03-14 11:34:40 -0400, Latest release from source: Reduced header comment for minified file
+* 75bde48 Nick Schonning, 2013-03-14 13:46:06 -0300, Button: is now red for .button-none when focused
+* 7c359a6 Paul Jackson, 2013-03-14 13:09:39 -0400, Fixed French characters in the terms and conditions comment of _button.scss.
+* 16d1c35 Nick Schonning, 2013-03-14 14:52:16 -0400, Forms: attention classes colour now use $red
+* 43e6ced jolevesq, 2013-03-14 16:01:12 -0400, Repair tabs and data tables for mobile.
+* 0791b78 Paul Jackson, 2013-03-14 16:19:08 -0400, Removed dependency on metadata plugin for all but formvalid.js. Corrected a few typos in session timeout i18n strings.
+* 9aa0833 Paul Jackson, 2013-03-14 16:44:30 -0400, Fixed JSHint issues in tabbedinterface.js
+* 847d28b Pierre Dubois, 2013-03-14 21:47:28 -0500, Labels Charts working example (uniformtick and labelposition options)
+* 0824e56 Eric Dunsworth, 2013-03-14 22:59:27 -0400, Set default table background colour to white in Grids SCSS. Prevents outer visual properties from appearing behind cells in extremely wide tables.
+* e6d2b71 Paul Jackson, 2013-03-14 23:51:26 -0400, Upgraded PE getData function to use JSON parsing where data- includes JSON and a fallback where malformed (for backwards compatibility with metadata.js). Also updated working examples to use JSON strings.
+* f9eabd4 Paul Jackson, 2013-03-14 23:59:22 -0400, Corrected working examples.
+* ac54f0d Paul Jackson, 2013-03-15 00:29:30 -0400, Fixed JS error from use of now private $.colorbox.launch().
+* e64b9ed Paul Jackson, 2013-03-15 01:21:24 -0400, Updated to ColorBox 1.4.4.
+* cc8b81c Paul Jackson, 2013-03-15 01:36:55 -0400, Added tabindex='-1' to objects for SVG logos to prevent them from getting keyboard focus.
+* 98a0762 Johann Levesque, 2013-03-15 12:17:08 -0400, Correct JSHint errors
+* b71aa26 Paul Jackson, 2013-03-16 03:57:42 -0400, Fixed JSHint issues. Moved all but debug strings over to i18n approach (added Spanish translations). Cleaned up several jQuery 1.9 compatibility issues. Optimized the code a bit (mainly caching object calls).
+* 034e20a Paul Jackson, 2013-03-16 05:30:44 -0400, Fixed a few bugs left over from merging.
+* 2395e40 Nick Schonning, 2013-03-16 18:34:13 -0300, Geomap: Remove console debugging call
+* 484ce55 Paul Jackson, 2013-03-16 20:05:45 -0400, Fixed encoding of i18n.csv.
+* 289de29 Paul Jackson, 2013-03-16 20:10:38 -0400, Minor code fixes.
+* dda07af Paul Jackson, 2013-03-16 21:13:57 -0400, Minor JS fixes.
+* 87a09f4 Paul Jackson, 2013-03-18 02:24:03 -0400, Fixed display of WET theme SVG logos for RTL. Fixed display of SVG logos in GCWU intranet mobile view. Implemented extends/placeholders for multiple SCSS files.
+* 378ebc0 Paul Jackson, 2013-03-18 04:54:48 -0400, Fix to GCWU intranet SVG icons in mobile view. More extends/placeholders in SCSS. Changed pe. to _pe. where feasible.
+* a310521 Paul Jackson, 2013-03-18 09:21:30 -0400, Converted data-wet-boew values to proper JSON.
+* 04681f9 Paul Jackson, 2013-03-18 09:37:39 -0400, Corrected headings in HTML markup.
+* 49ea7b9 Paul Jackson, 2013-03-18 09:56:33 -0400, Minor code optimizations and used colour shorthand.
+* 690d922 Paul Jackson, 2013-03-18 10:03:27 -0400, Changed window.OpenLayers and window.Proj4js to OpenLayers and Proj4js. Changed pe. to _pe.
+* 02a36c5 Paul Jackson, 2013-03-18 10:04:46 -0400, Changed window.Proj4js to Proj4js.
+* 6fc55c7 Laurent, 2013-03-18 11:49:09 -0400, Regenerated FIP PNG for better quality
+* ef7cf4c Paul Jackson, 2013-03-18 14:40:03 -0400, Cleaned up SCSS.
+* 290ced9 Paul Jackson, 2013-03-18 14:42:18 -0400, Removed test HTML.
+* 657e1a6 Paul Jackson, 2013-03-18 14:43:26 -0400, Removed double space
+* 7b30426 Laurent, 2013-03-18 14:48:58 -0400, Clear the demos and dist folders in *-dist to avoid residual files
+* 1307298 Laurent, 2013-03-18 15:40:25 -0400, Use git rm instead of rm to remove residual files
+* 66edb1c Paul Jackson, 2013-03-18 16:01:07 -0400, Fixed grids margin issue in desktop view.
+* ffb41cb Paul Jackson, 2013-03-18 16:31:57 -0400, Cleanup of some of the minor issues arising from #1551.
+* ff3c257 Nick Schonning, 2013-03-18 17:16:29 -0400, Archive: Remove background placeholder
+* 55d8890 Pierre Dubois, 2013-03-18 20:56:26 -0500, Validated zebra for IE by simulation. JSLint files, applied fixes e6d2b717ea8556c3ae1ea0ee89ddbe155ec6fb06 and ba81616b5efbd5acbe2014d04e6ca0a35b2f6678 , Related to #1123
+* 0b34825 Pierre Dubois, 2013-03-18 22:09:39 -0500, Adapted and applied fix 378ebc08f63e3d0a591dd643d535006ee895f07d about extends/placeholders in SCSS. Related to #1123
+* 7e1743f Paul Jackson, 2013-03-18 23:17:18 -0400, Moved Geomap exec function to the top. Merged wet_boew_geomap generated by config file into opts so don't have to refer directly to wet_boew_geomap any more. Separated debug into a separate dependency that is only loaded when the debug class is applied.
+* a13a589 Paul Jackson, 2013-03-18 23:34:16 -0400, Removed trailing space.
+* 2f4f185 Paul Jackson, 2013-03-19 00:03:57 -0400, Removed trailing spaces and extra tabs.
+* 8df87bd Paul Jackson, 2013-03-19 00:08:26 -0400, Removed commented out debug block from Geomap HTML files.
+* 840075c Pat Heard, 2013-03-19 10:08:20 -0400, Aligned ARIA attributes with jQuery UI Tabs
+* 1c106b6 Chad Farquharson, 2013-03-19 08:55:04 -0700, Updates to Design guide documentation
+* a843732 Laurent Goderre, 2013-03-19 13:45:39 -0300, Removed space from the language direction id
+* 9a37d99 Paul Jackson, 2013-03-19 13:15:47 -0400, Fixed HTML validation errors. Fixed WCAG issues with KML file.
+* cc9ab71 Pat Heard, 2013-03-19 14:04:45 -0400, Restricted mobile css to mobile view, fixed legend overlap in Chrome
+* 473ac84 Paul Jackson, 2013-03-19 14:31:14 -0400, Fixed missing alt attributes with overrides. Need to fix in OpenLayers directly in the future (left TODO comments).
+* f2def58 Paul Jackson, 2013-03-19 14:33:10 -0400, Removed unused evt variable.
+* e0eca87 Paul Jackson, 2013-03-19 14:38:27 -0400, Added files missing from pull request.
+* 650d21a Paul Jackson, 2013-03-19 15:00:55 -0400, Fixed issue in logo image switching in IE7.
+* ed1ea66 Paul Jackson, 2013-03-19 15:16:43 -0400, Enhanced legend checkboxes in mobile view with jQuery Mobile.
+* 01cc521 Paul Jackson, 2013-03-19 15:26:08 -0400, Fixed visual display in mobile view.
+* b3a609d Pat Heard, 2013-03-19 15:28:13 -0400, Fixes replacement of SVG images in IE7
+* 31e501c Johann Levesque, 2013-03-19 15:30:03 -0400, Use base64 for pan zoom bar image. Added a transparent png to use to load button (need an image). Slider is still an mage because the call is in openlayers.js.
+* 9610906 Paul Jackson, 2013-03-19 15:31:45 -0400, Prevented overriding of .width-100 in mobile view.
+* 2862a13 Pierre Dubois, 2013-03-19 16:00:54 -0400, Use of the latest markup change on zebra working example
+* 8a608c2 Paul Jackson, 2013-03-19 16:01:25 -0400, Fixed loading of data tables in mobile view.
+* e14ac0c Pierre Dubois, 2013-03-19 16:14:56 -0400, Added working example (Chart and  Zebra) to the index pages
+* bfc854e Paul Jackson, 2013-03-19 16:27:24 -0400, Fixed display in tablet view and removed unnecessary code.
+* 35b11c4 Paul Jackson, 2013-03-19 16:35:03 -0400, Added missing event handlers for fixing missing alt attributes on tile images.
+* 3ca7d85 Pierre Dubois, 2013-03-19 16:43:57 -0400, Zebra Stripping - Try to fix IE issue
+* 4b73be5 Johann Levesque, 2013-03-19 17:13:20 -0400, Changes related to issue 1539
+* 601a8dc Chad Farquharson, 2013-03-19 16:03:17 -0700, more text edits to design guide
+* d40b8f7 Paul Jackson, 2013-03-19 20:49:14 -0400, Implemented more efficient way of fixing layout issues for data tables.
+* 4756590 Paul Jackson, 2013-03-19 21:31:19 -0400, Improved keyboard outline for map buttons. Cleaned up config files.
+* d1334c3 Paul Jackson, 2013-03-19 21:48:11 -0400, Cleaned up config files.
+* 48e41cf Paul Jackson, 2013-03-19 22:05:47 -0400, Added missing semi-colon.
+* bc503f3 Paul Jackson, 2013-03-19 22:57:46 -0400, Fixed zoom to buttons. Now display correctly and shift focus to the map.
+* a5e0f19 Paul Jackson, 2013-03-19 23:20:50 -0400, Moved a = layer.attributes out of the loop and made more meaningful.
+* fa271fd Paul Jackson, 2013-03-20 01:32:06 -0400, Changed overlay handling so failed layer retrieval doesn't prevent anything else from displaying.
+* 12dff6f Paul Jackson, 2013-03-20 01:35:06 -0400, Removed console reference.
+* 187eb64 Paul Jackson, 2013-03-20 02:28:10 -0400, Fixed applying of alt text to controls.
+* 3049c20 Paul Jackson, 2013-03-20 03:28:14 -0400, Fixed GCWU Intranet theme :hover, :visited and :active link colour.
+* f2387c3 Paul Jackson, 2013-03-20 04:41:15 -0400, Removed ! from geomap.js comment and cached row.
+* 8693e05 Pat Heard, 2013-03-20 08:03:56 -0400, Explicit check for elements from getElementsByTagName
+* 1747316 Pat Heard, 2013-03-20 09:00:51 -0400, Fixed recursion error for vclick and touchstart events
+* 9f2704f Pat Heard, 2013-03-20 10:06:12 -0400, Binding vclick/touchstart events to lightbox links only
+* a647cba Chad Farquharson, 2013-03-20 07:34:30 -0700, minor edit to intranet theme documentation
+* bffd656 Johann Levesque, 2013-03-20 10:38:17 -0400, Resolve issues raise by 1539
+* f1328a1 Johann Levesque, 2013-03-20 14:12:26 -0400, Remove blank href need. Put event on tr.
+* 90188a8 Johann Levesque, 2013-03-20 15:22:30 -0400, Add French basemap service.
+* 05cc36b Johann Levesque, 2013-03-20 16:56:23 -0400, Resolve Base 64 images issues
+* b049545 Paul Jackson, 2013-03-21 10:10:09 -0400, Changed _pe reference to pe in datalist.js to resolve JavaScript error.
+* e55b2e8 jolevesq, 2013-03-21 10:24:55 -0400, Remove unused variables
+* c41b7a1 Pat Heard, 2013-03-21 11:01:00 -0400, Fixed metadata languages in theme-gcwu-fegc and theme-wet-boew
+* 497c3f9 jolevesq, 2013-03-21 12:52:55 -0400, Fixed bad character
+* b68c507 Paul Jackson, 2013-03-21 14:48:35 -0400, Fixed numerous display issues related to the SVG logos in the GC Web Usability theme and the GC Intranet theme.
+* d6a9477 Paul Jackson, 2013-03-21 14:49:28 -0400, Removed dead code in theme.js.
+* ba5fd20 Paul Jackson, 2013-03-21 16:15:15 -0400, Fixed WET theme SVG logo display issues. Fixed display of FIP images in IE7/8 in Splash pages of GC Web Usability theme and GC Intranet theme.
+* 911493d Paul Jackson, 2013-03-21 16:24:00 -0400, Corrections to JS-based SVG loading logic for GC Intranet and WET themes.
+* 1b79dae Paul Jackson, 2013-03-21 22:36:54 -0400, Added i18n strings needed for #987.
+* c18c18c Paul Jackson, 2013-03-21 23:39:59 -0400, Fixed display issues when printing RTL pages that are in mobile view.
+* 4b1b421 Paul Jackson, 2013-03-21 23:44:13 -0400, Fixed potential RTL issues in Lightbox because of use of text-indent: -9999px.
+* e11433d Paul Jackson, 2013-03-21 23:49:10 -0400, Mobile view fix for ul.button-group.
+* 67601f9 Paul Jackson, 2013-03-22 00:45:07 -0400, Disabled Geomap KML example because it is causing a JavaScript error that prevents other overlays from loading.
+* 2a5fbc7 Johann Levesque, 2013-03-22 14:22:03 -0400, Fix getElementByNameTag error
+* 443fc08 Johann Levesque, 2013-03-22 14:34:46 -0400, Add a test to see what type of object is read
+* f901da6 laurent Goderre, 2013-03-22 16:53:18 -0400, Changed the order of the post build tasks
+* 77b4504 Pat Heard, 2013-03-22 17:13:16 -0400, Fixes #1598: added IE9 targeted fixes to .tabs-style-2/3
+* dcea07a Pierre Dubois, 2013-03-22 20:06:12 -0500, Zebra SCSS - Removed extends instructions, that fixed small bug in Firefox and half of bug in IE.
+* ef76bdf berubs, 2013-03-23 14:14:23 -0400, [event-calendar] Fix hover contrast issue
+* 1a24ed9 Eric Dunsworth, 2013-03-23 17:08:13 -0400, Re-added missing Transparency section into French 3 column CLF2 page template.
+* 3f44847 Eric Dunsworth, 2013-03-23 17:41:01 -0400, Added soft hyphen to Transparency headings in 3 column CLF2 page templates. Prevents heading from overflowing at 200% text zooming.
+* d9a143b Paul Jackson, 2013-03-24 00:51:51 -0400, Updated to jQuery Validation 1.11.1.
+* 508742a Paul Jackson, 2013-03-24 00:55:36 -0400, Fixed jQuery Validation 1.11.1 compatibility issues. Added bridge for supporting the old class={validate:{}} method.
+* a6b050d Paul Jackson, 2013-03-24 01:04:11 -0400, Updated form validation working exampes to the new data-rule-* approach.
+* 86ac2e9 Paul Jackson, 2013-03-24 01:06:54 -0400, Updated jQuery Validation localization files.
+* 26a6d0e Paul Jackson, 2013-03-24 01:09:00 -0400, Updated jQuery Validation localization files.
+* b3dddec Paul Jackson, 2013-03-24 03:14:00 -0400, Added aria-live region to report any changes in inline error messages.
+* a2add2e Paul Jackson, 2013-03-24 03:14:39 -0400, Added missing semi-colon.
+* 504abf3 Paul Jackson, 2013-03-24 03:29:14 -0400, Fixed JSHint issue,
+* a57139f Eric Dunsworth, 2013-03-24 15:55:47 -0400, Fixed various links that were broken, mislabeled, and/or pointed to wrong destinations.
+* 98956a3 Nick Schonning, 2013-03-24 20:50:06 -0400, Build: Include test folder in dist branches
+* ff60c57 Eric Dunsworth, 2013-03-24 21:29:16 -0400, Fixed various broken links.
+* 3cf92ef Eric Dunsworth, 2013-03-24 21:46:30 -0400, Renamed French/English versions of cont-nositemenu-*.html to cont-nositemenubc-*.html for consistency (and to resolve broken links to them).
+* 3ade60b Paul Jackson, 2013-03-24 22:46:33 -0400, Reversed order of plugin and polyfill loading to better deal with nested plugin and polyfill calls.
+* 15fa133 Paul Jackson, 2013-03-24 22:49:22 -0400, Reversed order change for one of the polyfill calls to avoid undoing an early reverse ordering.
+* 3e92ddc Paul Jackson, 2013-03-24 22:51:07 -0400, Corrected an incorrect variable being used for an array index of the manual polyfill init.
+* 243e11e Paul Jackson, 2013-03-24 23:15:07 -0400, Eliminated the need for separate wb_load calls for data tables and tabbed interface since wb_load now deals much better with nested calls.
+* d09ccef Paul Jackson, 2013-03-25 00:16:36 -0400, Added .tablet-show, .tablet-hide, .smartphone-show and .smartphone-hide classes.
+* e2c8f98 Paul Jackson, 2013-03-25 00:30:24 -0400, Manually merged in #1619, correcting the issues.
+* 31b22b6 Paul Jackson, 2013-03-25 00:31:06 -0400, Re-enabled Geomap KML examples.
+* 698a75f Paul Jackson, 2013-03-25 00:50:22 -0400, Corrected ordering of Geomap KML fixes.
+* e251d8f Nick Schonning, 2013-03-25 01:04:11 -0400, Form Validation: Basic radio/checkbox demo
+* 2d7086c Laurent Goderre, 2013-03-25 12:16:47 -0300, Removed encoded comma for template string
+* 004f0f8 berubs, 2013-03-25 11:28:59 -0400, [datepicker] Move calendar after input field
+* 7288531 Laurent Goderre, 2013-03-25 12:57:48 -0300, Removed more encoded commas from the i18n file
+* 2aca6b4 Paul Jackson, 2013-03-25 12:23:54 -0400, Fixed up discrepencies in RTL base theme examples.
+* 08f027e Paul Jackson, 2013-03-25 12:25:20 -0400, Cleaned up pull request.
+* 6b5c854 Paul Jackson, 2013-03-25 12:25:58 -0400, Cleaned up pull request.
+* f212b5f Paul Jackson, 2013-03-25 13:31:03 -0400, Fixed legend wrapping as per #1641.
+* f1e3515 Paul Jackson, 2013-03-25 13:34:13 -0400, Fixed legend wrapping as per #1641.
+* 85ebca6 Paul Jackson, 2013-03-25 13:49:43 -0400, Changed menu-ara.txt to menu-ar.txt to align with other i18n examples.
+* 92f8955 Paul Jackson, 2013-03-25 13:51:06 -0400, Changed file name of menu-ara.txt to menu-ar.txt.
+* b690d38 Pierre Dubois, 2013-03-25 14:30:13 -0400, Zebra - IE Styling issue fixed
+* 4a91744 Paul Jackson, 2013-03-25 14:52:14 -0400, Fixed example site title in i18n.csv.
+* f5d79a9 Pat Heard, 2013-03-25 14:57:02 -0400, Fixes #1653: prevents both click and vclick from firing
+* 8fed28e Pat Heard, 2013-03-25 15:00:03 -0400, Moved e.stopPropagation to top of event handler
+* b1098f6 Pierre Dubois, 2013-03-25 15:21:33 -0400, Updated the HTML files to the latest v3.1 markup
+* a9cc771 Pat Heard, 2013-03-25 20:45:20 -0400, Fixes #1062: end of tab panel message for screen readers
+* 2ef1791 Pat Heard, 2013-03-25 21:35:43 -0400, Fixed form validation tab demo and added to french working example
+* ce99c5f Pat Heard, 2013-03-25 22:41:58 -0400, Fixes display size of svg FIP and Wordmark in Safari on Windows
+* d671b2c Paul Jackson, 2013-03-25 23:04:28 -0400, Changed end of tab panel notice so the link and the remainder of the text is excluded when the tab list is after the tab panel. Also made the end of tab panel link visible on focus. Tweaked wording in notice so uses tab panel instead of section, tab list instead of list of links and removed reference to viewing.
+* c1e5a77 Pierre Dubois, 2013-03-25 22:17:52 -0500, Charts - Added support for specifying top and bottom value, Added new ticks parameter, Added support for graph container styling
+* 8cb1ea8 Pat Heard, 2013-03-25 23:24:55 -0400, Fixes width of legend underline in IE9
+* 58cfb8e Paul Jackson, 2013-03-26 00:57:44 -0400, Added working examples for form validation of checkbox and radio button groups.
+* fa122f8 Paul Jackson, 2013-03-26 00:57:58 -0400, Added working examples for form validation of checkbox and radio button groups.
+* 68c8e51 Paul Jackson, 2013-03-26 01:22:38 -0400, Fixed character encoding issue with i18n CSV file.
+* 2a584b2 Pat Heard, 2013-03-26 08:15:46 -0400, Removed unused jQuery argument
+* 77176fd Johann Levesque, 2013-03-26 08:27:11 -0400, Remove classList
+* bd09568 Johann Levesque, 2013-03-26 09:38:13 -0400, If IE, use activeXObject instead of DOMParser
+* be947ba Chad Farquharson, 2013-03-26 07:42:16 -0700, Removed overflow:hidden from checkbox and input
+* f971f9d Johann Levesque, 2013-03-26 11:30:08 -0400, Use png images instead of base64 because we need to provide an image to OpenLayer to avoid Javascript error
+* 9cb2014 Johann Levesque, 2013-03-26 11:45:40 -0400, Remove unused Geomap images
+* f2077a9 Laurent Goderre, 2013-03-26 14:23:35 -0300, Fixed spanish strings in english column
+* 0183a0c Chad Farquharson, 2013-03-26 10:45:57 -0700, Added rel="external" icon
+* 2479e6b Chad Farquharson, 2013-03-26 10:54:36 -0700, Making sure rel="external" icon doesn't bleed into share widget
+* c8b8c61 Chad Farquharson, 2013-03-26 11:02:34 -0700, Icon sprite updated
+* 34b4793 Paul Jackson, 2013-03-26 14:10:38 -0400, Added missing i18n strings for GCWU intranet theme. Fixed a couple of mistranslations.
+* 2e22770 Laurent Goderre, 2013-03-26 15:16:12 -0300, Fixed conflict residual content from i18n.csv
+* a8d8ddf Paul Jackson, 2013-03-26 14:16:37 -0400, Fixed i18n.csv file.
+* 4ebec1b Chad Farquharson, 2013-03-26 11:20:17 -0700, Make sure external icon doesn't appear in header, footer or left menu
+* ed0da27 Paul Jackson, 2013-03-26 14:49:53 -0400, Added 'Custom link' to i18n.csv.
+* 4cfe16e Paul Jackson, 2013-03-26 15:05:29 -0400, Capitalized Intranet in the GCWU Intranet theme i18n string.
+* 73bc036 Paul Jackson, 2013-03-26 15:13:10 -0400, Removed %show-image and %hide-image from i18n since no longer needed.
+* 633487b Pierre Dubois, 2013-03-26 15:19:03 -0400, Zebra - CSS Optimization as discussed #1656
+* b4b0546 Pierre Dubois, 2013-03-26 15:30:07 -0400, Zebra - Applied js fixes proposed by @nschonni, see #1656
+* 0f762fe Nick Schonning, 2013-03-26 20:33:58 -0400, WET theme: Replace PNG with gradient
+* 7b1ecb5 Nick Schonning, 2013-03-26 21:02:23 -0400, WET theme: Remove unreferenced search images
+* c40a878 Nick Schonning, 2013-03-26 21:29:21 -0400, Base theme: Replace gradient images with CSS
+* 6779121 Paul Jackson, 2013-03-26 21:34:37 -0400, Fixed SVG images not displaying in IE10 (#1679).
+* 8e1e980 Paul Jackson, 2013-03-26 22:07:03 -0400, Smoothed out loading of SVG images in IE10.
+* a417376 Pierre Dubois, 2013-03-26 21:39:57 -0500, Custom Pie Chart  - custom labeling and added a few options available from flot
+* 734857d Eric Dunsworth, 2013-03-26 23:53:04 -0400, Fixed broken links.
+* 71fff5a Pat Heard, 2013-03-27 00:05:53 -0400, Sign in/out CSS code
+* 4d4a83b Pat Heard, 2013-03-27 00:05:54 -0400, HTML working examples for sign in/out
+* c95c75c Eric Dunsworth, 2013-03-27 00:14:56 -0400, Changed #embedded and #toc example links into placeholder ones (#).
+* 3b642b5 Eric Dunsworth, 2013-03-27 00:22:04 -0400, Re-added an accidentally-changed #toc link.
+* 2ab5ba1 Paul Jackson, 2013-03-27 00:36:11 -0400, Added overlay timeout to Geomap to allow plugins to continue loading when one or more data sources fail.
+* aa161f8 Paul Jackson, 2013-03-27 01:05:49 -0400, Added i18n strings for terms for sign in/sign out.
+* bdecfd4 Paul Jackson, 2013-03-27 01:48:59 -0400, Extended Sign In/Sign Out to mobile view. Added Spanish examples. Added GC Web Usability Intranet theme examples.
+* e53373d Paul Jackson, 2013-03-27 02:31:57 -0400, Added Sign In/Sign Out examples to the WET and Base themes.
+* d924c8f Johann Levesque, 2013-03-27 08:58:30 -0400, Put tabIndex on div instead of img
+* c4e7efe Pat Heard, 2013-03-27 09:16:12 -0400, Added space after :
+* 113af2e Paul Jackson, 2013-03-27 10:08:49 -0400, Extended keyboard support for Geomap to where focus is within the map container and not just when focus is on the container itself.
+* 3c6fd78 Paul Jackson, 2013-03-27 10:29:29 -0400, Enabled/disabled keyboard and mouse support for mouseenter or focusin and mouseleave or focusout. Ensures that both are active at the same time versus being input dependent.
+* e0a3dca Paul Jackson, 2013-03-27 10:40:11 -0400, Fixed focus outline of div elements to improve appearance of change in #1690.
+* c25ffb6 Johann Levesque, 2013-03-27 10:50:48 -0400, Clean _geomap.scss
+* 44e4d2c Johann Levesque, 2013-03-27 12:17:23 -0400, Add a static mode with no controls
+* 58559e8 Johann Levesque, 2013-03-27 12:49:39 -0400, Remove KeyboardActive (unused variable)
+* 24f002e Paul Jackson, 2013-03-27 14:47:12 -0400, Corrected tabbed interface bugs that prevented links nested in the tab panel from working.
+* 5dbaf23 Paul Jackson, 2013-03-27 15:55:10 -0400, Added role='toolbar' the map button container and role='button' and aria-label to the map buttons.
+* cbb1985 Pat Heard, 2013-03-27 16:46:19 -0400, Added 10px bottom margin to create horiztonal gutter
+* f766ab3 Eric Dunsworth, 2013-03-27 21:45:36 -0400, Updated content in Arabic versions of Grids Buttons and Modules pages.
+* 2d3de32 Eric Dunsworth, 2013-03-27 21:59:45 -0400, Changed certain example #toc links to placeholder (#) ones in Design components page.
+* 93032d1 Paul Jackson, 2013-03-27 22:52:36 -0400, Corrected keyboard message strings for Geomap. Added i18n translations for some of the Geomap components.
+* 227e7b1 Paul Jackson, 2013-03-27 22:58:55 -0400, Added title, aria-label and alt for zoom slider in Geomap.
+* 1ef67ed Paul Jackson, 2013-03-27 23:03:11 -0400, Removed div from olControlPanZoomBar selector.
+* 6f81b34 Paul Jackson, 2013-03-27 23:48:02 -0400, Made i18n changes requested in #987.
+* 91f3494 Paul Jackson, 2013-03-28 02:45:45 -0400, Multiple fixes to the Grid System for tablet view.
+* bf414cf Johann Levesque, 2013-03-28 07:46:31 -0400, Call function with merge of 2 booleans
+* b4322d2 Johann Levesque, 2013-03-28 08:59:40 -0400, Modified French keyboard user message and put in expandable/collapsible content
+* c092394 Johann Levesque, 2013-03-28 11:05:01 -0400, Remove need of select class on td (remove debug message as well)
+* 29c37eb Johann Levesque, 2013-03-28 11:18:06 -0400, Add checkbox to select feature on map. Remove mouseover, focus and blur event.
+* 893bd36 Johann Levesque, 2013-03-28 11:46:11 -0400, Modification for PR modified i18n geomap
+* d72217b Johann Levesque, 2013-03-28 12:14:16 -0400, Add Spanish column title
+* 0769a76 Johann Levesque, 2013-03-28 13:47:24 -0400, Add label element for input
+* f1486a6 duboisp, 2013-03-28 16:32:21 -0400, Chart - jslint and tested the working example in IE and Firefox
+* 025d609 Pierre Dubois, 2013-03-28 17:12:28 -0400, Zebra - SCSS use placeholder/extend - tested and work on IE8 and firefox
+* 7248b02 duboisp, 2013-03-28 17:30:04 -0400, Chart - Added space between + signs And removed commented out code
+* 71631cb duboisp, 2013-03-28 17:34:18 -0400, Chart - fixed space before closing curly brace
+* 4ad71c5 Eric Dunsworth, 2013-03-28 20:23:20 -0400, Fixed broken link in WET theme's Arabic Sign Out page.
+* 3e9c70b Eric Dunsworth, 2013-03-28 20:26:11 -0400, Fixed broken link in WET theme's Arabic Sign In page.
+* 8079934 Paul Jackson, 2013-03-28 20:38:00 -0400, Added the additional fixes to tablet view recommended in #1529.
+* 7b86842 Paul Jackson, 2013-03-28 21:11:28 -0400, Fixed validation error in design guide.
+* d6caaa0 Pat Heard, 2013-03-28 21:28:59 -0400, tabbedinterface: fixes tabs-style-6 and added padding to hidden button
+* 4ac9cd2 Pierre Dubois, 2013-03-28 20:33:49 -0500, Zebra - Fixes as discussed in the diff with @nschonni
+* 6af2ebf Paul Jackson, 2013-03-28 22:14:06 -0400, Removed div:not added for #1529 because of unintended side-effects.
+* 579d2ab Nick Schonning, 2013-03-28 22:20:53 -0400, GCWU: Change menu images to gradients
+* 0520af6 Paul Jackson, 2013-03-28 22:51:30 -0400, Fixed double nav-current issue in #1722.
+* 0ed3590 Paul Jackson, 2013-03-28 22:53:05 -0400, Removed duplicate code for nav-current fix.
+* 315c144 Paul Jackson, 2013-03-28 22:57:10 -0400, Extended fix for #1722 to Base and WET themes.
+* 94b6af2 Nick Schonning, 2013-03-28 22:57:47 -0400, GCWU: Change search button image to gradients
+* 48043ba Pierre Dubois, 2013-03-28 22:04:10 -0500, Charts - Fixes as discussed in the diff with @nschonni
+* 63778c7 Nick Schonning, 2013-03-28 23:28:49 -0400, GCWU: Change splash page buttons to gradients
+* 4965293 Paul Jackson, 2013-03-29 00:17:51 -0400, Fixed Multimedia Player display issues in #1160.
+* 0a50e68 Nick Schonning, 2013-03-29 00:39:39 -0400, GCWU: Remove unused icons from Intranet theme
+* 67411e0 Paul Jackson, 2013-03-29 00:40:02 -0400, Fixed display of v3.1 multimedia player in IE7.
+* 8d70d06 Paul Jackson, 2013-03-29 00:42:22 -0400, Fixed top margin for multimedia player controls in IE8/9.
+* 402d4c2 Paul Jackson, 2013-03-29 00:57:15 -0400, Fixed remaining 404 errors identified in #1635.
+* 2dacb14 Paul Jackson, 2013-03-29 01:33:42 -0400, Added item number to Lightbox alt text.
+* 75d3671 Chad Farquharson, 2013-03-29 06:57:34 -0700, Content updates to design guide
+* a408ab2 Nick Schonning, 2013-03-29 11:30:42 -0400, GCWU: Add back menu background image for IE8
+* b3d94c8 Chad Farquharson, 2013-03-29 08:34:41 -0700, minor CSS edit to design guide
+* ec6a2a2 Chad Farquharson, 2013-03-29 08:49:12 -0700, Formatting changes to SCSS files re: external icon
+* 5217a88 Chad Farquharson, 2013-03-29 08:51:59 -0700, spacing issues fixed in scss file
+* 2ce805b laurent Goderre, 2013-03-29 13:12:45 -0400, Moved the generation of working examples before the fetch to ensure a clen branch
+* efe6c0b laurent Goderre, 2013-03-29 13:33:13 -0400, Diverted the build output to the wet-boew-dist repo
+* d5c271e Paul Jackson, 2013-03-29 21:18:52 -0400, Added missing div clear to grids working examples.
+* 4bdfd46 Paul Jackson, 2013-03-29 21:24:04 -0400, Fixed wrapping issue identified in #1703 for module-spotlight.
+* 7ab903e Paul Jackson, 2013-03-29 21:32:09 -0400, Corrected fix for #1703.
+* d09bb32 laurent Goderre, 2013-03-30 00:58:49 -0400, Only fetch when creating the dist output
+* ee606c3 Paul Jackson, 2013-03-30 03:23:54 -0400, Aligned with upcoming GC policy requirement update by replacing desktop, tablet and smartphone views with large screen, medium screen and small screen. Updated JS and SCSS files accordingly.
+* 8909d05 Paul Jackson, 2013-03-30 03:36:46 -0400, Changed background-repeat to repeat-x for module-billboard to prevent background colour from bleeding in at larger widths.
+* bbdf521 Paul Jackson, 2013-03-30 03:43:49 -0400, Added requested i18n strings from #987.
+* 6cc991e Eric Ehret, 2013-03-30 14:43:43 -0400, Moved maven stuff under the build folder
+* 1212f7d Eric Ehret, 2013-03-30 14:44:58 -0400, New scripts, instructions, and some changes to the Maven POM files to make them more flexible.  Also added the two new themes, base and wet
+* b3aab1d eehret, 2013-03-30 14:45:21 -0400, Streamlined a few things, added setVersion.cmd helper script
+* d2f91e6 eehret, 2013-03-30 14:45:45 -0400, Pre 3.0.6 cleanup.  Removed empty directories, .gitignores. Changed maven scripts and config to pull in license files from dist, and changed the README so it just points to the wiki
+* d698b2c eehret, 2013-03-30 14:46:02 -0400, Pre 3.0.6 cleanup.  Removed empty directories, .gitignores
+* 8121fa2 eehret, 2013-03-30 14:46:20 -0400, Updated artifact version to SNAPSHOT, cleaned up some things that aren't presently used.
+* 84fda41 eehret, 2013-03-30 14:46:51 -0400, Updated artifact version to SNAPSHOT, cleaned up some things that aren't presently used.
+* 255c8c9 eehret, 2013-03-30 18:23:23 -0400, Fix the character encoding
+* b13f28c Nick Schonning, 2013-03-30 18:33:54 -0400, EditorConfig: Add common settings for IDEs
+* d3039aa Paul Jackson, 2013-03-30 19:45:36 -0400, Fixed nav-current-nocss issue with menu bar identified in #1740.
+* c4d77f3 Paul Jackson, 2013-03-30 19:48:41 -0400, Fixed module-billboard images and related guide references.
+* eee112b Paul Jackson, 2013-03-30 19:50:41 -0400, Minor fixes the HTML in grid-base-eng.html (and -ara.html).
+* f659bee Paul Jackson, 2013-03-30 19:55:21 -0400, Minor fixes the HTML in grid-base-eng.html.
+* 7c7f1a9 Paul Jackson, 2013-03-30 20:03:20 -0400, Minor code cleanup from comments in pull request #1736.
+* 5873ad5 Paul Jackson, 2013-03-30 20:15:12 -0400, Minor code cleanup from comment in pull request #1748.
+* 14ef4a3 Paul Jackson, 2013-03-30 20:41:39 -0400, More minor code fixes from comments in pull request #1736.
+* a6cd5c1 Paul Jackson, 2013-03-30 21:05:08 -0400, Fixed redundant top border on nav-current link in GCWU theme menu bar.
+* 6bd4951 Pat Heard, 2013-03-31 14:14:35 -0400, formvalid: fixes working example margins
+* 627770c Paul Jackson, 2013-03-31 21:57:11 -0400, Fixed display of grids span-* elements within border-* elements for medium screens.
+* 70f00c0 Paul Jackson, 2013-03-31 22:23:54 -0400, Fixed issue #1739 related to the thickness of GCWU theme menu bar bottom border so consistent pre and post load.
+* e17a7fe Paul Jackson, 2013-04-01 01:22:53 -0400, Limited scope of external icon to wb-main (instead of applying everywhere and overriding for certain sections). Fixed support for grids button (all four sizes). Fixed external icon working example.
+* 79881ad Paul Jackson, 2013-04-01 03:00:13 -0400, Added aria-describedby support for images to Lightbox.
+* 2703e1e Paul Jackson, 2013-04-01 03:00:46 -0400, Added aria-describedby examples for images to Lightbox.
+* 56fea44 Paul Jackson, 2013-04-01 03:07:51 -0400, Extended Lightbox aria-described by examples to alternate title examples.
+* f638620 Pat Heard, 2013-04-01 14:33:23 -0400, Sign Out: Changed 'Your account' link to 'My account'
+* 99b9990 Nick Schonning, 2013-04-01 15:06:05 -0400, Build: Update JSHint task to use JSHint v1.1.0
+* ce14772 Nick Schonning, 2013-04-01 15:31:28 -0400, Demos: Update details to remove inline styles
+* b0fb002 Nick Schonning, 2013-04-01 15:31:29 -0400, Colours: Fix padding for nested Summary background and tables
+* cb7af5e Paul Jackson, 2013-04-01 21:35:58 -0400, Removed code that applied longdesc attribute to Lightbox cboxLoadedContent div (not permitted on non-image elements).
+* 71c800b Paul Jackson, 2013-04-02 01:31:17 -0400, Implemented workarounds for #1432 and #1699.
+* dad02dd Paul Jackson, 2013-04-02 02:38:48 -0400, Fixed a loading issue in IE with the controlgroup widget in mobile view navbar.
+* 50d96cf Paul Jackson, 2013-04-02 03:02:27 -0400, Fixed site menu icon in mobile view in IE9.
+* d21fd9c Paul Jackson, 2013-04-02 03:12:03 -0400, Fixed width of grids billboard images.
+* f8ed00c laurent Goderre, 2013-04-02 06:36:18 -0400, Use a clone of the dist repo instead of a detatched remote
+* f20ffbb laurent Goderre, 2013-04-02 07:37:32 -0400, Added a time tracker for the post build script
+* d478067 Pat Heard, 2013-04-02 12:29:24 -0400, Tabbedinterface: removed [rel='external'] icon from .tabs-style-4/5
+* 4ac018e Pat Heard, 2013-04-02 12:29:26 -0400, Tabbedinterface: matched height of thumbnails to stop height jump on tab change
+* b59d766 Pat Heard, 2013-04-02 12:29:27 -0400, Tabbedinterface: rebraced %tabbedinterface-rel-external
+* e8bd7c9 Laurent Goderre, 2013-04-02 13:54:54 -0300, Added the missing sha-bang to the post build script
+* bdebaef Laurent Goderre, 2013-04-02 14:16:53 -0300, Update post_build.sh
+* ae6149d Paul Jackson, 2013-04-02 14:56:53 -0400, Improved workaround #1699 to protect against race conditions. Now restores the scroll immediately after the event triggered when jQuery Mobile scrolls to the top (silentscroll event).
+* da35bb0 jolevesq, 2013-04-02 15:08:50 -0400, Geomap demo data in English (1724)
+* 80960a5 @deniszgonjanin, 2013-04-02 15:12:44 -0400, Fix mobile initialization bug
+* 59621ff Laurent Goderre, 2013-04-02 16:20:49 -0300, Updated the post build execution time to work in travis
+* 71ac5a2 @deniszgonjanin, 2013-04-02 15:51:18 -0400, copy mobile initialization fix for the other WET themes
+* fd66f62 Laurent Goderre, 2013-04-02 18:26:11 -0300, Added the code to updated the generic dist branch
+* babf71d Paul Jackson, 2013-04-02 19:17:47 -0400, Added scrollTop polling for the workaround for #1699 to handle quirks in Chrome that can lead to scrollTop initially having a scrollTop of 0 even when scrolled halfway down the page.
+* 8a98977 Paul Jackson, 2013-04-02 19:29:28 -0400, Resolved tabbed interface merge conflict.
+* 4f08f80 Laurent Goderre, 2013-04-02 19:46:18 -0400, Added the code to updated the generic dist branch
+* 5116d3b laurent Goderre, 2013-04-02 19:51:49 -0400, Silence rm and added the missing push for the base dist
+* df0b7b6 Nick Schonning, 2013-04-02 21:08:48 -0300, Build: Update Travis logging message for packaging
+* 6d534f5 Nick Schonning, 2013-04-02 20:18:11 -0400, Zebra: Rebrace selectors
+* 8981e5a Paul Jackson, 2013-04-02 21:23:52 -0400, Implemented a different #1699 workaround for v3.1 to handle jQuery Mobile being loaded at the end of the body element versus being loaded through pe-ap.js. jQuery Mobile being loaded at different stages has a significant impact on how to get the initial page scroll value.
+* 5362161 laurent Goderre, 2013-04-02 21:45:11 -0400, Silence more post build output and fixed the master-base-dist
+* 757a0e8 laurent Goderre, 2013-04-02 21:57:07 -0400, Removed the invalid quiet falg for git add
+* 98bebfb laurent Goderre, 2013-04-02 22:08:12 -0400, Suppressed the git commit output from post build
+* cecaeba Paul Jackson, 2013-04-02 22:12:23 -0400, Switched mobile initialization bug fix to vanilla JS for better performance.
+* e014758 laurent Goderre, 2013-04-02 22:19:55 -0400, Removed another incorrect quiet flag
+* 03220b0 laurent Goderre, 2013-04-02 22:41:04 -0400, Fixed syntax error with the build script
+* 08d632d Paul Jackson, 2013-04-02 22:58:21 -0400, Corrections to the Geomap French KML demo.
+* 8770457 laurent Goderre, 2013-04-02 23:28:35 -0400, Fixed conflicts when creating master-base-dist
+* 83b6165 laurent Goderre, 2013-04-02 23:39:04 -0400, Updated the GitHub token
+* 4d6050e laurent Goderre, 2013-04-02 23:48:14 -0400, Suppressed the not file matched error in post build
+* 70bbc9d Paul Jackson, 2013-04-03 00:36:11 -0400, Set min-widths for 100% wide containers to resolve #1530.
+* 53b7d72 Paul Jackson, 2013-04-03 00:38:49 -0400, Increased specificity of placeholder names.
+* 78f50af Paul Jackson, 2013-04-03 00:46:05 -0400, Fixed issues raised in pull request #1780.
+* c8388a8 Paul Jackson, 2013-04-03 01:06:00 -0400, Set min-widths for 100% wide containers to resolve #1530.
+* 8a05e43 Paul Jackson, 2013-04-03 01:08:41 -0400, Corrected placeholder name in Base theme.
+* 322d20d Paul Jackson, 2013-04-03 01:16:36 -0400, Increased specificity of a Base theme placeholder to avoid overlap.
+* 2dd8d6f Paul Jackson, 2013-04-03 02:15:11 -0400, Updated feedback form with checkboxes and updated labels for the two contact questions as per #1492. Maintained backwards compatibility with old select approach.
+* 05abb65 Paul Jackson, 2013-04-03 02:16:41 -0400, Updated English feedback form example to new approach.
+* 635650f Paul Jackson, 2013-04-03 02:19:37 -0400, Updated date for French feedback form working example.
+* d155557 Paul Jackson, 2013-04-03 02:30:24 -0400, Added padding-bottom: 10px to module-spotlight in mobile view.
+* c7f6a7f Paul Jackson, 2013-04-03 03:29:41 -0400, Moved table enhancement CSS and images from dependencies folder to js/images and js/sass folders. Changed CSS to SCSS and Base64 encoded the images.
+* 731b764 Paul Jackson, 2013-04-03 03:36:11 -0400, Removed dependscss array from tables.js since no longer needed.
+* 39cfb2b Chad Farquharson, 2013-04-03 06:46:19 -0700, Updates to design guide text
+* a1775f7 Pat Heard, 2013-04-03 14:02:14 -0400, WET themes: Added mobile favicons for #1504
+* b9cdf0f Pat Heard, 2013-04-03 14:03:07 -0400, JSHint fixes: removed unused variables
+* 16e7254 Pat Heard, 2013-04-03 16:09:22 -0400, Sign in/out: updated markup and add <h2> as per #1753
+* 0c080a5 Pat Heard, 2013-04-03 16:15:20 -0400, Sign in/out: added 'Account settings' string and updated to sentence case
+* 5d95ef7 laurent Goderre, 2013-04-03 16:39:48 -0400, Fixes issue #1741 by moving the comments in the root element
+* c1556df Paul Jackson, 2013-04-03 16:43:12 -0400, Clean up of documentation references from working examples.
+* d1762b0 laurent Goderre, 2013-04-03 17:04:02 -0400, Manually create the master-base-dist branch
+* 4d52d79 laurent Goderre, 2013-04-03 17:23:16 -0400, Fixed post build missing copy destination
+* 2989aad Paul Jackson, 2013-04-03 19:58:37 -0400, Changed references to v3.1 beta to v3.1.
+* 8da92c7 Paul Jackson, 2013-04-03 20:14:29 -0400, Updated dates to 2013
+* 570dcea Paul Jackson, 2013-04-03 20:20:52 -0400, Updated to 2013.
+* 632de2f Paul Jackson, 2013-04-03 20:24:42 -0400, Updated to 2013
+* 4159b6f Paul Jackson, 2013-04-03 20:26:00 -0400, Corrected minor typos.
+* 90f5db0 Paul Jackson, 2013-04-03 21:25:42 -0400, Added French examples for Charts and Graphs.
+* 2937304 Paul Jackson, 2013-04-03 21:43:26 -0400, Corrected Charts and Graphs English links in French working examples.
+* d1c86c6 Paul Jackson, 2013-04-03 22:03:28 -0400, Added French labels example for Charts ang graphs.
+* 2998750 Paul Jackson, 2013-04-03 22:04:36 -0400, Changed Q1/Q2/Q3/Q4 to T1/T2/T3/T4 in French Charts and graphs working examples.
+* 0e715dd Paul Jackson, 2013-04-03 22:12:35 -0400, Corrected French issues in the Charts and graphs labels French examples.
+* 1f795b9 Paul Jackson, 2013-04-03 22:28:00 -0400, Corrected documentation links for Auto-complete and Zebra striping.
+* 097e2d6 Paul Jackson, 2013-04-03 22:32:19 -0400, Added documentation links to the WET and Base theme working examples pages.
+* 2fe9dce Paul Jackson, 2013-04-03 22:50:10 -0400, Moved zebra striping example references to index pages.
+* 439b92e Paul Jackson, 2013-04-03 23:16:09 -0400, Updated README.md and home pages with reference to the v3.1.0 Release Candidate 1.
+* 07388a4 Paul Jackson, 2013-04-03 23:42:51 -0400, Updated build version to -rc1 for the rc1 release.
+* 3820c2d Paul Jackson, 2013-04-04 00:09:36 -0400, Updated build version to v3.1.0-release-development in preparation for the full release.
+* 57505c1 Paul Jackson, 2013-04-04 00:47:40 -0400, Reconfigured README.md and home pages.
+* 3fbe782 Paul Jackson, 2013-04-04 00:50:26 -0400, Removed errant heading from README.md
+* 19fffdd Paul Jackson, 2013-04-04 00:53:22 -0400, Removed second paragraph from README.md since duplicates content in the Benefits section.
+* 17da694 Paul Jackson, 2013-04-04 03:13:33 -0400, Updated README.md
+* 8241ced Paul Jackson, 2013-04-04 03:18:36 -0400, Corrected broken link in README.md
+* c87bb54 Paul Jackson, 2013-04-04 09:53:06 -0400, Corrected same-page links in French part of README.md and French home page.
+* 44954b3 laurent Goderre, 2013-04-04 10:21:40 -0400, Added the missing git add to the post build
+* c7fde6b laurent Goderre, 2013-04-04 10:56:03 -0400, Fixed a minor problem with the post build
+* 1a882ff duboisp, 2013-04-04 12:51:15 -0400, Charts Labels working example - Fix typos in French and English and Fix for #1800
+* 12686ad @deniszgonjanin, 2013-04-04 13:05:09 -0400, fix for mobile initialization failing if there is a Mega Menu heading with no sub-items
+* 850adf7 @deniszgonjanin, 2013-04-04 13:15:26 -0400, more robust fix for mobile init failing at Mega Menu headings
+* c10ee83 @deniszgonjanin, 2013-04-04 13:24:06 -0400, fix another mobile init fail point, this time when a menu node is empty but we try to fix it's bottom corners
+* 7218b85 @deniszgonjanin, 2013-04-04 13:25:51 -0400, propagate the previous fix to other WET themes
+* ad51407 Paul Jackson, 2013-04-04 14:36:32 -0400, Fixed IE7 navcurrent bug with retrieving the href attribute.
+* bd03941 Paul Jackson, 2013-04-04 14:49:30 -0400, Fixed broken placeholder/extend reference in the GCWU theme.
+* 4d14c84 @deniszgonjanin, 2013-04-04 15:37:44 -0400, put back hard tabs into the javascript. ran through jshint
+* 24c2e03 Paul Jackson, 2013-04-04 16:01:40 -0400, Fixed overlapping issue with active menu bar links in GCWU theme. Cleaned up French text in README.md and the French home page.
+* 56277ac @deniszgonjanin, 2013-04-04 16:33:37 -0400, more jshint goodness
+* 6d6e13c @deniszgonjanin, 2013-04-04 16:54:10 -0400, fix typo
+* 666390b Paul Jackson, 2013-04-04 20:24:58 -0400, Corrected French name of the Base theme (add missing 'de'). Corrected character encoding issue with one of the i18n translations.
+* 917aa69 Paul Jackson, 2013-04-04 20:28:45 -0400, Corrected French typo with Session Timeout i18n strings.
+* 61c3bb8 Eric Dunsworth, 2013-04-04 20:35:58 -0400, Fixed broken links in Zebra striping demo pages.
+* b972475 Eric Dunsworth, 2013-04-04 21:52:53 -0400, Fixed various broken links in main index pages.
+* 8faefe5 Eric Dunsworth, 2013-04-04 22:03:01 -0400, Removed leftover references to deleted images in GCWU Intranet theme's SCSS.
+* a6b0445 Pat Heard, 2013-04-05 08:18:42 -0400, CSS: fixed :visited style for #wb-main-in links
+* d506b4b Paul Jackson, 2013-04-05 12:38:03 -0400, Fixed French typo in i18n file for one of the Session Timeout strings.
+* aec95d1 Nick Schonning, 2013-04-05 14:31:26 -0300, Footnotes: Fix Sass import path
+* fdca5a6 Nick Schonning, 2013-04-05 14:32:39 -0300, CLF Theme: Fix minin import path
+* b121c0c Pat Heard, 2013-04-05 13:52:07 -0400, Mobile Favicon: fixes #1504 BlackBerry support
+* 16fee39 Paul Jackson, 2013-04-05 15:59:31 -0400, Fixed #1818 related to an overlapping issue on ultra-narrow mobile devices. Also cleaned up the naming of SCSS include files so they properly identify the screen media type in the file name (rather than being inconsistent).
+* 5aa4a40 Paul Jackson, 2013-04-05 16:26:08 -0400, Added spaces between if and opening brackets within pe-ap.
+* 754b531 Paul Jackson, 2013-04-05 21:44:00 -0400, Implemented Table enhancement on the Accessibility Responsibility Breakdown.
+* 682ef36 Paul Jackson, 2013-04-05 23:02:10 -0400, Adde jQM Table Column Toggle to Accessibility Responsibility Breakdown.
+* 2ad9471 Paul Jackson, 2013-04-05 23:11:53 -0400, Changed all references to wet-boew.github.com to wet-boew-github.io to align with the new GitHub change.
+* 707be9c Paul Jackson, 2013-04-05 23:20:43 -0400, Changed all references to wet-boew.github.com to wet-boew-github.io to align with the new GitHub change.
+* 3a2d4ff Paul Jackson, 2013-04-05 23:25:13 -0400, Corrected encoding of Table parser demo JS files.
+* cf4c471 Paul Jackson, 2013-04-05 23:53:48 -0400, Changed all references to wet-boew.github.com to wet-boew-github.io to align with the new GitHub change.
+* 4b51346 Paul Jackson, 2013-04-05 23:57:59 -0400, Fixed character encoding issues in a few demo files.
+* bdb5728 Paul Jackson, 2013-04-06 00:46:45 -0400, Added generated Afrikaan translations to i18n.csv.
+* fe0594f Paul Jackson, 2013-04-06 01:25:09 -0400, Added generate Albanian translations to the i18n CSV file.
+* 433714c Paul Jackson, 2013-04-06 01:48:54 -0400, Corrected character encoding issues with Albanian strings in the WET nav bar.
+* fb88e13 Paul Jackson, 2013-04-06 02:04:35 -0400, Deleted transitional i18n csv file.
+* 3f047d2 Paul Jackson, 2013-04-06 03:15:48 -0400, Partial generated translation of i18n strings into Arabic (more work to do).
+* 203395c Paul Jackson, 2013-04-06 03:42:19 -0400, Corrected minor typos in the i18n file.
+* e693e0d Paul Jackson, 2013-04-06 22:12:56 -0400, Added remaining generated Arabic strings to i18n.csv.
+* 62b4d59 Paul Jackson, 2013-04-07 00:25:04 -0400, Added generated Armenian translations to the i18n.csv file.
+* 2ec9833 Paul Jackson, 2013-04-07 01:39:41 -0400, Added generated Italian translations to i18n.csv.
+* 203b087 Paul Jackson, 2013-04-07 02:49:17 -0400, Added remaining generated Portuguese translations to the i18n.csv file. Reused most of the Portuguese string for Brazillian Portuguese.
+* 2bbbfd7 Paul Jackson, 2013-04-07 03:21:20 -0400, Escaped single quotes in Italian i18n strings to prevent build errors.
+* ba996be Pat Heard, 2013-04-07 07:44:20 -0400, Formvalid: fixed top error anchor links to field in error
+* 73c4a2f Pat Heard, 2013-04-07 08:38:01 -0400, Formvalid: fixed error link click in IE7, emptying ariaLive on reset
+* bce1313 Paul Jackson, 2013-04-07 20:48:03 -0400, Switching i18n.csv to UTF-8 with BOM so compatible with Microsoft Excel and Notepad++ opens in the correct character encoding every time. Way too much work to work with Excel with no BOM then clean up the mess after.
+* 85d997d Paul Jackson, 2013-04-07 21:14:23 -0400, Reverting i18n.csv file back to UTF-8 no BOM as encourtered increased risk of corruption when handled by multiple tools. Need to find a way to make this much easier for people to contribute and edit translations as it is problematic to deal with the encoding issues between Excel and other programs. Seems many are using Google Docs as a workaround.
+* fd03aab Eric Dunsworth, 2013-04-07 21:14:57 -0400, Added JQM background override to base print SCSS. Resolves print background colour issue.
+* d15194f Paul Jackson, 2013-04-07 21:21:49 -0400, Reverted i18n.csv to UTF-8 no BOM.
+* c24ec1e Pierre Dubois, 2013-04-07 21:59:12 -0400, Charts - Custom Pie working example
+* ca25226 Paul Jackson, 2013-04-07 22:10:58 -0400, Added generated Bulgarian translations to i18n.csv.
+* 7430384 Paul Jackson, 2013-04-07 22:18:39 -0400, Removed floater and migrated updates as per #1848.
+* 6d6deea Nick Schonning, 2013-04-07 23:05:00 -0400, Linting: move comment blocks
+* 8dcfbfe Paul Jackson, 2013-04-07 23:55:29 -0400, Added generated translations for the missing Chinese and Chines simplified translations in the i18n.csv file.
+* fbcb739 Paul Jackson, 2013-04-08 01:05:26 -0400, Added Czech generated translations to i18n.csv.
+* da12e5a Paul Jackson, 2013-04-08 10:43:59 -0400, Added generated Dutch translations for missing translations in i18n.csv.
+* 41e4a51 Paul Jackson, 2013-04-08 15:23:34 -0400, Added generated Estonian translations for the missing translations in i18n.csv.
+* c968d95 Paul Jackson, 2013-04-08 15:38:53 -0400, Fixed focus colours for autocomplete to address contrast issues brought on by jQuery Mobile .ui-link.
+* 9938eb5 Paul Jackson, 2013-04-08 20:53:40 -0400, Added generated German translations to i18n.csv.
+* 1d1de2c Paul Jackson, 2013-04-08 21:25:40 -0400, Added generated Greek translations to i18n.csv.
+* 335ac49 Paul Jackson, 2013-04-08 22:18:45 -0400, Added generated Hungarian translations for missing translations in i18n.csv.
+* e406ddc Paul Jackson, 2013-04-08 22:57:06 -0400, Added generated Icelandic translations to i18n.csv.
+* 7c81743 Paul Jackson, 2013-04-08 23:29:21 -0400, Added generated Indonesian translations to i18n.csv.
+* e73f05a Paul Jackson, 2013-04-09 09:56:44 -0400, Corrected a few typos in the Indonesian generated translations.
+* 392643d Paul Jackson, 2013-04-09 10:46:52 -0400, Added generated Japanese translations for missing translations in i18n.csv.
+* d80daf5 Paul Jackson, 2013-04-09 12:31:39 -0400, Added generated Korean translations to i18n.csv.
 ==Changes from v3.0 to v3.1.0==
