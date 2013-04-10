@@ -3,5 +3,4532 @@
 ** [https://github.com/wet-boew/wet-boew/archive/v3.1.0-release-src.zip Source code] ('''Git tag:''' v3.1.0-release-src)
 ** [https://github.com/wet-boew/wet-boew-dist/archive/v3.1.0-release-dist.zip Production files] ('''Git tag:''' v3.1.0-release-dist)
 * '''Number of commits:'''
+ 
+* __Added generated Korean translations to i18n.csv.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 9 Apr 2013 12:31:39 -0400 
+     
+     
+ 
+* __Added generated Japanese translations for missing translations in i18n.csv.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 9 Apr 2013 10:46:52 -0400 
+     
+     
+ 
+* __Corrected a few typos in the Indonesian generated translations.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 9 Apr 2013 09:56:44 -0400 
+     
+     
+ 
+* __Added generated Indonesian translations to i18n.csv.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Mon, 8 Apr 2013 23:29:21 -0400 
+     
+     
+ 
+* __Added generated Icelandic translations to i18n.csv.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Mon, 8 Apr 2013 22:57:06 -0400 
+     
+     
+ 
+* __Added generated Hungarian translations for missing translations in i18n.csv.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Mon, 8 Apr 2013 22:18:45 -0400 
+     
+     
+ 
+* __Added generated Greek translations to i18n.csv.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Mon, 8 Apr 2013 21:25:40 -0400 
+     
+     
+ 
+* __Added generated German translations to i18n.csv.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Mon, 8 Apr 2013 20:53:40 -0400 
+     
+     
+ 
+* __Fixed focus colours for autocomplete to address contrast issues brought on by jQuery Mobile .ui-link.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Mon, 8 Apr 2013 15:38:53 -0400 
+     
+     
+ 
+* __Added generated Estonian translations for the missing translations in i18n.csv.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Mon, 8 Apr 2013 15:23:34 -0400 
+     
+     
+ 
+* __Added generated Dutch translations for missing translations in i18n.csv.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Mon, 8 Apr 2013 10:43:59 -0400 
+     
+     
+ 
+* __Added Czech generated translations to i18n.csv.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Mon, 8 Apr 2013 01:05:26 -0400 
+     
+     
+ 
+* __Added generated translations for the missing Chinese and Chines simplified translations in the i18n.csv file.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sun, 7 Apr 2013 23:55:29 -0400 
+     
+     
+ 
+* __Linting: move comment blocks__ 
+ 
+    [Nick Schonning](nschonni@gmail.com) - Sun, 7 Apr 2013 23:05:00 -0400 
+     
+    This is done so Sass doesn't output empty rules. These rules are stripped by
+    the compressor, but show up in CSSLint
+     
+ 
+* __Removed floater and migrated updates as per #1848.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sun, 7 Apr 2013 22:18:39 -0400 
+     
+     
+ 
+* __Added generated Bulgarian translations to i18n.csv.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sun, 7 Apr 2013 22:10:58 -0400 
+     
+     
+ 
+* __Charts - Custom Pie working example__ 
+ 
+    [Pierre Dubois](pierre.dubois@ic.gc.ca) - Sun, 7 Apr 2013 21:59:12 -0400 
+     
+     
+ 
+* __Reverted i18n.csv to UTF-8 no BOM.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sun, 7 Apr 2013 21:21:49 -0400 
+     
+     
+ 
+* __Added JQM background override to base print SCSS. Resolves print background colour issue.__ 
+ 
+    [Eric Dunsworth](eric.dunsworth@hrsdc-rhdcc.gc.ca) - Sun, 7 Apr 2013 21:14:57 -0400 
+     
+     
+ 
+* __Reverting i18n.csv file back to UTF-8 no BOM as encourtered increased risk of corruption when handled by multiple tools. Need to find a way to make this much easier for people to contribute and edit translations as it is problematic to deal with the encoding issues between Excel and other programs. Seems many are using Google Docs as a workaround.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sun, 7 Apr 2013 21:14:23 -0400 
+     
+     
+ 
+* __Switching i18n.csv to UTF-8 with BOM so compatible with Microsoft Excel and Notepad++ opens in the correct character encoding every time. Way too much work to work with Excel with no BOM then clean up the mess after.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sun, 7 Apr 2013 20:48:03 -0400 
+     
+     
+ 
+* __Formvalid: fixed error link click in IE7, emptying ariaLive on reset__ 
+ 
+    [Pat Heard](pat.heard@gmail.com) - Sun, 7 Apr 2013 08:38:01 -0400 
+     
+     
+ 
+* __Formvalid: fixed top error anchor links to field in error__ 
+ 
+    [Pat Heard](pat.heard@gmail.com) - Sun, 7 Apr 2013 07:44:20 -0400 
+     
+     
+ 
+* __Escaped single quotes in Italian i18n strings to prevent build errors.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sun, 7 Apr 2013 03:21:20 -0400 
+     
+     
+ 
+* __Added remaining generated Portuguese translations to the i18n.csv file. Reused most of the Portuguese string for Brazillian Portuguese.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sun, 7 Apr 2013 02:49:17 -0400 
+     
+     
+ 
+* __Added generated Italian translations to i18n.csv.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sun, 7 Apr 2013 01:39:41 -0400 
+     
+     
+ 
+* __Added generated Armenian translations to the i18n.csv file.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sun, 7 Apr 2013 00:25:04 -0400 
+     
+     
+ 
+* __Added remaining generated Arabic strings to i18n.csv.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sat, 6 Apr 2013 22:12:56 -0400 
+     
+     
+ 
+* __Corrected minor typos in the i18n file.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sat, 6 Apr 2013 03:42:19 -0400 
+     
+     
+ 
+* __Partial generated translation of i18n strings into Arabic (more work to do).__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sat, 6 Apr 2013 03:15:48 -0400 
+     
+     
+ 
+* __Deleted transitional i18n csv file.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sat, 6 Apr 2013 02:04:35 -0400 
+     
+     
+ 
+* __Corrected character encoding issues with Albanian strings in the WET nav bar.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sat, 6 Apr 2013 01:48:54 -0400 
+     
+     
+ 
+* __Added generate Albanian translations to the i18n CSV file.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sat, 6 Apr 2013 01:25:09 -0400 
+     
+     
+ 
+* __Added generated Afrikaan translations to i18n.csv.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sat, 6 Apr 2013 00:46:45 -0400 
+     
+     
+ 
+* __Fixed character encoding issues in a few demo files.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Fri, 5 Apr 2013 23:57:59 -0400 
+     
+     
+ 
+* __Changed all references to wet-boew.github.com to wet-boew-github.io to align with the new GitHub change.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Fri, 5 Apr 2013 23:53:48 -0400 
+     
+     
+ 
+* __Corrected encoding of Table parser demo JS files.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Fri, 5 Apr 2013 23:25:13 -0400 
+     
+     
+ 
+* __Changed all references to wet-boew.github.com to wet-boew-github.io to align with the new GitHub change.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Fri, 5 Apr 2013 23:20:43 -0400 
+     
+     
+ 
+* __Changed all references to wet-boew.github.com to wet-boew-github.io to align with the new GitHub change.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Fri, 5 Apr 2013 23:11:53 -0400 
+     
+     
+ 
+* __Adde jQM Table Column Toggle to Accessibility Responsibility Breakdown.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Fri, 5 Apr 2013 23:02:10 -0400 
+     
+     
+ 
+* __Implemented Table enhancement on the Accessibility Responsibility Breakdown.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Fri, 5 Apr 2013 21:44:00 -0400 
+     
+     
+ 
+* __Added spaces between if and opening brackets within pe-ap.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Fri, 5 Apr 2013 16:26:08 -0400 
+     
+     
+ 
+* __Fixed #1818 related to an overlapping issue on ultra-narrow mobile devices. Also cleaned up the naming of SCSS include files so they properly identify the screen media type in the file name (rather than being inconsistent).__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Fri, 5 Apr 2013 15:59:31 -0400 
+     
+     
+ 
+* __Mobile Favicon: fixes #1504 BlackBerry support__ 
+ 
+    [Pat Heard](pat.heard@gmail.com) - Fri, 5 Apr 2013 13:52:07 -0400 
+     
+     
+ 
+* __CLF Theme: Fix minin import path__ 
+ 
+    [Nick Schonning](nschonni@gmail.com) - Fri, 5 Apr 2013 14:32:39 -0300 
+     
+     
+ 
+* __Footnotes: Fix Sass import path__ 
+ 
+    [Nick Schonning](nschonni@gmail.com) - Fri, 5 Apr 2013 14:31:26 -0300 
+     
+    Had an incorrect relative path, but was most likely ok before because the
+    mixins were loaded as part of a previous sheet 
+ 
+* __Fixed French typo in i18n file for one of the Session Timeout strings.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Fri, 5 Apr 2013 12:38:03 -0400 
+     
+     
+ 
+* __CSS: fixed :visited style for #wb-main-in links__ 
+ 
+    [Pat Heard](pat.heard@gmail.com) - Fri, 5 Apr 2013 08:18:42 -0400 
+     
+     
+ 
+* __Removed leftover references to deleted images in GCWU Intranet theme's SCSS.__ 
+ 
+    [Eric Dunsworth](eric.dunsworth@hrsdc-rhdcc.gc.ca) - Thu, 4 Apr 2013 22:03:01 -0400 
+     
+     
+ 
+* __Fixed various broken links in main index pages.__ 
+ 
+    [Eric Dunsworth](eric.dunsworth@hrsdc-rhdcc.gc.ca) - Thu, 4 Apr 2013 21:52:53 -0400 
+     
+     
+ 
+* __Fixed broken links in Zebra striping demo pages.__ 
+ 
+    [Eric Dunsworth](eric.dunsworth@hrsdc-rhdcc.gc.ca) - Thu, 4 Apr 2013 20:35:58 -0400 
+     
+     
+ 
+* __Corrected French typo with Session Timeout i18n strings.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Thu, 4 Apr 2013 20:28:45 -0400 
+     
+     
+ 
+* __Corrected French name of the Base theme (add missing 'de'). Corrected character encoding issue with one of the i18n translations.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Thu, 4 Apr 2013 20:24:58 -0400 
+     
+     
+ 
+* __fix typo__ 
+ 
+    [@deniszgonjanin](deniszgonjanin@gmail.com) - Thu, 4 Apr 2013 16:54:10 -0400 
+     
+     
+ 
+* __more jshint goodness__ 
+ 
+    [@deniszgonjanin](deniszgonjanin@gmail.com) - Thu, 4 Apr 2013 16:33:37 -0400 
+     
+     
+ 
+* __Fixed overlapping issue with active menu bar links in GCWU theme. Cleaned up French text in README.md and the French home page.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Thu, 4 Apr 2013 16:01:40 -0400 
+     
+     
+ 
+* __put back hard tabs into the javascript. ran through jshint__ 
+ 
+    [@deniszgonjanin](deniszgonjanin@gmail.com) - Thu, 4 Apr 2013 15:37:44 -0400 
+     
+     
+ 
+* __Fixed broken placeholder/extend reference in the GCWU theme.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Thu, 4 Apr 2013 14:49:30 -0400 
+     
+     
+ 
+* __Fixed IE7 navcurrent bug with retrieving the href attribute.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Thu, 4 Apr 2013 14:36:32 -0400 
+     
+     
+ 
+* __propagate the previous fix to other WET themes__ 
+ 
+    [@deniszgonjanin](deniszgonjanin@gmail.com) - Thu, 4 Apr 2013 13:25:51 -0400 
+     
+     
+ 
+* __fix another mobile init fail point, this time when a menu node is empty but we try to fix it's bottom corners__ 
+ 
+    [@deniszgonjanin](deniszgonjanin@gmail.com) - Thu, 4 Apr 2013 13:24:06 -0400 
+     
+     
+ 
+* __more robust fix for mobile init failing at Mega Menu headings__ 
+ 
+    [@deniszgonjanin](deniszgonjanin@gmail.com) - Thu, 4 Apr 2013 13:15:26 -0400 
+     
+     
+ 
+* __fix for mobile initialization failing if there is a Mega Menu heading with no sub-items__ 
+ 
+    [@deniszgonjanin](deniszgonjanin@gmail.com) - Thu, 4 Apr 2013 13:05:09 -0400 
+     
+     
+ 
+* __Charts Labels working example - Fix typos in French and English and Fix for #1800__ 
+ 
+    [duboisp](pierre.dubois@ic.gc.ca) - Thu, 4 Apr 2013 12:51:15 -0400 
+     
+     
+ 
+* __Fixed a minor problem with the post build__ 
+ 
+    [laurent Goderre](laurent.goderre@gmail.com) - Thu, 4 Apr 2013 10:56:03 -0400 
+     
+     
+ 
+* __Added the missing git add to the post build__ 
+ 
+    [laurent Goderre](laurent.goderre@gmail.com) - Thu, 4 Apr 2013 10:21:40 -0400 
+     
+     
+ 
+* __Corrected same-page links in French part of README.md and French home page.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Thu, 4 Apr 2013 09:53:06 -0400 
+     
+     
+ 
+* __Corrected broken link in README.md__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Thu, 4 Apr 2013 03:18:36 -0400 
+     
+     
+ 
+* __Updated README.md__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Thu, 4 Apr 2013 03:13:33 -0400 
+     
+     
+ 
+* __Removed second paragraph from README.md since duplicates content in the Benefits section.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Thu, 4 Apr 2013 00:53:22 -0400 
+     
+     
+ 
+* __Removed errant heading from README.md__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Thu, 4 Apr 2013 00:50:26 -0400 
+     
+     
+ 
+* __Reconfigured README.md and home pages.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Thu, 4 Apr 2013 00:47:40 -0400 
+     
+     
+ 
+* __Updated build version to v3.1.0-release-development in preparation for the full release.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Thu, 4 Apr 2013 00:09:36 -0400 
+     
+     
+ 
+* __Updated build version to -rc1 for the rc1 release.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 3 Apr 2013 23:42:51 -0400 
+     
+     
+ 
+* __Updated README.md and home pages with reference to the v3.1.0 Release Candidate 1.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 3 Apr 2013 23:16:09 -0400 
+     
+     
+ 
+* __Moved zebra striping example references to index pages.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 3 Apr 2013 22:50:10 -0400 
+     
+     
+ 
+* __Added documentation links to the WET and Base theme working examples pages.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 3 Apr 2013 22:32:19 -0400 
+     
+     
+ 
+* __Corrected documentation links for Auto-complete and Zebra striping.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 3 Apr 2013 22:28:00 -0400 
+     
+     
+ 
+* __Corrected French issues in the Charts and graphs labels French examples.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 3 Apr 2013 22:12:35 -0400 
+     
+     
+ 
+* __Changed Q1/Q2/Q3/Q4 to T1/T2/T3/T4 in French Charts and graphs working examples.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 3 Apr 2013 22:04:36 -0400 
+     
+     
+ 
+* __Added French labels example for Charts ang graphs.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 3 Apr 2013 22:03:28 -0400 
+     
+     
+ 
+* __Corrected Charts and Graphs English links in French working examples.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 3 Apr 2013 21:43:26 -0400 
+     
+     
+ 
+* __Added French examples for Charts and Graphs.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 3 Apr 2013 21:25:42 -0400 
+     
+     
+ 
+* __Corrected minor typos.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 3 Apr 2013 20:26:00 -0400 
+     
+     
+ 
+* __Updated to 2013__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 3 Apr 2013 20:24:42 -0400 
+     
+     
+ 
+* __Updated to 2013.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 3 Apr 2013 20:20:52 -0400 
+     
+     
+ 
+* __Updated dates to 2013__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 3 Apr 2013 20:14:29 -0400 
+     
+     
+ 
+* __Changed references to v3.1 beta to v3.1.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 3 Apr 2013 19:58:37 -0400 
+     
+     
+ 
+* __Fixed post build missing copy destination__ 
+ 
+    [laurent Goderre](laurent.goderre@gmail.com) - Wed, 3 Apr 2013 17:23:16 -0400 
+     
+     
+ 
+* __Manually create the master-base-dist branch__ 
+ 
+    [laurent Goderre](laurent.goderre@gmail.com) - Wed, 3 Apr 2013 17:04:02 -0400 
+     
+     
+ 
+* __Clean up of documentation references from working examples.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 3 Apr 2013 16:43:12 -0400 
+     
+     
+ 
+* __Fixes issue #1741 by moving the comments in the root element__ 
+ 
+    [laurent Goderre](laurent.goderre@gmail.com) - Wed, 3 Apr 2013 16:39:48 -0400 
+     
+     
+ 
+* __Sign in/out: added 'Account settings' string and updated to sentence case__ 
+ 
+    [Pat Heard](pat.heard@gmail.com) - Wed, 3 Apr 2013 16:15:20 -0400 
+     
+     
+ 
+* __Sign in/out: updated markup and add &lt;h2&gt; as per #1753__ 
+ 
+    [Pat Heard](pat.heard@gmail.com) - Wed, 3 Apr 2013 16:09:22 -0400 
+     
+     
+ 
+* __JSHint fixes: removed unused variables__ 
+ 
+    [Pat Heard](pat.heard@gmail.com) - Wed, 3 Apr 2013 14:03:07 -0400 
+     
+     
+ 
+* __WET themes: Added mobile favicons for #1504__ 
+ 
+    [Pat Heard](pat.heard@gmail.com) - Wed, 3 Apr 2013 14:02:14 -0400 
+     
+     
+ 
+* __Updates to design guide text__ 
+ 
+    [Chad Farquharson](chad.farquharson@cra-arc.gc.ca) - Wed, 3 Apr 2013 06:46:19 -0700 
+     
+    My &quot;github for windows&quot; isn't working (even after I unistalled it and
+    reinstalled it) so I edited the text right on github.com.  Hopefully this
+    works 
+ 
+* __Removed dependscss array from tables.js since no longer needed.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 3 Apr 2013 03:36:11 -0400 
+     
+     
+ 
+* __Moved table enhancement CSS and images from dependencies folder to js/images and js/sass folders. Changed CSS to SCSS and Base64 encoded the images.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 3 Apr 2013 03:29:41 -0400 
+     
+     
+ 
+* __Added padding-bottom: 10px to module-spotlight in mobile view.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 3 Apr 2013 02:30:24 -0400 
+     
+     
+ 
+* __Updated date for French feedback form working example.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 3 Apr 2013 02:19:37 -0400 
+     
+     
+ 
+* __Updated English feedback form example to new approach.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 3 Apr 2013 02:16:41 -0400 
+     
+     
+ 
+* __Updated feedback form with checkboxes and updated labels for the two contact questions as per #1492. Maintained backwards compatibility with old select approach.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 3 Apr 2013 02:15:11 -0400 
+     
+     
+ 
+* __Increased specificity of a Base theme placeholder to avoid overlap.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 3 Apr 2013 01:16:36 -0400 
+     
+     
+ 
+* __Corrected placeholder name in Base theme.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 3 Apr 2013 01:08:41 -0400 
+     
+     
+ 
+* __Set min-widths for 100% wide containers to resolve #1530.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 3 Apr 2013 01:06:00 -0400 
+     
+     
+ 
+* __Fixed issues raised in pull request #1780.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 3 Apr 2013 00:46:05 -0400 
+     
+     
+ 
+* __Increased specificity of placeholder names.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 3 Apr 2013 00:38:49 -0400 
+     
+     
+ 
+* __Set min-widths for 100% wide containers to resolve #1530.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 3 Apr 2013 00:36:11 -0400 
+     
+     
+ 
+* __Suppressed the not file matched error in post build__ 
+ 
+    [laurent Goderre](laurent.goderre@gmail.com) - Tue, 2 Apr 2013 23:48:14 -0400 
+     
+     
+ 
+* __Updated the GitHub token__ 
+ 
+    [laurent Goderre](laurent.goderre@gmail.com) - Tue, 2 Apr 2013 23:39:04 -0400 
+     
+     
+ 
+* __Fixed conflicts when creating master-base-dist__ 
+ 
+    [laurent Goderre](laurent.goderre@gmail.com) - Tue, 2 Apr 2013 23:28:35 -0400 
+     
+     
+ 
+* __Corrections to the Geomap French KML demo.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 2 Apr 2013 22:58:21 -0400 
+     
+     
+ 
+* __Fixed syntax error with the build script__ 
+ 
+    [laurent Goderre](laurent.goderre@gmail.com) - Tue, 2 Apr 2013 22:41:04 -0400 
+     
+     
+ 
+* __Removed another incorrect quiet flag__ 
+ 
+    [laurent Goderre](laurent.goderre@gmail.com) - Tue, 2 Apr 2013 22:19:55 -0400 
+     
+     
+ 
+* __Switched mobile initialization bug fix to vanilla JS for better performance.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 2 Apr 2013 22:12:23 -0400 
+     
+     
+ 
+* __Suppressed the git commit output from post build__ 
+ 
+    [laurent Goderre](laurent.goderre@gmail.com) - Tue, 2 Apr 2013 22:08:12 -0400 
+     
+     
+ 
+* __Removed the invalid quiet falg for git add__ 
+ 
+    [laurent Goderre](laurent.goderre@gmail.com) - Tue, 2 Apr 2013 21:57:07 -0400 
+     
+     
+ 
+* __Silence more post build output and fixed the master-base-dist__ 
+ 
+    [laurent Goderre](laurent.goderre@gmail.com) - Tue, 2 Apr 2013 21:45:11 -0400 
+     
+     
+ 
+* __Implemented a different #1699 workaround for v3.1 to handle jQuery Mobile being loaded at the end of the body element versus being loaded through pe-ap.js. jQuery Mobile being loaded at different stages has a significant impact on how to get the initial page scroll value.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 2 Apr 2013 21:23:52 -0400 
+     
+     
+ 
+* __Zebra: Rebrace selectors__ 
+ 
+    [Nick Schonning](nschonni@gmail.com) - Tue, 2 Apr 2013 20:18:11 -0400 
+     
+    These classes were already extended, but are now expanded out for readablity. 
+    One unrelated comment change in calendar to remove an empty rule warning in
+    the test task.
+     
+ 
+* __Build: Update Travis logging message for packaging__ 
+ 
+    [Nick Schonning](nschonni@gmail.com) - Tue, 2 Apr 2013 21:08:48 -0300 
+     
+     
+ 
+* __Silence rm and added the missing push for the base dist__ 
+ 
+    [laurent Goderre](laurent.goderre@gmail.com) - Tue, 2 Apr 2013 19:51:49 -0400 
+     
+     
+ 
+* __Added the code to updated the generic dist branch__ 
+ 
+    [Laurent Goderre](laurent.goderre@gmail.com) - Tue, 2 Apr 2013 19:46:18 -0400 
+     
+     
+ 
+* __Resolved tabbed interface merge conflict.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 2 Apr 2013 19:29:28 -0400 
+     
+     
+ 
+* __Added scrollTop polling for the workaround for #1699 to handle quirks in Chrome that can lead to scrollTop initially having a scrollTop of 0 even when scrolled halfway down the page.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 2 Apr 2013 19:17:47 -0400 
+     
+     
+ 
+* __Added the code to updated the generic dist branch__ 
+ 
+    [Laurent Goderre](laurent.goderre@gmail.com) - Tue, 2 Apr 2013 18:26:11 -0300 
+     
+     
+ 
+* __copy mobile initialization fix for the other WET themes__ 
+ 
+    [@deniszgonjanin](deniszgonjanin@gmail.com) - Tue, 2 Apr 2013 15:51:18 -0400 
+     
+     
+ 
+* __Updated the post build execution time to work in travis__ 
+ 
+    [Laurent Goderre](laurent.goderre@gmail.com) - Tue, 2 Apr 2013 16:20:49 -0300 
+     
+     
+ 
+* __Fix mobile initialization bug__ 
+ 
+    [@deniszgonjanin](deniszgonjanin@gmail.com) - Tue, 2 Apr 2013 15:12:44 -0400 
+     
+    Where any empty text node or any non-anchor node inside the language selector
+    list will break mobile initialization. Empty text nodes
+    (whitespace) in the HTML should not have any effect on WET.
+    
+    Example test code:
+    &lt;li id=&quot;base-fullhd-lang&quot;&gt; Some text here
+     &lt;a href=&quot;/fr/user/login&quot; lang=&quot;fr&quot;&gt;Français&lt;/a&gt;
+    &lt;/li&gt;
+    
+    In the above, the 'Some text here' breaks initialization. One would likely
+    never put this there, but empty text with only carriage returns or tabs will
+    have the same effect. This commit fixes the issue.
+     
+ 
+* __Geomap demo data in English (1724)__ 
+ 
+    [jolevesq](johann.levesque@nrcan.gc.ca) - Tue, 2 Apr 2013 15:08:50 -0400 
+     
+     
+ 
+* __Improved workaround #1699 to protect against race conditions. Now restores the scroll immediately after the event triggered when jQuery Mobile scrolls to the top (silentscroll event).__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 2 Apr 2013 14:56:53 -0400 
+     
+     
+ 
+* __Update post_build.sh__ 
+ 
+    [Laurent Goderre](laurent.goderre@gmail.com) - Tue, 2 Apr 2013 14:16:53 -0300 
+     
+     
+ 
+* __Added the missing sha-bang to the post build script__ 
+ 
+    [Laurent Goderre](laurent.goderre@gmail.com) - Tue, 2 Apr 2013 13:54:54 -0300 
+     
+     
+ 
+* __Tabbedinterface: rebraced %tabbedinterface-rel-external__ 
+ 
+    [Pat Heard](pat.heard@gmail.com) - Tue, 2 Apr 2013 12:29:27 -0400 
+     
+     
+ 
+* __Tabbedinterface: matched height of thumbnails to stop height jump on tab change__ 
+ 
+    [Pat Heard](pat.heard@gmail.com) - Tue, 2 Apr 2013 12:29:26 -0400 
+     
+     
+ 
+* __Tabbedinterface: removed [rel='external'] icon from .tabs-style-4/5__ 
+ 
+    [Pat Heard](pat.heard@gmail.com) - Tue, 2 Apr 2013 12:29:24 -0400 
+     
+     
+ 
+* __Added a time tracker for the post build script__ 
+ 
+    [laurent Goderre](laurent.goderre@gmail.com) - Tue, 2 Apr 2013 07:37:32 -0400 
+     
+     
+ 
+* __Use a clone of the dist repo instead of a detatched remote__ 
+ 
+    [laurent Goderre](laurent.goderre@gmail.com) - Tue, 2 Apr 2013 06:36:18 -0400 
+     
+     
+ 
+* __Fixed width of grids billboard images.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 2 Apr 2013 03:12:03 -0400 
+     
+     
+ 
+* __Fixed site menu icon in mobile view in IE9.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 2 Apr 2013 03:02:27 -0400 
+     
+     
+ 
+* __Fixed a loading issue in IE with the controlgroup widget in mobile view navbar.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 2 Apr 2013 02:38:48 -0400 
+     
+     
+ 
+* __Implemented workarounds for #1432 and #1699.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 2 Apr 2013 01:31:17 -0400 
+     
+     
+ 
+* __Removed code that applied longdesc attribute to Lightbox cboxLoadedContent div (not permitted on non-image elements).__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Mon, 1 Apr 2013 21:35:58 -0400 
+     
+     
+ 
+* __Colours: Fix padding for nested Summary background and tables__ 
+ 
+    [Nick Schonning](nschonni@gmail.com) - Mon, 1 Apr 2013 15:31:29 -0400 
+     
+    From @  cfarquharson's gh-1233 to address Detail Example 3
+     
+ 
+* __Demos: Update details to remove inline styles__ 
+ 
+    [Nick Schonning](nschonni@gmail.com) - Mon, 1 Apr 2013 15:31:28 -0400 
+     
+    Picked from @cfarquharson update in gh-1233
+     
+ 
+* __Build: Update JSHint task to use JSHint v1.1.0__ 
+ 
+    [Nick Schonning](nschonni@gmail.com) - Mon, 1 Apr 2013 15:06:05 -0400 
+     
+    Updated to latest Sass gem since changing the properties file will already
+    trigger a rebuild of the deps
+     
+ 
+* __Sign Out: Changed 'Your account' link to 'My account'__ 
+ 
+    [Pat Heard](pat.heard@gmail.com) - Mon, 1 Apr 2013 14:33:23 -0400 
+     
+     
+ 
+* __Extended Lightbox aria-described by examples to alternate title examples.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Mon, 1 Apr 2013 03:07:51 -0400 
+     
+     
+ 
+* __Added aria-describedby examples for images to Lightbox.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Mon, 1 Apr 2013 03:00:46 -0400 
+     
+     
+ 
+* __Added aria-describedby support for images to Lightbox.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Mon, 1 Apr 2013 03:00:13 -0400 
+     
+     
+ 
+* __Limited scope of external icon to wb-main (instead of applying everywhere and overriding for certain sections). Fixed support for grids button (all four sizes). Fixed external icon working example.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Mon, 1 Apr 2013 01:22:53 -0400 
+     
+     
+ 
+* __Fixed issue #1739 related to the thickness of GCWU theme menu bar bottom border so consistent pre and post load.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sun, 31 Mar 2013 22:23:54 -0400 
+     
+     
+ 
+* __Fixed display of grids span-* elements within border-* elements for medium screens.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sun, 31 Mar 2013 21:57:11 -0400 
+     
+     
+ 
+* __formvalid: fixes working example margins__ 
+ 
+    [Pat Heard](pat.heard@gmail.com) - Sun, 31 Mar 2013 14:14:35 -0400 
+     
+     
+ 
+* __Fixed redundant top border on nav-current link in GCWU theme menu bar.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sat, 30 Mar 2013 21:05:08 -0400 
+     
+     
+ 
+* __More minor code fixes from comments in pull request #1736.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sat, 30 Mar 2013 20:41:39 -0400 
+     
+     
+ 
+* __Minor code cleanup from comment in pull request #1748.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sat, 30 Mar 2013 20:15:12 -0400 
+     
+     
+ 
+* __Minor code cleanup from comments in pull request #1736.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sat, 30 Mar 2013 20:03:20 -0400 
+     
+     
+ 
+* __Minor fixes the HTML in grid-base-eng.html.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sat, 30 Mar 2013 19:55:21 -0400 
+     
+     
+ 
+* __Minor fixes the HTML in grid-base-eng.html (and -ara.html).__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sat, 30 Mar 2013 19:50:41 -0400 
+     
+     
+ 
+* __Fixed module-billboard images and related guide references.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sat, 30 Mar 2013 19:48:41 -0400 
+     
+     
+ 
+* __Fixed nav-current-nocss issue with menu bar identified in #1740.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sat, 30 Mar 2013 19:45:36 -0400 
+     
+     
+ 
+* __EditorConfig: Add common settings for IDEs__ 
+ 
+    [Nick Schonning](nschonni@gmail.com) - Sat, 30 Mar 2013 18:33:54 -0400 
+     
+    http://EditorConfig.org
+     
+ 
+* __Fix the character encoding__ 
+ 
+    [eehret](eehret@hotmail.com) - Sat, 30 Mar 2013 18:23:23 -0400 
+     
+     
+ 
+* __Updated artifact version to SNAPSHOT, cleaned up some things that aren't presently used.__ 
+ 
+    [eehret](eehret@hotmail.com) - Sat, 30 Mar 2013 14:46:51 -0400 
+     
+     
+ 
+* __Updated artifact version to SNAPSHOT, cleaned up some things that aren't presently used.__ 
+ 
+    [eehret](eehret@hotmail.com) - Sat, 30 Mar 2013 14:46:20 -0400 
+     
+     
+ 
+* __Pre 3.0.6 cleanup.  Removed empty directories, .gitignores__ 
+ 
+    [eehret](eehret@hotmail.com) - Sat, 30 Mar 2013 14:46:02 -0400 
+     
+     
+ 
+* __Pre 3.0.6 cleanup.  Removed empty directories, .gitignores. Changed maven scripts and config to pull in license files from dist, and changed the README so it just points to the wiki__ 
+ 
+    [eehret](eehret@hotmail.com) - Sat, 30 Mar 2013 14:45:45 -0400 
+     
+     
+ 
+* __Streamlined a few things, added setVersion.cmd helper script__ 
+ 
+    [eehret](eehret@hotmail.com) - Sat, 30 Mar 2013 14:45:21 -0400 
+     
+     
+ 
+* __New scripts, instructions, and some changes to the Maven POM files to make them more flexible.  Also added the two new themes, base and wet__ 
+ 
+    [Eric Ehret](eehret@hotmail.com) - Sat, 30 Mar 2013 14:44:58 -0400 
+     
+     
+ 
+* __Moved maven stuff under the build folder__ 
+ 
+    [Eric Ehret](eehret@hotmail.com) - Sat, 30 Mar 2013 14:43:43 -0400 
+     
+    Conflicts:
+    build/maven/wet-parent/.gitignore
+    build/maven/wet-parent/maven-artifacts.properties
+    build/maven/wet-parent/maven-artifacts.xml
+    build/maven/wet-parent/pom.xml
+    build/maven/wet-parent/wet-clf2-theme-overlay/.gitignore
+    build/maven/wet-parent/wet-clf2-theme-overlay/pom.xml
+    build/maven/wet-parent/wet-clf2-theme-overlay/src/main/webapp/Licence-fra.txt
+    build/maven/wet-parent/wet-clf2-theme-overlay/src/main/webapp/License-eng.txt
+    build/maven/wet-parent/wet-clf2-theme-overlay/src/main/webapp/README.txt
+    build/maven/wet-parent/wet-gcwu-intranet-theme-overlay/.gitignore
+    build/maven/wet-parent/wet-gcwu-intranet-theme-overlay/pom.xml
+    build/maven/wet-parent/wet-gcwu-intranet-theme-overlay/src/main/webapp/Licence-fra.txt
+    build/maven/wet-parent/wet-gcwu-intranet-theme-overlay/src/main/webapp/License-eng.txt
+    build/maven/wet-parent/wet-gcwu-intranet-theme-overlay/src/main/webapp/README.txt
+    build/maven/wet-parent/wet-gcwu-theme-overlay/.gitignore
+    build/maven/wet-parent/wet-gcwu-theme-overlay/pom.xml
+    build/maven/wet-parent/wet-gcwu-theme-overlay/src/main/webapp/Licence-fra.txt
+    build/maven/wet-parent/wet-gcwu-theme-overlay/src/main/webapp/License-eng.txt
+    build/maven/wet-parent/wet-gcwu-theme-overlay/src/main/webapp/README.txt
+     
+ 
+* __Added requested i18n strings from #987.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sat, 30 Mar 2013 03:43:49 -0400 
+     
+     
+ 
+* __Changed background-repeat to repeat-x for module-billboard to prevent background colour from bleeding in at larger widths.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sat, 30 Mar 2013 03:36:46 -0400 
+     
+     
+ 
+* __Aligned with upcoming GC policy requirement update by replacing desktop, tablet and smartphone views with large screen, medium screen and small screen. Updated JS and SCSS files accordingly.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sat, 30 Mar 2013 03:23:54 -0400 
+     
+     
+ 
+* __Only fetch when creating the dist output__ 
+ 
+    [laurent Goderre](laurent.goderre@gmail.com) - Sat, 30 Mar 2013 00:58:49 -0400 
+     
+     
+ 
+* __Corrected fix for #1703.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Fri, 29 Mar 2013 21:32:09 -0400 
+     
+     
+ 
+* __Fixed wrapping issue identified in #1703 for module-spotlight.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Fri, 29 Mar 2013 21:24:04 -0400 
+     
+     
+ 
+* __Added missing div clear to grids working examples.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Fri, 29 Mar 2013 21:18:52 -0400 
+     
+     
+ 
+* __Diverted the build output to the wet-boew-dist repo__ 
+ 
+    [laurent Goderre](laurent.goderre@gmail.com) - Fri, 29 Mar 2013 13:33:13 -0400 
+     
+     
+ 
+* __Moved the generation of working examples before the fetch to ensure a clen branch__ 
+ 
+    [laurent Goderre](laurent.goderre@gmail.com) - Fri, 29 Mar 2013 13:12:45 -0400 
+     
+     
+ 
+* __spacing issues fixed in scss file__ 
+ 
+    [Chad Farquharson](chad.farquharson@cra-arc.gc.ca) - Fri, 29 Mar 2013 08:51:59 -0700 
+     
+     
+ 
+* __Formatting changes to SCSS files re: external icon__ 
+ 
+    [Chad Farquharson](chad.farquharson@cra-arc.gc.ca) - Fri, 29 Mar 2013 08:49:12 -0700 
+     
+     
+ 
+* __minor CSS edit to design guide__ 
+ 
+    [Chad Farquharson](chad.farquharson@cra-arc.gc.ca) - Fri, 29 Mar 2013 08:34:41 -0700 
+     
+     
+ 
+* __GCWU: Add back menu background image for IE8__ 
+ 
+    [Nick Schonning](nschonni@gmail.com) - Fri, 29 Mar 2013 11:30:42 -0400 
+     
+    Partially revert gh-1726 due to conflicts with multiple filter gradients 
+    causing visibility issues in IE8.
+     
+ 
+* __Content updates to design guide__ 
+ 
+    [Chad Farquharson](chad.farquharson@cra-arc.gc.ca) - Fri, 29 Mar 2013 06:57:34 -0700 
+     
+     
+ 
+* __Added item number to Lightbox alt text.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Fri, 29 Mar 2013 01:33:42 -0400 
+     
+     
+ 
+* __Fixed remaining 404 errors identified in #1635.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Fri, 29 Mar 2013 00:57:15 -0400 
+     
+     
+ 
+* __Fixed top margin for multimedia player controls in IE8/9.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Fri, 29 Mar 2013 00:42:22 -0400 
+     
+     
+ 
+* __Fixed display of v3.1 multimedia player in IE7.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Fri, 29 Mar 2013 00:40:02 -0400 
+     
+     
+ 
+* __GCWU: Remove unused icons from Intranet theme__ 
+ 
+    [Nick Schonning](nschonni@gmail.com) - Fri, 29 Mar 2013 00:39:39 -0400 
+     
+     
+ 
+* __Fixed Multimedia Player display issues in #1160.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Fri, 29 Mar 2013 00:17:51 -0400 
+     
+     
+ 
+* __GCWU: Change splash page buttons to gradients__ 
+ 
+    [Nick Schonning](nschonni@gmail.com) - Thu, 28 Mar 2013 23:28:49 -0400 
+     
+    Also removed sp-pe-images sheet since it was no longer used
+     
+ 
+* __Charts - Fixes as discussed in the diff with @nschonni__ 
+ 
+    [Pierre Dubois](pierre.dubois@ic.gc.ca) - Thu, 28 Mar 2013 22:04:10 -0500 
+     
+     
+ 
+* __GCWU: Change search button image to gradients__ 
+ 
+    [Nick Schonning](nschonni@gmail.com) - Thu, 28 Mar 2013 22:57:47 -0400 
+     
+    Add cross browser gradient for button on regular and hover. Also removed a
+    commented out reference to the image that was left over from the Base theme
+    cleanup
+     
+ 
+* __Extended fix for #1722 to Base and WET themes.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Thu, 28 Mar 2013 22:57:10 -0400 
+     
+     
+ 
+* __Removed duplicate code for nav-current fix.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Thu, 28 Mar 2013 22:53:05 -0400 
+     
+     
+ 
+* __Fixed double nav-current issue in #1722.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Thu, 28 Mar 2013 22:51:30 -0400 
+     
+     
+ 
+* __GCWU: Change menu images to gradients__ 
+ 
+    [Nick Schonning](nschonni@gmail.com) - Thu, 28 Mar 2013 22:20:53 -0400 
+     
+    Left the arrow icon for now, but will look at replacing it with a CSS triangle
+     
+ 
+* __Removed div:not added for #1529 because of unintended side-effects.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Thu, 28 Mar 2013 22:14:06 -0400 
+     
+     
+ 
+* __Zebra - Fixes as discussed in the diff with @nschonni__ 
+ 
+    [Pierre Dubois](pierre.dubois@ic.gc.ca) - Thu, 28 Mar 2013 20:33:49 -0500 
+     
+     
+ 
+* __tabbedinterface: fixes tabs-style-6 and added padding to hidden button__ 
+ 
+    [Pat Heard](pat.heard@gmail.com) - Thu, 28 Mar 2013 21:28:59 -0400 
+     
+     
+ 
+* __Fixed validation error in design guide.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Thu, 28 Mar 2013 21:11:28 -0400 
+     
+     
+ 
+* __Added the additional fixes to tablet view recommended in #1529.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Thu, 28 Mar 2013 20:38:00 -0400 
+     
+     
+ 
+* __Fixed broken link in WET theme's Arabic Sign In page.__ 
+ 
+    [Eric Dunsworth](eric.dunsworth@hrsdc-rhdcc.gc.ca) - Thu, 28 Mar 2013 20:26:11 -0400 
+     
+     
+ 
+* __Fixed broken link in WET theme's Arabic Sign Out page.__ 
+ 
+    [Eric Dunsworth](eric.dunsworth@hrsdc-rhdcc.gc.ca) - Thu, 28 Mar 2013 20:23:20 -0400 
+     
+     
+ 
+* __Chart - fixed space before closing curly brace__ 
+ 
+    [duboisp](pierre.dubois@ic.gc.ca) - Thu, 28 Mar 2013 17:34:18 -0400 
+     
+     
+ 
+* __Chart - Added space between + signs And removed commented out code__ 
+ 
+    [duboisp](pierre.dubois@ic.gc.ca) - Thu, 28 Mar 2013 17:30:04 -0400 
+     
+     
+ 
+* __Zebra - SCSS use placeholder/extend - tested and work on IE8 and firefox__ 
+ 
+    [Pierre Dubois](pierre.dubois@ic.gc.ca) - Thu, 28 Mar 2013 17:12:28 -0400 
+     
+     
+ 
+* __Chart - jslint and tested the working example in IE and Firefox__ 
+ 
+    [duboisp](pierre.dubois@ic.gc.ca) - Thu, 28 Mar 2013 16:32:21 -0400 
+     
+     
+ 
+* __Add label element for input__ 
+ 
+    [Johann Levesque](johann.levesque@nrcan.gc.ca) - Thu, 28 Mar 2013 13:47:24 -0400 
+     
+     
+ 
+* __Add Spanish column title__ 
+ 
+    [Johann Levesque](johann.levesque@nrcan.gc.ca) - Thu, 28 Mar 2013 12:14:16 -0400 
+     
+     
+ 
+* __Modification for PR modified i18n geomap__ 
+ 
+    [Johann Levesque](johann.levesque@nrcan.gc.ca) - Thu, 28 Mar 2013 11:46:11 -0400 
+     
+     
+ 
+* __Add checkbox to select feature on map. Remove mouseover, focus and blur event.__ 
+ 
+    [Johann Levesque](johann.levesque@nrcan.gc.ca) - Thu, 28 Mar 2013 11:18:06 -0400 
+     
+     
+ 
+* __Remove need of select class on td (remove debug message as well)__ 
+ 
+    [Johann Levesque](johann.levesque@nrcan.gc.ca) - Thu, 28 Mar 2013 11:05:01 -0400 
+     
+     
+ 
+* __Modified French keyboard user message and put in expandable/collapsible content__ 
+ 
+    [Johann Levesque](johann.levesque@nrcan.gc.ca) - Thu, 28 Mar 2013 08:59:40 -0400 
+     
+     
+ 
+* __Call function with merge of 2 booleans__ 
+ 
+    [Johann Levesque](johann.levesque@nrcan.gc.ca) - Thu, 28 Mar 2013 07:46:31 -0400 
+     
+     
+ 
+* __Multiple fixes to the Grid System for tablet view.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Thu, 28 Mar 2013 02:45:45 -0400 
+     
+     
+ 
+* __Made i18n changes requested in #987.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 27 Mar 2013 23:48:02 -0400 
+     
+     
+ 
+* __Removed div from olControlPanZoomBar selector.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 27 Mar 2013 23:03:11 -0400 
+     
+     
+ 
+* __Added title, aria-label and alt for zoom slider in Geomap.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 27 Mar 2013 22:58:55 -0400 
+     
+     
+ 
+* __Corrected keyboard message strings for Geomap. Added i18n translations for some of the Geomap components.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 27 Mar 2013 22:52:36 -0400 
+     
+     
+ 
+* __Changed certain example #toc links to placeholder (#) ones in Design components page.__ 
+ 
+    [Eric Dunsworth](eric.dunsworth@hrsdc-rhdcc.gc.ca) - Wed, 27 Mar 2013 21:59:45 -0400 
+     
+     
+ 
+* __Updated content in Arabic versions of Grids Buttons and Modules pages.__ 
+ 
+    [Eric Dunsworth](eric.dunsworth@hrsdc-rhdcc.gc.ca) - Wed, 27 Mar 2013 21:45:36 -0400 
+     
+     
+ 
+* __Added 10px bottom margin to create horiztonal gutter__ 
+ 
+    [Pat Heard](pat.heard@gmail.com) - Wed, 27 Mar 2013 16:46:19 -0400 
+     
+     
+ 
+* __Added role='toolbar' the map button container and role='button' and aria-label to the map buttons.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 27 Mar 2013 15:55:10 -0400 
+     
+     
+ 
+* __Corrected tabbed interface bugs that prevented links nested in the tab panel from working.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 27 Mar 2013 14:47:12 -0400 
+     
+     
+ 
+* __Remove KeyboardActive (unused variable)__ 
+ 
+    [Johann Levesque](johann.levesque@nrcan.gc.ca) - Wed, 27 Mar 2013 12:49:39 -0400 
+     
+     
+ 
+* __Add a static mode with no controls__ 
+ 
+    [Johann Levesque](johann.levesque@nrcan.gc.ca) - Wed, 27 Mar 2013 12:17:23 -0400 
+     
+     
+ 
+* __Clean _geomap.scss__ 
+ 
+    [Johann Levesque](johann.levesque@nrcan.gc.ca) - Wed, 27 Mar 2013 10:50:48 -0400 
+     
+     
+ 
+* __Fixed focus outline of div elements to improve appearance of change in #1690.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 27 Mar 2013 10:40:11 -0400 
+     
+     
+ 
+* __Enabled/disabled keyboard and mouse support for mouseenter or focusin and mouseleave or focusout. Ensures that both are active at the same time versus being input dependent.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 27 Mar 2013 10:29:29 -0400 
+     
+     
+ 
+* __Extended keyboard support for Geomap to where focus is within the map container and not just when focus is on the container itself.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 27 Mar 2013 10:08:49 -0400 
+     
+     
+ 
+* __Added space after :__ 
+ 
+    [Pat Heard](pat.heard@gmail.com) - Wed, 27 Mar 2013 09:16:12 -0400 
+     
+     
+ 
+* __Put tabIndex on div instead of img__ 
+ 
+    [Johann Levesque](johann.levesque@nrcan.gc.ca) - Wed, 27 Mar 2013 08:58:30 -0400 
+     
+     
+ 
+* __Added Sign In/Sign Out examples to the WET and Base themes.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 27 Mar 2013 02:31:57 -0400 
+     
+     
+ 
+* __Extended Sign In/Sign Out to mobile view. Added Spanish examples. Added GC Web Usability Intranet theme examples.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 27 Mar 2013 01:48:59 -0400 
+     
+     
+ 
+* __Added i18n strings for terms for sign in/sign out.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 27 Mar 2013 01:05:49 -0400 
+     
+     
+ 
+* __Added overlay timeout to Geomap to allow plugins to continue loading when one or more data sources fail.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 27 Mar 2013 00:36:11 -0400 
+     
+     
+ 
+* __Re-added an accidentally-changed #toc link.__ 
+ 
+    [Eric Dunsworth](eric.dunsworth@hrsdc-rhdcc.gc.ca) - Wed, 27 Mar 2013 00:22:04 -0400 
+     
+     
+ 
+* __Changed #embedded and #toc example links into placeholder ones (#).__ 
+ 
+    [Eric Dunsworth](eric.dunsworth@hrsdc-rhdcc.gc.ca) - Wed, 27 Mar 2013 00:14:56 -0400 
+     
+     
+ 
+* __HTML working examples for sign in/out__ 
+ 
+    [Pat Heard](pat.heard@gmail.com) - Wed, 27 Mar 2013 00:05:54 -0400 
+     
+     
+ 
+* __Sign in/out CSS code__ 
+ 
+    [Pat Heard](pat.heard@gmail.com) - Wed, 27 Mar 2013 00:05:53 -0400 
+     
+     
+ 
+* __Fixed broken links.__ 
+ 
+    [Eric Dunsworth](eric.dunsworth@hrsdc-rhdcc.gc.ca) - Tue, 26 Mar 2013 23:53:04 -0400 
+     
+     
+ 
+* __Custom Pie Chart  - custom labeling and added a few options available from flot__ 
+ 
+    [Pierre Dubois](pierre.dubois@ic.gc.ca) - Tue, 26 Mar 2013 21:39:57 -0500 
+     
+     
+ 
+* __Smoothed out loading of SVG images in IE10.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 26 Mar 2013 22:07:03 -0400 
+     
+     
+ 
+* __Fixed SVG images not displaying in IE10 (#1679).__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 26 Mar 2013 21:34:37 -0400 
+     
+     
+ 
+* __Base theme: Replace gradient images with CSS__ 
+ 
+    [Nick Schonning](nschonni@gmail.com) - Tue, 26 Mar 2013 21:29:21 -0400 
+     
+    - Banner.png wasn't referenced
+    - Add gradient versions of search button images in modern and oldIE browsers
+     
+ 
+* __WET theme: Remove unreferenced search images__ 
+ 
+    [Nick Schonning](nschonni@gmail.com) - Tue, 26 Mar 2013 21:02:23 -0400 
+     
+    Apparently not used in this theme
+     
+ 
+* __WET theme: Replace PNG with gradient__ 
+ 
+    [Nick Schonning](nschonni@gmail.com) - Tue, 26 Mar 2013 20:33:58 -0400 
+     
+    - Use filter gradient for old IE and hide vendor prefixes for *-ie.css
+    - Fix gradient call to emit vendor prefixed linear gradients
+     
+ 
+* __Zebra - Applied js fixes proposed by @nschonni, see #1656__ 
+ 
+    [Pierre Dubois](pierre.dubois@ic.gc.ca) - Tue, 26 Mar 2013 15:30:07 -0400 
+     
+     
+ 
+* __Zebra - CSS Optimization as discussed #1656__ 
+ 
+    [Pierre Dubois](pierre.dubois@ic.gc.ca) - Tue, 26 Mar 2013 15:19:03 -0400 
+     
+     
+ 
+* __Removed %show-image and %hide-image from i18n since no longer needed.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 26 Mar 2013 15:13:10 -0400 
+     
+     
+ 
+* __Capitalized Intranet in the GCWU Intranet theme i18n string.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 26 Mar 2013 15:05:29 -0400 
+     
+     
+ 
+* __Added 'Custom link' to i18n.csv.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 26 Mar 2013 14:49:53 -0400 
+     
+     
+ 
+* __Make sure external icon doesn't appear in header, footer or left menu__ 
+ 
+    [Chad Farquharson](chad.farquharson@cra-arc.gc.ca) - Tue, 26 Mar 2013 11:20:17 -0700 
+     
+     
+ 
+* __Fixed i18n.csv file.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 26 Mar 2013 14:16:37 -0400 
+     
+     
+ 
+* __Fixed conflict residual content from i18n.csv__ 
+ 
+    [Laurent Goderre](laurent.goderre@gmail.com) - Tue, 26 Mar 2013 15:16:12 -0300 
+     
+     
+ 
+* __Added missing i18n strings for GCWU intranet theme. Fixed a couple of mistranslations.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 26 Mar 2013 14:10:38 -0400 
+     
+     
+ 
+* __Icon sprite updated__ 
+ 
+    [Chad Farquharson](chad.farquharson@cra-arc.gc.ca) - Tue, 26 Mar 2013 11:02:34 -0700 
+     
+     
+ 
+* __Making sure rel=&quot;external&quot; icon doesn't bleed into share widget__ 
+ 
+    [Chad Farquharson](chad.farquharson@cra-arc.gc.ca) - Tue, 26 Mar 2013 10:54:36 -0700 
+     
+     
+ 
+* __Added rel=&quot;external&quot; icon__ 
+ 
+    [Chad Farquharson](chad.farquharson@cra-arc.gc.ca) - Tue, 26 Mar 2013 10:45:57 -0700 
+     
+     
+ 
+* __Fixed spanish strings in english column__ 
+ 
+    [Laurent Goderre](laurent.goderre@gmail.com) - Tue, 26 Mar 2013 14:23:35 -0300 
+     
+     
+ 
+* __Remove unused Geomap images__ 
+ 
+    [Johann Levesque](johann.levesque@nrcan.gc.ca) - Tue, 26 Mar 2013 11:45:40 -0400 
+     
+     
+ 
+* __Use png images instead of base64 because we need to provide an image to OpenLayer to avoid Javascript error__ 
+ 
+    [Johann Levesque](johann.levesque@nrcan.gc.ca) - Tue, 26 Mar 2013 11:30:08 -0400 
+     
+     
+ 
+* __Removed overflow:hidden from checkbox and input__ 
+ 
+    [Chad Farquharson](chad.farquharson@cra-arc.gc.ca) - Tue, 26 Mar 2013 07:42:16 -0700 
+     
+     
+ 
+* __If IE, use activeXObject instead of DOMParser__ 
+ 
+    [Johann Levesque](johann.levesque@nrcan.gc.ca) - Tue, 26 Mar 2013 09:38:13 -0400 
+     
+     
+ 
+* __Remove classList__ 
+ 
+    [Johann Levesque](johann.levesque@nrcan.gc.ca) - Tue, 26 Mar 2013 08:27:11 -0400 
+     
+     
+ 
+* __Removed unused jQuery argument__ 
+ 
+    [Pat Heard](pat.heard@gmail.com) - Tue, 26 Mar 2013 08:15:46 -0400 
+     
+     
+ 
+* __Fixed character encoding issue with i18n CSV file.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 26 Mar 2013 01:22:38 -0400 
+     
+     
+ 
+* __Added working examples for form validation of checkbox and radio button groups.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 26 Mar 2013 00:57:58 -0400 
+     
+     
+ 
+* __Added working examples for form validation of checkbox and radio button groups.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 26 Mar 2013 00:57:44 -0400 
+     
+     
+ 
+* __Fixes width of legend underline in IE9__ 
+ 
+    [Pat Heard](pat.heard@gmail.com) - Mon, 25 Mar 2013 23:24:55 -0400 
+     
+     
+ 
+* __Charts - Added support for specifying top and bottom value, Added new ticks parameter, Added support for graph container styling__ 
+ 
+    [Pierre Dubois](pierre.dubois@ic.gc.ca) - Mon, 25 Mar 2013 22:17:52 -0500 
+     
+     
+ 
+* __Changed end of tab panel notice so the link and the remainder of the text is excluded when the tab list is after the tab panel. Also made the end of tab panel link visible on focus. Tweaked wording in notice so uses tab panel instead of section, tab list instead of list of links and removed reference to viewing.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Mon, 25 Mar 2013 23:04:28 -0400 
+     
+     
+ 
+* __Fixes display size of svg FIP and Wordmark in Safari on Windows__ 
+ 
+    [Pat Heard](pat.heard@gmail.com) - Mon, 25 Mar 2013 22:41:58 -0400 
+     
+     
+ 
+* __Fixed form validation tab demo and added to french working example__ 
+ 
+    [Pat Heard](pat.heard@gmail.com) - Mon, 25 Mar 2013 21:35:43 -0400 
+     
+     
+ 
+* __Fixes #1062: end of tab panel message for screen readers__ 
+ 
+    [Pat Heard](pat.heard@gmail.com) - Mon, 25 Mar 2013 20:45:20 -0400 
+     
+     
+ 
+* __Updated the HTML files to the latest v3.1 markup__ 
+ 
+    [Pierre Dubois](pierre.dubois@ic.gc.ca) - Mon, 25 Mar 2013 15:21:33 -0400 
+     
+     
+ 
+* __Moved e.stopPropagation to top of event handler__ 
+ 
+    [Pat Heard](pat.heard@gmail.com) - Mon, 25 Mar 2013 15:00:03 -0400 
+     
+     
+ 
+* __Fixes #1653: prevents both click and vclick from firing__ 
+ 
+    [Pat Heard](pat.heard@gmail.com) - Mon, 25 Mar 2013 14:57:02 -0400 
+     
+     
+ 
+* __Fixed example site title in i18n.csv.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Mon, 25 Mar 2013 14:52:14 -0400 
+     
+     
+ 
+* __Zebra - IE Styling issue fixed__ 
+ 
+    [Pierre Dubois](pierre.dubois@ic.gc.ca) - Mon, 25 Mar 2013 14:30:13 -0400 
+     
+     
+ 
+* __Changed file name of menu-ara.txt to menu-ar.txt.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Mon, 25 Mar 2013 13:51:06 -0400 
+     
+     
+ 
+* __Changed menu-ara.txt to menu-ar.txt to align with other i18n examples.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Mon, 25 Mar 2013 13:49:43 -0400 
+     
+     
+ 
+* __Fixed legend wrapping as per #1641.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Mon, 25 Mar 2013 13:34:13 -0400 
+     
+     
+ 
+* __Fixed legend wrapping as per #1641.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Mon, 25 Mar 2013 13:31:03 -0400 
+     
+     
+ 
+* __Cleaned up pull request.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Mon, 25 Mar 2013 12:25:58 -0400 
+     
+     
+ 
+* __Cleaned up pull request.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Mon, 25 Mar 2013 12:25:20 -0400 
+     
+     
+ 
+* __Fixed up discrepencies in RTL base theme examples.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Mon, 25 Mar 2013 12:23:54 -0400 
+     
+     
+ 
+* __Removed more encoded commas from the i18n file__ 
+ 
+    [Laurent Goderre](laurent.goderre@gmail.com) - Mon, 25 Mar 2013 12:57:48 -0300 
+     
+     
+ 
+* __[datepicker] Move calendar after input field__ 
+ 
+    [berubs](stephane.berube@ic.gc.ca) - Mon, 25 Mar 2013 11:28:59 -0400 
+     
+    This should ensure the calendar appears at the correct location regardless of
+    surounding markup.
+     
+ 
+* __Removed encoded comma for template string__ 
+ 
+    [Laurent Goderre](laurent.goderre@gmail.com) - Mon, 25 Mar 2013 12:16:47 -0300 
+     
+     
+ 
+* __Form Validation: Basic radio/checkbox demo__ 
+ 
+    [Nick Schonning](nschonni@gmail.com) - Mon, 25 Mar 2013 01:04:11 -0400 
+     
+    Needs additional work for group label as the current one shows up inline.
+     
+ 
+* __Corrected ordering of Geomap KML fixes.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Mon, 25 Mar 2013 00:50:22 -0400 
+     
+     
+ 
+* __Re-enabled Geomap KML examples.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Mon, 25 Mar 2013 00:31:06 -0400 
+     
+     
+ 
+* __Manually merged in #1619, correcting the issues.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Mon, 25 Mar 2013 00:30:24 -0400 
+     
+     
+ 
+* __Added .tablet-show, .tablet-hide, .smartphone-show and .smartphone-hide classes.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Mon, 25 Mar 2013 00:16:36 -0400 
+     
+     
+ 
+* __Eliminated the need for separate wb_load calls for data tables and tabbed interface since wb_load now deals much better with nested calls.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sun, 24 Mar 2013 23:15:07 -0400 
+     
+     
+ 
+* __Corrected an incorrect variable being used for an array index of the manual polyfill init.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sun, 24 Mar 2013 22:51:07 -0400 
+     
+     
+ 
+* __Reversed order change for one of the polyfill calls to avoid undoing an early reverse ordering.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sun, 24 Mar 2013 22:49:22 -0400 
+     
+     
+ 
+* __Reversed order of plugin and polyfill loading to better deal with nested plugin and polyfill calls.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sun, 24 Mar 2013 22:46:33 -0400 
+     
+     
+ 
+* __Renamed French/English versions of cont-nositemenu-*.html to cont-nositemenubc-*.html for consistency (and to resolve broken links to them).__ 
+ 
+    [Eric Dunsworth](eric.dunsworth@hrsdc-rhdcc.gc.ca) - Sun, 24 Mar 2013 21:46:30 -0400 
+     
+     
+ 
+* __Fixed various broken links.__ 
+ 
+    [Eric Dunsworth](eric.dunsworth@hrsdc-rhdcc.gc.ca) - Sun, 24 Mar 2013 21:29:16 -0400 
+     
+     
+ 
+* __Build: Include test folder in dist branches__ 
+ 
+    [Nick Schonning](nschonni@gmail.com) - Sun, 24 Mar 2013 20:50:06 -0400 
+     
+    Fixes gh-1631
+     
+ 
+* __Fixed various links that were broken, mislabeled, and/or pointed to wrong destinations.__ 
+ 
+    [Eric Dunsworth](eric.dunsworth@hrsdc-rhdcc.gc.ca) - Sun, 24 Mar 2013 15:55:47 -0400 
+     
+     
+ 
+* __Fixed JSHint issue,__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sun, 24 Mar 2013 03:29:14 -0400 
+     
+     
+ 
+* __Added missing semi-colon.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sun, 24 Mar 2013 03:14:39 -0400 
+     
+     
+ 
+* __Added aria-live region to report any changes in inline error messages.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sun, 24 Mar 2013 03:14:00 -0400 
+     
+     
+ 
+* __Updated jQuery Validation localization files.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sun, 24 Mar 2013 01:09:00 -0400 
+     
+     
+ 
+* __Updated jQuery Validation localization files.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sun, 24 Mar 2013 01:06:54 -0400 
+     
+     
+ 
+* __Updated form validation working exampes to the new data-rule-* approach.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sun, 24 Mar 2013 01:04:11 -0400 
+     
+     
+ 
+* __Fixed jQuery Validation 1.11.1 compatibility issues. Added bridge for supporting the old class={validate:{}} method.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sun, 24 Mar 2013 00:55:36 -0400 
+     
+     
+ 
+* __Updated to jQuery Validation 1.11.1.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sun, 24 Mar 2013 00:51:51 -0400 
+     
+     
+ 
+* __Added soft hyphen to Transparency headings in 3 column CLF2 page templates. Prevents heading from overflowing at 200% text zooming.__ 
+ 
+    [Eric Dunsworth](eric.dunsworth@hrsdc-rhdcc.gc.ca) - Sat, 23 Mar 2013 17:41:01 -0400 
+     
+     
+ 
+* __Re-added missing Transparency section into French 3 column CLF2 page template.__ 
+ 
+    [Eric Dunsworth](eric.dunsworth@hrsdc-rhdcc.gc.ca) - Sat, 23 Mar 2013 17:08:13 -0400 
+     
+     
+ 
+* __[event-calendar] Fix hover contrast issue__ 
+ 
+    [berubs](stephane.berube@ic.gc.ca) - Sat, 23 Mar 2013 14:14:23 -0400 
+     
+     
+ 
+* __Zebra SCSS - Removed extends instructions, that fixed small bug in Firefox and half of bug in IE.__ 
+ 
+    [Pierre Dubois](pierre.dubois@ic.gc.ca) - Fri, 22 Mar 2013 20:06:12 -0500 
+     
+     
+ 
+* __Fixes #1598: added IE9 targeted fixes to .tabs-style-2/3__ 
+ 
+    [Pat Heard](pat.heard@gmail.com) - Fri, 22 Mar 2013 17:13:16 -0400 
+     
+     
+ 
+* __Changed the order of the post build tasks__ 
+ 
+    [laurent Goderre](laurent.goderre@gmail.com) - Fri, 22 Mar 2013 16:53:18 -0400 
+     
+     
+ 
+* __Add a test to see what type of object is read__ 
+ 
+    [Johann Levesque](johann.levesque@nrcan.gc.ca) - Fri, 22 Mar 2013 14:34:46 -0400 
+     
+     
+ 
+* __Fix getElementByNameTag error__ 
+ 
+    [Johann Levesque](johann.levesque@nrcan.gc.ca) - Fri, 22 Mar 2013 14:22:03 -0400 
+     
+     
+ 
+* __Disabled Geomap KML example because it is causing a JavaScript error that prevents other overlays from loading.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Fri, 22 Mar 2013 00:45:07 -0400 
+     
+     
+ 
+* __Mobile view fix for ul.button-group.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Thu, 21 Mar 2013 23:49:10 -0400 
+     
+     
+ 
+* __Fixed potential RTL issues in Lightbox because of use of text-indent: -9999px.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Thu, 21 Mar 2013 23:44:13 -0400 
+     
+     
+ 
+* __Fixed display issues when printing RTL pages that are in mobile view.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Thu, 21 Mar 2013 23:39:59 -0400 
+     
+     
+ 
+* __Added i18n strings needed for #987.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Thu, 21 Mar 2013 22:36:54 -0400 
+     
+     
+ 
+* __Corrections to JS-based SVG loading logic for GC Intranet and WET themes.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Thu, 21 Mar 2013 16:24:00 -0400 
+     
+     
+ 
+* __Fixed WET theme SVG logo display issues. Fixed display of FIP images in IE7/8 in Splash pages of GC Web Usability theme and GC Intranet theme.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Thu, 21 Mar 2013 16:15:15 -0400 
+     
+     
+ 
+* __Removed dead code in theme.js.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Thu, 21 Mar 2013 14:49:28 -0400 
+     
+     
+ 
+* __Fixed numerous display issues related to the SVG logos in the GC Web Usability theme and the GC Intranet theme.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Thu, 21 Mar 2013 14:48:35 -0400 
+     
+     
+ 
+* __Fixed bad character__ 
+ 
+    [jolevesq](johann.levesque@nrcan.gc.ca) - Thu, 21 Mar 2013 12:52:55 -0400 
+     
+     
+ 
+* __Fixed metadata languages in theme-gcwu-fegc and theme-wet-boew__ 
+ 
+    [Pat Heard](pat.heard@gmail.com) - Thu, 21 Mar 2013 11:01:00 -0400 
+     
+     
+ 
+* __Remove unused variables__ 
+ 
+    [jolevesq](johann.levesque@nrcan.gc.ca) - Thu, 21 Mar 2013 10:24:55 -0400 
+     
+     
+ 
+* __Changed _pe reference to pe in datalist.js to resolve JavaScript error.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Thu, 21 Mar 2013 10:10:09 -0400 
+     
+     
+ 
+* __Resolve Base 64 images issues__ 
+ 
+    [Johann Levesque](johann.levesque@nrcan.gc.ca) - Wed, 20 Mar 2013 16:56:23 -0400 
+     
+     
+ 
+* __Add French basemap service.__ 
+ 
+    [Johann Levesque](johann.levesque@nrcan.gc.ca) - Wed, 20 Mar 2013 15:22:30 -0400 
+     
+     
+ 
+* __Remove blank href need. Put event on tr.__ 
+ 
+    [Johann Levesque](johann.levesque@nrcan.gc.ca) - Wed, 20 Mar 2013 14:12:26 -0400 
+     
+     
+ 
+* __Resolve issues raise by 1539__ 
+ 
+    [Johann Levesque](johann.levesque@nrcan.gc.ca) - Wed, 20 Mar 2013 10:38:17 -0400 
+     
+     
+ 
+* __minor edit to intranet theme documentation__ 
+ 
+    [Chad Farquharson](chad.farquharson@cra-arc.gc.ca) - Wed, 20 Mar 2013 07:34:30 -0700 
+     
+     
+ 
+* __Binding vclick/touchstart events to lightbox links only__ 
+ 
+    [Pat Heard](pat.heard@gmail.com) - Wed, 20 Mar 2013 10:06:12 -0400 
+     
+     
+ 
+* __Fixed recursion error for vclick and touchstart events__ 
+ 
+    [Pat Heard](pat.heard@gmail.com) - Wed, 20 Mar 2013 09:00:51 -0400 
+     
+     
+ 
+* __Explicit check for elements from getElementsByTagName__ 
+ 
+    [Pat Heard](pat.heard@gmail.com) - Wed, 20 Mar 2013 08:03:56 -0400 
+     
+     
+ 
+* __Removed ! from geomap.js comment and cached row.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 20 Mar 2013 04:41:15 -0400 
+     
+     
+ 
+* __Fixed GCWU Intranet theme :hover, :visited and :active link colour.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 20 Mar 2013 03:28:14 -0400 
+     
+     
+ 
+* __Fixed applying of alt text to controls.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 20 Mar 2013 02:28:10 -0400 
+     
+     
+ 
+* __Removed console reference.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 20 Mar 2013 01:35:06 -0400 
+     
+     
+ 
+* __Changed overlay handling so failed layer retrieval doesn't prevent anything else from displaying.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 20 Mar 2013 01:32:06 -0400 
+     
+     
+ 
+* __Moved a = layer.attributes out of the loop and made more meaningful.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 19 Mar 2013 23:20:50 -0400 
+     
+     
+ 
+* __Fixed zoom to buttons. Now display correctly and shift focus to the map.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 19 Mar 2013 22:57:46 -0400 
+     
+     
+ 
+* __Added missing semi-colon.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 19 Mar 2013 22:05:47 -0400 
+     
+     
+ 
+* __Cleaned up config files.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 19 Mar 2013 21:48:11 -0400 
+     
+     
+ 
+* __Improved keyboard outline for map buttons. Cleaned up config files.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 19 Mar 2013 21:31:19 -0400 
+     
+     
+ 
+* __Implemented more efficient way of fixing layout issues for data tables.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 19 Mar 2013 20:49:14 -0400 
+     
+     
+ 
+* __more text edits to design guide__ 
+ 
+    [Chad Farquharson](chad.farquharson@cra-arc.gc.ca) - Tue, 19 Mar 2013 16:03:17 -0700 
+     
+     
+ 
+* __Changes related to issue 1539__ 
+ 
+    [Johann Levesque](johann.levesque@nrcan.gc.ca) - Tue, 19 Mar 2013 17:13:20 -0400 
+     
+     
+ 
+* __Zebra Stripping - Try to fix IE issue__ 
+ 
+    [Pierre Dubois](pierre.dubois@ic.gc.ca) - Tue, 19 Mar 2013 16:43:57 -0400 
+     
+     
+ 
+* __Added missing event handlers for fixing missing alt attributes on tile images.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 19 Mar 2013 16:35:03 -0400 
+     
+     
+ 
+* __Fixed display in tablet view and removed unnecessary code.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 19 Mar 2013 16:27:24 -0400 
+     
+     
+ 
+* __Added working example (Chart and  Zebra) to the index pages__ 
+ 
+    [Pierre Dubois](pierre.dubois@ic.gc.ca) - Tue, 19 Mar 2013 16:14:56 -0400 
+     
+     
+ 
+* __Fixed loading of data tables in mobile view.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 19 Mar 2013 16:01:25 -0400 
+     
+     
+ 
+* __Use of the latest markup change on zebra working example__ 
+ 
+    [Pierre Dubois](pierre.dubois@ic.gc.ca) - Tue, 19 Mar 2013 16:00:54 -0400 
+     
+     
+ 
+* __Prevented overriding of .width-100 in mobile view.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 19 Mar 2013 15:31:45 -0400 
+     
+     
+ 
+* __Use base64 for pan zoom bar image. Added a transparent png to use to load button (need an image). Slider is still an mage because the call is in openlayers.js.__ 
+ 
+    [Johann Levesque](johann.levesque@nrcan.gc.ca) - Tue, 19 Mar 2013 15:30:03 -0400 
+     
+     
+ 
+* __Fixes replacement of SVG images in IE7__ 
+ 
+    [Pat Heard](pat.heard@gmail.com) - Tue, 19 Mar 2013 15:28:13 -0400 
+     
+     
+ 
+* __Fixed visual display in mobile view.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 19 Mar 2013 15:26:08 -0400 
+     
+     
+ 
+* __Enhanced legend checkboxes in mobile view with jQuery Mobile.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 19 Mar 2013 15:16:43 -0400 
+     
+     
+ 
+* __Fixed issue in logo image switching in IE7.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 19 Mar 2013 15:00:55 -0400 
+     
+     
+ 
+* __Added files missing from pull request.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 19 Mar 2013 14:38:27 -0400 
+     
+     
+ 
+* __Removed unused evt variable.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 19 Mar 2013 14:33:10 -0400 
+     
+     
+ 
+* __Fixed missing alt attributes with overrides. Need to fix in OpenLayers directly in the future (left TODO comments).__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 19 Mar 2013 14:31:14 -0400 
+     
+     
+ 
+* __Restricted mobile css to mobile view, fixed legend overlap in Chrome__ 
+ 
+    [Pat Heard](pat.heard@gmail.com) - Tue, 19 Mar 2013 14:04:45 -0400 
+     
+     
+ 
+* __Fixed HTML validation errors. Fixed WCAG issues with KML file.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 19 Mar 2013 13:15:47 -0400 
+     
+     
+ 
+* __Removed space from the language direction id__ 
+ 
+    [Laurent Goderre](laurent.goderre@gmail.com) - Tue, 19 Mar 2013 13:45:39 -0300 
+     
+     
+ 
+* __Updates to Design guide documentation__ 
+ 
+    [Chad Farquharson](chad.farquharson@cra-arc.gc.ca) - Tue, 19 Mar 2013 08:55:04 -0700 
+     
+     
+ 
+* __Aligned ARIA attributes with jQuery UI Tabs__ 
+ 
+    [Pat Heard](pat.heard@gmail.com) - Tue, 19 Mar 2013 10:08:20 -0400 
+     
+     
+ 
+* __Removed commented out debug block from Geomap HTML files.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 19 Mar 2013 00:08:26 -0400 
+     
+     
+ 
+* __Removed trailing spaces and extra tabs.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 19 Mar 2013 00:03:57 -0400 
+     
+     
+ 
+* __Removed trailing space.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Mon, 18 Mar 2013 23:34:16 -0400 
+     
+     
+ 
+* __Moved Geomap exec function to the top. Merged wet_boew_geomap generated by config file into opts so don't have to refer directly to wet_boew_geomap any more. Separated debug into a separate dependency that is only loaded when the debug class is applied.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Mon, 18 Mar 2013 23:17:18 -0400 
+     
+     
+ 
+* __Adapted and applied fix 378ebc08f63e3d0a591dd643d535006ee895f07d about extends/placeholders in SCSS. Related to #1123__ 
+ 
+    [Pierre Dubois](pierre.dubois@ic.gc.ca) - Mon, 18 Mar 2013 22:09:39 -0500 
+     
+     
+ 
+* __Validated zebra for IE by simulation. JSLint files, applied fixes e6d2b717ea8556c3ae1ea0ee89ddbe155ec6fb06 and ba81616b5efbd5acbe2014d04e6ca0a35b2f6678 , Related to #1123__ 
+ 
+    [Pierre Dubois](pierre.dubois@ic.gc.ca) - Mon, 18 Mar 2013 20:56:26 -0500 
+     
+     
+ 
+* __Archive: Remove background placeholder__ 
+ 
+    [Nick Schonning](nschonni@gmail.com) - Mon, 18 Mar 2013 17:16:29 -0400 
+     
+    As discussed in #1551, not all placeholders are helpful due to file size and
+    increased compiler time. Fixes build error in #1565
+     
+ 
+* __Cleanup of some of the minor issues arising from #1551.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Mon, 18 Mar 2013 16:31:57 -0400 
+     
+     
+ 
+* __Fixed grids margin issue in desktop view.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Mon, 18 Mar 2013 16:01:07 -0400 
+     
+     
+ 
+* __Use git rm instead of rm to remove residual files__ 
+ 
+    [Laurent](laurent.goderre@gmail.com) - Mon, 18 Mar 2013 15:40:25 -0400 
+     
+     
+ 
+* __Clear the demos and dist folders in *-dist to avoid residual files__ 
+ 
+    [Laurent](laurent.goderre@gmail.com) - Mon, 18 Mar 2013 14:48:58 -0400 
+     
+    Renamed, moved or deetefiles remained in the *-dist banch
+     
+ 
+* __Removed double space__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Mon, 18 Mar 2013 14:43:26 -0400 
+     
+     
+ 
+* __Removed test HTML.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Mon, 18 Mar 2013 14:42:18 -0400 
+     
+     
+ 
+* __Cleaned up SCSS.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Mon, 18 Mar 2013 14:40:03 -0400 
+     
+     
+ 
+* __Regenerated FIP PNG for better quality__ 
+ 
+    [Laurent](laurent.goderre@gmail.com) - Mon, 18 Mar 2013 11:49:09 -0400 
+     
+     
+ 
+* __Changed window.Proj4js to Proj4js.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Mon, 18 Mar 2013 10:04:46 -0400 
+     
+     
+ 
+* __Changed window.OpenLayers and window.Proj4js to OpenLayers and Proj4js. Changed pe. to _pe.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Mon, 18 Mar 2013 10:03:27 -0400 
+     
+     
+ 
+* __Minor code optimizations and used colour shorthand.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Mon, 18 Mar 2013 09:56:33 -0400 
+     
+     
+ 
+* __Corrected headings in HTML markup.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Mon, 18 Mar 2013 09:37:39 -0400 
+     
+     
+ 
+* __Converted data-wet-boew values to proper JSON.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Mon, 18 Mar 2013 09:21:30 -0400 
+     
+     
+ 
+* __Fix to GCWU intranet SVG icons in mobile view. More extends/placeholders in SCSS. Changed pe. to _pe. where feasible.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Mon, 18 Mar 2013 04:54:48 -0400 
+     
+     
+ 
+* __Fixed display of WET theme SVG logos for RTL. Fixed display of SVG logos in GCWU intranet mobile view. Implemented extends/placeholders for multiple SCSS files.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Mon, 18 Mar 2013 02:24:03 -0400 
+     
+     
+ 
+* __Minor JS fixes.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sat, 16 Mar 2013 21:13:57 -0400 
+     
+     
+ 
+* __Minor code fixes.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sat, 16 Mar 2013 20:10:38 -0400 
+     
+     
+ 
+* __Fixed encoding of i18n.csv.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sat, 16 Mar 2013 20:05:45 -0400 
+     
+     
+ 
+* __Geomap: Remove console debugging call__ 
+ 
+    [Nick Schonning](nschonni@gmail.com) - Sat, 16 Mar 2013 18:34:13 -0300 
+     
+     
+ 
+* __Fixed a few bugs left over from merging.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sat, 16 Mar 2013 05:30:44 -0400 
+     
+     
+ 
+* __Fixed JSHint issues. Moved all but debug strings over to i18n approach (added Spanish translations). Cleaned up several jQuery 1.9 compatibility issues. Optimized the code a bit (mainly caching object calls).__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sat, 16 Mar 2013 03:57:42 -0400 
+     
+     
+ 
+* __Correct JSHint errors__ 
+ 
+    [Johann Levesque](johann.levesque@nrcan.gc.ca) - Fri, 15 Mar 2013 12:17:08 -0400 
+     
+     
+ 
+* __Added tabindex='-1' to objects for SVG logos to prevent them from getting keyboard focus.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Fri, 15 Mar 2013 01:36:55 -0400 
+     
+     
+ 
+* __Updated to ColorBox 1.4.4.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Fri, 15 Mar 2013 01:21:24 -0400 
+     
+     
+ 
+* __Fixed JS error from use of now private $.colorbox.launch().__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Fri, 15 Mar 2013 00:29:30 -0400 
+     
+     
+ 
+* __Corrected working examples.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Thu, 14 Mar 2013 23:59:22 -0400 
+     
+     
+ 
+* __Upgraded PE getData function to use JSON parsing where data- includes JSON and a fallback where malformed (for backwards compatibility with metadata.js). Also updated working examples to use JSON strings.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Thu, 14 Mar 2013 23:51:26 -0400 
+     
+     
+ 
+* __Set default table background colour to white in Grids SCSS. Prevents outer visual properties from appearing behind cells in extremely wide tables.__ 
+ 
+    [Eric Dunsworth](eric.dunsworth@hrsdc-rhdcc.gc.ca) - Thu, 14 Mar 2013 22:59:27 -0400 
+     
+     
+ 
+* __Labels Charts working example (uniformtick and labelposition options)__ 
+ 
+    [Pierre Dubois](pierre.dubois@ic.gc.ca) - Thu, 14 Mar 2013 21:47:28 -0500 
+     
+     
+ 
+* __Fixed JSHint issues in tabbedinterface.js__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Thu, 14 Mar 2013 16:44:30 -0400 
+     
+     
+ 
+* __Removed dependency on metadata plugin for all but formvalid.js. Corrected a few typos in session timeout i18n strings.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Thu, 14 Mar 2013 16:19:08 -0400 
+     
+     
+ 
+* __Repair tabs and data tables for mobile.__ 
+ 
+    [jolevesq](johann.levesque@nrcan.gc.ca) - Thu, 14 Mar 2013 16:01:12 -0400 
+     
+    We still need to have visible: true if we have data table There is a layout
+    problem with tables if they are not visible by default in mobile fire New
+    icons
+     
+ 
+* __Forms: attention classes colour now use $red__ 
+ 
+    [Nick Schonning](nschonni@gmail.com) - Thu, 14 Mar 2013 14:52:16 -0400 
+     
+    Fixes gh-1254 Closes gh-1410
+     
+ 
+* __Fixed French characters in the terms and conditions comment of _button.scss.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Thu, 14 Mar 2013 13:09:39 -0400 
+     
+     
+ 
+* __Button: is now red for .button-none when focused__ 
+ 
+    [Nick Schonning](nschonni@gmail.com) - Thu, 14 Mar 2013 13:46:06 -0300 
+     
+    Fixes #1319
+    Closes #1411 
+ 
+* __Latest release from source: Reduced header comment for minified file__ 
+ 
+    [Pat Heard](pat.heard@gmail.com) - Thu, 14 Mar 2013 11:34:40 -0400 
+     
+     
+ 
+* __Add tabs and datatable for mobile. Launch tables/tabbedinterface plugin in onFeatureAdded.__ 
+ 
+    [Johann Levesque](johann.levesque@nrcan.gc.ca) - Wed, 13 Mar 2013 17:44:58 -0400 
+     
+    Note. datatable works in debug mode. In build mode there is an error. It will
+    need to be fixed. If a layer is visible = false and datatable = true there is
+    a bug (the display is not ok)
+     
+ 
+* __Updated to hoverIntent r7__ 
+ 
+    [Pat Heard](pat.heard@gmail.com) - Wed, 13 Mar 2013 15:22:09 -0400 
+     
+     
+ 
+* __Fixed SVG logo issues and some CSS issues with GCWU splash and server message pages.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 13 Mar 2013 12:09:56 -0400 
+     
+     
+ 
+* __Removed point radius restriction on selected feature__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Wed, 13 Mar 2013 08:03:58 -0700 
+     
+     
+ 
+* __Table in mobile mode__ 
+ 
+    [Johann Levesque](johann.levesque@nrcan.gc.ca) - Wed, 13 Mar 2013 07:21:55 -0400 
+     
+     
+ 
+* __jshint charts.js__ 
+ 
+    [Pierre Dubois](pierre.dubois@ic.gc.ca) - Tue, 12 Mar 2013 22:20:29 -0500 
+     
+     
+ 
+* __Charts: Added back the parsedirection support #1519; Added a working example that use the option parsedirection; Fixed wrong label offset for bar chart with one set of data;__ 
+ 
+    [Pierre Dubois](pierre.dubois@ic.gc.ca) - Tue, 12 Mar 2013 21:58:56 -0500 
+     
+     
+ 
+* __Removed commented out code from Base theme JS.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 12 Mar 2013 22:14:12 -0400 
+     
+     
+ 
+* __Added missing spaces to i18n file for form validation error message summaries.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 12 Mar 2013 21:53:10 -0400 
+     
+     
+ 
+* __Added plugin refresh method and optimized.__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Tue, 12 Mar 2013 14:00:20 -0700 
+     
+     
+ 
+* __[calendar] Replace .attr('value') with .val()__ 
+ 
+    [berubs](stephane.berube@ic.gc.ca) - Tue, 12 Mar 2013 11:55:12 -0400 
+     
+     
+ 
+* __Commit bug__ 
+ 
+    [Johann Levesque](johann.levesque@nrcan.gc.ca) - Tue, 12 Mar 2013 11:26:10 -0400 
+     
+     
+ 
+* __Before merge with latest__ 
+ 
+    [Johann Levesque](johann.levesque@nrcan.gc.ca) - Tue, 12 Mar 2013 10:59:53 -0400 
+     
+     
+ 
+* __Script optimization and clean up.__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Tue, 12 Mar 2013 07:03:01 -0700 
+     
+     
+ 
+* __Fixed SVG loading in IE7/8 (#1314).__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 12 Mar 2013 02:27:07 -0400 
+     
+     
+ 
+* __Aligned WET theme with SVG approach of GCwU theme. Cleaned up SVG logo loading and fallback.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 12 Mar 2013 02:13:23 -0400 
+     
+     
+ 
+* __Minor markup changes.__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Mon, 11 Mar 2013 15:04:08 -0700 
+     
+     
+ 
+* __Fixed legend float and map width issues.__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Mon, 11 Mar 2013 11:41:51 -0700 
+     
+     
+ 
+* __Minor markup changes.__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Mon, 11 Mar 2013 08:54:09 -0700 
+     
+     
+ 
+* __Minor markup changes__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Mon, 11 Mar 2013 07:42:28 -0700 
+     
+     
+ 
+* __Markup changes and issues #1487 &amp; #1488 addressed.__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Mon, 11 Mar 2013 07:34:57 -0700 
+     
+    Removed automatic legend placement to allow for maximum flexibility in layout.
+     
+ 
+* __Added an option to set the accessibility coding #722, Added the option auto generate id prefix and Added the possibility to paste the table element__ 
+ 
+    [Pierre Dubois](pierre.dubois@ic.gc.ca) - Sun, 10 Mar 2013 23:20:49 -0500 
+     
+     
+ 
+* __Change i18n code for ISO 639-2 lang codes to %lang-code-iso-639-2.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sun, 10 Mar 2013 22:07:05 -0400 
+     
+     
+ 
+* __Added ISO 639-2/T codes to i18n in addition to the ISO 639-1 codes (to support requirements for dcterms.language).__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sun, 10 Mar 2013 22:04:29 -0400 
+     
+     
+ 
+* __Removed console references__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sat, 9 Mar 2013 00:29:27 -0500 
+     
+     
+ 
+* __Fixed support for query strings in nav-current matching.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sat, 9 Mar 2013 00:23:27 -0500 
+     
+     
+ 
+* __Printing: Prefix print page break classes__ 
+ 
+    [Nick Schonning](nschonni@gmail.com) - Fri, 8 Mar 2013 15:14:30 -0500 
+     
+    Fixes gh-1331 
+ 
+* __Fixed pseudo-focus mixin support for IE8.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Fri, 8 Mar 2013 09:37:50 -0500 
+     
+     
+ 
+* __Zebra - Optimization - List  and complex table. Related to #1123__ 
+ 
+    [Pierre Dubois](pierre.dubois@ic.gc.ca) - Fri, 8 Mar 2013 07:22:03 -0500 
+     
+     
+ 
+* __Fixed HTML validation errors.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Fri, 8 Mar 2013 01:52:13 -0500 
+     
+     
+ 
+* __Added a space between the slide out tab's state and name strings (prevents words from sticking together).__ 
+ 
+    [Eric Dunsworth](eric.dunsworth@hrsdc-rhdcc.gc.ca) - Thu, 7 Mar 2013 19:21:36 -0500 
+     
+     
+ 
+* __Add data-geometry and data-type on tr element and remove the geometry we-invisible column__ 
+ 
+    [Johann Levesque](johann.levesque@nrcan.gc.ca) - Thu, 7 Mar 2013 17:14:02 -0500 
+     
+     
+ 
+* __new icons, add datatables on HTML__ 
+ 
+    [Johann Levesque](johann.levesque@nrcan.gc.ca) - Thu, 7 Mar 2013 15:17:04 -0500 
+     
+     
+ 
+* __Add wheel zoom on mao focus, debug message and zoom column header__ 
+ 
+    [Johann Levesque](johann.levesque@nrcan.gc.ca) - Thu, 7 Mar 2013 11:49:35 -0500 
+     
+     
+ 
+* __Fixes #1457: set hidden popups to hide right instead of left__ 
+ 
+    [Pat Heard](pat.heard@gmail.com) - Thu, 7 Mar 2013 11:35:10 -0500 
+     
+     
+ 
+* __Fixes #1469 by stopping build if any step fails__ 
+ 
+    [Laurent Goderre](laurent.goderre@gmail.com) - Thu, 7 Mar 2013 11:01:09 -0500 
+     
+     
+ 
+* __Fixed path to megamenu content__ 
+ 
+    [Pat Heard](pat.heard@gmail.com) - Thu, 7 Mar 2013 10:02:01 -0500 
+     
+     
+ 
+* __Class changes to simplfy optional tabs and legend configuration__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Thu, 7 Mar 2013 06:14:03 -0800 
+     
+     
+ 
+* __Mnor markup changes__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Thu, 7 Mar 2013 06:00:49 -0800 
+     
+     
+ 
+* __Add load config file from outside the domain. Add legend and tab class to wet-boew-geomap. Those item are now created dynamically__ 
+ 
+    [Johann Levesque](johann.levesque@nrcan.gc.ca) - Thu, 7 Mar 2013 07:05:19 -0500 
+     
+     
+ 
+* __Fixed RTL breadcrumb display.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Thu, 7 Mar 2013 03:20:53 -0500 
+     
+     
+ 
+* __Added check for sessionStorage to make sure defined before using in Tabbed interface (for using IE locally where the sessionStorage polyfill can't work).__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Thu, 7 Mar 2013 03:10:09 -0500 
+     
+     
+ 
+* __Corrected spacing in theme.js files.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Thu, 7 Mar 2013 02:41:50 -0500 
+     
+     
+ 
+* __Removed Tabbed interface dependency on equalheights.js as per issue #1431. Also corrected spacing in theme.js files.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Thu, 7 Mar 2013 02:40:47 -0500 
+     
+     
+ 
+* __Build: Bump jRuby version for security patch__ 
+ 
+    [Nick Schonning](nschonni@gmail.com) - Wed, 6 Mar 2013 17:47:58 -0500 
+     
+    Bump gems as editing the properties file will already trigger a rebuild of the
+    vendors directory.
+     
+ 
+* __[datepicker] Fix 'selected date' indicator__ 
+ 
+    [berubs](stephane.berube@ic.gc.ca) - Wed, 6 Mar 2013 17:45:18 -0500 
+     
+     
+ 
+* __Cleanup: Change comment type for SCSS compat__ 
+ 
+    [Nick Schonning](nschonni@gmail.com) - Wed, 6 Mar 2013 17:19:52 -0500 
+     
+    /* comment blocks will cause Sass to output an empty rule if they are nested
+    within a rule block
+     
+ 
+* __CSSLint: Suppress some currenlty unfixable rules__ 
+ 
+    [Nick Schonning](nschonni@gmail.com) - Wed, 6 Mar 2013 17:07:42 -0500 
+     
+    Mosty introduced after the inclusion of the jQuery mobile CSS. Some options
+    should be re-evaluated at a later time. Fixes gh-1468
+     
+ 
+* __Cleanup: Extend/placeholder default-print SCSS__ 
+ 
+    [Nick Schonning](nschonni@gmail.com) - Wed, 6 Mar 2013 16:41:56 -0500 
+     
+     
+ 
+* __Cleanup: Extend/placeholder pagebrake SCSS__ 
+ 
+    [Nick Schonning](nschonni@gmail.com) - Wed, 6 Mar 2013 16:33:51 -0500 
+     
+     
+ 
+* __[datepicker] Reuse same calendar for all datepickers__ 
+ 
+    [berubs](stephane.berube@ic.gc.ca) - Wed, 6 Mar 2013 16:21:23 -0500 
+     
+     
+ 
+* __Fixed validation error with Table simplification HTML.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 6 Mar 2013 15:19:01 -0500 
+     
+     
+ 
+* __Added line between template script section and custom script section.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 6 Mar 2013 14:18:29 -0500 
+     
+     
+ 
+* __Created custom scripts section at the end of the body of each HTML file and changed CustomsScriptsCSSStart/End comments to just CustomsCSSStart/End to reflect that scripts should only be at the end of the body.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 6 Mar 2013 14:15:52 -0500 
+     
+     
+ 
+* __Remove dangling wamethod sass references.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 6 Mar 2013 14:06:13 -0500 
+     
+     
+ 
+* __Split Web Accessibility Assessment Methodology CSS and JS out of pe-ap and included as custom CSS and JS referenced from the HTML since not reusable on any other type of page.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 6 Mar 2013 13:59:41 -0500 
+     
+     
+ 
+* __Removed Optimal Content Example with details/summary in the table caption. Added side menu to Optimal Content Example Table Simplification page.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 6 Mar 2013 13:06:05 -0500 
+     
+     
+ 
+* __Fixed bracing issue from print fix.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 6 Mar 2013 12:03:41 -0500 
+     
+     
+ 
+* __Changed print font to Times New Roman.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 6 Mar 2013 11:45:30 -0500 
+     
+     
+ 
+* __Added margin-left to float-right span-* grid elements in tablet view.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 6 Mar 2013 10:40:28 -0500 
+     
+     
+ 
+* __Added language direction row to i18n.csv file.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 6 Mar 2013 10:33:09 -0500 
+     
+     
+ 
+* __Page break classes for print__ 
+ 
+    [Gabriel Vautour](atlantiswebconsulting@gmail.com) - Wed, 6 Mar 2013 09:42:47 -0500 
+     
+    Doesn't work in Webkit browsers (Safari, Chrome) - 
+    https://bugs.webkit.org/show_bug.cgi?id=5097
+     
+ 
+* __Fixes #1404: Re-equalize heights when equalize plugin is active on #wb-main__ 
+ 
+    [Pat Heard](pat.heard@gmail.com) - Wed, 6 Mar 2013 09:06:30 -0500 
+     
+     
+ 
+* __Removed h1 left/right margins in tablet view.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 6 Mar 2013 00:26:01 -0500 
+     
+     
+ 
+* __Corrected nesting issues in Grids.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 6 Mar 2013 00:18:21 -0500 
+     
+     
+ 
+* __Corrected nesting issues in Grids.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 6 Mar 2013 00:17:44 -0500 
+     
+     
+ 
+* __Removed event handler nesting in multimedia.js to resolve #1428.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 5 Mar 2013 23:58:48 -0500 
+     
+     
+ 
+* __Corrected padding in tablet view and moved mobile wb-main-in padding specification from theme CSS to Grids CSS.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 5 Mar 2013 23:27:17 -0500 
+     
+     
+ 
+* __More placeholders/extends for Grids responsive.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 5 Mar 2013 23:08:24 -0500 
+     
+     
+ 
+* __Moved tablet view to a fluid grid. Moved generic mobile CSS to the Grids util mobile. More placeholders/extends for Grids responsive.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 5 Mar 2013 23:05:36 -0500 
+     
+     
+ 
+* __Zebra - Simplifying and Optimization - Complex table and list. Related to #1123__ 
+ 
+    [Pierre Dubois](pierre.dubois@ic.gc.ca) - Tue, 5 Mar 2013 22:24:04 -0500 
+     
+     
+ 
+* __Added missing clear in tabbed interface working examples.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 5 Mar 2013 21:22:57 -0500 
+     
+     
+ 
+* __Column count CSS changed to match naming conventions__ 
+ 
+    [Chad Farquharson](chad.farquharson@cra-arc.gc.ca) - Tue, 5 Mar 2013 14:15:04 -0800 
+     
+    column-two, column-three and column-four change to column-2, column-3 and
+    column-4 to match CSS naming conventions. As this is not a popular feature and
+    only works in IE9+, there isn't much uptake on it yet so old CSS names
+    removed. No legacy support provided as it's new as of WET 3 anyhow.
+     
+ 
+* __Add datatable functionalities in geomap.js. It is not finish yet.__ 
+ 
+    [jolevesq](johann.levesque@nrcan.gc.ca) - Tue, 5 Mar 2013 16:05:46 -0500 
+     
+     
+ 
+* __updated code for column-count__ 
+ 
+    [Chad Farquharson](chad.farquharson@cra-arc.gc.ca) - Tue, 5 Mar 2013 12:41:01 -0800 
+     
+     
+ 
+* __Corrected minor Share widget comment__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 5 Mar 2013 13:19:42 -0500 
+     
+     
+ 
+* __Removed outside events dependency from date picker.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 5 Mar 2013 12:47:54 -0500 
+     
+     
+ 
+* __Optimized menubar.js a bit.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 5 Mar 2013 12:34:14 -0500 
+     
+     
+ 
+* __Optimized share widget (removed unnecessary jQuery calls).__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 5 Mar 2013 12:28:39 -0500 
+     
+     
+ 
+* __Add th from geomap.js for zoom column in HTML table__ 
+ 
+    [jolevesq](johann.levesque@nrcan.gc.ca) - Tue, 5 Mar 2013 10:56:18 -0500 
+     
+     
+ 
+* __Remove Share widget dependency on outside events.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 5 Mar 2013 10:24:31 -0500 
+     
+     
+ 
+* __Optimized menubar.js hideallsubmenus function.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 5 Mar 2013 10:15:47 -0500 
+     
+     
+ 
+* __Removed outside events dependency from datalist polyfill since not needed.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 5 Mar 2013 09:53:01 -0500 
+     
+     
+ 
+* __Included event object in custom resize event callback.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 5 Mar 2013 09:35:13 -0500 
+     
+     
+ 
+* __Fixed issue with use of setInterval in pe-ap.js.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 5 Mar 2013 01:00:42 -0500 
+     
+     
+ 
+* __Fixed JSHint error.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 5 Mar 2013 00:21:00 -0500 
+     
+     
+ 
+* __Reduced the number of jQuery object creations for html, document and window.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 5 Mar 2013 00:06:32 -0500 
+     
+     
+ 
+* __Removed remaining resize dependency entries and reduced the number of  calls.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 5 Mar 2013 00:00:58 -0500 
+     
+     
+ 
+* __Removed resize dependency entries.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Mon, 4 Mar 2013 23:58:16 -0500 
+     
+     
+ 
+* __Fixed JSHint issues.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Mon, 4 Mar 2013 23:53:50 -0500 
+     
+     
+ 
+* __Replaced resize.js (Resize Events) with custom alternative (new code) integrated into pe-ap.js to resolve #974 and reduce the number of http transfers.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Mon, 4 Mar 2013 23:29:40 -0500 
+     
+     
+ 
+* __Optimization of the zebra stripping for simple table and simple grouping table. Related to #1123__ 
+ 
+    [Pierre Dubois](pierre.dubois@ic.gc.ca) - Mon, 4 Mar 2013 23:00:27 -0500 
+     
+     
+ 
+* __Added configuration for tables plugin.__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Mon, 4 Mar 2013 18:23:00 -0800 
+     
+    Note that the tables plugin is not working on dynamic tables yet. These 
+    changes simple add the  &quot;wet-boew-tables&quot; class to the dynamically created
+    tables at runtime if the wet-boew-geomap container has class
+    &quot;datatable&quot;.
+     
+ 
+* __Added tables plugin to demonstration inline table.__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Mon, 4 Mar 2013 16:56:16 -0800 
+     
+     
+ 
+* __Added th for zoomTo column.__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Mon, 4 Mar 2013 16:45:51 -0800 
+     
+     
+ 
+* __Minor markup changes and class edits for debug panels.__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Mon, 4 Mar 2013 13:10:25 -0800 
+     
+     
+ 
+* __Convert code to functions__ 
+ 
+    [jolevesq](johann.levesque@nrcan.gc.ca) - Mon, 4 Mar 2013 16:01:56 -0500 
+     
+     
+ 
+* __Minor markup changes and class additions for legend.__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Mon, 4 Mar 2013 12:35:04 -0800 
+     
+     
+ 
+* __Added missing event trigger when there are no dependencies to load.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Mon, 4 Mar 2013 15:25:56 -0500 
+     
+     
+ 
+* __Minor formatting edit.__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Mon, 4 Mar 2013 12:20:02 -0800 
+     
+     
+ 
+* __Removed css override for legend checkboxes.__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Mon, 4 Mar 2013 12:19:46 -0800 
+     
+     
+ 
+* __Removed loading of equalheights.js for all non-IE browsers, except for Tabbed interface which still has a dependency.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Mon, 4 Mar 2013 14:30:54 -0500 
+     
+     
+ 
+* __Markup modification for table style__ 
+ 
+    [jolevesq](johann.levesque@nrcan.gc.ca) - Mon, 4 Mar 2013 13:50:58 -0500 
+     
+     
+ 
+* __Removed unnecessary equalheights dependency from menubar.js.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Mon, 4 Mar 2013 13:49:54 -0500 
+     
+     
+ 
+* __before new markup__ 
+ 
+    [jolevesq](johann.levesque@nrcan.gc.ca) - Mon, 4 Mar 2013 12:58:39 -0500 
+     
+     
+ 
+* __Minor markup changes__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Mon, 4 Mar 2013 09:56:38 -0800 
+     
+     
+ 
+* __Solve Cannot read property 'selectedFeatures' of undefined for tabular layer when we zoom.__ 
+ 
+    [jolevesq](johann.levesque@nrcan.gc.ca) - Mon, 4 Mar 2013 10:55:14 -0500 
+     
+     
+ 
+* __Update Workstation__ 
+ 
+    [jolevesq](johann.levesque@nrcan.gc.ca) - Mon, 4 Mar 2013 07:35:58 -0500 
+     
+     
+ 
+* __Added nav-current support for .module-menu-section (#967).__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Mon, 4 Mar 2013 01:36:36 -0500 
+     
+     
+ 
+* __Removed duplicated min-height for gcwu-gcnb.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Mon, 4 Mar 2013 01:13:27 -0500 
+     
+     
+ 
+* __Changed height/min-height combo on gcwu-gcnb to a min-height on gcwu-gcnb and min-height on gcwu-gcnb-in to avoid a clipping issue with extra large text.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Mon, 4 Mar 2013 00:52:35 -0500 
+     
+     
+ 
+* __Removed .wet-boew-tooltip CSS since it is part of a solution that was not ported over from WET v2.3 (and never will be).__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sun, 3 Mar 2013 23:57:32 -0500 
+     
+     
+ 
+* __Fixed loading of site menu heading in mobile view menu.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sun, 3 Mar 2013 03:16:06 -0500 
+     
+     
+ 
+* __Updated i18n file with new template placeholders/filler text.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sun, 3 Mar 2013 03:10:44 -0500 
+     
+     
+ 
+* __Updated GCWU and GCWU intranet theme index pages with new categorization approach.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sun, 3 Mar 2013 02:09:13 -0500 
+     
+     
+ 
+* __Added no site menu and breadcrumb application examples to GCWU theme and removed secnav1 and secnav2 no searl/lang links examples.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sat, 2 Mar 2013 22:42:24 -0500 
+     
+     
+ 
+* __Added i18n support for new Table column toggle feature added in jQuery Mobile 1.3.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sat, 2 Mar 2013 21:31:36 -0500 
+     
+     
+ 
+* __Corrected link colour specificity for background-accent and similar classes to address issue #1316.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Fri, 1 Mar 2013 23:47:05 -0500 
+     
+     
+ 
+* __Removed RTL border overrides to address issue #1400.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Fri, 1 Mar 2013 23:25:44 -0500 
+     
+     
+ 
+* __Fixed order of languages in GCWU theme RTL working examples. Removed most of gcnb and gcft links for non-en/fr languages.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Fri, 1 Mar 2013 23:07:18 -0500 
+     
+     
+ 
+* __Fixed display of language links in mobile view (#1405).__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Fri, 1 Mar 2013 22:17:40 -0500 
+     
+     
+ 
+* __Fixed selector for Grids blockquote float overrides.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Fri, 1 Mar 2013 21:45:00 -0500 
+     
+     
+ 
+* __Cleanup: Remove CSS refrences in root HTML files__ 
+ 
+    [Nick Schonning](nschonni@gmail.com) - Fri, 1 Mar 2013 13:51:56 -0500 
+     
+    Was missed by the previous PR and only affected the IE copies.
+     
+ 
+* __Add attributes to feature for HTML table and correct error when no overlay file specify__ 
+ 
+    [Johann Levesque](johann.levesque@nrcan.gc.ca) - Fri, 1 Mar 2013 13:37:30 -0500 
+     
+     
+ 
+* __Fixed captialization of links in language popup of mobile view.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Fri, 1 Mar 2013 08:01:15 -0500 
+     
+     
+ 
+* __Fixed error with language looping in mobile view.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Fri, 1 Mar 2013 07:38:11 -0500 
+     
+     
+ 
+* __i18n: Trim spaces__ 
+ 
+    [Nick Schonning](nschonni@gmail.com) - Fri, 1 Mar 2013 02:06:18 -0500 
+     
+    Trim spaces before and after commas 
+ 
+* __Corrected i18n.csv file.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Fri, 1 Mar 2013 01:51:02 -0500 
+     
+     
+ 
+* __Reversed order of languages in mobile view to better reflect the priority.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Fri, 1 Mar 2013 01:30:16 -0500 
+     
+     
+ 
+* __Added multilingual content page examples to the GCWU theme.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Fri, 1 Mar 2013 01:14:33 -0500 
+     
+     
+ 
+* __Added Spanish working examples to the GCWU theme.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Fri, 1 Mar 2013 01:04:09 -0500 
+     
+     
+ 
+* __Code cleanup for Grids mobile SCSS.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Thu, 28 Feb 2013 22:26:45 -0500 
+     
+     
+ 
+* __Addition of increased specificity for float override and blockquotes in Grids mobile CSS.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Thu, 28 Feb 2013 22:16:49 -0500 
+     
+     
+ 
+* __Addition of increased specificity for float override and blockquotes in Grids mobile CSS.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Thu, 28 Feb 2013 22:10:00 -0500 
+     
+     
+ 
+* __Code cleanup of Grids smartphone CSS and addition of increased specificity for float override and blockquotes.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Thu, 28 Feb 2013 22:06:18 -0500 
+     
+     
+ 
+* __Deleted deprecated overlays.js file.__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Thu, 28 Feb 2013 12:56:46 -0800 
+     
+     
+ 
+* __Fixed map resize bug and minor formatting edits.__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Thu, 28 Feb 2013 09:32:08 -0800 
+     
+     
+ 
+* __$.metadata() fixes across plugins__ 
+ 
+    [berubs](stephane.berube@ic.gc.ca) - Thu, 28 Feb 2013 11:51:04 -0500 
+     
+     
+ 
+* __Cleaned up theme working example index pages.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Thu, 28 Feb 2013 03:52:16 -0500 
+     
+     
+ 
+* __Fixed RTL mega menu clipping issues identified in #1383.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Thu, 28 Feb 2013 01:42:49 -0500 
+     
+     
+ 
+* __Added smartphone and tablet SCSS files to Grids__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Thu, 28 Feb 2013 01:15:09 -0500 
+     
+     
+ 
+* __Add keyboard highlight support, border on focus for the map, keyboard navigation on focus on the map and start to implement bilingual config file__ 
+ 
+    [Johann Levesque](johann.levesque@nrcan.gc.ca) - Wed, 27 Feb 2013 18:35:29 -0500 
+     
+     
+ 
+* __Moved map configuration options to basmap configuration.__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Wed, 27 Feb 2013 13:03:39 -0800 
+     
+     
+ 
+* __[slideout] Don't use $.metadata.setType__ 
+ 
+    [berubs](stephane.berube@ic.gc.ca) - Wed, 27 Feb 2013 12:08:39 -0500 
+     
+    Use elm.metadata({type: 'attr', name: 'data-wet-boew'}) instead
+     
+ 
+* __Removed tweak for correcting content area border in RTL display for GCWU theme as it wasn't cross-browser.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 27 Feb 2013 10:32:10 -0500 
+     
+     
+ 
+* __Fixed validation errors in WET theme files.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 27 Feb 2013 10:01:19 -0500 
+     
+     
+ 
+* __Fixed WET and Base working examples index pages.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 27 Feb 2013 09:50:54 -0500 
+     
+     
+ 
+* __Standardized arabic working examples file names.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 27 Feb 2013 02:49:19 -0500 
+     
+     
+ 
+* __Put WET theme working examples into two columns.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 27 Feb 2013 02:40:45 -0500 
+     
+     
+ 
+* __Added smartphone and tablet SCSS include files for Grids. Also put WET theme working examples into two columns.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 27 Feb 2013 02:38:52 -0500 
+     
+     
+ 
+* __Corrected width- selector.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 27 Feb 2013 02:20:16 -0500 
+     
+     
+ 
+* __Set Grids 'width-' classes to auto in mobile view since not appropriate for mobile view.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 27 Feb 2013 02:18:20 -0500 
+     
+     
+ 
+* __Fixed RTL display of language links in WET theme.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 27 Feb 2013 02:04:55 -0500 
+     
+     
+ 
+* __Corrected href paths in Arabic WET theme examples.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 27 Feb 2013 01:57:48 -0500 
+     
+     
+ 
+* __Fixed LTR and RTL display of breadcrumbs in print view.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 27 Feb 2013 01:51:42 -0500 
+     
+     
+ 
+* __Fixed display of FIP symbols in print view for GCWU theme.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 27 Feb 2013 00:19:04 -0500 
+     
+     
+ 
+* __Fixed SVG fallback transformation for mobile view in GCWU and GCWU Intranet themes.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 26 Feb 2013 23:35:45 -0500 
+     
+     
+ 
+* __Corrected file names of WET theme Spanish and Arabic working examples.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 26 Feb 2013 23:21:41 -0500 
+     
+     
+ 
+* __Added Arabic working examples (with English placeholder text) for the WET theme (for WET v3.1 testing purposes of RTL language support).__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 26 Feb 2013 23:18:37 -0500 
+     
+     
+ 
+* __Added additional English links to the Arabic working examples in the base theme. Corrected the native Arabic language name in the i18n files.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 26 Feb 2013 22:57:05 -0500 
+     
+     
+ 
+* __Fixed contrast issues with tab interface hover colours.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 26 Feb 2013 22:17:18 -0500 
+     
+     
+ 
+* __Corrected link text for links withing tab panels that link to other tabs.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 26 Feb 2013 21:56:13 -0500 
+     
+     
+ 
+* __Fixed RTL display issues for skip links in #1355, #1362 and #1363.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 26 Feb 2013 14:25:38 -0500 
+     
+     
+ 
+* __Updated text in design guide__ 
+ 
+    [Chad Farquharson](chad.farquharson@cra-arc.gc.ca) - Tue, 26 Feb 2013 10:58:32 -0800 
+     
+     
+ 
+* __Fixed placeholder names in GCWU theme.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 26 Feb 2013 13:08:20 -0500 
+     
+     
+ 
+* __Made blockquotes appearance match__ 
+ 
+    [Chad Farquharson](chad.farquharson@cra-arc.gc.ca) - Tue, 26 Feb 2013 07:40:18 -0800 
+     
+    Blockquotes are have italic text but for some reason that was removed when
+    they were float-right or float-left.  Made it so all blockquotes are italic.
+     
+ 
+* __Removed ' (WET)' from site titles in Arabic working examples to avoid an LTR and RTL mismatch issue with the currently English placeholder text.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 26 Feb 2013 09:44:20 -0500 
+     
+     
+ 
+* __Added class='{validate:{}}' to data-rule='{}' bridge for Form validation to smooth future migration to v1.11.0.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 26 Feb 2013 01:53:35 -0500 
+     
+     
+ 
+* __Restored minimum width for GCWU theme popup headers to minimize risk of truncation.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 26 Feb 2013 00:05:29 -0500 
+     
+     
+ 
+* __Removed old GCWU theme FIP gif files because the theme.js script will break in the new mobile view if the FIP gif files are used instead of the new GIF png files.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Mon, 25 Feb 2013 23:44:54 -0500 
+     
+     
+ 
+* __Removed old GCWU theme FIP gif files because the theme.js script will break in the new mobile view if the FIP gif files are used instead of the new GIF png files.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Mon, 25 Feb 2013 23:23:07 -0500 
+     
+     
+ 
+* __Removed old GCWU theme FIP gif files because the theme.js script will break in the new mobile view if the FIP gif files are used instead of the new GIF png files.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Mon, 25 Feb 2013 23:17:06 -0500 
+     
+     
+ 
+* __Fixed rendering of nested lists in the secondary navigation in mobile view. Added example of nested lists in the secondary navigation. Added missing FIP gif images for GCWU theme.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Mon, 25 Feb 2013 23:09:37 -0500 
+     
+     
+ 
+* __Added working zebra hover effect with table row group__ 
+ 
+    [Pierre Dubois](pierre.dubois@ic.gc.ca) - Mon, 25 Feb 2013 21:51:03 -0500 
+     
+     
+ 
+* __Added underlining to mega menu headings to resolve #1353.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Mon, 25 Feb 2013 21:51:02 -0500 
+     
+     
+ 
+* __Resolved history.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Mon, 25 Feb 2013 21:48:07 -0500 
+     
+     
+ 
+* __Working Example - Simple Table Zebra Striping combined with different table style__ 
+ 
+    [Pierre Dubois](pierre.dubois@ic.gc.ca) - Mon, 25 Feb 2013 21:29:29 -0500 
+     
+     
+ 
+* __Added simple Table Zebra Stripping with CSS3 for supported browser__ 
+ 
+    [Pierre Dubois](pierre.dubois@ic.gc.ca) - Mon, 25 Feb 2013 21:28:10 -0500 
+     
+     
+ 
+* __GCWU Theme: wb-invisilbe hide border in IE8__ 
+ 
+    [Nick Schonning](nschonni@gmail.com) - Mon, 25 Feb 2013 13:27:55 -0500 
+     
+    Fixes #1347. Only seems to affect IE8, IE7 did not show the same issue
+     
+ 
+* __Fixed centre alignment of #gcwu-bnr-in for desktop view__ 
+ 
+    [Pat Heard](pat.heard@gmail.com) - Mon, 25 Feb 2013 12:43:02 -0500 
+     
+     
+ 
+* __Added check for previously loaded equalize plugin__ 
+ 
+    [Pat Heard](pat.heard@gmail.com) - Mon, 25 Feb 2013 12:09:40 -0500 
+     
+     
+ 
+* __Fixes #1302: css only equalize and CLF2.0 theme__ 
+ 
+    [Pat Heard](patrick.heard@pwgsc.gc.ca) - Mon, 25 Feb 2013 12:09:39 -0500 
+     
+     
+ 
+* __Removed upper IE check (wait until browser release to determine support)__ 
+ 
+    [Pat Heard](pat.heard@gmail.com) - Mon, 25 Feb 2013 10:50:52 -0500 
+     
+     
+ 
+* __Fixes #1333 by consolidating multiple wb_load calls into one__ 
+ 
+    [Pat Heard](patrick.heard@pwgsc.gc.ca) - Mon, 25 Feb 2013 10:49:20 -0500 
+     
+     
+ 
+* __More code cleanup (rebracing, extending)__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sun, 24 Feb 2013 23:01:19 -0500 
+     
+     
+ 
+* __Code cleanup (rebracing, extending)__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sun, 24 Feb 2013 22:37:20 -0500 
+     
+     
+ 
+* __Extended desktop grid system to tablet view.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sun, 24 Feb 2013 05:22:30 -0500 
+     
+     
+ 
+* __Added missing clear to working examples page.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sun, 24 Feb 2013 00:34:34 -0500 
+     
+     
+ 
+* __Added missing clear to full-width Grid system page. Changed name in working examples from CSS Grid System to Grid System.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sun, 24 Feb 2013 00:29:21 -0500 
+     
+     
+ 
+* __Removed file that shouldn't be part of the pull request.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sat, 23 Feb 2013 22:04:42 -0500 
+     
+     
+ 
+* __Now hiding second skip link when in mobile view since neither the secondary navigation or footer are reachable by skip link in that view.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sat, 23 Feb 2013 22:03:40 -0500 
+     
+     
+ 
+* __Added svgfix to the list of conditions for changing hte image file path for the SVG FIP images in mobile view.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sat, 23 Feb 2013 21:34:24 -0500 
+     
+     
+ 
+* __Cleanup: Remove remaining links to JQM CSS__ 
+ 
+    [Nick Schonning](nschonni@gmail.com) - Fri, 22 Feb 2013 17:56:58 -0500 
+     
+    Not needed now that it is inlined with the theme CSS
+     
+ 
+* __Added missing period to ie8 in default-screen-ie.scss.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Fri, 22 Feb 2013 15:55:42 -0500 
+     
+     
+ 
+* __Added missing space to mobile view media query.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Fri, 22 Feb 2013 12:05:58 -0500 
+     
+     
+ 
+* __Cleaned up Safari, no-js and pe-disable support for the FIP SVG images in both the GCWU and GCWU Intranet themes.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Fri, 22 Feb 2013 12:03:46 -0500 
+     
+     
+ 
+* __Cleaned up loading of SVG FIP images.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Fri, 22 Feb 2013 04:21:07 -0500 
+     
+     
+ 
+* __Sped up display of SVG FIP images on browsers that don't display a white box initially (delay only meant to hide the white box).__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Fri, 22 Feb 2013 03:21:46 -0500 
+     
+     
+ 
+* __Removed test case.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Fri, 22 Feb 2013 02:55:12 -0500 
+     
+     
+ 
+* __Removed FIP images from the GCWU theme demo folder (only needed in src folder).__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Fri, 22 Feb 2013 02:53:00 -0500 
+     
+     
+ 
+* __Fixed missed font reference for select element in base. Changed placeholder prefix for base from base- to wb-.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Fri, 22 Feb 2013 02:47:02 -0500 
+     
+     
+ 
+* __Fixed no JS and pe-disable scenarios for loading of SVG FIP images.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Fri, 22 Feb 2013 02:34:37 -0500 
+     
+     
+ 
+* __Changed prefix to oldie for theme-ns-ie.scss in the CLF 2.0 theme.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Fri, 22 Feb 2013 02:23:57 -0500 
+     
+     
+ 
+* __Removed mobile view CSS and changed prefix to oldie for theme-ns-ie.scss in each of the themes.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Fri, 22 Feb 2013 02:22:45 -0500 
+     
+     
+ 
+* __Removed jQuery Mobile CSS imports from non-JavaScript SCSS files. Only needed in regular theme SCSS files.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Fri, 22 Feb 2013 02:13:56 -0500 
+     
+     
+ 
+* __Delayed display of SVG FIP images to avoid white box flicker.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Fri, 22 Feb 2013 02:09:44 -0500 
+     
+     
+ 
+* __Fixed old Webkit detection and SVG fallback handling.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Fri, 22 Feb 2013 01:24:01 -0500 
+     
+     
+ 
+* __Fixed JS error with SVG images fallback fix.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Fri, 22 Feb 2013 00:42:54 -0500 
+     
+     
+ 
+* __Restored gif files for the FIP symbols (for transitional purposes) and removed CSS that was interfering with initial loading.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Thu, 21 Feb 2013 21:59:54 -0500 
+     
+     
+ 
+* __Corrected the height of wmms.png.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Thu, 21 Feb 2013 00:31:14 -0500 
+     
+     
+ 
+* __Replaced all .gif versions of FIP signatures and the Canada Wordmark with higher quality PNG versions generated from the SVG files (resulting in equivalent or lower file sizes).__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Thu, 21 Feb 2013 00:17:03 -0500 
+     
+     
+ 
+* __Upgraded to jQuery Mobile 1.3.0.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 20 Feb 2013 21:32:37 -0500 
+     
+     
+ 
+* __Clean up of demo folder__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Wed, 20 Feb 2013 06:37:25 -0800 
+     
+     
+ 
+* __Improved loading of SVG branding special cases (hide image initial until fixes are in place).__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 20 Feb 2013 03:08:05 -0500 
+     
+     
+ 
+* __Fixed contrast issue with WET theme content area visited links.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 20 Feb 2013 01:51:40 -0500 
+     
+     
+ 
+* __Smoothed out loading of Base and WET themes. Incrased mobile view padding from 3px to 5px.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 20 Feb 2013 01:42:44 -0500 
+     
+     
+ 
+* __Smoothed out loading of mobile view black bar in GCWU and GCWU Intranet themes.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Wed, 20 Feb 2013 00:58:58 -0500 
+     
+     
+ 
+* __Changed remainder of :active focus fallbacks to pseudo-focus mixin.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Tue, 19 Feb 2013 20:41:10 -0500 
+     
+     
+ 
+* __Slideout: Rebase and merge IE8 sheet__ 
+ 
+    [Nick Schonning](nschonni@gmail.com) - Mon, 18 Feb 2013 20:37:19 -0500 
+     
+    Fixup for gh-1298
+     
+ 
+* __[slideout] IE8 rotation__ 
+ 
+    [berubs](stephane.berube@ic.gc.ca) - Mon, 18 Feb 2013 20:34:36 -0500 
+     
+     
+ 
+* __[slideout] CSS transform: IE7 and IE9__ 
+ 
+    [berubs](stephane.berube@ic.gc.ca) - Mon, 18 Feb 2013 20:34:35 -0500 
+     
+    TODO: IE8 and cleanup
+     
+ 
+* __[slideout] Replace image with CSS Transform__ 
+ 
+    [berubs](stephane.berube@ic.gc.ca) - Mon, 18 Feb 2013 20:34:11 -0500 
+     
+    Initial work
+     
+ 
+* __Removing 'top' direction for linear gradient__ 
+ 
+    [Nick Schonning](nschonni@gmail.com) - Mon, 18 Feb 2013 16:55:59 -0500 
+     
+    This is the default value and will avoid the issue where Compass currenty
+    doesn't convert the non-vendor property to the official CSS3 syntax
+     
+ 
+* __Calendar: Fix .date-day gradient background__ 
+ 
+    [Nick Schonning](nschonni@gmail.com) - Mon, 18 Feb 2013 16:27:01 -0500 
+     
+    Was using incorrect syntax for the Compass mixin as pointed out in gh-1158
+     
+ 
+* __Pull from home__ 
+ 
+    [jolevesq](johann.levesque@nrcan.gc.ca) - Mon, 18 Feb 2013 15:48:45 -0500 
+     
+     
+ 
+* __fixed alignment of form elements in mobile__ 
+ 
+    [Chad Farquharson](chad.farquharson@cra-arc.gc.ca) - Mon, 18 Feb 2013 15:48:07 -0500 
+     
+     
+ 
+* __removed margin L&amp;R  on button-group in mobile__ 
+ 
+    [Chad Farquharson](chad.farquharson@cra-arc.gc.ca) - Mon, 18 Feb 2013 15:47:48 -0500 
+     
+     
+ 
+* __Zoom to feature function__ 
+ 
+    [Johann Levesque](johann.levesque@nrcan.gc.ca) - Mon, 18 Feb 2013 15:40:49 -0500 
+     
+     
+ 
+* __Synced with English markup__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Mon, 18 Feb 2013 12:31:10 -0800 
+     
+     
+ 
+* __Additional cleanup of focos/active pseudo events__ 
+ 
+    [Nick Schonning](nschonni@gmail.com) - Mon, 18 Feb 2013 15:01:59 -0500 
+     
+    Rebraced some of tabbed interface that was affected.
+     
+ 
+* __Added demonstration files__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Mon, 18 Feb 2013 11:36:01 -0800 
+     
+     
+ 
+* __Cleaned up demonstration files__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Mon, 18 Feb 2013 11:35:17 -0800 
+     
+     
+ 
+* __Add mixin for :focus and :active IE7 compatibilty__ 
+ 
+    [Nick Schonning](nschonni@gmail.com) - Mon, 18 Feb 2013 14:11:24 -0500 
+     
+    - Combinations of &amp;:hover, &amp;:focus, and/or &amp;:active -&gt; @include pseudo-focus
+    - &amp;:focus and &amp;:active -&gt;@include pseudo-focus(false)
+     
+ 
+* __Charts: Concat Flot and plugins during build__ 
+ 
+    [Nick Schonning](nschonni@gmail.com) - Mon, 18 Feb 2013 12:16:41 -0500 
+     
+    Fixes gh-1276
+    - Cleaned up JSHint globals at top
+    - Removed additional flotPie depends since it is no longer a descrete file
+    - Any future plugins will be included in this output file as long as they keep
+    the flot* naming
+     
+ 
+* __Move the mixins include to the list include__ 
+ 
+    [Laurent Goderre](laurent.goderre@gmail.com) - Mon, 18 Feb 2013 12:03:03 -0500 
+     
+     
+ 
+* __Pull from jvanulde__ 
+ 
+    [Neo](Neo@Architect.local) - Mon, 18 Feb 2013 11:58:59 -0500 
+     
+     
+ 
+* __Test multiple computer__ 
+ 
+    [jolevesq](johann.levesque@nrcan.gc.ca) - Mon, 18 Feb 2013 11:50:04 -0500 
+     
+     
+ 
+* __Move fuge-icon mixin to where it is used__ 
+ 
+    [Nick Schonning](nschonni@gmail.com) - Mon, 18 Feb 2013 11:37:48 -0500 
+     
+    Wasn't used in the list mixins, but was used by module.
+     
+ 
+* __Fixed issue #1288 and fixed duplicated styles__ 
+ 
+    [Laurent Goderre](laurent.goderre@gmail.com) - Mon, 18 Feb 2013 11:15:24 -0500 
+     
+     
+ 
+* __Excluded *-dist branhces through regular expressions and excluded gh-pages__ 
+ 
+    [Laurent Goderre](laurent.goderre@gmail.com) - Mon, 18 Feb 2013 10:44:32 -0500 
+     
+     
+ 
+* __Combined sibling lis in GCWU theme _default-mobile.scss.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sun, 17 Feb 2013 23:48:23 -0500 
+     
+     
+ 
+* __Rebraced and extended li:last-child in GCWU theme _default-mobile.scss.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sun, 17 Feb 2013 22:44:35 -0500 
+     
+     
+ 
+* __Fixed FIP SVG fallback image URLs in French working examples.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sun, 17 Feb 2013 22:26:17 -0500 
+     
+     
+ 
+* __Fixed initial execution of details/summary polyfill.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sun, 17 Feb 2013 20:55:00 -0500 
+     
+     
+ 
+* __Grids: Fix placeholder naming__ 
+ 
+    [Nick Schonning](nschonni@gmail.com) - Sun, 17 Feb 2013 18:14:06 -0500 
+     
+    Done to avoid possilbe collisions with other sheets
+     
+ 
+* __Use mixin for clip properties__ 
+ 
+    [Nick Schonning](nschonni@gmail.com) - Sun, 17 Feb 2013 17:39:58 -0500 
+     
+    Since the IE requires that clip properties be comma free, this mixin uses the
+    compiler conditional to emit the correct format. This meant several IE
+    overrides could be removed
+     
+ 
+* __Cleanup: 6 character hex colours to 3 charact shorthand__ 
+ 
+    [Nick Schonning](nschonni@gmail.com) - Sun, 17 Feb 2013 16:44:59 -0500 
+     
+     
+ 
+* __Cleanup: Use @while to emit opacity-* and width-*__ 
+ 
+    [Nick Schonning](nschonni@gmail.com) - Sun, 17 Feb 2013 16:32:04 -0500 
+     
+     
+ 
+* __Tabbed Interface: Remove opaciticy mixin in IE__ 
+ 
+    [Nick Schonning](nschonni@gmail.com) - Sun, 17 Feb 2013 15:46:05 -0500 
+     
+    The mixin included in the base file will already emit the progid filters in
+    the when the legacy ie property is used in compass compile
+     
+ 
+* __Intranet Theme: Fix splash page header placement__ 
+ 
+    [Nick Schonning](nschonni@gmail.com) - Sun, 17 Feb 2013 14:56:16 -0500 
+     
+    Picked from @cfarquharson update in gh-1233 For gh-1229
+     
+ 
+* __Demos: Add grid instructions for clearing floats__ 
+ 
+    [Nick Schonning](nschonni@gmail.com) - Sun, 17 Feb 2013 14:49:44 -0500 
+     
+    Picked from @cfarquharson update in gh-1233
+     
+ 
+* __Fixed loading of tablet view in Base and WET themes.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sun, 17 Feb 2013 02:23:51 -0500 
+     
+     
+ 
+* __Fixed CSS parsing error.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sun, 17 Feb 2013 01:06:03 -0500 
+     
+     
+ 
+* __Fixed padding on last-child of mobile view breadcrumb.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sun, 17 Feb 2013 00:54:26 -0500 
+     
+     
+ 
+* __Fixed RTL padding issues with mobile subsite and breadcrumb.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sun, 17 Feb 2013 00:42:14 -0500 
+     
+     
+ 
+* __Corrected mobile view breadcrumb padding.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sat, 16 Feb 2013 23:37:13 -0500 
+     
+     
+ 
+* __Corrected padding and font-weight issues with the GC Web Usability intranet theme site title and sub-site name.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Sat, 16 Feb 2013 23:27:30 -0500 
+     
+     
+ 
+* __Changed v3.0 branch version to v3.0.6-development.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Fri, 15 Feb 2013 19:46:02 -0500 
+     
+     
+ 
+* __Updated build version to v3.1.0-rc1-development__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Fri, 15 Feb 2013 17:06:17 -0500 
+     
+     
+ 
+* __Updated to version v3.0.5 for release.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Fri, 15 Feb 2013 17:01:53 -0500 
+     
+     
+ 
+* __Updated working version to v3.1.0-rc1.__ 
+ 
+    [Paul Jackson](Paul.Jackson@tbs-sct.gc.ca) - Fri, 15 Feb 2013 17:01:00 -0500 
+     
+     
+ 
+* __Cleanup: Combine IE7 and 8 JS SCSS Merged sheets, but no real optimization done at this point. Tagged follow up issue with thte tabbed interface and opacity mixins__ 
+ 
+    [Nick Schonning](nschonni@gmail.com) - Fri, 15 Feb 2013 16:59:08 -0500 
+     
+     
+ 
+* __Minor markup changes__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Fri, 15 Feb 2013 12:27:41 -0800 
+     
+     
+ 
+* __Formatting edits__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Fri, 15 Feb 2013 11:55:02 -0800 
+     
+     
+ 
+* __Minor edits to debug mode message localization__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Fri, 15 Feb 2013 11:51:25 -0800 
+     
+     
+ 
+* __Minor edits.__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Fri, 15 Feb 2013 11:40:10 -0800 
+     
+     
+ 
+* __Add localization function__ 
+ 
+    [jolevesq](johann.levesque@nrcan.gc.ca) - Fri, 15 Feb 2013 13:57:44 -0500 
+     
+     
+ 
+* __Minor markup changes__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Fri, 15 Feb 2013 10:18:48 -0800 
+     
+     
+ 
+* __Merged style and rule additions.__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Fri, 15 Feb 2013 10:17:43 -0800 
+     
+     
+ 
+* __Added style override for KML format__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Fri, 15 Feb 2013 08:42:17 -0800 
+     
+     
+ 
+* __Add symbology support__ 
+ 
+    [jolevesq](johann.levesque@nrcan.gc.ca) - Fri, 15 Feb 2013 10:09:15 -0500 
+     
+     
+ 
+* __Minor markup changes__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Fri, 15 Feb 2013 05:57:53 -0800 
+     
+     
+ 
+* __Made layer tabs are optional__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Fri, 15 Feb 2013 05:40:50 -0800 
+     
+     
+ 
+* __Minor code optimizations and added attribute mapping (alias's) to ATOM format__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Wed, 13 Feb 2013 14:35:27 -0800 
+     
+     
+ 
+* __Added attribute mapping in GeoRSS format__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Mon, 11 Feb 2013 11:21:48 -0800 
+     
+     
+ 
+* __Added attribute mapping (alias's) to GeoJSON format.__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Fri, 8 Feb 2013 10:50:44 -0800 
+     
+     
+ 
+* __Added attribute mapping in JSON format__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Fri, 8 Feb 2013 09:18:06 -0800 
+     
+    This is experimental and will allow users to map field names to friendly names
+    (i.e. &quot;item_desc&quot; to &quot;Description&quot;)
+     
+ 
+* __Added missing thead and tbody elements to feature tables.__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Thu, 7 Feb 2013 19:45:32 -0800 
+     
+     
+ 
+* __Feature table columns displayed default to feature attributes and minor markup changes.__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Thu, 7 Feb 2013 19:28:07 -0800 
+     
+     
+ 
+* __Added GeoJSON support__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Thu, 7 Feb 2013 12:41:26 -0800 
+     
+     
+ 
+* __Added support for configuring root element of JSON collection__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Thu, 7 Feb 2013 08:41:07 -0800 
+     
+     
+ 
+* __Added strokeColor and fillColor configuration support for JSON__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Thu, 7 Feb 2013 08:02:25 -0800 
+     
+     
+ 
+* __Fixed bug where JSON layer wasn't loading on initialize.__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Thu, 7 Feb 2013 07:51:28 -0800 
+     
+     
+ 
+* __Moved table layer colors to data element from table markup.__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Thu, 7 Feb 2013 07:32:34 -0800 
+     
+     
+ 
+* __Added support for JSONP layers__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Wed, 6 Feb 2013 14:50:07 -0800 
+     
+     
+ 
+* __Working edits to JSON plugin__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Wed, 6 Feb 2013 08:15:50 -0800 
+     
+     
+ 
+* __focus on tab, overlays and HTML color__ 
+ 
+    [jolevesq](johann.levesque@nrcan.gc.ca) - Tue, 5 Feb 2013 16:52:34 -0500 
+     
+     
+ 
+* __focus on tab, overlays and HTML color__ 
+ 
+    [jolevesq](johann.levesque@nrcan.gc.ca) - Tue, 5 Feb 2013 16:45:08 -0500 
+     
+     
+ 
+* __Add colour selection from HTML table and layer file. Add focus and blur on tab.__ 
+ 
+    [jolevesq](johann.levesque@nrcan.gc.ca) - Tue, 5 Feb 2013 16:24:58 -0500 
+     
+     
+ 
+* __Removed overlays__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Tue, 5 Feb 2013 09:58:33 -0800 
+     
+     
+ 
+* __Added JSON sample overlay__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Tue, 5 Feb 2013 09:57:48 -0800 
+     
+     
+ 
+* __Minor markup change__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Tue, 5 Feb 2013 09:00:43 -0800 
+     
+     
+ 
+* __Added inline warning for missing legend container__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Tue, 5 Feb 2013 08:59:37 -0800 
+     
+     
+ 
+* __Added hooks for JSON layer, Debug mode and layer tab enhancements.__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Tue, 5 Feb 2013 08:30:43 -0800 
+     
+     
+ 
+* __Add load base map and overlays from a file.__ 
+ 
+    [jolevesq](johann.levesque@nrcan.gc.ca) - Mon, 4 Feb 2013 15:52:15 -0500 
+     
+     
+ 
+* __Wired up inline and external features__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Fri, 1 Feb 2013 15:08:33 -0800 
+     
+    Inline table features are now connected to map features. External features
+    (e.g. from feeds) are now connected to their tabular counterparts (i.e. rows).
+    Numerous markup and CSS changes. Added inline error text notifying
+    implementors of markup inconsistencies.
+     
+ 
+* __Linked inline table row map features to table rows.__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Fri, 1 Feb 2013 07:46:04 -0800 
+     
+     
+ 
+* __Added legend__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Thu, 31 Jan 2013 13:16:09 -0800 
+     
+     
+ 
+* __Testing merge__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Thu, 31 Jan 2013 13:11:47 -0800 
+     
+     
+ 
+* __Added legend__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Wed, 30 Jan 2013 13:02:21 -0800 
+     
+     
+ 
+* __Overlays file sample__ 
+ 
+    [Johann Levesque](jolevesq@nrcan.gc.ca) - Wed, 30 Jan 2013 14:55:36 -0500 
+     
+    New file to test pull request
+     
+ 
+* __Expanded overlay support__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Wed, 30 Jan 2013 08:23:00 -0800 
+     
+    Overlays are now added to the tabs control with a checkbox to toggle 
+    visibility in the map. Overlay features on the map are linked to the HTML
+    table representation.
+     
+ 
+* __Revised class names, fixed random color generator, re-added support for lat/lon bbox, and minor markup changes.__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Thu, 24 Jan 2013 16:59:26 -0800 
+     
+     
+ 
+* __Added support for overlays__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Thu, 24 Jan 2013 14:33:14 -0800 
+     
+     
+ 
+* __Table link to map (second try)__ 
+ 
+    [Johann Levesque](jolevesq@nrcan.gc.ca) - Thu, 24 Jan 2013 09:41:05 -0500 
+     
+     
+ 
+* __Tables link to map__ 
+ 
+    [Johann Levesque](jolevesq@nrcan.gc.ca) - Thu, 24 Jan 2013 08:57:34 -0500 
+     
+     
+ 
+* __Added support for bbox features__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Thu, 10 Jan 2013 16:30:46 -0800 
+     
+     
+ 
+* __Added support for html table based features__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Thu, 10 Jan 2013 11:17:52 -0800 
+     
+     
+ 
+* __Accessibility enhancements__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Fri, 4 Jan 2013 08:38:20 -0800 
+     
+    Added alt text to map controls, enabled tabbing on map controls, enabled
+    display of scaleLine, mousePostion and layerSwitcher controls via element
+    classes. Optimized accessibilize function.
+     
+ 
+* __Added support for GeoRSS layers.__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Wed, 12 Dec 2012 14:36:57 -0800 
+     
+     
+ 
+* __Added query capability for KML overlays__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Wed, 12 Dec 2012 13:14:52 -0800 
+     
+     
+ 
+* __Added support for wms and kml layers.__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Wed, 12 Dec 2012 10:02:23 -0800 
+     
+     
+ 
+* __Integration of existing Geomap__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Tue, 11 Dec 2012 14:02:05 -0800 
+     
+     
+ 
+* __Initial OpenLayers itegration__ 
+ 
+    [Joost van Ulden](jvanulde@nrcan.gc.ca) - Tue, 11 Dec 2012 10:03:40 -0800 
 
 ==Changes from v3.0 to v3.1.0==
