@@ -2,7 +2,29 @@
 * '''Downloads'''
 ** [https://github.com/wet-boew/wet-boew/archive/v3.1.0-release-src.zip Source code] ('''Git tag:''' v3.1.0-release-src)
 ** [https://github.com/wet-boew/wet-boew-dist/archive/v3.1.0-release-dist.zip Production files] ('''Git tag:''' v3.1.0-release-dist)
-* '''Number of commits: Who's counting? Who cares?'''
+* '''Number of commits: 3452 commits
+** [https://github.com/pjackson28 @pjackson28]: 1852 commits
+** [https://github.com/nschonni @nschonni]: 529 commits
+** [https://github.com/LaurentGoderre @LaurentGoderre]: 487 commits
+** [https://github.com/patheard @patheard]: 109 commits
+** [https://github.com/cfarquharson @duboisp]: 98 commits
+** [https://github.com/jvanulde @jvanulde]: 90 commits
+** [https://github.com/jolevesq @jolevesq]: 82 commits
+** [https://github.com/cfarquharson @cfarquharson]: 60 commits
+** [https://github.com/EricDunsworth @EricDunsworth]: 39 commits
+** [https://github.com/duboisp @berubs]: 27 commits
+** [https://github.com/atlantiswebconsulting @atlantiswebconsulting]: 23 commits
+** [https://github.com/CalvinRodo @CalvinRodo]: 15 commits
+** [https://github.com/deniszgonjanin @deniszgonjanin]: 11 commits
+** unknown: 8 commits
+** [https://github.com/eehret @eehret]: 8 commits
+** [https://github.com/jeresiv @jeresiv]: 5 commits
+** [https://github.com/MaddyDaigle @MaddyDaigle]: 3 commits
+** [https://github.com/vu-nguyen @vu-nguyen]: 2 commits
+** [https://github.com/J-Kat @J-Kat]: 1 commit
+** Neo: 1 commit
+** Sam: 1 commit
+** gazzou: 1 commit
 
 ==What's New==
 ===Changes That Break Things===
