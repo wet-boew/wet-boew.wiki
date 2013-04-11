@@ -1,4 +1,4 @@
-<p align="right">''[[ Feuille de réponse | français]]''</p>
+<p align="right">''[[ Formulaire de rétroaction | français]]''</p>
 
 This component allows users to submit feedback for a specific Web page or the Web site in general.
 
