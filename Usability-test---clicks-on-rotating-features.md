@@ -10,7 +10,7 @@ Note: These results are focused only on clicks on the feature itself - in each c
 
 ### Version 1 ###
 
-(image)
+![Version 1](https://f.cloud.github.com/assets/1799919/369824/55a4ceac-a2e0-11e2-9eed-a63d06188d6e.png)
 
 * 9 clicks on the image
 * 36 clicks on the title
@@ -18,7 +18,7 @@ Note: These results are focused only on clicks on the feature itself - in each c
 
 ### Version 2 ###
 
-(image 2)
+![Version 2](https://f.cloud.github.com/assets/1799919/369830/649b58a4-a2e0-11e2-86c2-ebd854ab33dc.png)
 
 * 8 clicks on the image
 * 69 clicks on the title
@@ -26,7 +26,7 @@ Note: These results are focused only on clicks on the feature itself - in each c
 
 ### Version 3 ###
 
-(image 3)
+![Version 3](https://f.cloud.github.com/assets/1799919/369832/751471d4-a2e0-11e2-9b9a-15369365c058.png)
 
 * 23 clicks on the image
 * 10 clicks on the text
