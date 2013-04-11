@@ -1,4 +1,4 @@
-<p align="right">''[[Mémoire persistente (correctif pour localStorage, Web Storage (HTML5)) | français]]''</p>
+<p align="right">''[[Mémoire persistente | français]]''</p>
 
 ==Overview==
 '''Project lead:''' Paul Jackson ([[@pjackson28 | https://github.com/pjackson28]])
