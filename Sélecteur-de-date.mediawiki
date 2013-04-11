@@ -1,5 +1,5 @@
 <p align="right">''[[ 
-Date picker (input type='date' polyfill, Calendar interface) | english]]''</p>
+Date picker | english]]''</p>
 Ce composant permet de produire de façon dynamique une interface de calendrier pour sélectionner une date dans un formulaire.
 
 ==Aperçu==
