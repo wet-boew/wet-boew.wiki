@@ -1,6 +1,6 @@
 <p align="right">''[[Téléchargements | français]]''</p>
 
-== Version 3.0 ==
+== Version 3.1 ==
 ===Stable releases===
 {|
 ! Version
@@ -14,7 +14,6 @@
 |[[v3.1.0 release notes | Release notes]]
 |}
 
-== Version 3.1 ==
 ===Development releases===
 {|
 ! Version
