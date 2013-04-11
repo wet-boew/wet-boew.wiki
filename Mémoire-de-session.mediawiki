@@ -1,4 +1,4 @@
-<p align="right">''[[Session Storage | english]]''</p>
+<p align="right">''[[Session storage | english]]''</p>
 
 ==Vue d'ensemble==
 '''Chef du project :''' Paul Jackson ([[@pjackson28| https://github.com/pjackson28]])
