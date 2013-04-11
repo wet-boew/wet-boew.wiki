@@ -66,7 +66,21 @@ v3.1
 <!--<![endif]-->
 <!-- ScriptsEnd -->
 ```
-* Multi-column class names now use real numbers instead of written ones in the Grids system (e.g. "column-two" is now "column-2")
+* Multi-column class names now use real numbers instead of written ones in the Grids system (e.g. "column-two" is now "column-2"). To upgrade these classes you can find and replace the following classes
+{|
+! v3.0
+! v3.1
+|-
+| column-two
+| column-2
+|-
+| column-three
+| column-3
+|-
+| column-four
+| column-4
+|}
+
 * Slideout tab now uses text instead of images
 * FIP is now SVG-based
 v3.0
