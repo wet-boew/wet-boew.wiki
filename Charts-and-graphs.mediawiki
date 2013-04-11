@@ -1,4 +1,4 @@
-<p align="right">''[[ Représentations graphiques | français]]''</p>
+<p align="right">''[[ Graphiques | français]]''</p>
 
 ==Overview==
 '''Project Lead: '''Pierre Dubois ([https://github.com/duboisp @duboisp]) - ''Industry Canada, Canadian Intellectual Property Office''
