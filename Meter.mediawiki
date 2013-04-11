@@ -1,4 +1,4 @@
-<p align="right">''[[Compteur (correctif pour meter) | français]]''</p>
+<p align="right">''[[Compteur | français]]''</p>
 ==Overview==
 '''Project lead:''' Paul Jackson ([[@pjackson28| https://github.com/pjackson28]])
 
