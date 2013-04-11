@@ -5,17 +5,17 @@
 * '''Number of commits: Who's counting? Who cares?'''
 
 ==What's New==
-==Improved Performance==
+===Improved Performance===
 * jQuery Mobile integrated with desktop view
 * Upgraded to newer versions of JQuery Mobile, jQuery, and others
 * FIP is now SVG-based
 
-==Look and Feel==
+===Look and Feel===
 * Mobile view redesign
 * Tablet view
 * Improved Multimedia Player UI
 
-==New Features==
+===New Features===
 * Geomap
 * Responsive Images
 * Expand/Collapse All
@@ -23,15 +23,15 @@
 * Improved Tabbed Interface
 * Improved Charts and Graphs
 
-==Compatibility==
+===Compatibility===
 * New Polyfill for Meter
 * Improved Slideout Tab
 
-==Internationalization and Localization==
+===Internationalization and Localization===
 * Localization for 29 languages
 * Slideout Tab is now l18n-compliant
 
-==Changes That Can Break Things==
+===Changes That Can Break Things===
 * Old page top script section to split jQuery version to support release of jQuery 2.0 dropping support for oldIE
 v3.0
 ```html
