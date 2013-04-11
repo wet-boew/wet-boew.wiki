@@ -104,11 +104,11 @@ Liser [http://docs.jquery.com/Plugins/Validation jQuery Validation Plugin - Docu
 * [http://wet-boew.github.io/wet-boew/demos/formvalid/formvalid-fra.html Exemples en français]
 
 ==Développement==
-La validation des formulaires est dépendent sur [http://bassistance.de/jquery-plugins/jquery-plugin-validation/ jQuery Validation] ([http://www.opensource.org/licenses/mit-license.php licence MIT], [http://www.gnu.org/licenses/gpl.html | licence GPL]). Elle est aussi améliorer par le [[Sélecteur de date (correctif pour input type='date', interface du calendrier) | correctif de sélecteur de date]] et le [http://wet-boew.github.io/wet-boew/demos/grids/grid-base-eng.html système de grille CSS].
+La validation de formulaires est dépendent sur [http://bassistance.de/jquery-plugins/jquery-plugin-validation/ jQuery Validation] ([http://www.opensource.org/licenses/mit-license.php licence MIT], [http://www.gnu.org/licenses/gpl.html | licence GPL]). Elle est aussi améliorer par le [[Sélecteur de date (correctif pour input type='date', interface du calendrier) | correctif de sélecteur de date]] et le [http://wet-boew.github.io/wet-boew/demos/grids/grid-base-eng.html système de grille CSS].
 
-Le code pour la validation des formulaires est situé dans plusieurs endroits dans le dossier '''source''' de la BOEW&#160;:
-* [[js/workers/formvalid.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/workers/formvalid]] - contient le JavaScript pour la validation des formulaires
-* [[js/sass/includes/_formvalid.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/includes/_formvalid.scss]] - contient le CSS pour la validation des formulaires
+Le code pour la validation de formulaires est situé dans plusieurs endroits dans le dossier '''source''' de la BOEW&#160;:
+* [[js/workers/formvalid.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/workers/formvalid]] - contient le JavaScript pour la validation de formulaires
+* [[js/sass/includes/_formvalid.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/includes/_formvalid.scss]] - contient le CSS pour la validation de formulaires
 * [[js/dependencies/validate.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/validate.js]] - fichier de script principal de jQuery Validation
 * [[js/dependencies/validateAdditional.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/validateAdditional.js]] - méthodes de validation supplémentaires pour jQuery Validation
 * [[js/i18n/formvalid/ | https://github.com/wet-boew/wet-boew/tree/master/src/js/i18n/formvalid]] - fichiers d'internalisation pour jQuery Validation]]
