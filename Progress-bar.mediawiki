@@ -1,4 +1,4 @@
-<p align="right">''[[Barre de progression (correctif pour l'élément progress) | français]]''</p>
+<p align="right">''[[Barre de progression | français]]''</p>
 
 ==Background==
 '''Project Lead:''' Laurent Goderre ([[@LaurentGoderre| https://github.com/LaurentGoderre]])
