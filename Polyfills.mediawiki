@@ -9,7 +9,7 @@ The poly-fills are javascript components that mimic the behaviour of HTML5 tags 
 * [[Mathematical scientific formula display (MathML polyfill)]] 
 * [[Meter (meter polyfill)]] (v3.1)
 * [[Persistent storage]]
-* [[Progress bar (progress polyfill)]] 
+* [[Progress bar]] 
 * [[Session Storage]] (v3.1)
 * [[Slider Control]] 
 
