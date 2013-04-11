@@ -1,7 +1,15 @@
-* '''Release date:''' 2013-04-??
+* '''Release date:''' 2013-04-11
 * '''Downloads'''
 ** [https://github.com/wet-boew/wet-boew/archive/v3.0.6-release-src.zip Source code] ('''Git tag:''' v3.0.6-release-src)
 ** [https://github.com/wet-boew/wet-boew-dist/archive-dist/v3.0.6-release-dist.zip Production files] ('''Git tag:''' v3.0.6-release-dist)
-* '''Number of commits:'''
+* '''Number of commits:''' 350
+** [https://github.com/pjackson28 @pjackson28]: 219 commits
+** [https://github.com/nschonni @nschonni]: 44 commits
+** [https://github.com/LaurentGoderre @LaurentGoderre]: 41 commits
+** [https://github.com/cfarquharson @cfarquharson]: 11 commits
+** [https://github.com/CalvinRodo @patheard]: 11 commits
+** [https://github.com/EricDunsworth @EricDunsworth]: 8 commits
+** [https://github.com/duboisp @berubs]: 8 commits
+** [https://github.com/patheard @eehret]: 8 commits
 
 ==Changes from v3.0.5 to v3.0.6==
