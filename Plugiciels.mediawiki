@@ -28,7 +28,7 @@ Les suivants sont tous les plugiciels reliés à la BOEW.
 * [[Rayage du zèbre]] - Permet l’ajout du rayage du zèbre aux listes et aux tableaux en colorant un élément de liste et une rangée de tableau sur deux.
 * [[Représentations graphiques]] - Produit de façon dynamique des graphiques à l’aide des données figurant dans un tableau.
 * [[Sélecteur de langue]] - Permet d’établir des liens de façon automatique vers différentes versions linguistiques de la même page, dans les méthodes de conception ASP, Javascript, Perl et PHP. 
-* [[Validation des formulaires]] - Fournit la validation générique et le soutien de message d'erreur générique pour les formulaires Web. 
+* [[Validation de formulaires]] - Fournit la validation générique et le soutien de message d'erreur générique pour les formulaires Web. 
 
 ===Plugiciels en développement===
 * [[Amélioration des formulaires]]
