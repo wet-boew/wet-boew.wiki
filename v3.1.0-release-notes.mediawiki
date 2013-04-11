@@ -35,9 +35,9 @@
 * jQuery Mobile and pe-ap.js split into IE and non-IE versions at page bottom
 * Multi-column class names now use real numbers instead of written ones in the Grids system (e.g. "column-two" is now "column-2")
 * Slideout tab now uses text instead of images
-* As always, be on the lookout for broken layouts and functionality when upgrading, and test thoroughly.
+* As always, be on the lookout for broken layouts and functionality when upgrading, and test thoroughly
 
-===Under The Hood (list of commits)===
+==Under The Hood (list of commits)==
 * [https://github.com/wet-boew/wet-boew/commit/4bdc939] Joost van Ulden, 2012-12-11 10:03:40 -0800, Initial OpenLayers itegration
 * [https://github.com/wet-boew/wet-boew/commit/0efe8cd] Joost van Ulden, 2012-12-11 14:02:05 -0800, Integration of existing Geomap
 * [https://github.com/wet-boew/wet-boew/commit/03fe3fe] Joost van Ulden, 2012-12-12 10:02:23 -0800, Added support for wms and kml layers.
