@@ -1,4 +1,4 @@
-<p align="right">''[[Contenu affichable/masquable (correctif pour les éléments details/summary) | français]]''</p>
+<p align="right">''[[Contenu affichable/masquable | français]]''</p>
 ==Overview==
 '''Project lead:''' Alexander Canas ([[@canasa| https://github.com/canasa]])
 
