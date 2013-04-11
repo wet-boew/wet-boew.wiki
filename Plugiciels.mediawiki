@@ -17,6 +17,7 @@ Les suivants sont tous les plugiciels reliés à la BOEW.
 * [[Gadget de partage]] - Aide à partager le contenu Web dans divers résaux sociaux. 
 * [[Gadget des fils de syndication]] - Regroupe et affiche des données d'un ou plusieurs fils de syndication.
 * [[Géocarte]] (v3.1) - Ajoute une carte Web à votre page au moyen d’un simple adaptateur.
+* [[Graphiques]] - Produit de façon dynamique des graphiques à l’aide des données figurant dans un tableau.
 * [[Images réactives]] (v3.1) - Émule l’élément proposé [http://picture.responsiveimages.org picture (en anglais seulement)] pour permettre que la source d'une image soit déterminée en fonction de Media Queries CSS.
 * [[Interface à onglets]] - Convertit de façon dynamique plusieurs sections de contenu en une interface à onglets.  
 * [[Lecteur multimédia]] - Offre un lecteur multimédia qui permet d’intégrer dans des pages Web des fichiers vidéo et audio accessibles.
@@ -26,7 +27,6 @@ Les suivants sont tous les plugiciels reliés à la BOEW.
 * [[Onglet coulissant]] - Affiche un onglet au bord de la zone de contenu avec la capacité de glisser pour afficher le contenu. 
 * [[Prettify (code source)]] - Mise en surbrillance de syntaxe des extraits de code source dans une page html en utilisant google-code-prettify.
 * [[Rayage du zèbre]] - Permet l’ajout du rayage du zèbre aux listes et aux tableaux en colorant un élément de liste et une rangée de tableau sur deux.
-* [[Représentations graphiques]] - Produit de façon dynamique des graphiques à l’aide des données figurant dans un tableau.
 * [[Sélecteur de langue]] - Permet d’établir des liens de façon automatique vers différentes versions linguistiques de la même page, dans les méthodes de conception ASP, Javascript, Perl et PHP. 
 * [[Validation de formulaires]] - Fournit la validation générique et le soutien de message d'erreur générique pour les formulaires Web. 
 
