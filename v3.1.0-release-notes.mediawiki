@@ -5,7 +5,8 @@
 * '''Number of commits: Who's counting? Who cares?'''
 
 ==What's New==
-===Changes That Can Break Things===
+===Changes That Break Things===
+As always, be on the lookout for broken layouts and functionality when upgrading, and test thoroughly
 * Old page top script section to split jQuery version to support release of jQuery 2.0 dropping support for oldIE
 v3.0
 ```html
@@ -67,7 +68,6 @@ v3.1
 ```
 * Multi-column class names now use real numbers instead of written ones in the Grids system (e.g. "column-two" is now "column-2")
 * Slideout tab now uses text instead of images
-* As always, be on the lookout for broken layouts and functionality when upgrading, and test thoroughly
 * FIP is now SVG-based
 v3.0
 ```html
