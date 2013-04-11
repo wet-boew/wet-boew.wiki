@@ -2,29 +2,6 @@
 * '''Downloads'''
 ** [https://github.com/wet-boew/wet-boew/archive/v3.1.0-release-src.zip Source code] ('''Git tag:''' v3.1.0-release-src)
 ** [https://github.com/wet-boew/wet-boew-dist/archive/v3.1.0-release-dist.zip Production files] ('''Git tag:''' v3.1.0-release-dist)
-* '''Number of commits: 3452 commits
-** [https://github.com/pjackson28 @pjackson28]: 1852 commits
-** [https://github.com/nschonni @nschonni]: 529 commits
-** [https://github.com/LaurentGoderre @LaurentGoderre]: 487 commits
-** [https://github.com/patheard @patheard]: 109 commits
-** [https://github.com/cfarquharson @duboisp]: 98 commits
-** [https://github.com/jvanulde @jvanulde]: 90 commits
-** [https://github.com/jolevesq @jolevesq]: 82 commits
-** [https://github.com/cfarquharson @cfarquharson]: 60 commits
-** [https://github.com/EricDunsworth @EricDunsworth]: 39 commits
-** [https://github.com/duboisp @berubs]: 27 commits
-** [https://github.com/atlantiswebconsulting @atlantiswebconsulting]: 23 commits
-** [https://github.com/CalvinRodo @CalvinRodo]: 15 commits
-** [https://github.com/deniszgonjanin @deniszgonjanin]: 11 commits
-** unknown: 8 commits
-** [https://github.com/eehret @eehret]: 8 commits
-** [https://github.com/jeresiv @jeresiv]: 5 commits
-** [https://github.com/MaddyDaigle @MaddyDaigle]: 3 commits
-** [https://github.com/vu-nguyen @vu-nguyen]: 2 commits
-** [https://github.com/J-Kat @J-Kat]: 1 commit
-** Neo: 1 commit
-** Sam: 1 commit
-** gazzou: 1 commit
 
 ==What's New==
 ===Changes That Break Things===
@@ -144,6 +121,30 @@ v3.1
 
 
 ==Under The Hood (list of commits)==
+* '''Number of commits: 3452 commits
+** [https://github.com/pjackson28 @pjackson28]: 1852 commits
+** [https://github.com/nschonni @nschonni]: 529 commits
+** [https://github.com/LaurentGoderre @LaurentGoderre]: 487 commits
+** [https://github.com/patheard @patheard]: 109 commits
+** [https://github.com/cfarquharson @duboisp]: 98 commits
+** [https://github.com/jvanulde @jvanulde]: 90 commits
+** [https://github.com/jolevesq @jolevesq]: 82 commits
+** [https://github.com/cfarquharson @cfarquharson]: 60 commits
+** [https://github.com/EricDunsworth @EricDunsworth]: 39 commits
+** [https://github.com/duboisp @berubs]: 27 commits
+** [https://github.com/atlantiswebconsulting @atlantiswebconsulting]: 23 commits
+** [https://github.com/CalvinRodo @CalvinRodo]: 15 commits
+** [https://github.com/deniszgonjanin @deniszgonjanin]: 11 commits
+** unknown: 8 commits
+** [https://github.com/eehret @eehret]: 8 commits
+** [https://github.com/jeresiv @jeresiv]: 5 commits
+** [https://github.com/MaddyDaigle @MaddyDaigle]: 3 commits
+** [https://github.com/vu-nguyen @vu-nguyen]: 2 commits
+** [https://github.com/J-Kat @J-Kat]: 1 commit
+** Neo: 1 commit
+** Sam: 1 commit
+** gazzou: 1 commit
+
 * [https://github.com/wet-boew/wet-boew/commit/4bdc939] Joost van Ulden, 2012-12-11 10:03:40 -0800, Initial OpenLayers itegration
 * [https://github.com/wet-boew/wet-boew/commit/0efe8cd] Joost van Ulden, 2012-12-11 14:02:05 -0800, Integration of existing Geomap
 * [https://github.com/wet-boew/wet-boew/commit/03fe3fe] Joost van Ulden, 2012-12-12 10:02:23 -0800, Added support for wms and kml layers.
