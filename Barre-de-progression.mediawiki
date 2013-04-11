@@ -1,4 +1,4 @@
-<p align="right">''[[Progress bar (progress polyfill) | english]]''</p>
+<p align="right">''[[Progress bar | english]]''</p>
 
 ==Background==
 '''Chef du project :''' Laurent Goderre([[@LaurentGoderre| https://github.com/LaurentGoderre]])
