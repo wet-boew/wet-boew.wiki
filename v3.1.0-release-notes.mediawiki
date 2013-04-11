@@ -32,6 +32,40 @@
 * Slideout Tab is now l18n-compliant
 
 ==Changes That Can Break Things==
+* Old page top script section to split jQuery version to support release of jQuery 2.0 dropping support for oldIE
+v3.0
+```html
+<script src="../dist/js/jquery.min.js"></script>
+<!--[if lte IE 8]>
+<script src="../dist/js/polyfills/html5shiv-min.js"></script>
+<link rel="stylesheet" href="../dist/grids/css/util-ie-min.css" />
+<link rel="stylesheet" href="../dist/js/css/pe-ap-ie-min.css" />
+<link rel="stylesheet" href="../dist/theme-gcwu-fegc/css/theme-ie-min.css" />
+<![endif]-->
+<!--[if gt IE 8]><!-->
+<link rel="stylesheet" href="../dist/grids/css/util-min.css" />
+<link rel="stylesheet" href="../dist/js/css/pe-ap-min.css" />
+<link rel="stylesheet" href="../dist/theme-gcwu-fegc/css/theme-min.css" />
+<!--<![endif]-->
+```
+v3.1
+```html
+<!--[if lte IE 8]>
+<script src="../dist/js/jquery-ie.min.js"></script>
+<script src="../dist/js/polyfills/html5shiv-min.js"></script>
+<link rel="stylesheet" href="../dist/grids/css/util-ie-min.css" />
+<link rel="stylesheet" href="../dist/js/css/pe-ap-ie-min.css" />
+<link rel="stylesheet" href="../dist/theme-wet-boew/css/theme-ie-min.css" />
+<noscript><link rel="stylesheet" href="../dist/theme-wet-boew/css/theme-ns-ie-min.css" /></noscript>
+<![endif]-->
+<!--[if gt IE 8]><!-->
+<script src="../dist/js/jquery.min.js"></script>
+<link rel="stylesheet" href="../dist/grids/css/util-min.css" />
+<link rel="stylesheet" href="../dist/js/css/pe-ap-min.css" />
+<link rel="stylesheet" href="../dist/theme-wet-boew/css/theme-min.css" />
+<noscript><link rel="stylesheet" href="../dist/theme-wet-boew/css/theme-ns-min.css" /></noscript>
+<!--<![endif]-->
+```
 * jQuery Mobile and pe-ap.js split into IE and non-IE versions at page bottom
 * Multi-column class names now use real numbers instead of written ones in the Grids system (e.g. "column-two" is now "column-2")
 * Slideout tab now uses text instead of images
