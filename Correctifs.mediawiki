@@ -4,7 +4,7 @@
 The poly-fills are JavaScript components that mimic the behaviour of HTML5 tags in browsers that do not recognized such tags. They provide backwards compatibility for HTML5 in browsers that do not support HTML5.
 
 ==Correctifs actuels==
-* [[Affichage de formules mathématiques et scientifiques (correctif MathML)]] 
+* [[Affichage de formules mathématiques]] 
 * [[Barre coulissante]]
 * [[Barre de progression]] 
 * [[Compteur (correctif pour meter)]] (v3.1)
