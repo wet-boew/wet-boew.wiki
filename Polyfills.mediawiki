@@ -7,7 +7,7 @@ The poly-fills are javascript components that mimic the behaviour of HTML5 tags 
 * [[Date picker]] - This feature dynamically generates a calendar interface for selecting a date in a form.
 * [[Expandable collapsible content]] 
 * [[Mathematical scientific formula display]] 
-* [[Meter (meter polyfill)]] (v3.1)
+* [[Meter]] (v3.1)
 * [[Persistent storage]]
 * [[Progress bar]] 
 * [[Session Storage]] (v3.1)
