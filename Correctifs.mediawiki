@@ -4,7 +4,7 @@
 The poly-fills are JavaScript components that mimic the behaviour of HTML5 tags in browsers that do not recognized such tags. They provide backwards compatibility for HTML5 in browsers that do not support HTML5.
 
 ==Correctifs actuels==
-* [[Affichage de formules mathématiques]] 
+* [[Affichage de formules mathématiques et scientifiques]] 
 * [[Barre coulissante]]
 * [[Barre de progression]] 
 * [[Compteur (correctif pour meter)]] (v3.1)
@@ -12,4 +12,4 @@ The poly-fills are JavaScript components that mimic the behaviour of HTML5 tags 
 * [[Mémoire de session (correctif pour sessionStorage, Web Storage (HTML5))]] (v3.1)
 * [[Mémoire persistente]]
 * [[Remplissage automatique des champs de saisie (correctif pour l’élément datalist)]] 
-* [[Sélecteur de date (correctif pour input type='date', interface du calendrier)]] - Permet de produire de façon dynamique une interface de calendrier pour sélectionner une date dans un formulaire
+* [[Sélecteur de date]] - Permet de produire de façon dynamique une interface de calendrier pour sélectionner une date dans un formulaire
