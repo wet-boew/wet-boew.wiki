@@ -777,7 +777,7 @@ v3.1
 * [https://github.com/wet-boew/wet-boew/commit/e646b24] Laurent Goderre, 2012-12-11 17:25:06 -0500, Fixed the post build script not committing build results
 * [https://github.com/wet-boew/wet-boew/commit/7eadff1] Laurent Goderre, 2012-12-11 17:29:12 -0500, Fixed the post build script to committing the build result
 * [https://github.com/wet-boew/wet-boew/commit/38259e3] Eric Dunsworth, 2012-12-11 23:27:07 -0500, Replaced force-wrap with white-space: pre-wrap;. Fixes issue #847.
-* [https://github.com/wet-boew/wet-boew/commit/4cf8360] Pat Heard, 2012-12-12 09:51:25 -0500, IE9 fix with commented <source> elements
+* [https://github.com/wet-boew/wet-boew/commit/4cf8360] Pat Heard, 2012-12-12 09:51:25 -0500, IE9 fix with commented source elements
 * [https://github.com/wet-boew/wet-boew/commit/043120a] Pat Heard, 2012-12-12 10:11:00 -0500, Made button text more descriptive (requested by #846)
 * [https://github.com/wet-boew/wet-boew/commit/89bff03] Pierre Dubois, 2012-12-12 12:09:25 -0500, Ordered zebra list styling with keeping support for module comment styling.
 * [https://github.com/wet-boew/wet-boew/commit/03fe3fe] Joost van Ulden, 2012-12-12 10:02:23 -0800, Added support for wms and kml layers.
@@ -1193,7 +1193,7 @@ v3.1
 * [https://github.com/wet-boew/wet-boew/commit/611562b] Gabriel Vautour, 2013-01-23 11:33:34 -0500, RTL Grid Demo Updates
 * [https://github.com/wet-boew/wet-boew/commit/3d2c0f1] Gabriel Vautour, 2013-01-23 11:33:57 -0500, SCSS Fixes for Grids
 * [https://github.com/wet-boew/wet-boew/commit/69c53f1] Gabriel Vautour, 2013-01-23 11:43:57 -0500, Indent and margin-left are the same
-* [https://github.com/wet-boew/wet-boew/commit/053b4fa] Gabriel Vautour, 2013-01-23 11:45:06 -0500, Fixed RTL <details> mis-alignment
+* [https://github.com/wet-boew/wet-boew/commit/053b4fa] Gabriel Vautour, 2013-01-23 11:45:06 -0500, Fixed RTL details mis-alignment
 * [https://github.com/wet-boew/wet-boew/commit/9daedca] Chad Farquharson, 2013-01-23 09:02:52 -0800, Missed separating another section of disabled code for IE8
 * [https://github.com/wet-boew/wet-boew/commit/9d713b2] Paul Jackson, 2013-01-23 12:23:20 -0500, Removed duplicate documentation and issues links from English localStorage example.
 * [https://github.com/wet-boew/wet-boew/commit/4d03e22] Chad Farquharson, 2013-01-23 09:38:04 -0800, Added ol support for module-table-contents
@@ -2137,7 +2137,7 @@ v3.1
 * [https://github.com/wet-boew/wet-boew/commit/39cfb2b] Chad Farquharson, 2013-04-03 06:46:19 -0700, Updates to design guide text
 * [https://github.com/wet-boew/wet-boew/commit/a1775f7] Pat Heard, 2013-04-03 14:02:14 -0400, WET themes: Added mobile favicons for #1504
 * [https://github.com/wet-boew/wet-boew/commit/b9cdf0f] Pat Heard, 2013-04-03 14:03:07 -0400, JSHint fixes: removed unused variables
-* [https://github.com/wet-boew/wet-boew/commit/16e7254] Pat Heard, 2013-04-03 16:09:22 -0400, Sign in/out: updated markup and add <h2> as per #1753
+* [https://github.com/wet-boew/wet-boew/commit/16e7254] Pat Heard, 2013-04-03 16:09:22 -0400, Sign in/out: updated markup and add h2 as per #1753
 * [https://github.com/wet-boew/wet-boew/commit/0c080a5] Pat Heard, 2013-04-03 16:15:20 -0400, Sign in/out: added 'Account settings' string and updated to sentence case
 * [https://github.com/wet-boew/wet-boew/commit/5d95ef7] laurent Goderre, 2013-04-03 16:39:48 -0400, Fixes issue #1741 by moving the comments in the root element
 * [https://github.com/wet-boew/wet-boew/commit/c1556df] Paul Jackson, 2013-04-03 16:43:12 -0400, Clean up of documentation references from working examples.
