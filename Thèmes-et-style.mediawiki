@@ -11,4 +11,4 @@ Il y a actuellement trois thèmes disponibles dans la BOEW.
 
 ==Style==
 * [http://wet-boew.github.io/wet-boew/demos/opt-cont/index-eng.html Exemples optimaux de contenu] - Provides examples and explanations for how Web pages should be coded.
-* Guide de style du GC
+* [http://wet-boew.github.io/wet-boew/demos/guide-design/guide-eng.html Guide de conception]
