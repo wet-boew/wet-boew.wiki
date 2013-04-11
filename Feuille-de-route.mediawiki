@@ -44,6 +44,13 @@
 ! Date
 ! Jalons
 |-
+|rowspan="3"|2013-04-10
+|[[v3.1.0 release notes|Lancement de v3.1.0]
+|-
+|[[v3.0.6 release notes|Lancement de v3.0.6]
+|-
+|Fin du soutien pour IE7
+|-
 |2013-04-03
 |[[v3.1.0 Release Candidate 1 release notes|Lancement de v3.1.0 Candidate 1]]
 |-
