@@ -12,6 +12,7 @@
 |[https://github.com/wet-boew/wet-boew/archive/v3.1.0-release-src.zip Download]
 |[https://github.com/wet-boew/wet-boew-dist/archive/v3.1.0-release-dist.zip Download]
 |[[v3.1.0 release notes | Release notes]]
+|}
 
 == Version 3.1 ==
 ===Development releases===
