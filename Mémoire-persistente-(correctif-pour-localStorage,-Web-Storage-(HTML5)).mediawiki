@@ -1,4 +1,4 @@
-<p align="right">''[[Persistent storage (localstorage polyfill, web storage (html5)) | english]]''</p>
+<p align="right">''[[Persistent storage | english]]''</p>
 
 ==Vue d'ensemble==
 '''Chef du project :''' Paul Jackson ([[@pjackson28| https://github.com/pjackson28]])
