@@ -1,4 +1,4 @@
-<p align="right">''[[Images adaptatifs | français]]''</p>
+<p align="right">''[[Images réactives | français]]''</p>
 
 This plugin emulates the proposed HTML5 [[&lt;picture&gt; element|http://picture.responsiveimages.org/]]. It allows multiple sizes of an image to be specified that target different screen resolutions and devices. The plugin has a dependency on the [[Picturefill|https://github.com/scottjehl/picturefill]] and [[matchMedia|https://github.com/paulirish/matchMedia.js]] libraries.
 
