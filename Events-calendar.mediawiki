@@ -1,4 +1,4 @@
-<p align="right">''[[ Calendrier d'événements (Interface du calendrier) | français]]''</p>
+<p align="right">''[[ Calendrier d'événements | français]]''</p>
 This feature dynamically generates a calendar interface for navigating a list of events
 
 ==Overview==
