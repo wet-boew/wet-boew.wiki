@@ -1,4 +1,4 @@
-<p align="right">''[[ Prettify (code source) | français]]''</p>
+<p align="right">''[[ Prettify | français]]''</p>
 
 Syntax highlighting of source code snippets in an html page using google-code-prettify.
 
