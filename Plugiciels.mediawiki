@@ -8,7 +8,7 @@ A WET plugin provides various types of functionality useful to a website and pro
 Les suivants sont tous les plugiciels reliés à la BOEW.
 
 ===Plugiciels actuels===
-* [[Amélioration des tables]] (v3.1)
+* [[Augmentation des tableaux]] (v3.1)
 * [[Barre de menu]] - Fournit une barre de menu avec des sous-menus facultatifs en forme de mégamenus.
 * [[Calendrier d'événements (interface du calendrier)]] - Permet de produire de façon dynamique une interface de calendrier pour parcourir une liste d'événements 
 * [[Contenu archivé]] - Fournit un avis « archivé » pour votre contenu archivé. L’avis apparaît au haut de la fenêtre du navigateur lorsque l’utilisateur fait défiler vers le bas de la page.
