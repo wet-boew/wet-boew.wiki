@@ -117,8 +117,8 @@ v3.1
 * Improved Slideout Tab
 
 ===Internationalization and Localization===
-* Localization for 29 languages
-* Slideout Tab is now l18n-compliant
+* Localization for 33 languages
+* Slideout Tab is now i18n-compliant
 
 
 ==Under The Hood (list of commits)==
