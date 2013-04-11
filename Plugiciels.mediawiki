@@ -25,7 +25,7 @@ Les suivants sont tous les plugiciels reliés à la BOEW.
 * [[Mise en surbrillance de texte]] - Met automatiquement en surbrillance certains mots dans une page Web. La nature des mots ainsi mis en évidence peut être déterminée au moyen de la chaîne d'interrogation. 
 * [[Notes de bas de page]] - Met en place une méthode cohérente et facile d’accès pour répertorier les notes de bas de page dans l’ensemble des sites Web.
 * [[Onglet coulissant]] - Affiche un onglet au bord de la zone de contenu avec la capacité de glisser pour afficher le contenu. 
-* [[Prettify (code source)]] - Mise en surbrillance de syntaxe des extraits de code source dans une page html en utilisant google-code-prettify.
+* [[Prettify (fra) | Prettify]] - Mise en surbrillance de syntaxe des extraits de code source dans une page html en utilisant google-code-prettify.
 * [[Rayage du zèbre]] - Permet l’ajout du rayage du zèbre aux listes et aux tableaux en colorant un élément de liste et une rangée de tableau sur deux.
 * [[Sélecteur de langue]] - Permet d’établir des liens de façon automatique vers différentes versions linguistiques de la même page, dans les méthodes de conception ASP, Javascript, Perl et PHP. 
 * [[Validation de formulaires]] - Fournit la validation générique et le soutien de message d'erreur générique pour les formulaires Web. 
