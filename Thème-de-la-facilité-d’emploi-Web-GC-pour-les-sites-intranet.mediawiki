@@ -1,12 +1,12 @@
 <p align="right">''[[ GC Web Usability Intranet theme | english]]''</p>
 
-Le thème d'intranet de la facilité d'emploi Web GC modifie la thème de la facilité d'emploi Web GC pour les sites d'intranet.
+Le thème de la facilité d’emploi Web GC pour les sites intranet modifie la thème de la facilité d'emploi Web GC pour les sites d'intranet.
 
 == Vue d’ensemble ==
 '''Chef du projet&#160;:''' Chad Farquharson ([[@cfarquharson | https://github.com/cfarquharson]])
 
 === Description ===
-Le thème d'intranet de la facilité d'emploi Web GC à été créé pour conformer aux principes de la Norme sur la facilité des sites Web.
+Le thème de la facilité d’emploi Web GC pour les sites intranet à été créé pour conformer aux principes de la Norme sur la facilité des sites Web.
 
 === Avantages ===
 * Les premières tâches ont été essayées avec les utilisateurs&#160;: contactez-nous, la recherche, retourner à la page d'accueil, à propos de nous, rester connexes par les médias sociaux, naviguer le site, lire les avis, et basculer la langue officielle de choix.
@@ -71,14 +71,14 @@ Le contenu devrait se fixer sur les premières tâches des utilisateurs. Les uti
 * [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-intranet/index-fra.html#fr Exemples pratiques en français]
 
 ==Développement==
-Le code pour le thème base se trouve dans plusieurs places dans le dossier source de la BOEW&#160;: 
-* [[theme-gcwu-intranet/js/theme.js | https://github.com/wet-boew/wet-boew/blob/master/src/theme-gcwu-intranet/js/theme.js]] - contient le JavaScript du thème d'intranet de la facilité d'emploi Web GC
-* [[theme-gcwu-intranet/sass/theme.scss | https://github.com/wet-boew/wet-boew/blob/master/src/theme-gcwu-intranet/sass/theme.scss]] - contient le CSS pour les pages de contenu du thème d'intranet de la facilité d'emploi Web GC
-* [[theme-gcwu-intranet/sass/theme-ie.scss | https://github.com/wet-boew/wet-boew/blob/master/src/theme-gcwu-intranet/sass/theme-ie.scss]] - contient le CSS spécifique à IE7/8 pour les pages des contenu du thème d'intranet de la facilité d'emploi Web GC
-* [[theme-gcwu-intranet/sass/includes/ | https://github.com/wet-boew/wet-boew/blob/master/src/theme-gcwu-intranet/sass/includes/]] - contient les fichiers à inclure pour créer les fichies CSS du thème d'intranet de la facilité d'emploi Web GC
-* [[theme-gcwu-intranet/jquery.mobile/jquery.mobile.theme.css | https://github.com/wet-boew/wet-boew/blob/master/src/theme-gcwu-intranet/jquery.mobile/jquery.mobile.theme.css]] - contient le CSS spécifique à jQuery Mobile du thème d'intranet de la facilité d'emploi Web GC
-* [[theme-gcwu-intranet/images/ | https://github.com/wet-boew/wet-boew/blob/master/src/theme-base/images/]] - contient les images du thème d'intranet de la facilité d'emploi Web GC
-* [[theme-gcwu-intranet/jquery.mobile/images/ | https://github.com/wet-boew/wet-boew/blob/master/src/theme-gcwu-intranete/jquery.mobile/images/]] - contient les images spécifique à jQuery Mobile pour le thème d'intranet de la facilité d'emploi Web GC
+Le code pour le thème de la facilité d’emploi Web GC pour les sites intranet se trouve dans plusieurs places dans le dossier source de la BOEW&#160;: 
+* [[theme-gcwu-intranet/js/theme.js | https://github.com/wet-boew/wet-boew/blob/master/src/theme-gcwu-intranet/js/theme.js]] - contient le JavaScript du thème de la facilité d’emploi Web GC pour les sites intranet
+* [[theme-gcwu-intranet/sass/theme.scss | https://github.com/wet-boew/wet-boew/blob/master/src/theme-gcwu-intranet/sass/theme.scss]] - contient le CSS pour les pages de contenu du thème de la facilité d’emploi Web GC pour les sites intranet
+* [[theme-gcwu-intranet/sass/theme-ie.scss | https://github.com/wet-boew/wet-boew/blob/master/src/theme-gcwu-intranet/sass/theme-ie.scss]] - contient le CSS spécifique à IE7/8 pour les pages des contenu du thème de la facilité d’emploi Web GC pour les sites intranet
+* [[theme-gcwu-intranet/sass/includes/ | https://github.com/wet-boew/wet-boew/blob/master/src/theme-gcwu-intranet/sass/includes/]] - contient les fichiers à inclure pour créer les fichies CSS du thème de la facilité d’emploi Web GC pour les sites intranet
+* [[theme-gcwu-intranet/jquery.mobile/jquery.mobile.theme.css | https://github.com/wet-boew/wet-boew/blob/master/src/theme-gcwu-intranet/jquery.mobile/jquery.mobile.theme.css]] - contient le CSS spécifique à jQuery Mobile du thème de la facilité d’emploi Web GC pour les sites intranet
+* [[theme-gcwu-intranet/images/ | https://github.com/wet-boew/wet-boew/blob/master/src/theme-base/images/]] - contient les images du thème de la facilité d’emploi Web GC pour les sites intranet
+* [[theme-gcwu-intranet/jquery.mobile/images/ | https://github.com/wet-boew/wet-boew/blob/master/src/theme-gcwu-intranete/jquery.mobile/images/]] - contient les images spécifique à jQuery Mobile pour le thème de la facilité d’emploi Web GC pour les sites intranet
 
 ==Problèmes connus==
 * Les styles des CSS ne seront pas entièrement uniformes d’un fureteur à l’autre puisque plusieurs interpréteront différemment la syntaxe des CSS. 
