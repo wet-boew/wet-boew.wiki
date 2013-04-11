@@ -1,4 +1,4 @@
-<p align="right">''[[Mémoire de session (correctif pour sessionStorage, Web Storage (HTML5)) | français]]''</p>
+<p align="right">''[[Mémoire de session | français]]''</p>
 
 ==Overview==
 '''Project lead:''' Paul Jackson ([[@pjackson28 | https://github.com/pjackson28]])
