@@ -7,7 +7,7 @@ The poly-fills are JavaScript components that mimic the behaviour of HTML5 tags 
 * [[Affichage de formules mathématiques et scientifiques]] 
 * [[Barre coulissante]]
 * [[Barre de progression]] 
-* [[Compteur (correctif pour meter)]] (v3.1)
+* [[Compteur]] (v3.1)
 * [[Contenu affichable/masquable]] 
 * [[Mémoire de session]] (v3.1)
 * [[Mémoire persistente]]
