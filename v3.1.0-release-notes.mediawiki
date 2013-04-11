@@ -80,7 +80,7 @@ v3.1
 | column-4
 |}
 
-* Slideout tab now uses text instead of images
+* Slideout tab now uses text instead of images. See the [https://github.com/wet-boew/wet-boew/wiki/Slide-out-Tab#wiki-Migration_from_30_to_31 Slideout migration instructions]
 * FIP is now SVG-based
 v3.0
 ```html
