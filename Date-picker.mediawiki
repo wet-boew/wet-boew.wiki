@@ -1,4 +1,4 @@
-<p align="right">''[[Sélecteur de date (correctif pour input type='date') | français]]''</p>
+<p align="right">''[[Sélecteur de date | français]]''</p>
 This feature dynamically generates a calendar interface for selecting a date in a form.
 
 ==Background==
