@@ -48,9 +48,10 @@ You need to use the grouping table element thead and tbody. Only the first data 
 Working Example
 
 * [http://wet-boew.github.io/wet-boew/demos/charts/simple-eng.html Charts - English examples]
+* [http://wet-boew.github.io/wet-boew/demos/charts/pie-eng.html Pie Chart - English examples - WxT 3.1]
+* [http://wet-boew.github.io/wet-boew/demos/charts/labels-eng.html Labels Chart - English examples - WxT 3.1]
 * [http://wet-boew.github.io/wet-boew/demos/charts/simpleCustomized-eng.html Charts - Customized - English examples]
 * [http://wet-boew.github.io/wet-boew/demos/charts/complex-eng.html Complex charts - English examples]
-* [http://wet-boew.github.io/wet-boew/demos/charts/labels-eng.html Labels Chart - English examples - WxT 3.1]
 
 ===Parameters/Options===
 
