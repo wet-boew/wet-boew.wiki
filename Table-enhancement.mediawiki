@@ -1,3 +1,55 @@
-<p align="right">[[Augmentation des tableaux | english]]</p>
+<p class="right">''[[ Augmentation des tableaux | français]]''</p>
+The table enhancement plugin adds advanced functionality such as sorting, filtering, pagination to tables.
 
-All documentation for the Table enhancement plugin can be seen in the [http://jeresiv.github.io/wet-boew/demos/tables/tables-eng.html working examples].
+==Overview==
+The table enhancement plugin is an interface between WET and DataTables (a JQuery plugin).
+
+It uses the data-wet-boew attribute to feed custom options to the dataTables plugin.
+===Purpose===
+* what is the purpose of this plug-in
+
+===Rationale===
+* why does it work the way it does?
+* why is it necessary?
+* when should we use it?
+* when should we not use it?
+
+==Implementation==
+* All documentation for the Table enhancement plugin can be seen in the [http://wet-boew.github.io/wet-boew/demos/tables/tables-eng.html working examples].
+
+===Parameters/Options===
+* one line intro
+
+====First Parameter/Option====
+* description of parameter
+** range of excepted values
+** properties
+** when do we use this parameter
+** etc.
+* link to working example using parameter
+
+====Second Parameter====
+
+====... Parameter====
+
+==Development==
+* what do developers need to know?
+
+==Known Issues==
+* list any known issues with the project here, and a reason for when this will be resolved or why it will not be
+
+==Future==
+* what are the plans for this?
+** proposed changes
+** whats under-development
+** etc...
+
+==Version History==
+* description
+* link to project commit descriptions
+
+==Related Pages==
+* list of other pages inside wiki that are related to this article
+
+==References==
+* list of external links relevant to this article
