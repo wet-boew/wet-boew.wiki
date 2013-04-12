@@ -100,19 +100,21 @@ v3.1
 
 ===Look and Feel===
 * Mobile view redesign
-* Tablet view
+* Small, medium and large screen support
+* Two new generic themes (WET and Base themes)
 * Improved Multimedia Player UI
 
 ===New Features===
 * Geomap
 * Responsive Images
 * Expand/Collapse All
-* Data Tables
+* Table enhancement (sorting and filtering of tables)
+* Design guide
 * Improved Tabbed Interface
 * Improved Charts and Graphs
 
 ===Compatibility===
-* New Polyfill for Meter
+* New polyfill for Meter
 * Improved Slideout Tab
 
 ===Internationalization and Localization===
