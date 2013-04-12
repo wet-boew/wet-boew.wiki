@@ -1,1 +1,3 @@
 <p align="right">[[Augmentation des tableaux | english]]</p>
+
+All documentation for the Table enhancement plugin can be seen in the [http://jeresiv.github.io/wet-boew/demos/tables/tables-eng.html working examples].
