@@ -34,19 +34,18 @@ If you wish to [[Creating Documentation | create or edit the existing documentat
 
 ===Reference===
 * [[Core Framework]]
+* [[Variants]]
 * [[Themes and Style]]
 * [[Plugins]]
 * [[Polyfills]]
-* [[Variants]]
-* [[Other components]]
+
 * [[External Projects used in WET]]
-* [[Accolades]]
-* [[Promotional material]]
 
 ==Upcoming Events==
 Upcoming events related to WET are listed here with links to more information where available.
-* Toronto Accessibility & Inclusive Design User Group: About the Web Experience Toolkit (WET): http://www.meetup.com/a11yTo/events/112890022/ (April 16, 2013)
-* planning [[WET codefest 2.0 Summer 2013]] has begun stay tuned for dates, registration and volunteer call
+* Toronto Accessibility & Inclusive Design User Group: About the Web Experience Toolkit (WET): http://www.meetup.com/a11yTo/events/112890022/ (April 16, 2013) - FREE
+* Exploring Canada's Web Experience Toolkit - webinar with Paul Jackson, Web Standards Office: http://www.howto.gov/training/classes/canada-web-experience-toolkit/ (April 17, 2013) - FREE
+* Planning [[WET codefest 2.0 Summer 2013]] has begun stay tuned for dates, registration and volunteer call
 
 ===Past Events===
 Past events related to WET are listed here with links to more information where available.
@@ -70,7 +69,14 @@ Past events related to WET are listed here with links to more information where 
 ===Past projects===
 * [[Sub project testing schedule (v3.0)]]
 
-==History==
+==Web Management and Monitoring==
+* [[Other components]]
+
+==Communication Materials==
+* [[Accolades]]
+* [[Promotional material]]
+
+==Version History==
 * [[v3.1.0 release notes]]
 * [[v3.0.6 release notes]]
 * [[v3.1.0 Release Candidate 1 release notes]]
