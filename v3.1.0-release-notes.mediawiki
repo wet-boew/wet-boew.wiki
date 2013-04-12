@@ -146,26 +146,14 @@ v3.1
 ** gazzou: 1 commit
 
 * [https://github.com/wet-boew/wet-boew/commit/0c5b76a] Paul Jackson, 2012-09-28 00:26:31 -0400, Rough cut at a base theme. Still needs a lot of work.
-* [https://github.com/wet-boew/wet-boew/commit/b9c09f6] Paul Jackson, 2012-09-28 00:37:29 -0400, Rebuilt files after merge
-* [https://github.com/wet-boew/wet-boew/commit/19afe8d] Paul Jackson, 2012-09-29 21:53:31 -0400, Rebuilt files
-* [https://github.com/wet-boew/wet-boew/commit/af3d3ae] Paul Jackson, 2012-09-30 00:02:33 -0400, Rebuilt files
-* [https://github.com/wet-boew/wet-boew/commit/a834f8d] Paul Jackson, 2012-09-30 00:19:47 -0400, Rebuilt files
-* [https://github.com/wet-boew/wet-boew/commit/b6fdd4f] Paul Jackson, 2012-09-30 04:12:34 -0400, Rebuilt files
 * [https://github.com/wet-boew/wet-boew/commit/4cd1814] Paul Jackson, 2012-09-30 05:11:36 -0400, Cleaned up base theme some more. Still needs work.
-* [https://github.com/wet-boew/wet-boew/commit/51bf305] Paul Jackson, 2012-09-30 23:39:40 -0400, Rebuilt files
 * [https://github.com/wet-boew/wet-boew/commit/9469963] Paul Jackson, 2012-10-01 03:09:27 -0400, Fixed up Base theme.
 * [https://github.com/wet-boew/wet-boew/commit/4fba4b0] Paul Jackson, 2012-10-01 03:16:40 -0400, Added Base theme working examples to working examples page.
 * [https://github.com/wet-boew/wet-boew/commit/c4f62d4] Paul Jackson, 2012-10-01 03:36:47 -0400, Tweaked Base theme colours
 * [https://github.com/wet-boew/wet-boew/commit/9d7da52] Paul Jackson, 2012-10-01 15:29:49 -0400, Cleaned up Base theme some more.
-* [https://github.com/wet-boew/wet-boew/commit/8bf1662] Paul Jackson, 2012-10-01 15:40:18 -0400, Rebuilt files
 * [https://github.com/wet-boew/wet-boew/commit/daec83b] Paul Jackson, 2012-10-01 16:40:29 -0400, Added sub-site examples to Base theme (need more work).
 * [https://github.com/wet-boew/wet-boew/commit/b751142] Laurent Goderre, 2012-10-02 10:27:12 -0400, Fixed build bug caused by the moving of the head files
 * [https://github.com/wet-boew/wet-boew/commit/d98826d] Paul Jackson, 2012-10-02 11:13:57 -0400, Fixed Base theme sub-site examples. Added examples to Base theme with no site menu.
-* [https://github.com/wet-boew/wet-boew/commit/9eee167] Paul Jackson, 2012-10-02 15:17:17 -0400, Rebuilt files
-* [https://github.com/wet-boew/wet-boew/commit/cdb5c04] Paul Jackson, 2012-10-02 15:54:55 -0400, Rebuilt files
-* [https://github.com/wet-boew/wet-boew/commit/63cdf28] Paul Jackson, 2012-10-02 22:50:46 -0400, Rebuilt files
-* [https://github.com/wet-boew/wet-boew/commit/8df74bb] Paul Jackson, 2012-10-02 23:35:27 -0400, Rebuilt files
-* [https://github.com/wet-boew/wet-boew/commit/51a7c82] Paul Jackson, 2012-10-03 01:20:20 -0400, Rebuilt files
 * [https://github.com/wet-boew/wet-boew/commit/87f5da2] Maddy Daigle, 2012-10-03 09:23:11 -0300, Fixed the links to the SSI working examples - EN
 * [https://github.com/wet-boew/wet-boew/commit/e3710aa] Maddy Daigle, 2012-10-03 09:26:01 -0300, Updated SSI working examples links - FR
 * [https://github.com/wet-boew/wet-boew/commit/e2ba74b] Paul Jackson, 2012-10-03 23:17:40 -0400, Fixed appending of mobile menu in Base theme.
@@ -174,9 +162,7 @@ v3.1
 * [https://github.com/wet-boew/wet-boew/commit/29a5fed] Paul Jackson, 2012-10-04 01:38:05 -0400, Reinstated fallback for Base theme search because pre-BB OS7 still has issues with the popup.
 * [https://github.com/wet-boew/wet-boew/commit/2111642] Paul Jackson, 2012-10-04 02:07:25 -0400, Tweaked fallback approach mobile view menu. Made pre-load/post-load mobile fonts consistent.
 * [https://github.com/wet-boew/wet-boew/commit/c6659c1] Paul Jackson, 2012-10-04 02:23:59 -0400, Fixed bugs in the Base theme mobile menu fallback mechanism.
-* [https://github.com/wet-boew/wet-boew/commit/5e43046] Laurent Goderre, 2012-10-04 15:26:11 -0400, Rebuilt the files
 * [https://github.com/wet-boew/wet-boew/commit/a72ed2e] Paul Jackson, 2012-10-04 15:49:22 -0400, Fixing merge conflict
-* [https://github.com/wet-boew/wet-boew/commit/2b9eabc] Paul Jackson, 2012-10-04 22:46:13 -0400, Rebuilt files.
 * [https://github.com/wet-boew/wet-boew/commit/a91f4f2] Paul Jackson, 2012-10-05 15:50:00 -0400, Added Spanish working examples to the Base theme.
 * [https://github.com/wet-boew/wet-boew/commit/f1eec1d] Laurent Goderre, 2012-10-05 16:48:09 -0400, Fixed the page lang7uage for the spanish examples
 * [https://github.com/wet-boew/wet-boew/commit/6a45986] Laurent Goderre, 2012-10-05 16:54:48 -0400, Added TOC to the base theme index pages
@@ -187,36 +173,27 @@ v3.1
 * [https://github.com/wet-boew/wet-boew/commit/d6bc10b] Paul Jackson, 2012-10-09 01:26:56 -0400, Added new Base theme icon to the build folder.
 * [https://github.com/wet-boew/wet-boew/commit/3ed0edf] Paul Jackson, 2012-10-09 01:33:24 -0400, Added missing search button images to Base theme.
 * [https://github.com/wet-boew/wet-boew/commit/c11dd15] Paul Jackson, 2012-10-09 01:43:24 -0400, Fixed initial loading of Search button in the Base theme spanish mobile view.
-* [https://github.com/wet-boew/wet-boew/commit/9158893] Paul Jackson, 2012-10-09 13:07:32 -0400, Rebuilt files
 * [https://github.com/wet-boew/wet-boew/commit/14a9efc] Paul Jackson, 2012-10-09 22:03:54 -0400, Fixed rounding of corners for expanded content in Base theme.
-* [https://github.com/wet-boew/wet-boew/commit/2edcf4f] Laurent Goderre, 2012-10-10 15:14:17 -0400, Rebuilt
 * [https://github.com/wet-boew/wet-boew/commit/3d91b9d] Paul Jackson, 2012-10-10 16:29:07 -0400, Added polyfill and working examples for HTML5 meter element.
 * [https://github.com/wet-boew/wet-boew/commit/27cf130] Laurent Goderre, 2012-10-10 17:06:06 -0400, JSHinted the meter polyfill
-* [https://github.com/wet-boew/wet-boew/commit/c6aa9a6] Laurent Goderre, 2012-10-10 17:27:37 -0400, Rebuilt
 * [https://github.com/wet-boew/wet-boew/commit/cf272c9] Laurent Goderre, 2012-10-10 17:28:34 -0400, Fixed issue #533 by adding the polyfill class to dynamically created details summary
 * [https://github.com/wet-boew/wet-boew/commit/999c763] Paul Jackson, 2012-10-10 17:28:54 -0400, Added polyfill and working examples for HTML5 meter element.
 * [https://github.com/wet-boew/wet-boew/commit/7cdafa8] Laurent Goderre, 2012-10-10 17:28:54 -0400, JSHinted the meter polyfill
 * [https://github.com/wet-boew/wet-boew/commit/996ddf1] Nick Schonning, 2012-10-10 17:28:55 -0400, Plugin to use meta date modified value
-* [https://github.com/wet-boew/wet-boew/commit/9d40b04] Nick Schonning, 2012-10-10 17:29:06 -0400, Rebuilt files after merge
-* [https://github.com/wet-boew/wet-boew/commit/1adff85] Nick Schonning, 2012-10-10 17:37:32 -0400, Rebuild
 * [https://github.com/wet-boew/wet-boew/commit/b3b001b] Paul Jackson, 2012-10-10 19:35:41 -0400, Fixed background colour for nav-current within a mega menu in the Base theme. Fixed some of the Spanish filler content in the Base theme working examples.
 * [https://github.com/wet-boew/wet-boew/commit/2130213] Paul Jackson, 2012-10-10 20:12:36 -0400, Added HTML5 sessionStorage polyfill
 * [https://github.com/wet-boew/wet-boew/commit/28c9a45] Paul Jackson, 2012-10-10 21:35:35 -0400, Fixed sessionStorage polyfill working examples.
 * [https://github.com/wet-boew/wet-boew/commit/a0d3242] Paul Jackson, 2012-10-10 21:41:49 -0400, Made sesionStorage note about cookies more prominent
 * [https://github.com/wet-boew/wet-boew/commit/ac116ff] Paul Jackson, 2012-10-10 23:05:40 -0400, Excluded meter.js and sessionstorage.js from JSHint testing because 3rd party scripts. Fixed display issue on English working examples page.
 * [https://github.com/wet-boew/wet-boew/commit/ac81913] Paul Jackson, 2012-10-11 00:13:08 -0400, Fixed loading of Meter polyfill
-* [https://github.com/wet-boew/wet-boew/commit/d1c4dcf] Nick Schonning, 2012-10-11 11:40:08 -0400, Rebuild for PR
 * [https://github.com/wet-boew/wet-boew/commit/b4fb588] Nick Schonning, 2012-10-11 11:51:50 -0400, JSHint fix for plugin global
 * [https://github.com/wet-boew/wet-boew/commit/c423bf8] Nick Schonning, 2012-10-11 15:58:33 -0400, Performance improvements
 * [https://github.com/wet-boew/wet-boew/commit/1e18491] nschonni, 2012-10-12 00:27:02 -0400, Remove Dead code
 * [https://github.com/wet-boew/wet-boew/commit/f66e4c5] nschonni, 2012-10-12 00:29:17 -0400, Double to single quotes for JS
 * [https://github.com/wet-boew/wet-boew/commit/a99176d] nschonni, 2012-10-12 00:30:21 -0400, IE8 condition no longer doing anything different
-* [https://github.com/wet-boew/wet-boew/commit/d930377] nschonni, 2012-10-12 00:35:05 -0400, Rebuild for PR
 * [https://github.com/wet-boew/wet-boew/commit/d823602] Nick Schonning, 2012-10-12 14:59:26 -0400, Adding missing precision point in version number
-* [https://github.com/wet-boew/wet-boew/commit/d8f728e] Nick Schonning, 2012-10-12 15:03:57 -0400, Rebuild with correct version number
 * [https://github.com/wet-boew/wet-boew/commit/5d85928] Pat Heard, 2012-10-12 16:07:51 -0400, Coda slider effect added to tabbed interface
 * [https://github.com/wet-boew/wet-boew/commit/4b4bd65] Pat Heard, 2012-10-12 16:51:58 -0400, Changed double to single quote
-* [https://github.com/wet-boew/wet-boew/commit/356ffb1] Paul Jackson, 2012-10-12 23:13:57 -0400, Rebuilt files
 * [https://github.com/wet-boew/wet-boew/commit/c8f38c3] nschonni, 2012-10-13 00:36:45 -0400, Pull build properties up to common tasks
 * [https://github.com/wet-boew/wet-boew/commit/9a03168] nschonni, 2012-10-13 00:49:07 -0400, Clean CSS after default ant task
 * [https://github.com/wet-boew/wet-boew/commit/dadbef6] nschonni, 2012-10-14 13:37:15 -0400, Remove bad extend call
@@ -228,8 +205,6 @@ v3.1
 * [https://github.com/wet-boew/wet-boew/commit/14c6a15] Nick Schonning, 2012-10-15 15:08:17 -0400, Corrected "pr" to "pt" for Portuguese message loading
 * [https://github.com/wet-boew/wet-boew/commit/16b9e71] Laurent Goderre, 2012-10-15 15:17:10 -0400, Fix Portuguese loading in formvalid
 * [https://github.com/wet-boew/wet-boew/commit/476c16e] Laurent Goderre, 2012-10-15 16:28:29 -0300, Fixed translation issues with the readme
-* [https://github.com/wet-boew/wet-boew/commit/7b87d12] Nick Schonning, 2012-10-15 15:51:36 -0400, Rebuilt after merging latest
-* [https://github.com/wet-boew/wet-boew/commit/db02b0d] Nick Schonning, 2012-10-15 15:56:13 -0400, Rebuild without extends
 * [https://github.com/wet-boew/wet-boew/commit/d8ffc8b] Laurent Goderre, 2012-10-16 17:13:27 -0400, Fixed a display issue on IE7 as mentioned in issue #556
 * [https://github.com/wet-boew/wet-boew/commit/76d63c0] Nick Schonning, 2012-10-18 11:40:29 -0400, Updated jRuby, Sass, chunkey_png, and Compass
 * [https://github.com/wet-boew/wet-boew/commit/bfeafd7] Paul Jackson, 2012-10-18 21:58:14 -0400, Manually merged in pull request #570.
@@ -242,8 +217,6 @@ v3.1
 * [https://github.com/wet-boew/wet-boew/commit/033844d] Paul Jackson, 2012-10-23 00:18:30 -0400, Added missing line to build-tasks.properties.
 * [https://github.com/wet-boew/wet-boew/commit/9055407] Nick Schonning, 2012-10-23 00:32:22 -0400, Convert css imports to Sass imports
 * [https://github.com/wet-boew/wet-boew/commit/0c78ab3] Eric Dunsworth, 2012-10-23 12:20:18 -0400, Fixed ID duplication/naming issues in working examples index pages.
-* [https://github.com/wet-boew/wet-boew/commit/0478ff1] Paul Jackson, 2012-10-23 12:22:49 -0400, Rebuilt files
-* [https://github.com/wet-boew/wet-boew/commit/010e19a] Paul Jackson, 2012-10-23 18:31:20 -0400, Rebuilt files
 * [https://github.com/wet-boew/wet-boew/commit/6c2a19b] Nick Schonning, 2012-10-24 16:26:01 -0400, Added check for using Date Modified as version
 * [https://github.com/wet-boew/wet-boew/commit/8c1c5f9] Pat Heard, 2012-10-24 16:35:20 -0400, Inital working copy of the toggledetails plugin
 * [https://github.com/wet-boew/wet-boew/commit/05aec8d] Nick Schonning, 2012-10-24 16:39:24 -0400, Incorporate #609 and #611 for Base theme
@@ -270,8 +243,6 @@ v3.1
 * [https://github.com/wet-boew/wet-boew/commit/ad9d325] Laurent Goderre, 2012-11-08 16:27:03 -0500, Add rel="external" for external links on the base theme
 * [https://github.com/wet-boew/wet-boew/commit/03dff91] Paul Jackson, 2012-11-13 22:37:29 -0500, Enabled Base theme menu links and search field to be visible in mobile view when PE is disabled.
 * [https://github.com/wet-boew/wet-boew/commit/e2784ba] Paul Jackson, 2012-11-15 20:44:25 -0500, Merged in pull request #626 to improve expand/collapse all.
-* [https://github.com/wet-boew/wet-boew/commit/242e97d] Paul Jackson, 2012-11-15 20:54:01 -0500, Rebuilt files after merge.
-* [https://github.com/wet-boew/wet-boew/commit/9971668] Paul Jackson, 2012-11-15 21:06:19 -0500, Rebuilt files after merge.
 * [https://github.com/wet-boew/wet-boew/commit/f9e373c] Paul Jackson, 2012-11-15 21:37:45 -0500, Fixed issues identified in #556
 * [https://github.com/wet-boew/wet-boew/commit/0967c7a] Nick Schonning, 2012-11-19 11:26:19 -0500, Remove file extension from imports statements
 * [https://github.com/wet-boew/wet-boew/commit/597cb39] Paul Jackson, 2012-11-20 14:29:36 -0500, Merged in pull request #715.
@@ -279,14 +250,11 @@ v3.1
 * [https://github.com/wet-boew/wet-boew/commit/4987a4d] Laurent Goderre, 2012-11-22 00:15:52 -0500, Fixed the base theme build name.
 * [https://github.com/wet-boew/wet-boew/commit/2f6b41b] Laurent Goderre, 2012-11-22 00:26:54 -0500, Initial commit for the WET theme
 * [https://github.com/wet-boew/wet-boew/commit/8e4c9c8] Laurent Goderre, 2012-11-22 13:25:46 -0500, Fixed the build output for IE
-* [https://github.com/wet-boew/wet-boew/commit/05e567e] Laurent Goderre, 2012-11-22 13:28:20 -0500, Rebuilt
 * [https://github.com/wet-boew/wet-boew/commit/e9dc589] Pat Heard, 2012-11-22 14:45:51 -0500, Added french example and toggledetails.scss
 * [https://github.com/wet-boew/wet-boew/commit/77d70c8] Pat Heard, 2012-11-22 14:54:48 -0500, Added toggledetails.scss for IE
 * [https://github.com/wet-boew/wet-boew/commit/aa547f1] Laurent Goderre, 2012-11-25 12:04:55 -0500, Added a no ui (wb-mm-no-ui) class to disable the multimedia player UI
 * [https://github.com/wet-boew/wet-boew/commit/b3b0abb] Chad Farquharson, 2012-11-26 11:46:54 -0800, Design guide
 * [https://github.com/wet-boew/wet-boew/commit/f666bda] Chad Farquharson, 2012-11-26 13:03:15 -0800, Modifications to CSS
-* [https://github.com/wet-boew/wet-boew/commit/0720d9e] Paul Jackson, 2012-11-27 01:35:12 -0500, Rebuilt files from pull request #758 and added guide link to the working examples pages.
-* [https://github.com/wet-boew/wet-boew/commit/6c58bb5] Paul Jackson, 2012-11-27 12:48:53 -0500, Rebuilt merged files.
 * [https://github.com/wet-boew/wet-boew/commit/12928b2] Paul Jackson, 2012-11-27 13:05:32 -0500, Added pe:false to global variable declaration so tabbedinterface.js can pass JSHint validation.
 * [https://github.com/wet-boew/wet-boew/commit/2ef9e9b] Paul Jackson, 2012-11-27 13:24:44 -0500, Reduced number of links in Spanish mega menu. Fixed JSHinting ussue in tabbedinterface.js. Fixed building issue with sessionstorage.js.
 * [https://github.com/wet-boew/wet-boew/commit/d0d6e4c] Laurent Goderre, 2012-11-27 14:00:12 -0500, Removed unused/hidden content for demo purposes
@@ -297,7 +265,6 @@ v3.1
 * [https://github.com/wet-boew/wet-boew/commit/27b18f0] Laurent Goderre, 2012-11-27 16:35:24 -0500, Switch the wet-boew theme to use the mobile-change class instead of hard coded width
 * [https://github.com/wet-boew/wet-boew/commit/f079f84] Laurent Goderre, 2012-11-27 17:12:42 -0500, Fixed the mobile change for the base theme
 * [https://github.com/wet-boew/wet-boew/commit/2c1626f] Laurent Goderre, 2012-11-27 17:17:42 -0500, Fixed the mobile change for the wet-boew theme
-* [https://github.com/wet-boew/wet-boew/commit/78d6d1d] Paul Jackson, 2012-11-27 22:04:43 -0500, Rebuilt files
 * [https://github.com/wet-boew/wet-boew/commit/8126dce] Laurent Goderre, 2012-11-29 12:48:39 -0500, Removed the built files and updated the build script for the wet theme
 * [https://github.com/wet-boew/wet-boew/commit/2d7849a] Laurent Goderre, 2012-11-29 14:02:15 -0500, Fixed resources links for alpha examples
 * [https://github.com/wet-boew/wet-boew/commit/257fb63] Laurent Goderre, 2012-11-29 14:14:44 -0500, Fixed the build output for the theme base
