@@ -1,12 +1,39 @@
-{{In progress}}
+__NOTOC__
 
 =Background=
-The WSO and the Web Experience Toolkit community are working together to host a second Codefest. This codefest will take place of the Summer of 2013. It is an open event for public servants, Wxt contributors and interested organizations.
+The Web Standards' Office and the Web Experience Toolkit community are working together to host a second Codefest (following a successful gathering in July 2011). This codefest will take place of the Summer of 2013. It is an open event for public servants, WET contributors and interested organizations.
 
 =Work plan=
-[To be filled when a workplan has been discussed and milestones have been set.
+# Secure a location (in progress)
+# Proposal + Schedule (in progress)
+# Eventbrite (waiting for location)
+# Site visit (waiting for location
+# Volunteer call (in progress)
+# Schedule confirmation (June)
+# Supplies (June)
+# Prep meeting (late June)
+# Follow up (after event)
 
 =Task list=
+
+{|
+!Task
+!Due Date
+!Assigned to
+|-
+| Task 1
+| Due July 31st, 2013
+| Mary Beth
+|-
+| Task 2
+| 
+|
+|-
+|Task 3
+|
+|
+|}
+
 * Possible Location
 :* The Hub
 :* City Hall
