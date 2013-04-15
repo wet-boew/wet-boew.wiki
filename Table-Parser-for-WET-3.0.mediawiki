@@ -60,3 +60,4 @@ Chart and Graph
 
 * Add implicit ids/headers relationship instead of exclusively doing explicit
 * Warn the user of the presence of a possible complex table when a data cell or a summary cell span in multiple columns or multiple rows. That is just not usual for simple table.
+* Add an option for tolerance for data cell colspan > 1 or rowspan > 1 in regard of determining if they are simple or complex tables.
