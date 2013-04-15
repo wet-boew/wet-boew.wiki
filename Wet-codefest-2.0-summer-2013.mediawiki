@@ -73,18 +73,18 @@ The Web Standards' Office and the Web Experience Toolkit community are working t
 =Target audience=
 *developers
 *designers
-*content owners
 *user experience and service design people
 *interaction designers
 *users of WET
 *A11y community
 *regional participants (collaboration via github/gcpedia)
+*content owners
 
 =Ongoing discussions=
 *How to help satellite events on East Coast, Toronto and BC?
 :*Toolkits and code links, piratepads for them to contribute
 * '''Possible Location'''
-:* The Hub
+:* How many people?
 :* City Hall
 :* Canada School (Old city Hall building)
 :* Department of Foreign Affairs
