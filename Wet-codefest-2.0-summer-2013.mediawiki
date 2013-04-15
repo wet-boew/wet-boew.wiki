@@ -3,6 +3,106 @@ __NOTOC__
 =Background=
 The Web Standards' Office and the Web Experience Toolkit community are working together to host a second Codefest (following a successful gathering in July 2012). This codefest will take place of the Summer of 2013. It is an open event for public servants, WET contributors and interested organizations.
 
+=Draft Proposal=
+==Introduction==
+*The first ever WET Codefest was a hands on event to support the continuing work of the Web Experience Toolkit project. It was successful in building a stronger community in an effort to increase adoption rates and engage new project leaders.
+*This is a proposal to hold a two day WET Codefest 2.0 early in July 2013. 
+*Adoption of WET continues to grow especially since the project moved to Github and this codefest would support continued growth and participation, while assist with building capacity around WET in the GC.
+*Github has enabled even greater participation (89 associated participants – numerous GC/Non-GC contributions)
+*Codefest 2.0 intends to follow up, focus on interoperability, mobility and prepare for next release (v 4.0 Beta)
+
+==Objective==
+The object of this Codefest remains the same:
+:*to support the continuing work to build and maintain WET, 
+:*to strengthen the community, increase adoption, engage new project leaders and
+:*build capacity around implementing mobile and interoperable websites.
+:*This year we plan to include a mobile first design jam that will reimagine the current WET widgets for a mobile first world -this is intended to assist with consistent application and adoption of the toolkit.
+
+==Benefits==
+*Strengthen capacity to contribute to WET and WET implementations, saving resources by building once and reusing across the GC and even with partners like the City of Ottawa. 
+*Shared Usability testing results for the WET project, development of interoperability functionality and shared approaches to mobile, allowing implementers to focus on their content and users' context of use. 
+
+==Approach==
+*Web Standards Office, Web Managers Council working groups and the WET project leaders/community intend to partner with the larger community (including organizations like the City of Ottawa
+:*work with (TBD) and other partners who are reusing WET
+*Open invitation 
+:*Invitation will go out to all partners and interested departments
+*Regional participation model 
+:*An online kit for hosting a satellite event will be made available
+:*Teleconference keynotes as a cost effective solution, but still allow the community to benefit from external/internal knowledge and skills sharing
+
+==Ask==
+*WSO, WMC working groups and the WET project leaders/community intend to partner with the larger community
+:*work with (TBD) and other partners who are reusing WET
+*Open invitation 
+:*Invitation will go out to all partners and interested departments
+*Regional participation model 
+:*An online kit for hosting a satellite event will be made available
+:Teleconference keynotes as a cost effective solution, but still allow the community to benefit from external/internal knowledge and skills sharing
+
+=Schedule=
+{|
+! Time 
+! Wednesday
+! Thursday
+|-
+| 9:00 - 9:30
+| Ice breaker + house keeping
+| Ice breaker + house keeping
+|-
+| 9:30 - 10:00
+| Welcome address - possible champion message
+| First day: recap
+|-
+|10:00-11:00
+| Keynote 1 - overarching focus; open source + collaboration + innovation
+| Keynote 3 - technical focus
+|-
+| 11:00 - 12:00
+| Keynote 2 - technical focus
+| Design jam description
+| Debugging session
+|- 
+| 12:00 - 1:00
+| Lunch break
+| Lunch break
+|-
+| 1:00 - 1:20
+| One slide wonders (6x) + people direction
+* contributor 1
+* contributor 2
+* contributor 3
+* contributor 4
+* contributor 5
+* contributor 6
+| Design jam (continues)
+| Debugging session (continues)
+|-
+| 1:30 - 4:00
+| break out session/coding sprit + open coding
+| Design jam Redux (3:30-4:00)
+| Debugging session
+|-
+| 4:00 - 5:00
+| Get ready for Day two session
+| Keynote 4 - Overarching theme
+|}
+
+==Intended outcomes==
+* Redesigned mobile first WET widgets
+* Strengthen the community and overcome barriers to collaboration
+* Significant work towards building the beta for version 4
+* Increased knowledge for implementers
+* skill sharing
+* # of closed issues/bugs
+* Usability testing results?
+
+=Contact=
+For more information:
+*"Watch" this page
+*Post on this issue: https://github.com/wet-boew/wet-boew/issues/1521 
+*message us on Twitter: https://twitter.com/webexptoolkit
+
 =Work plan=
 # Secure a location (in progress)
 # Proposal + Schedule (in progress)
@@ -88,100 +188,3 @@ The Web Standards' Office and the Web Experience Toolkit community are working t
 :* City Hall
 :* Canada School (Old city Hall building)
 :* Department of Foreign Affairs
-
-=Draft Proposal=
-==Introduction==
-*The first ever WET Codefest was a hands on event to support the continuing work of the Web Experience Toolkit project. It was successful in building a stronger community in an effort to increase adoption rates and engage new project leaders.
-*This is a proposal to hold a two day WET Codefest 2.0 early in July 2013. 
-*Adoption of WET continues to grow especially since the project moved to Github and this codefest would support continued growth and participation, while assist with building capacity around WET in the GC.
-*Github has enabled even greater participation (89 associated participants – numerous GC/Non-GC contributions)
-*Codefest 2.0 intends to follow up, focus on interoperability, mobility and prepare for next release (v 4.0 Beta)
-
-==Objective==
-The object of this Codefest remains the same:
-:*to support the continuing work to build and maintain WET, 
-:*to strengthen the community, increase adoption, engage new project leaders and
-:*build capacity around implementing mobile and interoperable websites.
-:*This year we plan to include a mobile first design jam that will reimagine the current WET widgets for a mobile first world -this is intended to assist with consistent application and adoption of the toolkit.
-
-==Benefits==
-*Strengthen capacity to contribute to WET and WET implementations, saving resources by building once and reusing across the GC and even with partners like the City of Ottawa. 
-*Shared Usability testing results for the WET project, development of interoperability functionality and shared approaches to mobile, allowing implementers to focus on their content and users' context of use. 
-
-==Approach==
-*Web Standards Office, Web Managers Council working groups and the WET project leaders/community intend to partner with the larger community (including organizations like the City of Ottawa
-:*work with (TBD) and other partners who are reusing WET
-*Open invitation 
-:*Invitation will go out to all partners and interested departments
-*Regional participation model 
-:*An online kit for hosting a satellite event will be made available
-:*Teleconference keynotes as a cost effective solution, but still allow the community to benefit from external/internal knowledge and skills sharing
-
-==Ask==
-*WSO, WMC working groups and the WET project leaders/community intend to partner with the larger community
-:*work with (TBD) and other partners who are reusing WET
-*Open invitation 
-:*Invitation will go out to all partners and interested departments
-*Regional participation model 
-:*An online kit for hosting a satellite event will be made available
-:Teleconference keynotes as a cost effective solution, but still allow the community to benefit from external/internal knowledge and skills sharing
-
-=Schedule=
-{|
-! Time 
-! Wednesday
-! Thursday
-|-
-| 9:00 - 9:30
-| Ice breaker + house keeping
-| Ice breaker + house keeping
-|-
-| 9:30 - 10:00
-| Welcome address - possible champion message
-| First day: recap
-|-
-|10:00-11:00
-| Keynote 1 - overarching focus; open source + collaboration + innovation
-| Keynote 3 - technical focus
-|-
-| 11:00 - 12:00
-| Keynote 2 - technical focus
-| Design jam description
-| Debugging session
-|- 
-| 12:00 - 1:00
-| Lunch break
-| Lunch break
-|-
-| 1:00 - 1:20
-| Lightening talks (3x) + people direction
-* talk 1
-* talk 2
-* talk 3
-| Design jam (continues)
-| Debugging session (continues)
-|-
-| 1:30 - 4:00
-| break out session/coding sprit + open coding
-| Design jam Redux (3:30-4:00)
-| Debugging session
-|-
-| 4:00 - 5:00
-| Get ready for Day two session
-| Keynote 4 - Overarching theme
-|}
-
-==Intended outcomes==
-* Redesigned mobile first WET widgets
-* Strengthen the community and overcome barriers to collaboration
-* Significant work towards building the beta for version 4
-* Increased knowledge for implementers
-* skill sharing
-* # of closed issues/bugs
-* Usability testing results?
-
-=Contact=
-For more information:
-*"Watch" this page
-*Post on this issue: https://github.com/wet-boew/wet-boew/issues/1521 
-*message us on Twitter: https://twitter.com/webexptoolkit
