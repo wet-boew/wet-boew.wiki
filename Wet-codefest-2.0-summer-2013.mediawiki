@@ -60,8 +60,7 @@ The object of this Codefest remains the same:
 |-
 | 11:00 - 12:00
 | Keynote 2 - technical focus
-| [[WET Codefest Design jam|Design jam]] - instructions
-| Debugging session
+| [[WET Codefest Design jam|Design jam]] - instructions|| Debugging session
 |- 
 | 12:00 - 1:00
 | Lunch break
