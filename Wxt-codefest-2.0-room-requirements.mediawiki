@@ -1,13 +1,16 @@
-==Equipment Needed==
+==Equipment Needed at venue ==
 
 *  Wifi
 *  Network Drops for Internet (if possible)
-*  Laptops (presentations / twitter feed)
+*  Laptops (for presentations / twitter feed)
 *  Projectors and Screens
 *  Podium / Microphones
 *  Tables / Chairs
 *  Polycom
 *  WebEx / Adobe Connect
+
+== Supplies ==
+
 *  Flip Charts
 *  Markers / Pens 
 *  Tape
