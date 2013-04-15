@@ -2,6 +2,7 @@
 
 *  Wifi
 *  Network Drops for Internet (if possible)
+*  Laptops (presentations / twitter feed)
 *  Projectors and Screens
 *  Podium / Microphones
 *  Tables / Chairs
