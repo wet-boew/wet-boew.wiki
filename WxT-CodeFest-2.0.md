@@ -1,4 +1,5 @@
 <p align="right">[[  | français]]</p>
+{{This page needs to be updated for Wxt CodeFest 2}}
 
 * [WxT CodeFest event details and signup (Coming soon)]
 * [https://github.com/wet-boew/wet-boew/wiki/WxT-CodeFest-Schedule-of-Events WxT CodeFest Schedule of Events]
