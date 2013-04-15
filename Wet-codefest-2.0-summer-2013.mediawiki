@@ -127,11 +127,36 @@ The object of this Codefest remains the same:
 :Teleconference keynotes as a cost effective solution, but still allow the community to benefit from external/internal knowledge and skills sharing
 
 =Schedule=
-
+{|
+! Time 
+! Wednesday
+! Thursday
+|-
+| 9:00 - 9:30
+| Ice breaker + house keeping
+| Location
+|-
+| 9:30 - 10:00
+| Welcome address
+| Location
+|-
+|10:00-11:00
+| Keynote 1
+| Location
+|-
+| 11:00 - 12:00
+| Keynote 2
+|
+|- 
+| 12:00 - 1:00
+| Lunch break
+| Location
+|-
+|}
 
 ==Intended outcomes==
-*
-*
+* Redesigned mobile first WET widgets
+* 
 * 
 
 =Contact=
