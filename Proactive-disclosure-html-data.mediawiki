@@ -1,4 +1,6 @@
-{{TOCright}} {{draft}}
+__NOTOC__ 
+
+This Wiki page is a draft of work being done by the Web Interoperability Working Group.
 
 ==Mandatory Requirements==
 
@@ -17,7 +19,7 @@ Here are the official disclosures that are mandatory:<br><br>
 
 *Completed Access to Information Requests <br><br>
 
-As per: http://www.tbs-sct.gc.ca/tbs-sct/common/trans-eng.asp
+As per: [http://www.tbs-sct.gc.ca/tbs-sct/common/trans-eng.asp TBS guidance]
 
 == '''Grant and Contribution - HTML Data'''  ==
 
@@ -123,13 +125,11 @@ map
 
 '''Possible Content Presentation''' (this is just an idea): 
 
-<br> 
-
 [[https://f.cloud.github.com/assets/532766/304892/b0497946-9649-11e2-8e4b-2ff268037808.jpg]]
 
 <br>
 
-== <br>Travel and Hospitality ==
+==Travel and Hospitality ==
 
 {| border="1" cellspacing="1" summary="Draft definition by Interop and UX WGs for Travel and Hospitality disclosures" cellpadding="1" width="100%"
 |+ Schema.org entities 
