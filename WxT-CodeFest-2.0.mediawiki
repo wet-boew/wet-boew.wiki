@@ -2,7 +2,6 @@
 {{This page needs to be updated for Wxt CodeFest 2}}
 
 * [WxT CodeFest event details and signup (Coming soon)]
-* [Wet codefest 2.0 summer 2013]
 * [https://github.com/wet-boew/wet-boew/wiki/WxT-CodeFest-Schedule-of-Events WxT CodeFest Schedule of Events]
 * [https://github.com/wet-boew/wet-boew/wiki/WxT-CodeFest-Collaborative-Activities WxT CodeFest Collaborative Activities]
 * [https://github.com/wet-boew/wet-boew/wiki/WxT-CodeFest-Collaboration-Activity-best-practices WxT CodeFest Collaborative Activites best practices]
