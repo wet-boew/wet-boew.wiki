@@ -1,7 +1,7 @@
 __NOTOC__
 
 =Background=
-The Web Standards' Office and the Web Experience Toolkit community are working together to host a second Codefest (following a successful gathering in July 2011). This codefest will take place of the Summer of 2013. It is an open event for public servants, WET contributors and interested organizations.
+The Web Standards' Office and the Web Experience Toolkit community are working together to host a second Codefest (following a successful gathering in July 2012). This codefest will take place of the Summer of 2013. It is an open event for public servants, WET contributors and interested organizations.
 
 =Work plan=
 # Secure a location (in progress)
