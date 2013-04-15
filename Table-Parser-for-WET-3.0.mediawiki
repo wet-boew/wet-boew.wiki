@@ -55,3 +55,8 @@ Zebra Stripping
 Chart and Graph
 * From Line 2384 - https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/charts.js#L2384
 * To Line 2424 - https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/charts.js#L2424
+
+===HTML Table Validator TODO===
+
+* Add implicit ids/headers relationship instead of exclusively doing explicit
+* Warn the user of the presence of a possible complex table when a data cell or a summary cell span in multiple columns or multiple rows. That is just not usual for simple table.
