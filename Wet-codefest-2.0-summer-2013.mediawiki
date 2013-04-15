@@ -134,30 +134,51 @@ The object of this Codefest remains the same:
 |-
 | 9:00 - 9:30
 | Ice breaker + house keeping
-| Location
+| Ice breaker + house keeping
 |-
 | 9:30 - 10:00
-| Welcome address
-| Location
+| Welcome address - possible champion message
+| First day: recap
 |-
 |10:00-11:00
-| Keynote 1
-| Location
+| Keynote 1 - overarching focus; open source + collaboration + innovation
+| Keynote 3 - technical focus
 |-
 | 11:00 - 12:00
-| Keynote 2
-|
+| Keynote 2 - technical focus
+| Design jam description
+| Debugging session
 |- 
 | 12:00 - 1:00
 | Lunch break
-| Location
+| Lunch break
 |-
+| 1:00 - 1:20
+| Lightening talks (3x) + people direction
+* talk 1
+* talk 2
+* talk 3
+| Design jam (continues)
+| Debugging session (continues)
+|-
+| 1:30 - 4:00
+| break out session/coding sprit + open coding
+| Design jam Redux (3:30-4:00)
+| Debugging session
+|-
+| 4:00 - 5:00
+| Get ready for Day two session
+| Keynote 4 - Overarching theme
 |}
 
 ==Intended outcomes==
 * Redesigned mobile first WET widgets
-* 
-* 
+* Strengthen the community and overcome barriers to collaboration
+* Significant work towards building the beta for version 4
+* Increased knowledge for implementers
+* skill sharing
+* # of closed issues/bugs
+* Usability testing results?
 
 =Contact=
 For more information:
