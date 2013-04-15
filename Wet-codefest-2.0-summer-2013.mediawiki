@@ -40,6 +40,10 @@ The Web Standards' Office and the Web Experience Toolkit community are working t
 | Speakers invitations
 | Due Early May
 | Michel and Mary Beth
+|-
+| Update github wiki pages
+| Due Early May
+| All
 |}
 
 ===Discussion===
