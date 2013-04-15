@@ -6,7 +6,7 @@
 * [[Wxt codefest 2.0 collaborative activities]]
 * [https://github.com/wet-boew/wet-boew/wiki/WxT-CodeFest2.0-Collaboration-Activity-best-practices WxT CodeFest 2.0 Collaborative Activites best practices]
 * [[Wxt Codefest 2.0 registration]]
-* [https://github.com/wet-boew/wet-boew/wiki/WxT-CodeFest2.0-remote-participant-registration WxT CodeFest 2.0 remote participant registration]
+* [[WxT CodeFest 2.0 Remote Participant Registration]]
 * [[WxT CodeFest 2.0 Volunteers]]
 * [https://github.com/wet-boew/wet-boew/wiki/WxT-CodeFest2.0-Web-Interoperability-booth WxT CodeFest 2.0 Web Interoperability booth]
 * [https://github.com/wet-boew/wet-boew/wiki/How-to-prepare-your-computer-or-mobile-device-for-WxT-CodeFest How to prepare your computer or mobile device for WxT CodeFest 2.0]
