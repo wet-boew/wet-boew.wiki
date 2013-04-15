@@ -1,8 +1,5 @@
 <p align="right">[[Développer pour la BOEW | français]]</p>
 
-==Contributor guidelines==
-See [[Contributor-guidelines| Contributor Guidelines]]
-
 ==Folders Structure==
 '''root''' - The most important file to note in the root is the build.xml file.  This is what you will run to build the project. See [Building WET](#buildwet).
 
@@ -24,6 +21,9 @@ See [[Building WET]]
 
 ==Adding new Functionality==
 See [[Adding New Functionality]]
+
+==Contributor guidelines==
+See [[Contributor-guidelines| Contributor Guidelines]]
 
 ==Related Pages==
 *[[Getting Started with WET | https://github.com/wet-boew/wet-boew/wiki/Getting-Started-with-WET]]<br/>
