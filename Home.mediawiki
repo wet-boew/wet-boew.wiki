@@ -2,7 +2,7 @@
 Welcome to the Wiki for the Web Experience Toolkit (WET).
 __TOC__
 ==What is the Web Experience Toolkit?==
-* Code library for building innovative websites that are:
+* [[Accolades#wiki-Awards|Award winning]] code library for building innovative websites that are:
 ** [http://wet-boew.github.io/wet-boew/index-eng.html#accessibility Accessible], [http://wet-boew.github.io/wet-boew/index-eng.html#usability usable] and [http://wet-boew.github.io/wet-boew/index-eng.html#interoperability interoperable]
 ** [http://wet-boew.github.io/wet-boew/index-eng.html#mobile-friendly-responsive-design Mobile friendly]
 ** [http://wet-boew.github.io/wet-boew/index-eng.html#multilingual Multilingual]
@@ -70,10 +70,9 @@ Past events related to WET are listed here with links to more information where 
 * [[Sub project testing schedule (v3.0)]]
 
 ==Web Management and Monitoring==
-* [[Other components]]
+* [[Other components|WET projects for Web management]]
 
 ==Communication Materials==
-* [[Accolades]]
 * [[Promotional material]]
 
 ==Version History==
