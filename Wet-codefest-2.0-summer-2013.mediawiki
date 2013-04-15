@@ -21,19 +21,28 @@ The Web Standards' Office and the Web Experience Toolkit community are working t
 !Due Date
 !Assigned to
 |-
-| Task 1
-| Due July 31st, 2013
+| Secure a location
+| Due by April 30th
+| Michel
+|-
+| Eventbrite
+| Due by June
+| Laila
+|-
+| Proposal
+| Due April 14th, 2013
 | Mary Beth
 |-
-| Task 2
-| 
-|
-|-
-|Task 3
-|
-|
+| Communications plan
+| Due Early May
+| Michel and Mary Beth
+|- 
+| Speakers invitations
+| Due Early May
+| Michel and Mary Beth
 |}
 
+===Discussion===
 * Possible Location
 :* The Hub
 :* City Hall
