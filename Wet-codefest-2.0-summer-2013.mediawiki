@@ -3,6 +3,13 @@ __NOTOC__
 =Background=
 The Web Standards' Office and the Web Experience Toolkit community are working together to host a second Codefest (following a successful gathering in July 2012). This codefest will take place of the Summer of 2013. It is an open event for public servants, WET contributors and interested organizations.
 
+=Contact=
+For more information:
+*"Watch" this page
+*Post on this issue: https://github.com/wet-boew/wet-boew/issues/1521 
+*message us on Twitter: https://twitter.com/webexptoolkit
+*add your group/organization to the list of interested partners below
+
 =Draft Proposal=
 ==Introduction==
 *The first ever WET Codefest was a hands on event to support the continuing work of the Web Experience Toolkit project. It was successful in building a stronger community in an effort to increase adoption rates and engage new project leaders.
@@ -95,12 +102,6 @@ The object of this Codefest remains the same:
 * skill sharing
 * # of closed issues/bugs
 * Usability testing results?
-
-=Contact=
-For more information:
-*"Watch" this page
-*Post on this issue: https://github.com/wet-boew/wet-boew/issues/1521 
-*message us on Twitter: https://twitter.com/webexptoolkit
 
 =Work plan=
 # Secure a location (in progress)
