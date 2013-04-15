@@ -46,46 +46,48 @@ The Web Standards' Office and the Web Experience Toolkit community are working t
 | All
 |}
 
-===Discussion===
-* Possible Location
-:* The Hub
-:* City Hall
-:* Canada School
-:* Department of Foreign Affairs, first floor
+* '''Requirements''' 
+:* Date: July 9-10th (tentative)
+:* Location must have Wifi to serve 300 people
+:* Registration via bilingual eventbrite 
+:* Invitations to partners and open call
+::* Ottawa U
+::* City of Ottawa
+::* NeoInsight
+::* Last year we partnered with Eliquo
+::* '''Feel free to your group to the list'''
 
-*Date (tentative)
-:* July
-*Wifi
-:* Location must have Wifi to serve 150 people
-*Registration
-:* In the past we've used a bilingual eventbrite tickets
-*Partners
-:* Ottawa U
-:* City of Ottawa
-:* NeoInsight
-:* Last year we had Eliquo
-:* Add your group to the list
-*Structure of day
-:*speakers?
-:*tutorials
-:*coding sessions
-:*debugging
-:*project time
-:* ice breaker/community building
+==Structure of day==
+:* 4 keynote speakers; 2 per day 
+:* break tutorials with lightning introduction talks (3 at time)
+:* coding space (open at all points during the codefest)
+:* debugging board
+:* moving to mobile design jam (see proposal by Tomasz)
+:* before each keynote: ice breaker/community building (craziness)
 
-*Focus of day
+*Focus of keynotes
 :* Mobile
-:* What is the next related release?
-*Speakers?
+:* Vapour (version 4)
+:* Inspiration from speakers
 
 =Target audience=
 *developers
 *designers
 *content owners
+*user experience and service design people
+*interaction designers
+*users of WET
+*A11y community
+*regional participants (collaboration via github/gcpedia)
 
 =Ongoing discussions=
 *How to help satellite events on East Coast, Toronto and BC?
-:*Toolkits and code links, open pads for them to contribute
+:*Toolkits and code links, piratepads for them to contribute
+* '''Possible Location'''
+:* The Hub
+:* City Hall
+:* Canada School
+:* Department of Foreign Affairs, first floor
 
 =Proposal=
 Here’s my draft proposal:
