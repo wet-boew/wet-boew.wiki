@@ -30,22 +30,21 @@ The object of this Codefest remains the same:
 *Shared Usability testing results for the WET project, development of interoperability functionality and shared approaches to mobile, allowing implementers to focus on their content and users' context of use. 
 
 ==Approach==
-*Web Standards Office, Web Managers Council working groups and the WET project leaders/community intend to partner with the larger community (including organizations like the City of Ottawa
-:*work with (TBD) and other partners who are reusing WET
-*Open invitation 
-:*Invitation will go out to all partners and interested departments
-*Regional participation model 
-:*An online kit for hosting a satellite event will be made available
-:*Teleconference keynotes as a cost effective solution, but still allow the community to benefit from external/internal knowledge and skills sharing
+*Web Standards Office, Web Managers Council working groups, WET project leads and WET community intend to collaborate with the broader community (including organizations like the City of Ottawa, etc)
+:*work with other organizations who are reusing WET
+*Prepare an Open / bilingual invitation for the event 
+:*An invitation will go out to WET contributors, organizations and departments
+::* including a package for our regional participation model (i.e. how do we participate from afar)
+:*This will be an online kit for hosting a satellite events on the same days
+:*If funding is not available, we'll research teleconference keynotes/hangouts as a more cost effective solution, but still allow the community to benefit from external/internal knowledge and skills sharing
+*For more details see the schedule below
 
 ==Ask==
-*WSO, WMC working groups and the WET project leaders/community intend to partner with the larger community
-:*work with (TBD) and other partners who are reusing WET
-*Open invitation 
-:*Invitation will go out to all partners and interested departments
-*Regional participation model 
-:*An online kit for hosting a satellite event will be made available
-:Teleconference keynotes as a cost effective solution, but still allow the community to benefit from external/internal knowledge and skills sharing
+*WSO, WMC working groups and the WET project leaders/community to attend and encourage employees working on WET to participate in the event
+*Support from a Champion for WET on the morning of the first day of the event
+*Interested external collaborators who are reusing WET to attend event and participate
+*TBS for assistance translating our Open invitation and online kit for hosting satellite events
+*Assistance with finding and arranging keynotes that will allow the community to benefit from external/internal knowledge and skills sharing opportunities
 
 =Schedule=
 {|
@@ -95,13 +94,13 @@ The object of this Codefest remains the same:
 |}
 
 ==Intended outcomes==
-* Redesigned mobile first WET widgets
-* Strengthen the community and overcome barriers to collaboration
-* Significant work towards building the beta for version 4
-* Increased knowledge for implementers
-* skill sharing
-* # of closed issues/bugs
-* Usability testing results?
+* Redesigned mobile first WET widgets (via the design jam)
+* Strengthen the community and overcome barriers to collaboration (meeting face to face, sharing ideas, fixing bugs together)
+* Significant work towards building the beta for version 4 (1 slide wonder/break out session will be held to help communicate and get collaboration on version 4)
+* Increased knowledge for implementers (Implementers exchange session will be on-site both days during lunch - implementers can share issues and swap experiences)
+* skill sharing (gives WET project members and community a chance to work together and learn from each other)
+* # of closed issues/bugs (debugging session KPI will be taken before codefest and after codefest)
+* Usability testing results maybe shared (Information exchanged during sessions and design jam will encourage the sharing of Usability principles, test results and best practices)
 
 =Work plan=
 # Secure a location (in progress)
