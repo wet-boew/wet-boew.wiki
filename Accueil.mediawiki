@@ -51,7 +51,7 @@ Les évènements relatif à la BOEW sont listés ci-bas.
 * la planification [[WET codefest 2.0 Summer 2013|notre deuxième journée de codage de la BOEW]] (en anglais seulement) a commencé. Restez à l'écoute pour connaître les dates d'inscription et d'appel des bénévoles.
 
 ===Passé===
-* [http://a11ymtl.org/presentation/laurentgoderre-thomasgohard La Boîte à outils de l’expérience Web : L’approche du Gouvernement du Canada en matière d’accessibilité et de facilité d’emploi et d’interopérabilité des sites Web] (23 novembre, 2012)
+* [http://a11ymtl.org/presentation/laurentgoderre-thomasgohard La Boîte à outils de l’expérience Web : L’approche du Gouvernement du Canada en matière d’accessibilité et de facilité d’emploi et d’interopérabilité des sites Web] (23 novembre, 2012; [https://github.com/wet-boew/wet-boew-attachments/raw/master/Presentations/a11yMTL2012-LaurentGoderre-ThomasGohard.pdf diapositives en format PDF])
 * [[WET Community Group Strategy & Governance Meeting]] (November 14, 2012)
 * [http://www.gtec.ca/fr/ GTEC 2012] (5-8 novembre 2012) - the Government Technology Exhibition and Conference, this year WET is an honouree as part of Web Renewal in the Federal Awards Tier
 * [[Journée de découverte de la Boîte à outils de l’expérience Web (BOEW)]] (17 août 2012) - une session pour les dévelopeurs qui sont nouveau à la BOEW
