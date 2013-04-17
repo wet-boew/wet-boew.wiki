@@ -1,7 +1,7 @@
 <p align="right">[[Géocarte | français]]</p>
 
 == Overview ==
-Displays a dynamic map and overlays from a variety open machine-readable formats hosted locally or remotely. 
+Displays a dynamic map over which information from additinal sources can be overlaid.
 
 === Benefits ===
 * Displays dynamic maps on any Web page
