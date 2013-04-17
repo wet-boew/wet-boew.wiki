@@ -1,1 +1,4 @@
 <p align="right">[[Geomap | english]]</p>
+
+==Vue d'ensemble==
+Affiche une carte dynamique sur laquell des informations de sources supplémentaires peuvent être superposées.
