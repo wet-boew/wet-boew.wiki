@@ -16,7 +16,7 @@ Les suivants sont tous les plugiciels reliés à la BOEW.
 * [[Formulaire de rétroaction]] - Permet aux utilisateurs de présenter leurs commentaires relativement à une page Web en particulier ou au site Web en général. 
 * [[Gadget de partage]] - Aide à partager le contenu Web dans divers résaux sociaux. 
 * [[Gadget des fils de syndication]] - Regroupe et affiche des données d'un ou plusieurs fils de syndication.
-* [[Géocarte]] (v3.1) - Ajoute une carte Web à votre page au moyen d’un simple adaptateur.
+* [[Géocarte]] (v3.1) - Affiche une carte dynamique sur laquell des informations de sources supplémentaires peuvent être superposées.
 * [[Graphiques]] - Produit de façon dynamique des graphiques à l’aide des données figurant dans un tableau.
 * [[Images réactives]] (v3.1) - Émule l’élément proposé [http://picture.responsiveimages.org picture (en anglais seulement)] pour permettre que la source d'une image soit déterminée en fonction de Media Queries CSS.
 * [[Interface à onglets]] - Convertit de façon dynamique plusieurs sections de contenu en une interface à onglets.  
