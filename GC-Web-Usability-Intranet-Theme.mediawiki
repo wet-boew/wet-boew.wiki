@@ -1,4 +1,4 @@
-<p align="right">''[[ Thème de la facilité d'emploi Web GC pour les sites intranet | français]]''</p>
+<p align="right">''[[ Thème de la facilité d’emploi Web GC pour les sites intranet | français]]''</p>
 
 The GC Web Usability Intranet theme adapts the GC Web Usability theme for intranet sites. 
 
