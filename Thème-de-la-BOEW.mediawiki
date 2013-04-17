@@ -49,7 +49,7 @@ Le contenu devrait se fixer sur les premières tâches des utilisateurs. Les uti
 # Corriger les liens de la barre de menu our [http://wet-boew.github.io/wet-boew/demos/theme-wet-boew/cont-nositemenubc-fra.html éliminer la barre de menu]
 # Corriger les liens des mégamenus ou [http://wet-boew.github.io/wet-boew/demos/menubar/hsitenavbar-fra.html éliminer les mégamenus]
 # Corriger les liens '''English/français''' ou [http://wet-boew.github.io/wet-boew/demos/theme-wet-boew/cont-nosearchlang-fra.html éliminer les liens de sélection de la langue]
-# '''Facultatif :''' Mettre en oeuvre [http://wet-boew.github.io/wet-boew/demos/theme-wet-boew/cont-secnav1-fra.html navigation secondaire version 1] ou [http://wet-boew.github.io/wet-boew/demos/theme-wet-boew/cont-secnav2-eng.html navigation secondaire version 2]
+# '''Facultatif :''' Mettre en oeuvre [http://wet-boew.github.io/wet-boew/demos/theme-wet-boew/cont-secnav1-fra.html navigation secondaire version 1] (trois niveaux maximum) ou [http://wet-boew.github.io/wet-boew/demos/theme-wet-boew/cont-secnav2-eng.html navigation secondaire version 2] (quatre niveaux maximum)
 # Corriger le titre du site
 # [http://wet-boew.github.io/wet-boew/demos/theme-wet-boew/cont-subsite-fra.html Ajouter le titre du sous-site]
 # Corriger la zone de recherche ou [http://wet-boew.github.io/wet-boew/demos/theme-wet-boew/cont-nosearchlang-fra.html éliminer la zone de recherche]
