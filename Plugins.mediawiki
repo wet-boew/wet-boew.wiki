@@ -13,7 +13,7 @@ All plugins related to WET are available below.
 * [[Feedback Form | Feedback Form]] - Allows users to submit feedback for a specific Web page or the Web site in general.
 * [[Footnotes | Footnotes]] - Provides a consistent, accessible way of handling footnotes across websites.
 * [[Form Validation | Form Validation]] - Provides generic validation and error message handling for Web forms.
-* [[Geomap]] (v3.1) - This feature inserts a dynamic map into a Web page and can load overlays from a variety open machine-readable formats hosted locally or remotely.
+* [[Geomap]] (v3.1) - Displays a dynamic map and overlays from a variety open machine-readable formats hosted locally or remotely.
 * [[Language Selector]] - Provides ASP, Javascript, Perl, and PHP approaches for automatically linking to different language versions of the current page.
 * [[Light Box]] - Helps you build a photo gallery on a web page.
 * [[Menu Bar | Menu Bar]] - Provides an interactive menu bar with optional mega menu sub-menus.
