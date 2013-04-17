@@ -86,7 +86,7 @@ The code for the slide out tab is located in several places within the '''source
 
 * [[js/workers/slideout.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/workers/slideout.js]] - contains the JavaScript code for the slide out tab
 * [[js/sass/includes/_slideout.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/includes/_slideout.scss]] - contains the CSS for the slide out tab
-* [[js/sass/includes/_slideout-ie7.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/includes/_slideout-ie7.scss]] - contains the IE7 specific CSS for the slide out tab
+* [[js/sass/includes/_slideout-ie.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/includes/_slideout-ie.scss]] - contains the old specific CSS for the slide out tab
 
 ==Known Issues==
 There are no known technical issues. If you find one, please contribute by filing an issue.
@@ -99,4 +99,4 @@ Feel free to suggest feature/enhancements in the [[issue tracker | https://githu
 ==Version History==
 * [https://github.com/wet-boew/wet-boew/commits/master/src/js/workers/slideout.js Slideout.js]
 * [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/includes/_slideout.scss _slideout.scss]
-* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/includes/_slideout-ie7.scss _slideout-ie7.scss]
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/includes/_slideout-ie.scss _slideout-ie.scss]
