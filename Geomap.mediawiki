@@ -1,12 +1,12 @@
 <p align="right">[[Géocarte | français]]</p>
 
 == Overview ==
-This feature inserts a dynamic map into a Web page and can load overlays from a variety open machine-readable formats hosted locally or remotely. 
+Displays a dynamic map and overlays from a variety open machine-readable formats hosted locally or remotely. 
 
 === Benefits ===
-* Inserts dynamic maps into any Web page
+* Displays dynamic maps on any Web page
 * Configurable layout
-* Can load overlays from a variety open machine-readable formats hosted locally or remotely:
+* Displays overlays from a variety open machine-readable formats hosted locally or remotely:
 ** JSON/GeoJSON
 ** ATOM/GeoRSS
 ** KML
