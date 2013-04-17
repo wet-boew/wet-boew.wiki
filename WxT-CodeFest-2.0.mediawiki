@@ -8,4 +8,4 @@
 * [[Wxt Codefest 2.0 registration]]
 * [[WxT CodeFest 2.0 Remote Participant Registration]]
 * [[WxT CodeFest 2.0 Volunteers]]
-* [[How-to-prepare-your-computer-or-mobile-device-for-WxT-CodeFest]]
+* [[How-to-prepare-your-computer-or-mobile-device-for-WxT-CodeFest|How to prepare your computer or mobile device for WxT CodeFest]]
