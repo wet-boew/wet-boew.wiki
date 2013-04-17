@@ -1,4 +1,4 @@
-<p align="right">''[[ Thème de la facilité d'emploi du Web du GC  | français]]''</p>
+<p align="right">''[[Thème de la facilité d'emploi Web GC  | français]]''</p>
 
 __TOC__
 
