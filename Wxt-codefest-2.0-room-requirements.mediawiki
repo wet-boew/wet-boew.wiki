@@ -1,8 +1,22 @@
 [[WxT-CodeFest-2.0|Back to main codefest 2.0 page]]
+
+==Event Details==
+
+*  Target date and duration: two days during the week of July 15
+
+==Attendance==
+
+*  Between 200 and 400 for each day
+*  Public and private sector
+*  No particular security clearance required
+*  Availability of convenient parking would be necessary
+*  Attendance of some upper levels of management is highly probable
+*  No significant political implications identified
+*  No media attendance predicted
+
 ==Equipment Needed at venue ==
 
-*  Wifi
-*  Network Drops for Internet (if possible)
+*  Wifi / plus at least 2 two DSL drops)
 *  Laptops (for presentations / twitter feed)
 *  Projectors and Screens
 *  Speakers / PA System
@@ -10,6 +24,10 @@
 *  Tables / Chairs
 *  Polycom
 *  WebEx / Adobe Connect
+*  Markers / Pens 
+*  Tape
+*  Name Tags
+*  WxT Posters
 
 == Supplies ==
 
