@@ -1,4 +1,4 @@
-[https://github.com/wet-boew/wet-boew/wiki/WxT-CodeFest-2.0 Back to main codefest 2.0 page]
+[/wet-boew/wet-boew/wiki/WxT-CodeFest-2.0 Back to main codefest 2.0 page]
 ==Equipment Needed at venue ==
 
 *  Wifi
