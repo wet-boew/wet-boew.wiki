@@ -1,3 +1,4 @@
+[[WxT-CodeFest-2.0|Back to main codefest 2.0 page]]
 <p align="right">[[  | français]]</p>
 
 A major goal of the WxT CodeFest is to enable and encourage collaboration on various activities involving the Web Experience Toolkit. It will be much easier to collaborate on these activities if you prepare the computers and mobile devices you will be using at WxT CodeFest in advance. The following suggestions from the Web community will help you to prepare. If you have any other suggestions then please add them to the page. 
@@ -54,6 +55,5 @@ Most mobile devices may be limited to just using Github's Web interface for simp
 ** GitHub wiki editing is sluggish in BlackBerry Torch or earlier.
 * '''Tablets:'''
 ** No known limitations in GitHub wiki.
-
 
 
