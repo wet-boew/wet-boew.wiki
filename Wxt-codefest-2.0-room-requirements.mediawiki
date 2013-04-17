@@ -4,6 +4,7 @@
 *  Network Drops for Internet (if possible)
 *  Laptops (for presentations / twitter feed)
 *  Projectors and Screens
+*  Speakers / PA System
 *  Podium / Microphones
 *  Tables / Chairs
 *  Polycom
