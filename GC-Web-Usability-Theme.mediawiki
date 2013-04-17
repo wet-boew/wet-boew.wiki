@@ -1,4 +1,4 @@
-<p align="right">''[[ Thème pour la facilité d'emploi du Web du GC  | français]]''</p>
+<p align="right">''[[ Thème de la facilité d'emploi du Web du GC  | français]]''</p>
 
 __TOC__
 
@@ -53,7 +53,7 @@ Content should focus on users' top tasks. Users tend to navigate through the con
 # Correct the mega menu links or [http://wet-boew.github.io/wet-boew/demos/menubar/hsitenavbar-eng.html remove the mega menus]
 # Correct the '''English/français''' link or [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-fegc/application-nosearchlang-eng.html remove the language selection link (where permitted by the ''Standard on Web Usability'')]
 # [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-fegc/cont-mult-eng.html Add additional language selection links]
-# '''Optional:''' Implement either [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-fegc/cont-secnav1-eng.html secondary navigation version 1] or [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-fegc/cont-secnav2-eng.html secondary navigation version 2]
+# '''Optional:''' Implement either [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-fegc/cont-secnav1-eng.html secondary navigation version 1] (maximum of 3 levels) or [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-fegc/cont-secnav2-eng.html secondary navigation version 2] (maximum of 4 levels)
 # Correct the search field or [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-fegc/application-nosearchlang-eng.html remove the search field (where permitted by the ''Standard on Web Usability'']
 # Correct the breadcrumb or [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-fegc/application-nositemenubc-eng.html  remove the breadcrumb (where permitted by the ''Standard on Web Usability'')]
 # Correct the '''Transparency/Transparence''' link
