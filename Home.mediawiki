@@ -74,7 +74,7 @@ Past events related to WET are listed here with links to more information where 
 
 ==Communication Materials==
 * [[Promotional material]]
-*[[/Accolades#wiki-ArticlesBlogs|Articles, blogs, videos, implementations of WET]]
+*[[Accolades#wiki-ArticlesBlogs|Articles, blogs, videos, implementations of WET]]
 
 ==Version History==
 * [[v3.1.0 release notes]]
