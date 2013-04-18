@@ -49,6 +49,10 @@ The goal of this page is to compile a list of accolades and positive mentions fo
 ! Event
 ! Time of WET reference
 |-
+| [http://www.youtube.com/watch?v=JamPu5mvKp0&feature=youtu.be Nick Schonning & Laura Wesley present WET at A11yTO Meet-up] video by HTML5_Toronto
+|Toronto Accessibility & Inclusive Design Meet-up (2013-04-16)
+|Entire presentation is about WET. There's also [http://storify.com/ResultsJunkie/presenting-wxt-to-a11yto a Storify of the tweets].
+|-
 |[http://sydney2013.drupal.org/creating-dynamic-and-accessible-content-drupal-7-using-wai-aria Creating dynamic and accessible content in Drupal 7 using WAI-ARIA]
 |DrupalCon Sydney (2013-02-07)
 |15:45 to 20:06
