@@ -7,6 +7,11 @@ The goal of this page is to compile a list of accolades and positive mentions fo
 ! Author
 ! Publication
 |-
+| [http://blog.howto.gov/2013/04/19/how-canada-is-revolutionizing-digital-governance/ How Canada is Revolutionizing Digital Governance]
+| 2013-04-19
+| Andrea Sigritz
+| DigitalGov
+|-
 | [http://www.myplanetdigital.com/article/wetkit-steals-show-drupalcamp-ottawa WetKit steals the show at DrupalCamp Ottawa]
 | 2013-03-04
 | Patrick Connolly
