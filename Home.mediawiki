@@ -15,7 +15,7 @@ __TOC__
 * [http://wet-boew.github.io/wet-boew/index-eng.html#benefits Benefits]
 * [http://wet-boew.github.io/wet-boew/demos/index-eng.html Working examples]
 * [[Home#documentation-for-implementers|Documentation]]
-* [[Developing for WET#wiki-Contributor_guidelines|Contributor guidelines]]
+* [[Contributor guidelines|]]
 * [[Downloads]]
 * [http://wet-boew.github.io/wet-boew/License-eng.txt Terms and conditions]
 * [[Home#version-history|Version history]]
