@@ -65,6 +65,7 @@ Past events related to WET are listed here with links to more information where 
 * [[Testing]] Repository of on-going and planned testing efforts.
 *[[HTML data for basic Web page template]]
 *[[Proactive disclosure HTML data]]
+* [[Component reviews]]
 
 ===Past projects===
 * [[Sub project testing schedule (v3.0)]]
