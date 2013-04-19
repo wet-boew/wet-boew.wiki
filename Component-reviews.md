@@ -1,3 +1,5 @@
+<p align="right">''[[Passage en revue des composants | français]]''</p>
+
 * [[Archiving Content (Component review)]]
 * [[Charts and Graphs (Component review)]]
 * [[Events calendar (Component review)]]
