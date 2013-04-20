@@ -1,3 +1,7 @@
+<p align="right">''[ | français]''</p>
+
+Return to [[Component reviews | component reviews index]]
+
 == Function ==
 
 [What does the component do?]
@@ -21,3 +25,5 @@
 == Comments ==
 
 [Additional comments.]
+
+Return to [[Component reviews | component reviews index]]
