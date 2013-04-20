@@ -18,7 +18,7 @@
 * [[Mise en surbrillance de texte (passage en revue du composant)]]
 * [[Notes de bas de page (passage en revue du composant)]]
 * [[Onglet coulissant (passage en revue du composant)]]
-* [[Prettify (fra) (passage en revue du composant) | Prettify (passage en revue du composant)]]
+* [[Prettify (passage en revue du composant) | Prettify (passage en revue du composant)]]
 * [[Rayage du zèbre (passage en revue du composant)]]
 * [[Sélecteur de langue (passage en revue du composant)]]
 * [[Validation de formulaires (passage en revue du composant)]]
