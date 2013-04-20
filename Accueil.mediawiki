@@ -68,7 +68,7 @@ Les évènements relatif à la BOEW sont listés ci-bas.
 * [[Testing]] Repository of on-going and planned testing efforts.
 *[[HTML data for basic Web page template]]
 *[[Proactive disclosure HTML data]]
-* [[Passage en revue des composants]]
+* [[Passages en revue des composants]]
 
 ===Projets passés===
 * [[Calendrier d'essai des sous projets (v3.0)]]
