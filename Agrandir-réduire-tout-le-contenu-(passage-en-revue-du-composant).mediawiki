@@ -1,6 +1,6 @@
 <p align="right">''[[Expand/Collapse All Content (Component review) | English]]''</p>
 
-Returner à l'[[Passages en revue des composants | index des passages en revue des composants]]
+Returner à [[Passages en revue des composants | l'index des passages en revue des composants]]
 
 == Fonction ==
 
@@ -26,4 +26,4 @@ Comment est-il possible de personnaliser le composant? Quelles sont les choses �
 
 Commentaires supplémentaires.
 
-Returner à l'[[Passages en revue des composants | index des passages en revue des composants]]
+Returner à [[Passages en revue des composants | l'index des passages en revue des composants]]
