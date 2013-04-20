@@ -1,5 +1,6 @@
 <p align="right">''[[Component reviews | English]]''</p>
 
+* [[Agrandir/réduire tout le contenu (passage en revue du composant)]]
 * [[Augmentation des tableaux (passage en revue du composant)]]
 * [[Barre de menu (passage en revue du composant)]]
 * [[Calendrier d'événements (passage en revue du composant)]]
