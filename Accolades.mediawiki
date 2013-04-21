@@ -58,7 +58,7 @@ The goal of this page is to compile a list of accolades and positive mentions fo
 |-
 | [http://www.howto.gov/training/classes/canada-web-experience-toolkit Exploring Canada's Web Experience Toolkit]
 | HowTo.gov Webinar
-| Whole video
+| Whole video. There's also a <a href="http://blog.howto.gov/2013/04/19/how-canada-is-revolutionizing-digital-governance/">blog post about it</a>.
 |-
 | [http://www.youtube.com/watch?v=JamPu5mvKp0&feature=youtu.be Nick Schonning & Laura Wesley present WET at A11yTO Meet-up] video by HTML5_Toronto
 |Toronto Accessibility & Inclusive Design Meet-up (2013-04-16)
