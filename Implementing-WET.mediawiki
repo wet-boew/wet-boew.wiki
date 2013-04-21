@@ -1,4 +1,4 @@
-<p align="right">[[  | français]]</p>
+<p align="right">[[Mise en œuvre du projet | français]]</p>
 
 The following is a short overview for people who want to use WET for their websites using the GC Web usability template. 
 
