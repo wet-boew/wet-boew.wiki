@@ -33,7 +33,7 @@ Si vous désirez [[Créer des documents | créer ou modifier de la documentation
 
 ===Comment démarrer===
 * [[Comment démarrer avec la BOEW]]
-** [[Guide d'utilisation GitHub pour BOEW]]
+** [[Guide d'utilisation de GitHub pour la BOEW]]
 ** [[Mise en œuvre de la BOEW]]
 ** [[Développer pour la BOEW]]
 
