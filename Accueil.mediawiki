@@ -47,8 +47,8 @@ Si vous désirez [[Créer des documents | créer ou modifier de la documentation
 
 * [[Projets externes utilisés par la BOEW]]
 
-===Évènements À venir===
-Les évènements relatif à la BOEW sont listés ci-bas.
+===Événements à venir===
+Les événements relatif à la BOEW sont listés ci-bas.
 * la planification [[WET codefest 2.0 Summer 2013|notre deuxième journée de codage de la BOEW]] (en anglais seulement) a commencé. Restez à l'écoute pour connaître les dates d'inscription et d'appel des bénévoles.
 
 ===Passé===
