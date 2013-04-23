@@ -158,9 +158,9 @@ console.log((new Date()).getTime() - test);
 | 5
 | 4
 | 3.5
-|
-| -12.5%
-| -30.0%
+| 5
+| +30.0%
+| 0%
 |-
 | Form validation
 | 7
