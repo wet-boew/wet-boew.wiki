@@ -94,9 +94,9 @@ console.log((new Date()).getTime() - test);
 | 35
 | 49
 | 49
-|
-| 0%
-| +40.0%
+| 81
+| +65.3%
+| +131.4%
 |-
 | Charts
 | 807 (141, 89, 163, 414)
@@ -209,14 +209,6 @@ console.log((new Date()).getTime() - test);
 |
 | -2.4%
 | -2.4%
-|-
-| Progress (IE9)
-| 2 (1, 1, 0)
-| 2 (1, 1, 0)
-| 2 (1, 1, 0)
-|
-| 0%
-| 0%
 |-
 | Session timeout
 | 4
