@@ -134,7 +134,7 @@ console.log((new Date()).getTime() - test);
 | 143 (85, 58)
 | 137 (68, 69)
 | 135 (66, 69)
-|
+| ?
 | -1.5%
 | -5.6%
 |-
@@ -206,9 +206,9 @@ console.log((new Date()).getTime() - test);
 | 124
 | 124
 | 121
-|
-| -2.4%
-| -2.4%
+| 120
+| -0.8%
+| -3.2%
 |-
 | Session timeout
 | 4
