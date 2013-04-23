@@ -71,7 +71,7 @@ console.log((new Date()).getTime() - test);
 ==Optimization status of WET components==
 {|
 ! rowspan="3" | Component
-! colspan="5" | Average execution time (ms)
+! colspan="6" | Average execution time (ms)
 |-
 ! rowspan="2" | September 26, 2012
 ! rowspan="2" | October 23, 2012
