@@ -82,20 +82,12 @@ console.log((new Date()).getTime() - test);
 ! Since last month
 ! Since Sept 26, 2012
 |-
-| Accessible footnotes
-| 5
-| 4
-| 3.5
-|
-| -12.5%
-| -30.0%
-|-
 | Archived
 | 2.5
 | 2
 | 1
-|
-| -50.0%
+| 1
+| 0%
 | -60.0%
 |-
 | Calendar (dependency)
@@ -157,9 +149,18 @@ console.log((new Date()).getTime() - test);
 | Feedback form
 | 18
 | 5
-| 0
-| -100%
-| -100%
+| 5
+| 3.5
+| -80.6%
+| -30%
+|-
+| Footnotes
+| 5
+| 4
+| 3.5
+|
+| -12.5%
+| -30.0%
 |-
 | Form validation
 | 7
