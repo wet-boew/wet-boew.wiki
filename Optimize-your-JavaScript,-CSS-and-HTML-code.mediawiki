@@ -214,9 +214,9 @@ console.log((new Date()).getTime() - test);
 | 4
 | 4
 | 4
-|
-| 0%
-| 0%
+| 0
+| -100.0%
+| -100.0%
 |-
 | Share widget
 | 29
