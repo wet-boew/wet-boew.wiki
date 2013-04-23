@@ -112,7 +112,7 @@ console.log((new Date()).getTime() - test);
 | 1506 (201, 169, 147, 154, 179, 176, 480)
 | 279 (83, 39, 33, 31, 28, 29, 36)
 | -81.5% (switched to flot.js)
-| -83.4%
+| -83.4% (switched to flot.js)
 |-
 | Core framework (incl. dependencies)
 | 184
@@ -127,7 +127,7 @@ console.log((new Date()).getTime() - test);
 | 1179
 | 1086
 | 634
-| -41.6% (now preloads menu contents)
+| -41.6%
 | +10.3% (now preloads menu contents)
 |-
 | Datepicker
@@ -166,17 +166,17 @@ console.log((new Date()).getTime() - test);
 | 7
 | 9.5
 | 9
-|
-| -5.3%
-| +28.6%
+| 10
+| +11.1% (added two examples)
+| +42.9% (added two examples)
 |-
 | Lightbox
 | 23 (18, 3, 2)
 | 23 (17, 3, 3)
 | 22 (15, 3, 2, 2)
-|
-| -4.3% (extra example)
-| -4.3% (extra example)
+| 17 (6, 5, 3, 3)
+| -22.7%
+| -26.1% (extra example)
 |-
 | Menu bar
 | 62.5
@@ -255,7 +255,7 @@ console.log((new Date()).getTime() - test);
 | 45 (6, 6, 5, 6, 4, 4, 5, 3, 6)
 | 46.5 (6, 6, 5, 6, 4.5, 4, 6, 3, 6)
 | 49 (8, 5, 6, 6, 7, 4, 4, 4, 5)
-| +5.4% (new example added)
+| +5.4%
 | +2.1% (new example added)
 |-
 | Text highlighting
@@ -279,7 +279,7 @@ console.log((new Date()).getTime() - test);
 | 35 (10, 5, 5, 4, 1, 2, 2, 1, 5)
 | 12 (2, 2, 2, 1, 5)
 | 7.5 (6, 0, 1, 0, 0.5)
-| -37.5% (1 less example)
+| -37.5%
 | -86.6% (1 less example)
 |}
 
