@@ -246,17 +246,17 @@ console.log((new Date()).getTime() - test);
 | 219 (26, 20, 36, 34, 30, 25, 15, 33)
 | 244 (24, 19, 36, 34, 29, 23, 33, 16, 30)
 | 231 (21, 17, 34, 26.5, 24.5, 23, 40, 23, 22)
-|
-| -5.3% (new example added)
-| +5.5% (new example added)
+| 322 (45, 37, 58, 34, 29, 31, 44, 17, 27)
+| +39.4%
+| +47.0%
 |-
 | Tabs (mobile)
 | 48 (10, 7, 6, 6, 5, 5, 3, 6)
 | 45 (6, 6, 5, 6, 4, 4, 5, 3, 6)
 | 46.5 (6, 6, 5, 6, 4.5, 4, 6, 3, 6)
-|
-| +3.3% (new example added)
-| -3.1% (new example added)
+| 49 (8, 5, 6, 6, 7, 4, 4, 4, 5)
+| +5.4% (new example added)
+| +2.1% (new example added)
 |-
 | Text highlighting
 | 4
@@ -278,9 +278,9 @@ console.log((new Date()).getTime() - test);
 | 56 (19, 10, 9, 8, 2, 2, 1, 1, 4)
 | 35 (10, 5, 5, 4, 1, 2, 2, 1, 5)
 | 12 (2, 2, 2, 1, 5)
-|
-| -65.7% (1 less example)
-| -78.6% (1 less example)
+| 7.5 (6, 0, 1, 0, 0.5)
+| -37.5% (1 less example)
+| -86.6% (1 less example)
 |}
 
 Component execution times averaged over two runs (in brackets mean multiple calls in the same run)
