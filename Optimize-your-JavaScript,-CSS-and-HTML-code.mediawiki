@@ -77,6 +77,7 @@ console.log((new Date()).getTime() - test);
 ! rowspan="2" | September 26, 2012
 ! rowspan="2" | October 23, 2012
 ! rowspan="2" | November 28, 2012
+! rowspan="2" | April 22, 2013
 ! colspan="2" | % Change
 |-
 ! Since last month
@@ -87,6 +88,7 @@ console.log((new Date()).getTime() - test);
 | 5
 | 4
 | 3.5
+|
 | -12.5%
 | -30.0%
 |-
@@ -95,6 +97,7 @@ console.log((new Date()).getTime() - test);
 | 2.5
 | 2
 | 1
+|
 | -50.0%
 | -60.0%
 |-
@@ -103,6 +106,7 @@ console.log((new Date()).getTime() - test);
 | 35
 | 49
 | 49
+|
 | 0%
 | +40.0%
 |-
@@ -111,6 +115,7 @@ console.log((new Date()).getTime() - test);
 | 807 (141, 89, 163, 414)
 | 949 (161, 121, 172, 495)
 | 696.5 (123.5, 83, 143, 347)
+|
 | -26.6%
 | +431.7%
 |-
@@ -119,6 +124,7 @@ console.log((new Date()).getTime() - test);
 | 1682 (229, 182, 155, 157, 176, 188, 595)
 | 1967 (261, 202, 194, 182, 207, 215, 706)
 | 1506 (201, 169, 147, 154, 179, 176, 480)
+|
 | -23.4%
 | +607.0%
 |-
@@ -127,22 +133,25 @@ console.log((new Date()).getTime() - test);
 | 184
 | 131
 | 132
-| +0.8%
-| -35.8%
+| 435
+| +229.5% (now loads jQuery Mobile)
+| +111.7% (now loads jQuery Mobile)
 |-
 | Core framework (mobile, incl. dependencies)
 | 611.5
 | 575
 | 1179
 | 1086
-| -7.9% (now preloads menu contents)
-| +77.6% (now preloads menu contents)
+| 634
+| -41.6% (now preloads menu contents)
+| +3.7% (now preloads menu contents)
 |-
 | Datepicker
 | 151 (89, 62)
 | 143 (85, 58)
 | 137 (68, 69)
 | 135 (66, 69)
+|
 | -1.5%
 | -10.6%
 |-
@@ -151,6 +160,7 @@ console.log((new Date()).getTime() - test);
 | 237 (81, 74.5, 81.5)
 | 242 (78, 78, 86)
 | 232.5 (76, 75, 81.5)
+|
 | -3.9%
 | -6.6%
 |-
@@ -160,6 +170,7 @@ console.log((new Date()).getTime() - test);
 | 5
 | 5
 | 0
+|
 | -72.2%
 |-
 | Form validation
@@ -167,6 +178,7 @@ console.log((new Date()).getTime() - test);
 | 7
 | 9.5
 | 9
+|
 | -5.3%
 | -5.3%
 |-
@@ -175,6 +187,7 @@ console.log((new Date()).getTime() - test);
 | 23 (18, 3, 2)
 | 23 (17, 3, 3)
 | 22 (15, 3, 2, 2)
+|
 | -4.3% (extra example)
 | -4.3% (extra example)
 |-
@@ -183,6 +196,7 @@ console.log((new Date()).getTime() - test);
 | 62.5
 | 54
 | 50.5
+|
 | -6.5%
 | 0%
 |-
@@ -191,6 +205,7 @@ console.log((new Date()).getTime() - test);
 | 81 (34, 18, 29)
 | 89 (35, 23, 31)
 | 84.5 (28, 17.5, 39)
+|
 | -5.1%
 | -1.2%
 |-
@@ -199,6 +214,7 @@ console.log((new Date()).getTime() - test);
 | 124
 | 124
 | 121
+|
 | -2.4%
 | +393.9%
 |-
@@ -207,6 +223,7 @@ console.log((new Date()).getTime() - test);
 | 2 (1, 1, 0)
 | 2 (1, 1, 0)
 | 2 (1, 1, 0)
+|
 | 0%
 | 0%
 |-
@@ -215,6 +232,7 @@ console.log((new Date()).getTime() - test);
 | 4
 | 4
 | 4
+|
 | 0%
 | 0%
 |-
@@ -223,6 +241,7 @@ console.log((new Date()).getTime() - test);
 | 29
 | 27
 | 27
+|
 | 0%
 | -41.9%
 |-
@@ -231,6 +250,7 @@ console.log((new Date()).getTime() - test);
 | 19.5
 | 9
 | 9
+|
 | 0%
 | -41.9%
 |-
@@ -239,6 +259,7 @@ console.log((new Date()).getTime() - test);
 | 21
 | 21
 | 10.5
+|
 | -50%
 | 0%
 |-
@@ -247,6 +268,7 @@ console.log((new Date()).getTime() - test);
 | 219 (26, 20, 36, 34, 30, 25, 15, 33)
 | 244 (24, 19, 36, 34, 29, 23, 33, 16, 30)
 | 231 (21, 17, 34, 26.5, 24.5, 23, 40, 23, 22)
+|
 | -5.3% (new example added)
 | +5.5% (new example added)
 |-
@@ -255,6 +277,7 @@ console.log((new Date()).getTime() - test);
 | 48 (10, 7, 6, 6, 5, 5, 3, 6)
 | 45 (6, 6, 5, 6, 4, 4, 5, 3, 6)
 | 46.5 (6, 6, 5, 6, 4.5, 4, 6, 3, 6)
+|
 | +3.3% (new example added)
 | -86.2% (new example added)
 |-
@@ -263,6 +286,7 @@ console.log((new Date()).getTime() - test);
 | 4
 | 4
 | 3.5
+|
 | -12.5%
 | -12.5%
 |-
@@ -271,6 +295,7 @@ console.log((new Date()).getTime() - test);
 | 13 (5, 4, 4)
 | 13 (5, 4, 4)
 | 13 (5, 4, 4)
+|
 | 0%
 | 0%
 |-
@@ -279,12 +304,13 @@ console.log((new Date()).getTime() - test);
 | 56 (19, 10, 9, 8, 2, 2, 1, 1, 4)
 | 35 (10, 5, 5, 4, 1, 2, 2, 1, 5)
 | 12 (2, 2, 2, 1, 5)
+|
 | -65.7% (1 less example)
 | -76.5% (1 less example)
 |}
 
 Component execution times averaged over two runs (in brackets mean multiple calls in the same run)
-* '''Note 1:''' All run locally using Firefox 16
+* '''Note 1:''' All run locally using the latest version of Firefox
 * '''Note 2:''' Excludes loading of dependencies (or any theme-based preparatory work)
 * '''Note 3:''' Used following code to determine timing:
 <pre>
