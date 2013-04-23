@@ -270,9 +270,9 @@ console.log((new Date()).getTime() - test);
 | 4
 | 4
 | 3.5
-|
-| -12.5%
-| -12.5%
+| 11
+| +214.3%
+| +175.0%
 |-
 | Web feeds widget
 | 13 (5, 4, 4)
