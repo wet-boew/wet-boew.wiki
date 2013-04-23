@@ -170,6 +170,14 @@ console.log((new Date()).getTime() - test);
 | +11.1% (added two examples)
 | +42.9% (added two examples)
 |-
+| Geomap
+| n/a
+| n/a
+| n/a
+| 800
+| n/a
+| n/a
+|-
 | Lightbox
 | 23 (18, 3, 2)
 | 23 (17, 3, 3)
@@ -241,6 +249,14 @@ console.log((new Date()).getTime() - test);
 |
 | -50%
 | -50%
+|-
+| Table enhancement
+| n/a
+| n/a
+| n/a
+| 474 (70, 55, 41, 52, 49, 51, 54, 49, 53)
+| n/a
+| n/a
 |-
 | Tabs
 | 219 (26, 20, 36, 34, 30, 25, 15, 33)
