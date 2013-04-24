@@ -39,5 +39,7 @@ Should be submitted to the v3.0 branch.
 ** Indent with tabs using the [http://en.wikipedia.org/wiki/Indent_style#K.26R_style K&R indenting style]
 ** Use single quotes for strings in JavaScript (so unescaped double quotes can be used for attributes in HTML output)
 * Supported browsers (should be tested against): 
-** [http://yuilibrary.com/yui/docs/tutorials/gbs/ Browser test baseline - YUI Graded Browser Support] (excluding IE6)
+** The current and previous major version of each browser that accounts for at least 5 per cent of visits to the website;
+** Any major version of a browser that, on its own, accounts for at least 5 per cent of visits to the website; and
+** The current and previous versions of the default browsers of each mobile operating systems that accounts for at least 5 per cent of the global or Canadian mobile operating system market share.
 * PR testing is done by [[Travis-CI | https://travis-ci.org/wet-boew/wet-boew]], but the same set of tests can be run using "ant test" locally before you submit
