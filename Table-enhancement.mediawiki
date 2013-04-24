@@ -52,4 +52,4 @@ It uses the data-wet-boew attribute to feed custom options to the dataTables plu
 * list of other pages inside wiki that are related to this article
 
 ==References==
-* list of external links relevant to this article
+* [https://github.com/wet-boew/wet-boew-attachments/raw/master/wet-boew/src/js/images/tables/sorting-paging-icons.psd Sorting/paging icon PSD]: Photoshop image source for the sorting and paging icons.  This can be used to create the icons in different colours.
