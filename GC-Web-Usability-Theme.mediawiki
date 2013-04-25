@@ -59,6 +59,13 @@ Content should focus on users' top tasks. Users tend to navigate through the con
 # Correct the '''Transparency/Transparence''' link
 # Correct the site footer links
 # Correct the '''Date modified/Date de modification''' or [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-fegc/application-eng.html change to '''Version''' (where permitted by the ''Standard on Web Usability'')]
+# '''Optional:''' [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-fegc/cont-fixedmobileheader-eng.html Fix the mobile view header navigation bar to the top of the viewport] by adding the following to settings.js:
+```js
+// Mobile view
+var wet_boew_mobile_view = {
+	header_fixed : true
+};
+```
 
 === Welcome page-specific instructions (sp-pe&#42;.html) ===
 # Correct the English and French language links
