@@ -148,17 +148,13 @@ It possible to overwrite all the default setting above by using the WET setting 
 * Key cell and description cell for a row is not supported.
 
 ==Future==
-* Use [https://github.com/duboisp/flot Flot project]
+* Add the possibility to overwrite the data cell parsing
 * Use the full potential of the complex table technique
 
-===Experimental Working Example===
-* [http://wet-boew.github.io/flot/examples/datatable/categories-named-series.html Categories with named series]
-* [http://wet-boew.github.io/flot/examples/datatable/basic-usage.html Basic]
-* [http://wet-boew.github.io/flot/examples/datatable/categories.html Categories]
-* [http://wet-boew.github.io/flot/examples/datatable/annotating.html Annotating]
 
 ==Version History==
-* ''2012-09-17'' '''WET 3.0''': Current version
+* ''2013-04-11'' '''WET 3.1''': Flot used for drawing chart, Changed and more flexibility for chart labelling strategy, More customization available for a pie chart (ex. Donnut chart)
+* ''2012-09-17'' '''WET 3.0''': 
 * ''2012-03-14'' '''2.01''': Percentage calculation for the pie chart was fixed because sometime it does not equal to 100%
 * ''2012-02-06'' '''2.0''': Complete re-write and support for complex tables and complex graphic
 * ''2011-08-08'' '''1.01''': Updated to latest versions of the HTML5 core markup structure, the CLF 2.0 theme, and the base theme
