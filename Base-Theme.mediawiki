@@ -57,7 +57,7 @@ Content should focus on users' top tasks. Users tend to navigate through the con
 # Correct the breadcrumb links or [http://wet-boew.github.io/wet-boew/demos/theme-base/cont-nositemenubc-eng.html remove the breadcrumb trail]
 # Correct the site footer links
 # Correct the '''Date modified/Date de modification''' or remove the '''Date modified/Date de modification'''
-# '''Optional:''' Fix the mobile view header navigation bar to the top of the viewport by adding the following to settings.js:
+# '''Optional:''' [http://wet-boew.github.io/wet-boew/demos/theme-base/cont-fixedmobileheader-eng.html Fix the mobile view header navigation bar to the top of the viewport] by adding the following to settings.js:
 ```js
 // Mobile view
 var wet_boew_mobile_view = {
