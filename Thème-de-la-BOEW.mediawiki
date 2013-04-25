@@ -56,6 +56,13 @@ Le contenu devrait se fixer sur les premières tâches des utilisateurs. Les uti
 # Corriger le fil d'Ariane ou [http://wet-boew.github.io/wet-boew/demos/theme-wet-boew/cont-nositemenubc-fra.html éliminer le fil d'Ariane]
 # Corriger les liens dans le pied de page du site
 # Corriger le valeur pour '''Date modified/Date de modification''' ou éliminer '''Date modified/Date de modification'''
+# '''Facultatif :''' [http://wet-boew.github.io/wet-boew/demos/theme-wet-boew/cont-fixedmobileheader-fra.html Fixer la barre de navigation d'en-tête mobile au sommet de la fenêtre d'affichage en ajoutant le suivant à settings.js&#160;:
+```js
+// Mobile view
+var wet_boew_mobile_view = {
+	header_fixed : true
+};
+```
 
 ==Exemples==
 * [http://wet-boew.github.io/wet-boew/demos/theme-wet-boew/index-fra.html Tous les exemples pratiques]
