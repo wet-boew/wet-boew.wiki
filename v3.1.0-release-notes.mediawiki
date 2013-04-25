@@ -164,7 +164,6 @@ v3.1
 * [https://github.com/wet-boew/wet-boew/commit/29a5fed] Paul Jackson, 2012-10-04 01:38:05 -0400, Reinstated fallback for Base theme search because pre-BB OS7 still has issues with the popup.
 * [https://github.com/wet-boew/wet-boew/commit/2111642] Paul Jackson, 2012-10-04 02:07:25 -0400, Tweaked fallback approach mobile view menu. Made pre-load/post-load mobile fonts consistent.
 * [https://github.com/wet-boew/wet-boew/commit/c6659c1] Paul Jackson, 2012-10-04 02:23:59 -0400, Fixed bugs in the Base theme mobile menu fallback mechanism.
-* [https://github.com/wet-boew/wet-boew/commit/a72ed2e] Paul Jackson, 2012-10-04 15:49:22 -0400, Fixing merge conflict
 * [https://github.com/wet-boew/wet-boew/commit/a91f4f2] Paul Jackson, 2012-10-05 15:50:00 -0400, Added Spanish working examples to the Base theme.
 * [https://github.com/wet-boew/wet-boew/commit/f1eec1d] Laurent Goderre, 2012-10-05 16:48:09 -0400, Fixed the page lang7uage for the spanish examples
 * [https://github.com/wet-boew/wet-boew/commit/6a45986] Laurent Goderre, 2012-10-05 16:54:48 -0400, Added TOC to the base theme index pages
@@ -237,7 +236,6 @@ v3.1
 * [https://github.com/wet-boew/wet-boew/commit/6804832] Paul Jackson, 2012-10-27 01:14:01 -0400, Fixed hover/focus colour and background colour of nav-current in Base theme menu bar.
 * [https://github.com/wet-boew/wet-boew/commit/aee0236] Paul Jackson, 2012-10-27 20:38:18 -0400, Standardized Base theme default link colours between desktop and mobile views.
 * [https://github.com/wet-boew/wet-boew/commit/8414d68] Nick Schonning, 2012-10-31 15:22:45 -0400, Change Base theme to underscore dependencies
-* [https://github.com/wet-boew/wet-boew/commit/4d7b1b7] Paul Jackson, 2012-11-01 10:33:28 -0400, Resolved merge conflicts.
 * [https://github.com/wet-boew/wet-boew/commit/3188cf1] Nick Schonning, 2012-11-02 17:03:29 -0400, Apply #649 changes to base theme
 * [https://github.com/wet-boew/wet-boew/commit/f88997f] Nick Schonning, 2012-11-04 16:37:57 -0500, Replace sessionstorage polyfill with unminified
 * [https://github.com/wet-boew/wet-boew/commit/97d994a] Nick Schonning, 2012-11-06 10:43:20 -0500, Add meter to includes for pe-ap css file
@@ -346,7 +344,6 @@ v3.1
 * [https://github.com/wet-boew/wet-boew/commit/ed23374] Joost van Ulden, 2013-01-10 16:30:46 -0800, Added support for bbox features
 * [https://github.com/wet-boew/wet-boew/commit/4a1be0a] Paul Jackson, 2013-01-11 01:28:54 -0500, Added documentation and Questions or Comments buttons to v3.1 code.
 * [https://github.com/wet-boew/wet-boew/commit/911bdcf] Paul Jackson, 2013-01-13 22:00:19 -0500, Extended i18n base template with v3.1 strings.
-* [https://github.com/wet-boew/wet-boew/commit/f13cd2b] Paul Jackson, 2013-01-13 23:46:01 -0500, Resolved merge conflicts.
 * [https://github.com/wet-boew/wet-boew/commit/a733c3f] Paul Jackson, 2013-01-13 23:52:44 -0500, Added space to i18n.csv for Chinese colon to prevent inheriting English strings in the future.
 * [https://github.com/wet-boew/wet-boew/commit/45b1618] Paul Jackson, 2013-01-15 22:44:30 -0500, Upgraded v3.1 to jQuery v1.9 + jQuery Migrate. Also implemented jquery-ie.min.js and jquery.min.js to support a future split between IE7/8 and modern browser where IE7/8 would remain on jQuery v1.9 and modern browser would proceed to jQuery v2.0+. jQuery Migrate is only intended as a temporary measure to assist with the move to jQuery v1.9 and jQuery v2.0.
 * [https://github.com/wet-boew/wet-boew/commit/5197e62] Paul Jackson, 2013-01-16 00:14:20 -0500, Rolled back jquery-ie.min.js to jQuery v1.8.3 because of IE7 incompatibility with [class=, [class*= and [class=^. Found three instances in WET where these are used (PE object, Event Calendar and Menu bar). Can roll forward again when this issue is fixed in jQuery 1.9. Also made minor tweaks to Tabbed Interface.
@@ -407,7 +404,6 @@ v3.1
 * [https://github.com/wet-boew/wet-boew/commit/053b4fa] Gabriel Vautour, 2013-01-23 11:45:06 -0500, Fixed RTL details mis-alignment
 * [https://github.com/wet-boew/wet-boew/commit/267f20d] Laurent Goderre, 2013-01-23 16:51:24 -0500, Created a new prefix for the wet theme
 * [https://github.com/wet-boew/wet-boew/commit/4d7f393] Paul Jackson, 2013-01-24 00:51:06 -0500, Resolved JSHint issue with Lightbox.
-* [https://github.com/wet-boew/wet-boew/commit/52404f7] Paul Jackson, 2013-01-24 01:03:39 -0500, Removed merge conflicts.
 * [https://github.com/wet-boew/wet-boew/commit/c59be25] Gabriel Vautour, 2013-01-24 08:38:47 -0500, RTL CSS Grid System Messages Icons
 * [https://github.com/wet-boew/wet-boew/commit/b703a95] Gabriel Vautour, 2013-01-24 08:40:05 -0500, Fixed GCWU menu left arrow padding
 * [https://github.com/wet-boew/wet-boew/commit/0bf63e0] Johann Levesque, 2013-01-24 08:57:34 -0500, Tables link to map
