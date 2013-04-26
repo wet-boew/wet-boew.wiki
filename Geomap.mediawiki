@@ -417,16 +417,12 @@ style: {
 </pre>
 
 === Advanced Configuration ===
-Geomap provides developers with a hook to access the OpenLayers Map object. This can be useful if you have specific functionality that Geomap does not support out of the box.
+Geomap provides developers with a hook to access the OpenLayers Map object. This can be useful if you have specific functionality that Geomap does not support out of the box. Geomap fires an event when it has loaded called 'geomap-ready' that you can attach a listener to as follows:
 
 <pre>
-  <script>
-    
-    pe.document.on('geomap-ready', function() {
-        // do something
-    });
-  
-  </script>
+pe.document.on('geomap-ready', function() {
+  // do something
+});
 </pre>
 
 For example if you want Geomap to zoom to the extent of a specified layer once the document is loaded simply add the following to your markup:
