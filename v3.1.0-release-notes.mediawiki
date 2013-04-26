@@ -81,7 +81,29 @@ v3.1
 |}
 
 * Slideout tab now uses text instead of images. See the [https://github.com/wet-boew/wet-boew/wiki/Slide-out-Tab#wiki-Migration_from_30_to_31 Slideout migration instructions]
-* FIP is now SVG-based and image fallback is changed from GIF to PNG
+* Federal Identity Program elements are now SVG-based with an image fallback. The fallback is changed from GIF to PNG
+
+v3.0
+```html
+<div id="gcwu-sig">
+  <div id="gcwu-sig-in">
+    <div id="gcwu-sig-eng" title="Government of Canada">
+      <img src="../../dist/theme-gcwu-fegc/images/sig-eng.gif" width="214" height="20" alt="Government of Canada" />
+    </div>
+  </div>
+</div>
+```
+v3.1
+```html
+<div id="gcwu-sig">
+  <div id="gcwu-sig-in">
+    <object data="../../dist/theme-gcwu-fegc/images/sig-eng.svg" role="img" tabindex="-1" aria-label="Government of Canada" type="image/svg+xml">
+      <img src="../../dist/theme-gcwu-fegc/images/sig-eng.png" alt="Government of Canada" />
+    </object>
+  </div>
+</div>
+```
+
 v3.0
 ```html
 <div id="gcwu-wmms">
@@ -102,7 +124,6 @@ v3.1
   </div>
 </div>
 ```
-
 ===Improved Performance===
 * jQuery Mobile integrated with desktop view
 * Upgraded to newer versions of JQuery Mobile, jQuery, and others
