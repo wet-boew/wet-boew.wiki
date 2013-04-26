@@ -18,9 +18,10 @@ __TOC__
 * [http://wet-boew.github.io/wet-boew/index-fra.html#avantages Avantages]
 * [http://wet-boew.github.io/wet-boew/demos/index-fra.html Exemples pratiques]
 * [[Accueil#Documentation|Documentation]]
-* [[Développer-pour-la-boew#wiki-Lignes_directrices_pour_les_contributeurs|Lignes directrices pour les contributeurs]]
 * [[Téléchargements]]
+* [https://github.com/wet-boew/wet-boew/ Projet principal]
 * [http://wet-boew.github.io/wet-boew/Licence-fra.txt Conditions régissant l'utilisation]
+* [[Développer-pour-la-boew#wiki-Lignes_directrices_pour_les_contributeurs|Lignes directrices pour les contributeurs]]
 * [http://wet-boew.github.io/wet-boew/demos/index-eng.html#historique-des-versions Historique des versions]
 * [[Feuille de route]]
 
