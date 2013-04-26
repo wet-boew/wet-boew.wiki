@@ -1,0 +1,69 @@
+<p align="right">''[[Meeting minutes (template) | English]]''</p>
+
+== Instructions ==
+# Copier-coller le modèle dans une nouvelle page du Wiki.
+# Déplacer le titre du corps au titre de la page du Wiki.
+# Remplacer le texte en italiques.
+# Créer la page équivalente en anglais.
+# Mettre à jour le lien vers la page équivalente en anglais.
+
+== Modèle ==
+<p align="right">''[[Web Experience Toolkit project leads meeting (Date of the meeting) | English]]''</p>
+
+'''Titre :''' Réunion des responsables de projet de la Boîte à outils de l'expérience Web (''Date de la réunion'')
+
+'''Présences :'''
+* ''Nom d'utilisateur GitHub 1''
+* ''Nom d'utilisateur GitHub 2''
+* …
+* ''Nom d'utilisateur GitHub N''
+
+'''Point 1 :''' ''Titre du point''
+
+''Description du point''
+
+'''''Décisions :'''''
+* ''Décisions 1''
+* ''Décisions 2''
+* …
+* ''Décisions N''
+
+'''''Mesures à prendre :'''''
+* ''Mesures à prendre 1 (Assigné à)''
+* ''Mesures à prendre 2 (Assigné à)''
+* …
+* ''Mesures à prendre N (Assigné à)''
+
+'''Point 2 :''' ''Titre du point''
+
+''Description du point''
+
+'''''Décisions :'''''
+* ''Décisions 1''
+* ''Décisions 2''
+* …
+* ''Décisions N''
+
+'''''Mesures à prendre :'''''
+* ''Mesures à prendre 1 (Assigné à)''
+* ''Mesures à prendre 2 (Assigné à)''
+* …
+* ''Mesures à prendre N (Assigné à)''
+
+…
+
+'''Point N :''' ''Titre du point''
+
+''Description du point''
+
+'''''Décisions :'''''
+* ''Décisions 1''
+* ''Décisions 2''
+* …
+* ''Décisions N''
+
+'''''Mesures à prendre :'''''
+* ''Mesures à prendre 1 (Assigné à)''
+* ''Mesures à prendre 2 (Assigné à)''
+* …
+* ''Mesures à prendre N (Assigné à)''
