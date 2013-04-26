@@ -164,7 +164,7 @@ The object of this Codefest remains the same:
 !Task Leader
 !Number of volunteers
 |-
-| Setup
+| Setup (test wifi/setup tables/projectors/twitter feed, etc.)
 | 
 | 
 |-
@@ -172,11 +172,11 @@ The object of this Codefest remains the same:
 | 
 | 
 |-
-| 
+| Photography/Videography
 | 
 | 
 |-
-| 
+| Tweeters ?
 | 
 | 
 |- 
