@@ -421,7 +421,7 @@ Geomap provides developers with a hook to access the OpenLayers Map object. This
 
 <pre>
 pe.document.on('geomap-ready', function() {
-  // do something
+    // do something
 });
 </pre>
 
@@ -435,11 +435,11 @@ For example if you want Geomap to zoom to the extent of a specified layer once t
 
 <pre>
 <script>
-  pe.document.on('geomap-ready', function() {
-    var myMap = pe.fn.geomap.getMap();
-    var myExtent = myMap.getLayer('table#bbox').getExtent(); 
-    myMap.zoomToExtent(myExtent, true);    
-  });
+    pe.document.on('geomap-ready', function() {
+        var myMap = pe.fn.geomap.getMap();
+        var myExtent = myMap.getLayer('table#bbox').getExtent(); 
+        myMap.zoomToExtent(myExtent, true);    
+    });
 </script>
 </pre>
 
