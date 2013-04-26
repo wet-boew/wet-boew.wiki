@@ -155,7 +155,41 @@ The object of this Codefest remains the same:
 ::* City of Ottawa
 ::* NeoInsight
 ::* Last year we partnered with Eliquo
-::* '''Feel free to your group to the list'''
+::* '''Feel free to add your group to the list'''
+
+=Tasks - Codefest Day =
+
+{|
+!Task
+!Task Leader
+!Number of volunteers
+|-
+| Setup
+| 
+| 
+|-
+| Registration
+| 
+| 
+|-
+| 
+| 
+| 
+|-
+| 
+| 
+| 
+|- 
+| 
+| 
+| 
+|-
+| Takedown / Cleanup
+| 
+| 
+|}
+
+
 
 ==Structure of day==
 :* 4 keynote speakers; 2 per day 
