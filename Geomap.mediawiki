@@ -428,19 +428,19 @@ pe.document.on('geomap-ready', function() {
 Once Geomap has loaded, the OpenLayers Map object can be requested as follows:
 
 <pre>
-  var myMap = pe.fn.geomap.getMap();
+var myMap = pe.fn.geomap.getMap();
 </pre>
 
 For example if you want Geomap to zoom to the extent of a specified layer once the document is loaded simply add the following to your markup:
 
 <pre>
-  <script>
-    pe.document.on('geomap-ready', function() {
-        var myMap = pe.fn.geomap.getMap();
-        var myExtent = myMap.getLayer('table#bbox').getExtent(); 
-        myMap.zoomToExtent(myExtent, true);    
-    });
-  </script>
+<script>
+  pe.document.on('geomap-ready', function() {
+    var myMap = pe.fn.geomap.getMap();
+    var myExtent = myMap.getLayer('table#bbox').getExtent(); 
+    myMap.zoomToExtent(myExtent, true);    
+  });
+</script>
 </pre>
 
 == Working examples ==
