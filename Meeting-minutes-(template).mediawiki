@@ -1,0 +1,69 @@
+<p align="right">''[[Compte rendu de réunion (modèle) | français]]''</p>
+
+== Instructions ==
+# Copy and paste the template into a new Wiki page.
+# Move the title from the body to the title of the Wiki page.
+# Replace the text in italics.
+# Create the matching page in French.
+# Update the link to the matching French page.
+
+== Template ==
+<p align="right">''[[Réunion des responsables de projet de la Boîte à outils de l'expérience Web (Date de la réunion) | français]]''</p>
+
+'''Title:''' Web Experience Toolkit project leads meeting (''Date of the meeting'')
+
+'''Presences:'''
+* ''GitHub handle 1''
+* ''GitHub handle 2''
+* …
+* ''GitHub handle N''
+
+'''Item 1:''' ''Item title''
+
+''Item description''
+
+'''''Decisions:'''''
+* ''Decision 1''
+* ''Decision 2''
+* …
+* ''Decision N''
+
+'''''Action items:'''''
+* ''Action item 1 (Assigned to)''
+* ''Action item 2 (Assigned to)''
+* …
+* ''Action item N (Assigned to)''
+
+'''Item 2:''' ''Item title''
+
+''Item description''
+
+'''''Decisions:'''''
+* ''Decision 1''
+* ''Decision 2''
+* …
+* ''Decision N''
+
+'''''Action items:'''''
+* ''Action item 1 (Assigned to)''
+* ''Action item 2 (Assigned to)''
+* …
+* ''Action item N (Assigned to)''
+
+…
+
+'''Item N:''' ''Item title''
+
+''Item description''
+
+'''''Decisions:'''''
+* ''Decision 1''
+* ''Decision 2''
+* …
+* ''Decision N''
+
+'''''Action items:'''''
+* ''Action item 1 (Assigned to)''
+* ''Action item 2 (Assigned to)''
+* …
+* ''Action item N (Assigned to)''
