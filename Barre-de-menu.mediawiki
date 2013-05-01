@@ -17,7 +17,7 @@ Ce composant fournit une barre de menu avec des sous-menus facultatifs en forme 
 
 ==Mise en oeuvre==
 # Créez un élément '''div''' avec la classe '''wet-boew-menubar'''
-# '''Facultatif :''' Si vous voulez des mégamenus, ajoutez la classe '''mb-mega''' à l'élément '''div''' que vous avez créé auparavant.
+# '''Facultatif :''' Si vous voulez des mégamenus, ajoutez la classe '''mb-mega''' à l'élément '''div''' que vous avez créé auparavant. Nota&#160;: Les mégamenus peuvent soutenir un maximum de trois niveaux (p.ex., en-tête, liste et liste imbriquée).
 # '''Facultatif :''' Si un lien à la page principale est exigé, ajouter le suivant à la fin du mégamenu&#160;: 
 
 <pre>
