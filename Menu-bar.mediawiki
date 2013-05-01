@@ -29,7 +29,7 @@ Primary site navigation implemented as links in a horizontal menu bar. The menu 
 
 ==Implementation==
 # Create a '''div''' element with the '''wet-boew-menubar''' class
-# '''Optional:''' If creating mega menus add the '''mb-mega''' class to the div created earlier.
+# '''Optional:''' If creating mega menus add the '''mb-mega''' class to the div created earlier. Note that mega menus can support a maximum of three levels (e.g., heading, list, nested list).
 # '''Optional:''' If a link to the top level page is required, then add the following to the end of the mega menu:
 <pre>
 <div class="mb-main-link"><a href="#">Section 3 - Main page</a></div>
