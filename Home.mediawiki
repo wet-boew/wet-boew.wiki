@@ -45,11 +45,11 @@ If you wish to [[Creating Documentation | create or edit the existing documentat
 
 ==Upcoming Events==
 Upcoming events related to WET are listed here with links to more information where available.
-* Exploring Canada's Web Experience Toolkit - webinar with Paul Jackson, Web Standards Office: http://www.howto.gov/training/classes/canada-web-experience-toolkit/ (April 17, 2013) - FREE
 * Planning [[WET codefest 2.0 Summer 2013]] has begun stay tuned for dates, registration and volunteer call
 
 ===Past Events===
 Past events related to WET are listed here with links to more information where available.
+* Exploring Canada's Web Experience Toolkit - webinar with Paul Jackson, Web Standards Office: http://www.howto.gov/training/classes/canada-web-experience-toolkit/ (April 17, 2013) - FREE
 * [http://www.meetup.com/a11yTo/events/112890022/ Toronto Accessibility & Inclusive Design User Group: About the Web Experience Toolkit (WET)]:  (April 16, 2013; [http://www.youtube.com/watch?v=JamPu5mvKp0 Video (in English Only)])
 * [http://a11ymtl.org/presentation/laurentgoderre-thomasgohard La Boîte à outils de l’expérience Web : L’approche du Gouvernement du Canada en matière d’accessibilité et de facilité d’emploi et d’interopérabilité des sites Web] (23 novembre, 2012; [https://github.com/wet-boew/wet-boew-attachments/raw/master/Presentations/a11yMTL2012-LaurentGoderre-ThomasGohard.pdf PDF slides (in French only)])
 * [[WET Community Group Strategy & Governance Meeting]] (November 14, 2012)
