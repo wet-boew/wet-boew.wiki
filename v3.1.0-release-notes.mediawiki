@@ -240,7 +240,6 @@ v3.1
 * [https://github.com/wet-boew/wet-boew/commit/76d63c0] Nick Schonning, 2012-10-18 11:40:29 -0400, Updated jRuby, Sass, chunkey_png, and Compass
 * [https://github.com/wet-boew/wet-boew/commit/bfeafd7] Paul Jackson, 2012-10-18 21:58:14 -0400, Manually merged in pull request #570.
 * [https://github.com/wet-boew/wet-boew/commit/c7aa2d1] Paul Jackson, 2012-10-18 22:01:55 -0400, Identified new Tabbed interface Coda slider (tabs-style-6) as v3.1 Alpha.
-* [https://github.com/wet-boew/wet-boew/commit/6c54d0d] Paul Jackson, 2012-10-18 22:12:57 -0400, Identified Optimal content development tools as v3.1 Alpha
 * [https://github.com/wet-boew/wet-boew/commit/0de9bee] Nick Schonning, 2012-10-19 14:35:36 -0400, Allow overriding locator ID for the Modified container
 * [https://github.com/wet-boew/wet-boew/commit/38c3353] Nick Schonning, 2012-10-19 15:03:55 -0400, Apply changes like PR 585 and 574 for Base theme
 * [https://github.com/wet-boew/wet-boew/commit/605c31e] Nick Schonning, 2012-10-19 15:19:06 -0400, Revert date removal in index-eng.html
@@ -543,7 +542,6 @@ v3.1
 * [https://github.com/wet-boew/wet-boew/commit/4e19d1a] Joost van Ulden, 2013-02-05 08:30:43 -0800, Added hooks for JSON layer, Debug mode and layer tab enhancements.
 * [https://github.com/wet-boew/wet-boew/commit/db23a6c] Paul Jackson, 2013-02-05 11:41:02 -0500, Updated oldIE to jQuery 1.9.1 now that the attribute selector bug in IE7 seems to be addressed.
 * [https://github.com/wet-boew/wet-boew/commit/b8227bd] Joost van Ulden, 2013-02-05 08:59:37 -0800, Added inline warning for missing legend container
-* [https://github.com/wet-boew/wet-boew/commit/bbe1ef2] Joost van Ulden, 2013-02-05 09:00:43 -0800, Minor markup change
 * [https://github.com/wet-boew/wet-boew/commit/7b83b52] Joost van Ulden, 2013-02-05 09:57:48 -0800, Added JSON sample overlay
 * [https://github.com/wet-boew/wet-boew/commit/c060430] Joost van Ulden, 2013-02-05 09:58:33 -0800, Removed overlays
 * [https://github.com/wet-boew/wet-boew/commit/fe65dc3] jolevesq, 2013-02-05 16:24:58 -0500, Add colour selection from HTML table and layer file. Add focus and blur on tab.
@@ -566,7 +564,6 @@ v3.1
 * [https://github.com/wet-boew/wet-boew/commit/b775bb1] Paul Jackson, 2013-02-07 13:07:24 -0500, Fixed the spacing between date modified and the date in the rtl versions of the GC Web Usability and Intranet themes.
 * [https://github.com/wet-boew/wet-boew/commit/3cdd903] Laurent Goderre, 2013-02-07 14:41:17 -0500, Added the Canada wordmark vector graphics (SVG)
 * [https://github.com/wet-boew/wet-boew/commit/10763f3] Laurent Goderre, 2013-02-07 14:41:24 -0500, Added the licenses to the Canada Wordmark SVG
-* [https://github.com/wet-boew/wet-boew/commit/3be3320] Laurent Goderre, 2013-02-07 14:41:30 -0500, Rebased to v3.0
 * [https://github.com/wet-boew/wet-boew/commit/4852a5a] Laurent Goderre, 2013-02-07 14:41:37 -0500, Fixed the encoding of the SVG images
 * [https://github.com/wet-boew/wet-boew/commit/d20cf9a] Laurent Goderre, 2013-02-07 14:41:44 -0500, Removed unused svg for fip symbols
 * [https://github.com/wet-boew/wet-boew/commit/a82b5e7] Laurent Goderre, 2013-02-07 14:41:50 -0500, Added the signature svg files
@@ -589,7 +586,6 @@ v3.1
 * [https://github.com/wet-boew/wet-boew/commit/9af74e2] Paul Jackson, 2013-02-08 02:45:41 -0500, Fixed JSHint issue with i18n base.js file.
 * [https://github.com/wet-boew/wet-boew/commit/5ceafa2] Paul Jackson, 2013-02-08 03:59:16 -0500, Fixed font and rounded corners issue with the mobile menu. Fixed numerous coding issues raised by @nschonni.
 * [https://github.com/wet-boew/wet-boew/commit/f379cd1] Paul Jackson, 2013-02-08 04:12:33 -0500, Resolved mobile to desktop transition glitch. Minor code cleanup.
-* [https://github.com/wet-boew/wet-boew/commit/705b28b] Paul Jackson, 2013-02-08 04:20:02 -0500, Committing one missing code cleanup change.
 * [https://github.com/wet-boew/wet-boew/commit/535af98] Paul Jackson, 2013-02-08 04:44:53 -0500, Smoothed out transition between mobile and desktop view.
 * [https://github.com/wet-boew/wet-boew/commit/f3d8884] Pat Heard, 2013-02-08 10:36:11 -0500, CSS only .equalize for desktop view
 * [https://github.com/wet-boew/wet-boew/commit/c981d0f] Pat Heard, 2013-02-08 12:13:25 -0500, Code review fixes
@@ -609,7 +605,6 @@ v3.1
 * [https://github.com/wet-boew/wet-boew/commit/e180d51] Laurent Goderre, 2013-02-08 16:47:35 -0500, Fixed the positioning of the mobile canada wordmark
 * [https://github.com/wet-boew/wet-boew/commit/465b577] Paul Jackson, 2013-02-09 01:58:44 -0500, More mobile view conversion work on Base and WET themes.
 * [https://github.com/wet-boew/wet-boew/commit/eefa23e] Paul Jackson, 2013-02-09 02:08:52 -0500, More mobile view conversion work on Base and WET themes.
-* [https://github.com/wet-boew/wet-boew/commit/4fb005f] Paul Jackson, 2013-02-09 23:45:46 -0500, Resolved merge conflicts with recent upstream changes.
 * [https://github.com/wet-boew/wet-boew/commit/e92ed72] Paul Jackson, 2013-02-09 23:54:56 -0500, Corrected back class selectors in Base theme SCSS files.
 * [https://github.com/wet-boew/wet-boew/commit/6f25e67] Paul Jackson, 2013-02-10 00:01:11 -0500, Replaced remaining text-shadow mixin references.
 * [https://github.com/wet-boew/wet-boew/commit/d95c912] Nick Schonning, 2013-02-10 00:07:04 -0500, Remove text-shadow mixins from master
