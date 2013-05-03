@@ -33,8 +33,8 @@ The meter polyfill accepts the same six parameters as the HTML5 '''meter''' elem
 </pre>
 
 ==Examples==
-* [http://wet-boew.github.io/wet-boew/demos/details/details-eng.html English examples]
-* [http://wet-boew.github.io/wet-boew/demos/details/details-fra.html French examples]
+* [http://wet-boew.github.io/wet-boew/demos/meter/meter-eng.html English examples]
+* [http://wet-boew.github.io/wet-boew/demos/meter/meter-fra.html French examples]
 
 ==Development==
 Meter is dependent upon native support for the HTML5 '''meter''' element or the meter polyfill.
