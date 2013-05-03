@@ -47,16 +47,16 @@ __TOC__
 ====Single Button====
 Creates a single toggle button that alternates between expanding and collapsing the <code>details</code> elements on the page:
 
-<pre>
+```html
 <div class="wet-boew-expandcollapseall"></div>
-</pre>
+```
 
 ====Multiple Buttons====
 Creates multiple buttons (toggle, expand and collapse), visually accents the first button and expands all <code>details</code> elements when the page is printed:
 
-<pre>
+```html
 <div class="wet-boew-expandcollapseall toggle toggle-open toggle-close accent-first print-open"></div>
-</pre>
+```
 
 ==Working Examples==
 * [http://wet-boew.github.io/wet-boew/demos/details/expandcollapseall-eng.html English]
