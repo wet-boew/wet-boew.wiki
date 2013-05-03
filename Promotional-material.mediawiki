@@ -4,6 +4,12 @@ Use the material on this page when promoting the Web Experience Toolkit. Unless 
 
 If you develop additional promotional material, please share it on this page for others to use.
 
+==Swag==
+
+Make or buy a tshirt!
+*[http://www.cafepress.com/cp/customize/product2.aspx?number=845431608 Sample Men's tshirt on CafePress] 
+*[http://www.cafepress.com/cp/customize/product2.aspx?number=845440330 Sample Women's tshirt on CafePress]
+
 == Logo ==
 
 [[https://raw.github.com/wet-boew/wet-boew-attachments/master/Promo/WET_Logo.png|width=200px|alt=Logo for the Web Experience Toolkit.]]
