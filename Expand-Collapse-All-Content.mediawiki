@@ -1,6 +1,6 @@
 <p align="right">''[[ | français]]''</p>
 
-This component creates buttons that expand and collapse all <code>details</code> elements on a page.  It can also automatically expand <code>details</code> elements for page printing.
+This component creates links that expand and collapse all <code>details</code> elements on a page.  It can also automatically expand <code>details</code> elements for page printing.
 
 __TOC__
 
