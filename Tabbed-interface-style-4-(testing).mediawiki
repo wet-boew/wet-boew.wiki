@@ -23,12 +23,12 @@
 |-
 | Testing
 | Gather empirical data concerning potential usability issues with style-4 of the widget.
-| 
+| Tomasz Ogrodzinski
 | Started
 |-
 | Develop Recommendations
 | Evaluate heuristic evaluation and empirical data to develop design recommendations.
-| 
+| Tomasz Ogrodzinski
 | Pending
 |}
 
