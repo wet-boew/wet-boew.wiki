@@ -49,6 +49,6 @@ The following is an overview of the different directories contained in the WET p
 ==What Next?==
 Now that you know a little bit about the WET, see the following pages for information on how to use and contribute to WET:
 
-* '''[[Using Github for WET]]''' - This page contains information on how to used GitHub to use or contribute to WET.
+* '''[[Using Github for WET]]''' - This page contains information on how to use GitHub to use or contribute to WET.
 * '''[[Implementing WET]]''' - This page contains the information necessary to implement WET on your website.
 * '''[[Developing for WET]]''' - This page explains how WET works and has all the necessary information to contribute your own plugin or feature to WET.
