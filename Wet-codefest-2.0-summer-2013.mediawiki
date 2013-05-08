@@ -13,7 +13,7 @@ For more information:
 =Draft Proposal=
 ==Introduction==
 *The first ever WET Codefest was a hands on event to support the continuing work of the Web Experience Toolkit project. It was successful in building a stronger community in an effort to increase adoption rates and engage new project leaders.
-*This is a proposal to hold a two day WET Codefest 2.0 early in July 2013. 
+*This is a proposal to hold a two day WET Codefest 2.0 early in August 2013. 
 *Adoption of WET continues to grow especially since the project moved to Github and this codefest would support continued growth and participation, while assist with building capacity around WET in the GC.
 *Github has enabled even greater participation (89 associated participants – numerous GC/Non-GC contributions)
 *Codefest 2.0 intends to follow up, focus on interoperability, mobility and prepare for next release (v 4.0 Beta)
@@ -147,7 +147,7 @@ The object of this Codefest remains the same:
 |}
 
 * '''Requirements''' 
-:* Date: July 9-10th (tentative)
+:* Date: August 8-9th
 :* Location must have Wifi to serve 300 people
 :* Registration via bilingual eventbrite 
 :* Invitations to partners and open call
