@@ -9,6 +9,11 @@ Le but de cette page est de compiler une liste de distinctions et mentions posit
 ! Auteur
 ! Publication
 |-
+| [http://www.fiercegovernmentit.com/story/open-source-solutions-offered-through-canadas-web-experience-toolkit/2013-05-06 Open source solutions offered through Canada's web Experience Toolkit]
+| 2013-05-06
+| Molly Bernhart Walker
+| FierceGovernmentIT
+|-
 | [http://blog.howto.gov/2013/04/19/how-canada-is-revolutionizing-digital-governance/ How Canada is Revolutionizing Digital Governance]
 | 2013-04-19
 | Andrea Sigritz
