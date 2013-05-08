@@ -167,7 +167,23 @@ Certain webservers (e.g. IIS 6, 7.x) do not serve .svg files by default. If not 
 * IIS 7.0 - Microsoft Technet [http://technet.microsoft.com/en-us/library/cc725608%28WS.10%29.aspx English] / [http://technet.microsoft.com/fr-ca/library/cc725608%28v=ws.10%29.aspx French]
 '''Note: If this MIME type is not enabled, it can result in 404 "File Not Found" errors, or display issues with the GCWU theme.'''
 ===IE Compatibility Mode===
-When WET is used in an ''Intranet'' configuration, configure Custom HTTP Headers to emit '''"X-UA-Compatible" "IE=Edge"'''.  Instructions on configuring IIS ([http://msdn.microsoft.com/en-ca/cc817572.aspx English] / [http://msdn.microsoft.com/fr-ca/cc817572.aspx French]) or Apache ([http://msdn.microsoft.com/en-ca/library/cc817573.aspx English] / [http://msdn.microsoft.com/fr-ca/library/cc817573.aspx French]) can be found on MSDN.  This setting will ensure Internet Explorer 8, 9, and 10 will use their most recent rendering engine, as opposed to "Compatibility Views".
+By default, IE displays Intranet web pages using Compatibility View (IE7 standards mode).  This causes display and JavaScript problems with the WET template.  To fix the problem, configure your web server to send the '''"X-UA-Compatible" "IE=Edge"''' HTTP header. Instructions on configuring IIS ([http://msdn.microsoft.com/en-ca/cc817572.aspx English] / [http://msdn.microsoft.com/fr-ca/cc817572.aspx French]) or Apache ([http://msdn.microsoft.com/en-ca/library/cc817573.aspx English] / [http://msdn.microsoft.com/fr-ca/library/cc817573.aspx French]) can be found on MSDN.  The HTTP header ensures that IE 8, 9, and 10 use their most recent rendering engine, as opposed to Compatibility View.
+
+====Troubleshooting====
+It is possible for public facing, internet web pages to display in Compatibility View because of user or administrator settings:
+
+* [http://blogs.msdn.com/b/ie/archive/2010/03/02/how-ie8-determines-document-mode.aspx How IE Determines Document Mode]
+* [http://blogs.msdn.com/b/ieinternals/archive/2012/06/05/the-local-intranet-security-zone.aspx IE's Intranet Zone Mapping]
+
+To troubleshoot display problems in IE 8 and above, use the [http://msdn.microsoft.com/en-us/library/ie/gg589512(v=vs.85).aspx F12 Developer Tools] which are accessible by pressing F12 on your keyboard:
+
+[[http://fullahead.org/work/wet-boew/wiki/ie-compat-view.png|right|frame|alt=F12 Developer Tools showing a web page rendering in Compatibility View]]
+
+Fixing a web page that's displaying in Compatibility View can be accomplished by:
+
+# sending the "X-UA-Compatible" "IE=Edge" HTTP header,
+# disabling the user or administrator setting that is triggering Compatibility View, or
+# configuring the [http://blogs.msdn.com/b/ie/archive/2008/10/02/ie8-group-policy.aspx group policy objects] that control Compatibility View.
 
 ==Related Pages==
 *[[Getting Started with WET]]
