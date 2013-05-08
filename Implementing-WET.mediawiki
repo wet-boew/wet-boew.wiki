@@ -164,7 +164,7 @@ WET 3.0 uses polyfills, which are essentially a way to automatically properly di
 WET v3.0 requires .inc to be mapped to the text/html MIME type in the server configuration for some servers to be able to support AJAXing in the the mega menu (which is done by default with WET v3.0). For example,  IIS 5 renders the MegaMenu correctly (drop-downs, down-arrow image, etc.), while IIS 7.5 does not. If the .inc file extension is used for server-side code (As is common in IIS), rename the menu file to another extension and map that extension to the text/html MIME type.
 ===Enable SVG MIME type===
 Certain webservers (e.g. IIS 6, 7.x) do not serve SVG files by default.  If not already configured, you will need to add the '''image/svg+xhtml''' MIME type.  Example configuration steps below:
-* IIS 7.0 - MSDN [http://technet.microsoft.com/en-us/library/cc725608%28WS.10%29.aspx English / http://technet.microsoft.com/fr-ca/library/cc725608%28v=ws.10%29.aspx French]
+* IIS 7.0 - MSDN [http://technet.microsoft.com/en-us/library/cc725608%28WS.10%29.aspx English] / [http://technet.microsoft.com/fr-ca/library/cc725608%28v=ws.10%29.aspx French]
 
 ===IE Compatibility Mode===
 When WET is used in an ''Intranet'' configuration, configure Custom HTTP Headers to emit '''"X-UA-Compatible" "IE=Edge"'''.  Instructions on configuring IIS ([http://msdn.microsoft.com/en-ca/cc817572.aspx English] / [http://msdn.microsoft.com/fr-ca/cc817572.aspx French]) or Apache ([http://msdn.microsoft.com/en-ca/library/cc817573.aspx English] / [http://msdn.microsoft.com/fr-ca/library/cc817573.aspx French]) can be found on MSDN.  This setting will ensure Internet Explorer 8, 9, and 10 will use their most recent rendering engine, as opposed to "Compatibility Views".
