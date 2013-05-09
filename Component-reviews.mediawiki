@@ -1,4 +1,4 @@
-<p align="right">''[[Passage en revue des composants | français]]''</p>
+<p align="right">''[[Passages en revue des composants | français]]''</p>
 
 * [[Archiving Content (Component review)]]
 * [[Charts and Graphs (Component review)]]
