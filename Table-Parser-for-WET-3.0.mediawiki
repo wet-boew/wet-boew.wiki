@@ -56,8 +56,9 @@ Chart and Graph
 * From Line 2384 - https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/charts.js#L2384
 * To Line 2424 - https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/charts.js#L2424
 
-===HTML Table Validator TODO===
+===HTML Table Validator TODO List===
 
 * Add implicit ids/headers relationship instead of exclusively doing explicit
-* Warn the user of the presence of a possible complex table when a data cell or a summary cell span in multiple columns or multiple rows. That is just not usual for simple table.
+* Warn the user of the presence of a possible complex table when a data cell or a summary cell span in multiple columns or multiple rows. That is not usual for simple table.
 * Add an option for tolerance for data cell colspan > 1 or rowspan > 1 in regard of determining if they are simple or complex tables.
+* Do some research about implementing a javascript XML parser that would re-format the HTML output instead of using the SGML browser parser.
