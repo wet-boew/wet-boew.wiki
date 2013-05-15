@@ -85,6 +85,19 @@ Pour mettre en oeuvre '''un titre d'image alternative pour Lightbox''', utilisez
 </pre>
 [[Exemple  | http://wet-boew.github.io/wet-boew/demos/lightbox/lightbox-fra.html#examples4]]
 
+=== Forcer un lien de photo  ===
+Vous pouvez forcer un lien de photo en ajoutant la classe <code>force-photo</code> à l'élément div qui contient <code>wet-boew-lightbox</code>. Utilisez cette fonction lorsque la détection automatique des photos échoue (p.ex., un url comme 'photo.php' ou '&photo=1234' au lieu de 'photo.jpg')
+
+Example:
+
+<pre>
+<div class="wet-boew-lightbox force-photo">
+  <a class="lb-item" href="photo.php" title="Texte alternatif pour l'image">
+    <img src="image/image_source.jpg" alt="Texte alternatif pour l'image">
+  </a>
+</div>
+</pre>
+
 ==Exemples==
 * [http://wet-boew.github.io/wet-boew/demos/lightbox/lightbox-eng.html Exemples en anglais]
 * [http://wet-boew.github.io/wet-boew/demos/lightbox/lightbox-fra.html Exemples en français]
