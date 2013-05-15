@@ -35,7 +35,8 @@ The object of this Codefest remains the same:
 *Prepare an Open / bilingual invitation for the event 
 :*An invitation will go out to WET contributors, organizations and departments
 ::* including a package for our regional participation model (i.e. how do we participate from afar)
-:*This will be an online kit for hosting a satellite events on the same days
+: Example: [[Charlottetown WET Codefest]]
+:*This will be an [[best practices page for hosting a satellite event]] on the same days
 :*If funding is not available, we'll research teleconference keynotes/hangouts as a more cost effective solution, but still allow the community to benefit from external/internal knowledge and skills sharing
 *For more details see the schedule below
 
