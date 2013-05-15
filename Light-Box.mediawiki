@@ -104,6 +104,19 @@ By default, there are no additional classes used to style the gallery as it appe
 </ul></div>
 </pre>
 
+=== Force Photo Link  ===
+Applying the <code>force-photo</code> class on the div containing <code>wet-boew-lightbox</code> forces Light Box to display a link as a photo. Use this when automatic photo detection fails (such as using a url like 'photo.php' or '&photo=1234' instead of 'photo.jpg')
+
+Example:
+
+<pre>
+<div class="wet-boew-lightbox force-photo">
+  <a class="lb-item" href="photo.php" title="Alt text for the image">
+    <img src="image/image_source.jpg" alt="Alt text for the image">
+  </a>
+</div>
+</pre>
+
 ==Examples==
 * [http://wet-boew.github.io/wet-boew/demos/lightbox/lightbox-eng.html English examples]
 * [http://wet-boew.github.io/wet-boew/demos/lightbox/lightbox-fra.html French examples]
