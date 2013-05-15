@@ -105,7 +105,7 @@ The object of this Codefest remains the same:
 =Work plan=
 # Secure a location (in progress)
 # Proposal + Schedule (in progress)
-# Communications plan (in progress)
+# [[Communications plan]] (in progress)
 # Eventbrite (waiting for location)
 # Site visit (waiting for location
 # Volunteer call (in progress)
