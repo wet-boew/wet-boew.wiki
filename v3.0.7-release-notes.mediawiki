@@ -7,8 +7,8 @@
 ** [https://github.com/nschonni @nschonni]: 16 commits
 ** [https://github.com/LaurentGoderre @LaurentGoderre]: 11 commits
 ** [https://github.com/EricDunsworth @EricDunsworth]: 10 commits
-** [https://github.com/duboisp @berubs]: 7 commits
-** [https://github.com/CalvinRodo @patheard]: 5 commits
+** [https://github.com/berubs @berubs]: 7 commits
+** [https://github.com/patheard @patheard]: 5 commits
 ** [https://github.com/cfarquharson @cfarquharson]: 3 commits
 ** [https://github.com/eehret @eehret]: 2 commits
 ** [https://github.com/J-Kat @J-Kat]: 1 commits
