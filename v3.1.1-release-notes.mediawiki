@@ -8,7 +8,7 @@
 * Web Feeds widget Twitter feed now uses the Twitter Embedded Timeline since the Twitter API v1.0 is being discontinued. This means markup changes and requires timelines to be created in a Twitter account to be referenced by the widget.
 
 ==Under the Hood (list of commits)==
-* '''Number of commits:''' 202
+* '''Number of commits:''' 608
 ** [https://github.com/pjackson28 @pjackson28]: 462 commits
 ** [https://github.com/nschonni @nschonni]: 40 commits
 ** [https://github.com/EricDunsworth @EricDunsworth]: 21 commits
