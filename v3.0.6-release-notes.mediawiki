@@ -7,10 +7,10 @@
 ** [https://github.com/nschonni @nschonni]: 44 commits
 ** [https://github.com/LaurentGoderre @LaurentGoderre]: 41 commits
 ** [https://github.com/cfarquharson @cfarquharson]: 11 commits
-** [https://github.com/CalvinRodo @patheard]: 11 commits
+** [https://github.com/patheard @patheard]: 11 commits
 ** [https://github.com/EricDunsworth @EricDunsworth]: 8 commits
-** [https://github.com/duboisp @berubs]: 8 commits
-** [https://github.com/patheard @eehret]: 8 commits
+** [https://github.com/berubs @berubs]: 8 commits
+** [https://github.com/eehret @eehret]: 8 commits
 
 ==Changes from v3.0.5 to v3.0.6==
 * [https://github.com/wet-boew/wet-boew/commit/db68f54] Nick Schonning, 2013-02-15 16:59:08 -0500, Cleanup: Combine IE7 and 8 JS SCSS Merged sheets, but no real optimization done at this point. Tagged follow up issue with thte tabbed interface and opacity mixins
