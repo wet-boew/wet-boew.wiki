@@ -8,6 +8,11 @@
 ! Production files
 ! Release notes
 |-
+|v3.1.1
+|[https://github.com/wet-boew/wet-boew/archive/v3.1.1-release-src.zip Download]
+|[https://github.com/wet-boew/wet-boew-dist/archive/v3.1.1-release-dist.zip Download]
+|[[v3.1.1 release notes | Release notes]]
+|-
 |v3.1.0
 |[https://github.com/wet-boew/wet-boew/archive/v3.1.0-release-src.zip Download]
 |[https://github.com/wet-boew/wet-boew-dist/archive/v3.1.0-release-dist.zip Download]
@@ -53,6 +58,11 @@
 ! Source code
 ! Production files
 ! Release notes
+|-
+|v3.0.7
+|[https://github.com/wet-boew/wet-boew/archive/v3.0.7-release-src.zip Download]
+|[https://github.com/wet-boew/wet-boew-dist/archive/v3.0.7-release-dist.zip Download]
+|[[v3.0.7 release notes | Release notes]]
 |-
 |v3.0.6
 |[https://github.com/wet-boew/wet-boew/archive/v3.0.6-release-src.zip Download]
