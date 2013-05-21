@@ -69,7 +69,7 @@ Find out more about this event by reviewing our [[Codefest Draft Proposal]].
 !Assigned to
 |-
 | Secure a location
-| Due by April 30th
+| DONE
 | Michel
 |-
 | Eventbrite
@@ -77,32 +77,26 @@ Find out more about this event by reviewing our [[Codefest Draft Proposal]].
 | Laila
 |-
 | Proposal
-| Due April 14th, 2013
-| Mary Beth
+| DONE
+| Mary Beth, Pirth
 |-
 | [[Communications plan]]
-| Due Early May
+| Due Early June
 | Michel and Mary Beth
 |- 
 | Speakers invitations
-| Due Early May
+| Due Early June
 | Michel and Mary Beth
 |-
 | Update github wiki pages
-| Due Early May
+| Ongoing
 | All
+|-
+| Website Information Architecture
+| Due early June
+| Mary Beth
 |}
 
-* '''Requirements''' 
-:* Date: August 8-9th
-:* Location must have Wifi to serve 300 people
-:* Registration via bilingual eventbrite 
-:* Invitations to partners and open call
-::* Ottawa U
-::* City of Ottawa
-::* NeoInsight
-::* Last year we partnered with Eliquo
-::* '''Feel free to add your group to the list'''
 
 =Tasks - Codefest Day =
 
