@@ -1,3 +1,12 @@
 *This content is in draft
 
-==
+=Introduction=
+So you are planning on hosting a WET community codefest satellite event? Here are some details from our experience hosting the first event that might help you make your own event a great collaborative event.
+
+=Logistics=
+* access to github, the internet are vital
+* a meeting space that can hold your community
+* potential spaces for breaking out and discussing Wxt(this could get loud)
+* A page on github so people can review your schedule
+* Community expertise that can share information about Accessibility, Usability, Interoperability, Web design, User Experience and Mobile web content
+
