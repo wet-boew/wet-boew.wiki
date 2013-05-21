@@ -111,4 +111,7 @@ The goal of this page is to compile a list of accolades and positive mentions fo
 |-
 | CKAN extension that adds the Web Experience Toolkit to CKAN 2.0
 | https://github.com/open-data/ckanext-wet-boew
+|-
+| a11yQC
+| http://www.a11yqc.org/
 |}
