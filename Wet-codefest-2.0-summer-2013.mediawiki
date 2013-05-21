@@ -10,7 +10,7 @@ For more information:
 *message us on Twitter: https://twitter.com/webexptoolkit
 *add your group/organization to the list of interested partners below
 
-[[=Draft Proposal=]]
+Find out more about this event by reviewing our [[= Codefest Draft Proposal=]].
 
 =Schedule=
 {|
