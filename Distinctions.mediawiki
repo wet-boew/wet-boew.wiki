@@ -111,4 +111,7 @@ Le but de cette page est de compiler une liste de distinctions et mentions posit
 |-
 | Extension de CKAN qui ajoute la Boîte à outils de l'expérience Web à CKAN 2.0
 | https://github.com/open-data/ckanext-wet-boew
+|-
+| a11yQC
+| http://www.a11yqc.org/
 |}
