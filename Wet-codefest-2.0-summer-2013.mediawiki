@@ -34,7 +34,7 @@ For more information:
 | 11:00 - 12:00
 | Keynote 2 - technical focus
 | [[WET Codefest Design jam|Design jam]] - instructions
-| Debugging session
+| Codesprint
 |- 
 | 12:00 - 1:00
 | Lunch break
@@ -49,12 +49,12 @@ For more information:
 * contributor 5
 * contributor 6
 | Design jam (continues)
-| Debugging session (continues)
+| Codesprint (continues)
 |-
 | 1:30 - 4:00
 | break out session/codesprint + open coding
 | Design jam Redux (3:30-4:00)
-| Debugging session
+| Codesprint
 |-
 | 4:00 - 5:00
 | Get ready for Day two session
