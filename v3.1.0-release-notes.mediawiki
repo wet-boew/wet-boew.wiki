@@ -1204,7 +1204,4 @@ v3.1
 * [https://github.com/wet-boew/wet-boew/commit/58c22a8] Paul Jackson, 2013-04-11 03:11:48 -0400, Changed sign in/out buttons to grids buttons.
 * [https://github.com/wet-boew/wet-boew/commit/79e7c68] Paul Jackson, 2013-04-11 03:28:43 -0400, Reordered a few entries in the English working examples page.
 * [https://github.com/wet-boew/wet-boew/commit/ba2fafb] Paul Jackson, 2013-04-11 05:21:50 -0400, Cleaned up components names.
-* [https://github.com/wet-boew/wet-boew/commit/9beab04] Paul Jackson, 2013-04-11 05:24:07 -0400, Cleaned up components names.
-* [https://github.com/wet-boew/wet-boew/commit/9b4eb17] Paul Jackson, 2013-04-11 05:27:36 -0400, Cleaned up components names.
-* [https://github.com/wet-boew/wet-boew/commit/4d8d2d5] Paul Jackson, 2013-04-11 05:48:55 -0400, Cleaned up components names.
 * [https://github.com/wet-boew/wet-boew/commit/00122c8] Paul Jackson, 2013-04-11 06:02:43 -0400, Corrected title of a working example.
