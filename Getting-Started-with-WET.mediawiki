@@ -5,7 +5,7 @@ The Web Experience Toolkit (WET) includes reusable components for building and m
 
 The following documentation provides new users and contributors with the resources needed to create a website using WET.
 
-==Why WET 3.0?==
+==Why WET?==
 WET is a toolkit which includes reusable components that can be used by web professionals to build websites.  WET complies with the [[Web Standards|http://www.tbs-sct.gc.ca/ws-nw/index-eng.asp]] released by the Government of Canada, and helps sites that employ it achieve compliance. It is also an open source project which is free to use and contribute to through GitHub.
 ===Benefits:===
 * All of the functionalities are accessible through HTML5, and do not require any JavaScript to implement.
