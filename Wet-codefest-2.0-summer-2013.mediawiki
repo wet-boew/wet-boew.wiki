@@ -17,27 +17,28 @@ For more information:
 {|
 ! Time 
 ! Thursday August 8
-! Friday August 9
+! colspan="2"| Friday August 9
 |-
 | 9:00 - 9:30
 | Ice breaker + house keeping
-| Ice breaker + house keeping
+| colspan="2"| Ice breaker + house keeping
 |-
 | 9:30 - 10:00
 | Welcome address - possible champion message
-| First day: recap
+| colspan="2"| First day: recap
 |-
 |10:00-11:00
 | Keynote 1 - overarching focus; open source + collaboration + innovation
-| Keynote 3 - technical focus
+| colspan="2"| Keynote 3 - technical focus
 |-
 | 11:00 - 12:00
 | Keynote 2 - technical focus
-| [[WET Codefest Design jam|Design jam]] - instructions|| Debugging session
+| [[WET Codefest Design jam|Design jam]] - instructions
+| Debugging session
 |- 
 | 12:00 - 1:00
 | Lunch break
-| Lunch break
+| colspan="2"| Lunch break
 |-
 | 1:00 - 1:20
 | One slide wonders (6x) + people direction
@@ -57,7 +58,7 @@ For more information:
 |-
 | 4:00 - 5:00
 | Get ready for Day two session
-| Keynote 4 - Overarching theme
+| colspan="2"| Keynote 4 - Overarching theme
 |}
 
 
