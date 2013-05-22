@@ -16,3 +16,4 @@ A major goal of the WxT CodeFest 2.0 is to enable and encourage collaboration on
 # '''Mary Beth Baker''' (GitHub: [https://github.com/MaryBethBaker @MaryBethBaker], Twitter: [http://twitter.com/#!/bethmaru @bethmaru]) - Citizenship and Immigration Canada (Ottawa, Ontario)
 # '''Pirth Singh''' (GitHub: [https://github.com/pirth @pirth], Twitter: [http://twitter.com/#!/pirth @pirth]) - Treasury Board Secretariat (Ottawa, Ontario)
 # '''Thomas Gohard''' (GitHub: [https://github.com/thomasgohard @thomasgohard](, Twitter: [http://twitter.com/#!/thomasgohard @thomasgohard]) - Industry Canada (Ottawa, Ontario)
+# '''Toufic Sbeiti (GitHub: [https://github.com/TouficS @TouficS], Twitter: [https://twitter.com/TouficSbeiti @TouficSbeiti]) - Citizenship and Immigration Canada (Ottawa, Ontario)
