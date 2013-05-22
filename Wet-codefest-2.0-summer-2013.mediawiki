@@ -1,7 +1,7 @@
 __NOTOC__
 
 =Background=
-The Web Standards' Office and the Web Experience Toolkit community are working together to host a second Codefest (following a successful gathering in July 2012). This codefest will take place of the Summer of 2013. It is an open event for public servants, WET contributors and interested organizations.
+The Web Standards' Office and the Web Experience Toolkit community are working together to host a second CodeFest (following a successful gathering in July 2012). This CodeFest will take place August 8 to 9, 2013 at the University of Ottawa and at various regional satellite events. It is an open event for public servants, WET contributors and interested organizations.
 
 =Contact=
 For more information:
@@ -16,8 +16,8 @@ For more information:
 =Schedule=
 {|
 ! Time 
-! Wednesday
-! Thursday
+! Thursday August 8
+! Friday August 9
 |-
 | 9:00 - 9:30
 | Ice breaker + house keeping
