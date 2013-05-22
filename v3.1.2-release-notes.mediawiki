@@ -13,6 +13,12 @@
 ** gcwu-connected (removed along with the associated section)
 ** gcwu-minister (removed along with the associated section)
 
+===Other changes===
+* In version 3.1.2, Geomap plugin markup has been modified to manage multiple Geomap plugins on the same page:
+** It needs a new tag to wrap the map, legend and data.
+** getMap function needs an id parameter.
+** The old way still works (for a single Geomap instance) but is deprecated in version 3.1.2.
+** For more information, read Geomap documentation.
 
 ==Under the Hood (list of commits)==
 * '''Number of commits:'''
