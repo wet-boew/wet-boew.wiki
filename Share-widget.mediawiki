@@ -24,11 +24,9 @@ Having a share widget on your site enables users to quickly share content with t
 
 <pre><div class="wet-boew-share" data-wet-boew='{"sites":["digg","facebook","twitter"]}'></div></pre>
 
-== Adding Pintrest ==
+== Adding additional social media sites ==
 
-Pinterest is not in the list of sites that come with the jQuery bookmark plugin but it provides a way to add your own.
-
-In order to add Pintrest using the share widget, use the following line in your settings.js file:
+If a social media site is not in the list of supported sites, there is a way to add your own. Use the following line in your settings.js file:
 
 <pre>$.bookmark.addSite('example', 'Example', 'img/example.png', 'en', 'other', 'http://www.example.net/?url={u}&title={t}'); </pre>
 
