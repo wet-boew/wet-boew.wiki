@@ -52,7 +52,7 @@ For more information:
 | Debugging session (continues)
 |-
 | 1:30 - 4:00
-| break out session/coding sprit + open coding
+| break out session/codesprint + open coding
 | Design jam Redux (3:30-4:00)
 | Debugging session
 |-
