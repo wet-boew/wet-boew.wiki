@@ -39,7 +39,7 @@ Rather than automatically including the share button on every page of your site,
 
 <pre><div class="wet-boew-share" data-wet-boew='{"sites":["digg","facebook","twitter"]}'></div></pre>
 
-== Adding additional social media sites ==
+=== Adding additional social media sites ===
 
 '''Needs translation:''' If a social media site is not in the list of supported sites, there is a way to add your own. Use the following line in your settings.js file:
 
