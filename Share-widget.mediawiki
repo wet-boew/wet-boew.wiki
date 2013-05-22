@@ -134,7 +134,7 @@ A disclaimer must be included that states no endorsement is implied through use 
 ==Version History==
 * [https://github.com/wet-boew/wet-boew/commits/master/src/js/workers/share.js Share.js] 
 * [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/includes/_share.scss _share.scss] 
-* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/includes/_share-ie7.scss _share-ie7.scss] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/includes/_share-ie.scss _share-ie.scss] 
 * [https://github.com/wet-boew/wet-boew/commits/master/src/js/dependencies/bookmark.js Bookmark.js] 
 
 ==References==
