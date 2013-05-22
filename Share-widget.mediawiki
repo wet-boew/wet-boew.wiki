@@ -9,27 +9,28 @@ This component facilitates sharing Web content on social media platforms.
 Having a share widget on your site enables users to quickly share content with their networks, hence increasing the reach of your website. This increase in reach comes at very minimal cost as all it requires is the inclusion of a share widget somewhere on your page.
 
 ==Implementation==
-# '''&lt;div class="wet-boew-share"&gt;&lt;/div&gt;''' to the Web page.
-# Specify a width for the widget (e.g., '''class="span-5 margin-bottom-none"''')
-# Configure the options either globally or on a page-by-page basis. Options are configured globally by adding '''var wet_boew_share = { ... options ...};''' to '''settings.js''' or on a page-by-page by applying configuration classes or '''data_wet_boew_share='{"option1": value1, "option2": "value2", ...}' ''' to the widget element.
+# <code><div class="wet-boew-share"></div></code> to the Web page.
+# Specify a width for the widget (e.g., <code>class="span-5 margin-bottom-none"</code>)
+# Configure the options either globally or on a page-by-page basis. Options are configured globally by adding <code>var wet_boew_share = { ... options ...};</code> to '''settings.js''' or on a page-by-page by applying configuration classes or <code>data_wet_boew_share='{"option1": value1, "option2": "value2", ...}' </code> to the widget element.
 
 '''Global configuration example:'''
-
-<pre>var wet_boew_share = {
+```js
+var wet_boew_share = {
    sites : ['del.icio.us', 'digg', 'facebook', 'google', 'linkedin', 'reddit', 'stumbleupon', 'twitter', 'yahoobuzz']
-};</pre>
+};
+```
 [http://wet-boew.github.io/wet-boew/demos/share/share-filtered-eng.html Global configuration example]
 
 '''Page configuration example:'''
-
-<pre><div class="wet-boew-share" data-wet-boew='{"sites":["digg","facebook","twitter"]}'></div></pre>
-
+```html
+<div class="wet-boew-share" data-wet-boew='{"sites":["digg","facebook","twitter"]}'></div>
+```
 === Adding additional social media sites ===
 
 If a social media site is not in the list of supported sites, there is a way to add your own. Use the following line in your settings.js file:
-
-<pre>$.bookmark.addSite('example', 'Example', 'img/example.png', 'en', 'other', 'http://www.example.net/?url={u}&title={t}'); </pre>
-
+```js
+$.bookmark.addSite('example', 'Example', 'img/example.png', 'en', 'other', 'http://www.example.net/?url={u}&title={t}');
+```
 ===Configuration options===
 
 {|
