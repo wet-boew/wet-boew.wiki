@@ -2,21 +2,25 @@ This year’s Code Fest (Aughust 8-9) will include a Design Jam to give the desi
 <br><br>
 The event could take many forms and we are looking for feedback and ideas.
 <br>
-   What should be the primary goals and considerations of the event? (Are there any missing?):
+#What should be the primary goals and considerations of the event? (Are there any missing?):
+
 ##Generate solutions to mobile usability problems in the context of WET widgets.
 ##*How should the solutions suggested by participants be best documented/recorded for later consideration?
+
 ##Increase awareness about WET as an open source community project and engage new contributors.
 ##* How do we encourage people to participate and contribute after the event?
 ##* How do we form lasting connections?
 ##* How do we stay memorable and top-of-mind?
+
 ##Be an enjoyable and useful experience for participants. What will the participants be hoping to get out of it?
 ##* Networking opportunities. How do we support people meeting each other, exchanging information, and connecting with people with mutual interests.
-   ##* Knowledge exchange. How do we facilitate knowledge exchange. This includes providing opportunities for less experienced designers to learn from their more senior colleagues.
-   ##* What else?
-
--	Since the theme of the jam will be “mobile usability” we will need to define the term “mobile”. With so many new categories of devices in the market this is not easy. The term is usually associated with
-o	A) Smaller screen sizes: Generally mobile devices have smaller screens which presents a challenge in fitting the necessary information and interfaces into a smaller package. However, with so many devices and available screen sizes it is very difficult to draw a clear cut-off for sizes that would be considered “mobile”. This is also a problem for designers of mobile sites that need to define at what screen size users would get the mobile instead of the standard version of the site.
-o	B) Different context of use: Mobile devices tend to be used on the go which often means less than ideal working conditions and time-pressure. They are also often used for tasks that are a response to an immediate problem or stimuli (finding an address, changing a booking, or getting an update).
+##* Knowledge exchange. How do we facilitate knowledge exchange. This includes providing opportunities for less experienced designers to learn from their more senior colleagues.
+##* What else?
+<br>
+<br>
+#Since the theme of the jam will be “mobile usability” we will need to define the term “mobile”. With so many new categories of devices in the market this is not easy. The term is usually associated with
+<br>A) Smaller screen sizes: Generally mobile devices have smaller screens which presents a challenge in fitting the necessary information and interfaces into a smaller package. However, with so many devices and available screen sizes it is very difficult to draw a clear cut-off for sizes that would be considered “mobile”. This is also a problem for designers of mobile sites that need to define at what screen size users would get the mobile instead of the standard version of the site.
+<br>B) Different context of use: Mobile devices tend to be used on the go which often means less than ideal working conditions and time-pressure. They are also often used for tasks that are a response to an immediate problem or stimuli (finding an address, changing a booking, or getting an update).
 The design jam should consider both challenges and how they apply to the WET widgets.
 
 -	The exact form of the design-jam needs to be specified. Our current concept is to divide participants into work groups that develop solutions for individual WET widgets & related design problems, and then share them in open forum at the end of the event – potentially critiquing and consolidating best ideas. 
