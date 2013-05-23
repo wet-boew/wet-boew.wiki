@@ -129,7 +129,7 @@ Note: all plugin configuration parameters are optional.
 |}
 
 '''Configuration class example'''
-<pre><div class="wet-boew-geomap position scaleline"> ... </div> </pre>
+<pre><div class="wet-boew-geomap-map position scaleline"> ... </div> </pre>
 
 ===Basemap configuration options===
 
@@ -235,6 +235,12 @@ basemap : {
 | ''
 | The description of the overlay to be displayed in the table caption of the page.
 |-
+| datatable
+| no
+| Boolean
+| ''
+| If true the feature table will be enhanced using the Tables plugin which provides sorting, paging and searching functions.
+|-
 | type
 | yes
 | String
@@ -273,7 +279,7 @@ basemap : {
 |-
 | tab
 | yes
-| String
+| Boolean
 | ''
 | If true, the feature table will be rendered in a tab control.
 |-
@@ -289,11 +295,17 @@ basemap : {
 | ''
 | If true a "Zoom to feature" button will be added to each row in the feature table.
 |-
-| datatable
+| popup
 | no
 | Boolean
 | ''
-| If true the feature table will be enhanced using the Tables plugin which provides sorting, paging and searching functions.
+| If true popups for features will be enabled. Note that the "popupsInfo" parameter allows for customization of the popup and its content.
+|-
+| popupsInfo
+| no
+| String
+| ''
+| Allows for customization of popup content. Has several configuration options: "height" in pixels, "width" in pixels, "close" which if set to true will result in a close button being rendered, and "content" which can contain any HTML markup desired.
 |}
 
 ====Overylay configuration example====
@@ -438,21 +450,6 @@ style: {
 To add popup with no customization simply add "popups": true. By default popups contain the same information as that is displayed in the corresponding table row for the feature.
 
 If you need more control over your popups, you can customize them by passing a configuration through the "popupsInfo" parameter. The "popupsInfo" "content" parameter can contain any HTML markup you desire. Where feature attributes are required to be rendered simply add the attribute name with an underscore at the beginning. For example if you have an feature attribute named "Census subdivision" you would reference it in your popup content as "_Census subdivision".
-
-Note that attribute names for features rendered from an inline HTML table are taken from the table header. For example the following table header would yield the names "Rank", "Census subdivision", and "Population 2011":
-
-<pre>
-...
-<thead>
-    <tr>
-        <th>Rank</th>
-        <th>Census subdivision</th>                            
-        <th>Population 2011</th>
-    </tr>
- </thead>
- <tbody>
-...
-</pre>
 
 The following example shows all available configuration options:
 
