@@ -25,28 +25,28 @@ The design jam should consider both challenges and how they apply to the WET wid
 ##* This will require some form of registration and/or self-identification of level of experience and background from participants.
 ##* It will also require us to develop reasonable categories and general idea for preferable group composition before-hand to make sure group-formation runs smoothly.
 
--	Not all widgets can be covered during the jam. Which widgets would benefit the most from a mobile redesign (and are the most susceptible to mobile issues that would not occur in stationary context and when a lot of screen real-estate is available)?
+#Not all widgets can be covered during the jam. Which widgets would benefit the most from a mobile redesign (and are the most susceptible to mobile issues that would not occur in stationary context and when a lot of screen real-estate is available)?
 o	This issue will be solved by crowd sourcing heuristic evaluations based on a heuristic evaluation guide currently in development by the Mobile User Experience Working Group (UX-WG). Widgets can then be arranged in order of priority/severity of usability issues and assigned to teams in that order.
 
--	Participants will have to be introduced to WET, the context of their design task, and their particular widgets. 
-o	Paul Jackson could potentially present an overview of WET.
-o	Someone from UXWG could present the design problem. 
-o	Packages should be developed for participants (or teams) that would contain all relevant information as reference.
-	What should be found in these packages? Information about WET, the goals of the event, and the design jam. What else?
-•	A description of the widget for the team?
-•	A summary of heuristic evaluation findings for that widget?
-•	A design goal based on those findings?
-•	Use cases, scenarios, etc. (Provide context of use including user goals.)
-•	Examples of the widgets being used in mobile and standard design.
-•	Personas of expected users.
-•	Etc.
-o	A suggested framework for the process that would include stages and allotted times may be helpful in keeping the teams on track, although teams should be free to adopt a different process based on their collective experience and preferences.
+#Participants will have to be introduced to WET, the context of their design task, and their particular widgets. 
+##Paul Jackson could potentially present an overview of WET.
+##Someone from UXWG could present the design problem. 
+##Packages should be developed for participants (or teams) that would contain all relevant information as reference.
+##*What should be found in these packages? Information about WET, the goals of the event, and the design jam. What else?
+##**A description of the widget for the team?
+##**A summary of heuristic evaluation findings for that widget?
+##**A design goal based on those findings?
+##**Use cases, scenarios, etc. (Provide context of use including user goals.)
+##**Examples of the widgets being used in mobile and standard design.
+##**Personas of expected users.
+##**Etc.
+##A suggested framework for the process that would include stages and allotted times may be helpful in keeping the teams on track, although teams should be free to adopt a different process based on their collective experience and preferences.
 
--	Physical considerations.
-o	Teams will need appropriate workspace to foster easy communication and collaboration (many auditoriums are far from ideal for this).
-o	Teams will need tables and/or surfaces and drafting paper and pens in sufficient quantity.
-o	Depending on the size of the event projectors may be helpful for the presentations at the end of the day.
-o	Have we missed anything?
+#Physical considerations.
+## Teams will need appropriate workspace to foster easy communication and collaboration (many auditoriums are far from ideal for this).
+## Teams will need tables and/or surfaces and drafting paper and pens in sufficient quantity.
+## Depending on the size of the event projectors may be helpful for the presentations at the end of the day.
+## Have we missed anything?
 
 
 
