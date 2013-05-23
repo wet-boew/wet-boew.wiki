@@ -15,16 +15,16 @@ The event could take many forms and we are looking for feedback and ideas.
 #'''Since the theme of the jam will be “mobile usability” we will need to define the term “mobile”. With so many new categories of devices in the market this is not easy. The term is usually associated with
 #*A) Smaller screen sizes: Generally mobile devices have smaller screens which presents a challenge in fitting the necessary information and interfaces into a smaller package. However, with so many devices and available screen sizes it is very difficult to draw a clear cut-off for sizes that would be considered “mobile”. This is also a problem for designers of mobile sites that need to define at what screen size users would get the mobile instead of the standard version of the site.
 #*B) Different context of use: Mobile devices tend to be used on the go which often means less than ideal working conditions and time-pressure. They are also often used for tasks that are a response to an immediate problem or stimuli (finding an address, changing a booking, or getting an update).
-#*The design jam should consider both challenges and how they apply to the WET widgets.
+#*The design jam should consider both challenges and how they apply to the WET widgets. <br><br>
 #'''The exact form of the design-jam needs to be specified. Our current concept is to divide participants into work groups that develop solutions for individual WET widgets & related design problems, and then share them in open forum at the end of the event – potentially critiquing and consolidating best ideas. 
 ## If turnout is large this will allow everyone to contribute and make the event more manageable. It is also an easily scalable solution since we can’t predict exact attendance.
 ## The form of the final presentations should be defined ahead of time.
 ##* This means details such as reasonable time limit, moderation of discussion, available aids such as white-boards, projectors, paper etc, and a template for the presentation structure. 
 ## Teams should be arranged so that various levels of expertise and backgrounds are represented in each group. In particular, each team should have at least one seasoned designer to act as a leader.
 ##* This will require some form of registration and/or self-identification of level of experience and background from participants.
-##* It will also require us to develop reasonable categories and general idea for preferable group composition before-hand to make sure group-formation runs smoothly.
+##* It will also require us to develop reasonable categories and general idea for preferable group composition before-hand to make sure group-formation runs smoothly. <br><br>
 #'''Not all widgets can be covered during the jam. Which widgets would benefit the most from a mobile redesign (and are the most susceptible to mobile issues that would not occur in stationary context and when a lot of screen real-estate is available)?
-## This issue will be solved by crowd sourcing heuristic evaluations based on a heuristic evaluation guide currently in development by the Mobile User Experience Working Group (UX-WG). Widgets can then be arranged in order of priority/severity of usability issues and assigned to teams in that order.
+## This issue will be solved by crowd sourcing heuristic evaluations based on a heuristic evaluation guide currently in development by the Mobile User Experience Working Group (UX-WG). Widgets can then be arranged in order of priority/severity of usability issues and assigned to teams in that order. <br><br>
 #'''Participants will have to be introduced to WET, the context of their design task, and their particular widgets. 
 ##Paul Jackson could potentially present an overview of WET.
 ##Someone from UXWG could present the design problem. 
@@ -37,7 +37,7 @@ The event could take many forms and we are looking for feedback and ideas.
 ##**Examples of the widgets being used in mobile and standard design.
 ##**Personas of expected users.
 ##**Etc.
-##A suggested framework for the process that would include stages and allotted times may be helpful in keeping the teams on track, although teams should be free to adopt a different process based on their collective experience and preferences.
+##A suggested framework for the process that would include stages and allotted times may be helpful in keeping the teams on track, although teams should be free to adopt a different process based on their collective experience and preferences. <br><br>
 
 #'''Physical considerations.
 ## Teams will need appropriate workspace to foster easy communication and collaboration (many auditoriums are far from ideal for this).
