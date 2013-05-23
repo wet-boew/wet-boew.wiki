@@ -23,7 +23,7 @@ Displays a dynamic map over which information from additinal sources can be over
 '''NOTE:''' If you are implementing the working example on your development environment you may need to add the necessary support for the mime-types required by the various formats demonstrated (e.g. ".kml" " application/vnd.google-earth.kml+xml") to your web server.
 ----
 
-# Add '''&lt;div class="wet-boew-geomap"&gt;&lt;/div&gt;''' to the Web page.
+# Add '''&lt;div id="mygeomap" class="wet-boew-geomap"&gt;&lt;/div&gt;''' to the Web page. Note that each instance of GeoMap requires an id that is unique to the page.
 # Specify a width for the widget (e.g., '''class="span-5 margin-bottom-none"''')
 # Add '''&lt;div class="wet-boew-geomap-layers"&gt;&lt;/div&gt;''' to the Web page where you want the layer(s) listing to be rendered.
 # If a legend is required add '''&lt;div class="wet-boew-geomap-legend"&gt;&lt;/div&gt;''' to the Web page where you want it to be rendered.
