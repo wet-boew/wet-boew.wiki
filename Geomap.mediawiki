@@ -23,7 +23,7 @@ Displays a dynamic map over which information from additinal sources can be over
 '''NOTE:''' If you are implementing the working example on your development environment you may need to add the necessary support for the mime-types required by the various formats demonstrated (e.g. ".kml" " application/vnd.google-earth.kml+xml") to your web server.
 ----
 
-# Add '''&lt;div id="mygeomap" class="wet-boew-geomap"&gt;&lt;/div&gt;''' to the Web page. Note that each instance of GeoMap requires an id that is unique to the page.
+# Add '''&lt;div id="mygeomap" class="wet-boew-geomap"&gt;&lt;/div&gt;''' to the Web page. Note that each instance of Geomap requires an id that is unique to the page.
 # Specify a width for the widget (e.g., '''class="span-5 margin-bottom-none"''')
 # Add '''&lt;div class="wet-boew-geomap-layers"&gt;&lt;/div&gt;''' to the Web page where you want the layer(s) listing to be rendered.
 # If a legend is required add '''&lt;div class="wet-boew-geomap-legend"&gt;&lt;/div&gt;''' to the Web page where you want it to be rendered.
@@ -61,10 +61,10 @@ Displays a dynamic map over which information from additinal sources can be over
 
 Note that specific element attributes must be present the row (i.e. &lt;tr&gt;) for Geomap to render the features. See below for configuration.
 
-<pre><div class="wet-boew-geomap" data-wet-boew='{ "tables": [ { "id": "myTable", "datatable": true, "style": { ... } } ] }'></div></pre>
+<pre><div id="mygeomap" class="wet-boew-geomap" data-wet-boew='{ "tables": [ { "id": "myTable", "style": { ... } } ] }'></div></pre>
 
 ''Adding features from local and remote data sources via a configuration file''
-<pre><div class="wet-boew-geomap" data-wet-boew='{ "layersFile": "data/config-en.js" }'></div></pre>
+<pre><div id="mygeomap" class="wet-boew-geomap" data-wet-boew='{ "layersFile": "data/config-en.js" }'></div></pre>
 
 === Plugin configuration options===
 
@@ -285,7 +285,6 @@ basemap : {
 
 ====Overylay configuration example====
 
-
 <pre>
 {
     title: 'Traffic Cameras',
@@ -429,18 +428,20 @@ pe.document.on('geomap-ready', function() {
 });
 </pre>
 
-Once Geomap has loaded, the OpenLayers Map object can be requested as follows:
+Once Geomap has loaded, the OpenLayers Map object can be requested using the getMap function as follows:
 
 <pre>
-var myMap = pe.fn.geomap.getMap();
+var myMap = pe.fn.geomap.getMap('mygeomap');
 </pre>
+
+Note that the id of the div that contains the instance of Geomap you are accessing must be passed into the getMap function.
 
 For example if you want Geomap to zoom to the extent of a specified layer once the document is loaded simply add the following to your markup:
 
 <pre>
 <script>
     pe.document.on('geomap-ready', function() {
-        var myMap = pe.fn.geomap.getMap();
+        var myMap = pe.fn.geomap.getMap('mygeomap');
         var myExtent = myMap.getLayer('table#bbox').getExtent(); 
         myMap.zoomToExtent(myExtent, true);    
     });
