@@ -2,7 +2,7 @@ This year’s Code Fest (Aughust 8-9) will include a Design Jam to give the desi
 <br><br>
 The event could take many forms and we are looking for feedback and ideas.
 <br>
-#'''What should be the primary goals and considerations of the event? (Are there any missing?):
+'''#'''What should be the primary goals and considerations of the event? (Are there any missing?):
 ##Generate solutions to mobile usability problems in the context of WET widgets.
 ##*How should the solutions suggested by participants be best documented/recorded for later consideration?
 ##Increase awareness about WET as an open source community project and engage new contributors.
