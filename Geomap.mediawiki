@@ -374,6 +374,8 @@ Other geometry types are supported. See [http://en.wikipedia.org/wiki/Well-known
 </table>
 </pre>
 
+Note that attribute names for features rendered from an inline HTML table are taken from the table header. In the preceding example the table header would result in attributes named "Rank", "Census subdivision", and "Population 2011".
+
 ====Style configuration options====
 
 '''Basic style example - all features using the same style.'''
@@ -430,6 +432,41 @@ style: {
     // a feature is selected.
     select: {'fillColor': '#990000', 'label': '${Location}' }
 }
+</pre>
+
+====Popup Configuration Options====
+To add popup with no customization simply add "popups": true. By default popups contain the same information as that is displayed in the corresponding table row for the feature.
+
+If you need more control over your popups, you can customize them by passing a configuration through the "popupsInfo" parameter. The "popupsInfo" "content" parameter can contain any HTML markup you desire. Where feature attributes are required to be rendered simply add the attribute name with an underscore at the beginning. For example if you have an feature attribute named "Census subdivision" you would reference it in your popup content as "_Census subdivision".
+
+Note that attribute names for features rendered from an inline HTML table are taken from the table header. For example the following table header would yield the names "Rank", "Census subdivision", and "Population 2011":
+
+<pre>
+...
+<thead>
+    <tr>
+        <th>Rank</th>
+        <th>Census subdivision</th>                            
+        <th>Population 2011</th>
+    </tr>
+ </thead>
+ <tbody>
+...
+</pre>
+
+The following example shows all available configuration options:
+
+<pre> 
+...
+"popups": true,
+"popupsInfo": {
+    "id": "citiesPopup",
+    "height": 200,
+    "width": 300,
+    "close": true,
+    "content": "<h4>_Census subdivision</h4><p>_Population 2011</p>"
+},
+...
 </pre>
 
 === Advanced Configuration ===
