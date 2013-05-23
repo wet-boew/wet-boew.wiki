@@ -4,15 +4,15 @@ The event could take many forms and we are looking for feedback and ideas.
 <br>
 #What should be the primary goals and considerations of the event? (Are there any missing?):
 ##Generate solutions to mobile usability problems in the context of WET widgets.
-##*How should the solutions suggested by participants be best documented/recorded for later consideration?
+   ##*How should the solutions suggested by participants be best documented/recorded for later consideration?
 ##Increase awareness about WET as an open source community project and engage new contributors.
-##* How do we encourage people to participate and contribute after the event?
-##* How do we form lasting connections?
-##* How do we stay memorable and top-of-mind?
+   ##* How do we encourage people to participate and contribute after the event?
+   ##* How do we form lasting connections?
+   ##* How do we stay memorable and top-of-mind?
 ##Be an enjoyable and useful experience for participants. What will the participants be hoping to get out of it?
-	Networking opportunities. How do we support people meeting each other, exchanging information, and connecting with people with mutual interests.
-	Knowledge exchange. How do we facilitate knowledge exchange. This includes providing opportunities for less experienced designers to learn from their more senior colleagues.
-	What else?
+   ##* Networking opportunities. How do we support people meeting each other, exchanging information, and connecting with people with mutual interests.
+   ##* Knowledge exchange. How do we facilitate knowledge exchange. This includes providing opportunities for less experienced designers to learn from their more senior colleagues.
+   ##* What else?
 
 -	Since the theme of the jam will be “mobile usability” we will need to define the term “mobile”. With so many new categories of devices in the market this is not easy. The term is usually associated with
 o	A) Smaller screen sizes: Generally mobile devices have smaller screens which presents a challenge in fitting the necessary information and interfaces into a smaller package. However, with so many devices and available screen sizes it is very difficult to draw a clear cut-off for sizes that would be considered “mobile”. This is also a problem for designers of mobile sites that need to define at what screen size users would get the mobile instead of the standard version of the site.
