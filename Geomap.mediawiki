@@ -23,10 +23,11 @@ Displays a dynamic map over which information from additinal sources can be over
 '''NOTE:''' If you are implementing the working example on your development environment you may need to add the necessary support for the mime-types required by the various formats demonstrated (e.g. ".kml" " application/vnd.google-earth.kml+xml") to your web server.
 ----
 
-# Add '''&lt;div id="mygeomap" class="wet-boew-geomap"&gt;&lt;/div&gt;''' to the Web page. Note that each instance of Geomap requires an id that is unique to the page.
+# Add '''&lt;div id="mygeomap" class="wet-boew-geomap"&gt;&lt;/div&gt;''' to the Web page. Note that since version 3.1.1 each instance of Geomap requires an id that is unique to the page.
 # Specify a width for the widget (e.g., '''class="span-5 margin-bottom-none"''')
-# Add '''&lt;div class="wet-boew-geomap-layers"&gt;&lt;/div&gt;''' to the Web page where you want the layer(s) listing to be rendered.
-# If a legend is required add '''&lt;div class="wet-boew-geomap-legend"&gt;&lt;/div&gt;''' to the Web page where you want it to be rendered.
+#Add '''&lt;div class="wet-boew-geomap-map"&gt;&lt;/div&gt;''' to the div created in step 1 where you want the map to be rendered.
+# Add '''&lt;div class="wet-boew-geomap-layers"&gt;&lt;/div&gt;''' to the div created in step 1 where you want the layer(s) listing to be rendered.
+# If a legend is required add '''&lt;div class="wet-boew-geomap-legend"&gt;&lt;/div&gt;''' to the div created in step 1 where you want it to be rendered.
 # Configure the options either globally or on a page-by-page basis. Options are configured globally by adding '''var wet_boew_geomap = { ... options ...};''' to '''settings.js'''. On a page-by-page approach a combination of applying configuration classes and/or using '''data_wet_boew_geomap='{"option1": value1, "option2": "value2", ...}' ''' of the widget element can be used. 
 # Overlays containing features to be added to the map can be configured by adding an array of overlay configurations '''(i.e. overlays: [...])''' to '''var wet_boew_geomap = { ... options ...};''' in '''settings.js''' or a layers file referenced in the '''data_wet_boew_geomap='{"layersFile": "data/config-en.js", ...}' ''' widget element.
 
@@ -61,10 +62,22 @@ Displays a dynamic map over which information from additinal sources can be over
 
 Note that specific element attributes must be present the row (i.e. &lt;tr&gt;) for Geomap to render the features. See below for configuration.
 
-<pre><div id="mygeomap" class="wet-boew-geomap" data-wet-boew='{ "tables": [ { "id": "myTable", "style": { ... } } ] }'></div></pre>
+<pre>
+<div id="mygeomap" class="wet-boew-geomap"> 
+    <div class="wet-boew-geomap-map" data-wet-boew='{ "tables": [ { "id": "myTable", "style": { ... } } ] }'></div>    
+    <div class="wet-boew-geomap-legend"></div>       
+    <div class="wet-boew-geomap-layers"></div>       
+</div>
+</pre>
 
 ''Adding features from local and remote data sources via a configuration file''
-<pre><div id="mygeomap" class="wet-boew-geomap" data-wet-boew='{ "layersFile": "data/config-en.js" }'></div></pre>
+<pre>
+<div id="mygeomap" class="wet-boew-geomap"> 
+    <div class="wet-boew-geomap-map" data-wet-boew='{ "layersFile": "data/config-en.js" }'></div>    
+    <div class="wet-boew-geomap-legend"></div>       
+    <div class="wet-boew-geomap-layers"></div>       
+</div>
+</pre>
 
 === Plugin configuration options===
 
@@ -452,6 +465,27 @@ For example if you want Geomap to zoom to the extent of a specified layer once t
 
 * [http://wet-boew.github.io/wet-boew/demos/geomap/geomap-eng.html English example]
 * [http://wet-boew.github.io/wet-boew/demos/geomap/geomap-fra.html French example]
+
+==Migrating from 3.1.0==
+
+Starting with version 3.1.1 multiple Geomap instances are supported in a page. As a result a minor markup update is required:
+
+In 3.1.0 (DEPRECATED):
+<pre>
+<div class="wet-boew-geomap" data-wet-boew='{ ... }'></div>
+</pre>
+
+Starting with version 3.1.1:
+
+All Geomap components are nested in a div with the '''wet-boew-geomap''' class which '''must''' include an '''id'''.
+
+<pre>
+<div id="mygeomap" class="wet-boew-geomap"> 
+    <div class="wet-boew-geomap-map" data-wet-boew='{ ... }'></div>    
+    <div class="wet-boew-geomap-legend"></div>       
+    <div class="wet-boew-geomap-layers"></div>       
+</div>
+</pre>
 
 ==Development==
 The geomap widget is dependent on [http://openlayers.org/ OpenLayers] - [http://svn.openlayers.org/trunk/openlayers/license.txt Clear BSD License] and [http://trac.osgeo.org/proj4js/ Proj4js - LGPL license LGPL license].
