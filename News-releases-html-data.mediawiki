@@ -115,7 +115,7 @@ Comments about this entry
 
 ===News release: HTML data mark-up===
 
-<code>
+```HTML
 <!doctype html>
 <html>
 <head>
@@ -151,4 +151,4 @@ This news release may be made available in alternative formats for persons livin
 </div>
 </body>
 </html>
-</code>
+```
