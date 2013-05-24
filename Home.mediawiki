@@ -66,7 +66,7 @@ Past events related to WET are listed here with links to more information where 
 * [[Job Descriptions]] What are the skills and roles needed to produce usable, accessible websites? Add a sample public sector job description or help write one.
 * [[Testing]] Repository of on-going and planned testing efforts.
 * [[HTML data for basic Web page template]]
-** [[Work Bee - Interoperability - 2013.05.24]]
+** [[Draft HTML pilots guide ]]
 
 * [[Proactive disclosure HTML data]]
 * [[Component reviews]]
