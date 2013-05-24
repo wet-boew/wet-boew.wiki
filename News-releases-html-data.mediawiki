@@ -112,13 +112,23 @@ Comments about this entry
 | *
 | *
 |}
+
+===News release: HTML data mark-up===
+
 <code>
+<!doctype html>
+<html>
+<head>
+<title>News release - Minister Lebel reiterated Canada's position on the International Civil Aviation Organization</title>
+</head>
+<body>
 <div itemscope itemtype="http://schema.org/Article">
-<span itemprop="title">Minister Lebel reiterated Canada's position on the International Civil Aviation Organization at the International Transport Forum’s 2013 Summit</span>  
+<span itemprop="title">Minister Lebel reiterated Canada's position on the International Civil Aviation Organization at the International Transport Forum's 2013 Summit</span>  
 For release - <span itemprop="dateIssued">May 23, 2013 </span>
 <span itemprop="City">OTTAWA</span> 
 <span itemprop="Province">Ontario</span> 
-<span itemprop="ArticleBody"><span itemprop="Description">The<span itemprop="Keywords">Honourable Denis Lebel</span>, Minister of Transport, Infrastructure and Communities, Minister of the Economic Development Agency of Canada for the Regions of Quebec and Minister of Intergovernmental Affairs, promoted <span itemprop="Keywords">Montreal/span>, as the best city in the world to host the International Civil Aviation Organization at the International Transport Forum’s (ITF’s) 2013 Summit in Leipzig, Germany this week.</span> 
+<span itemprop="ArticleBody">
+<span itemprop="Description">The<span itemprop="Keywords">Honourable Denis Lebel</span>, Minister of Transport, Infrastructure and Communities, Minister of the Economic Development Agency of Canada for the Regions of Quebec and Minister of Intergovernmental Affairs, promoted <span itemprop="Keywords">Montreal/span>, as the best city in the world to host the International Civil Aviation Organization at the International Transport Forum’s (ITF’s) 2013 Summit in Leipzig, Germany this week.</span> 
 He emphasized the importance of keeping Montreal as the head office of the <span itemprop="Subject">International Civil Aviation Organization (ICAO)</span>. Canada has been proud to work with ICAO and to support its efforts to enhance the integrity of the global aviation system, said Minister Lebel. Canada has hosted ICAO since 1947 and is committed to signing a new 20-year agreement with ICAO to maintain the stability of its headquarters.
 In his speeches at the conference, Minister Lebel explained <span itemprop="Country">Canada,/span>'s approach to using public-private partnerships (P3s) to finance a number of major federal bridge projects. Under the new Building Canada Fund, projects with capital costs of more than $100 million will be assessed to determine if better value for money can be achieved through a P3 model. To illustrate the government’s collaborative work, Minister Lebel highlighted the Detroit River International Crossing, and the new bridge for the St. Lawrence River. 
 
@@ -138,4 +148,7 @@ Media Relations
 This news release may be made available in alternative formats for persons living with visual disabilities
 <span itemprop="dateModified">2013-05-23</span>
 <span itemprop="image">http://www.gcpedia.gc.ca/gcwiki/images/thumb/d/d9/368_-_DPI_2013_-_Awards_2.JPG/250px-368_-_DPI_2013_-_Awards_2.JPG</span>
+</div>
+</body>
+</html>
 </code>
