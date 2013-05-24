@@ -1,0 +1,112 @@
+{| style="width: 819px; height: 72px" border="1" cellspacing="1" cellpadding="1" width="819"
+|-
+! scope="col"| Information Required 
+! scope="col"| 
+&nbsp;Description 
+
+&nbsp;(And reference to controlled vocabulary if one exists equivalent )
+
+! scope="col"| schema.org 
+! scope="col"| Expected Type 
+! scope="col"| HTML Data Generic Entity if it exists 
+! scope="col"| GC extensions to schema.org (ones we had to make up) 
+! scope="col"| 
+Comments about this entry
+
+|-
+| City
+| City where the News Release was issued
+| http://schema.org/City
+| Text
+| City
+| *
+| *
+|-
+| Province
+| Province where the News Release was issued
+| http://schema.org/State
+| Text
+| State
+| *
+| *
+|-
+| Country
+| Country where the News Release was issued
+| http://schema.org/Country
+| Text
+| Country
+| *
+| *
+|-
+| Audience
+| Target Audience
+| *
+| Text
+| *
+| *
+| *
+|-
+| Subject
+| Subject of the News Release
+| *
+| text
+| *
+| *
+| *
+|-
+| Department
+| GoC Department issuing the News Release
+| http://schema.org/GovernmentOrganization
+| Text
+| GovernmentOrganization
+| *
+| *
+|-
+| Type
+| News Type
+| *
+| Text
+| *
+| *
+| *
+|-
+| Keywords
+| Keywords
+| *
+| Text
+| *
+| *
+| *
+|-
+| Release Date
+| News Release Date
+| *
+| http://schema.org/DateTime
+| DateTime
+| *
+| *
+|-
+| Contact Name
+| Contact Person for Media Relations 
+| http://schema.org/Person
+| Text
+| property:name
+| *
+| *
+|-
+| Contact Office Phone
+| Office Phone Number of Contact Person for Media Relations 
+| http://schema.org/ContactPoint
+| Text
+| property:telephone
+| *
+| ContactPoint as Property of Person
+|-
+| Contact Cell Phone
+| Cell Phone Number of Contact Person for Media Relations 
+| http://schema.org/Person
+| Text
+| property:telephone
+| *
+| *
+|}
