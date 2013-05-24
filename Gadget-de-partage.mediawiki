@@ -31,7 +31,7 @@ Rather than automatically including the share button on every page of your site,
 '''Exemple d'une configuration globale&#160;:'''
 
 <pre>var wet_boew_share = {
-   sites : ['del.icio.us', 'digg', 'facebook', 'google', 'linkedin', 'reddit', 'stumbleupon', 'twitter', 'yahoobuzz']
+   "sites" : ["del.icio.us", "digg", "facebook", "google", "linkedin", "reddit", "stumbleupon", "twitter", "yahoobuzz"]
 };</pre>
 [http://wet-boew.github.io/wet-boew/demos/share/share-filtered-fra.html Exemple d'une configuration globale]
 
@@ -41,9 +41,16 @@ Rather than automatically including the share button on every page of your site,
 
 === Adding additional social media sites ===
 
-'''Needs translation:''' If a social media site is not in the list of supported sites, there is a way to add your own. Use the following line in your settings.js file:
+'''Needs translation:''' If a social media site is not in the list of supported sites, there are two ways to add your own.
 
-<pre>$.bookmark.addSite('example', 'Example', 'img/example.png', 'en', 'other', 'http://www.example.net/?url={u}&title={t}'); </pre>
+In settings.js (using the form 'id': {display, icon, lang, category, url}): 
+```js
+var wet_boew_share = {"pinterest": {"display": "Pinterest", "icon": "/img/pinterest.jpg", "lang": "en", "category": "other", "url": "http://pinterest.com/pin/create/button/url={u}&title={t}"}}
+```
+Using data-wet-boew:
+```html
+data_wet_boew='{"pinterest": {"display": "Pinterest", "icon": "/img/pinterest.jpg", "lang": "en", "category": "other", "url": "http://pinterest.com/pin/create/button/url={u}&amp;title={t}"}}'
+```
 
 ===Options de configuration===
 
