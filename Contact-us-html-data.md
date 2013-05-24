@@ -98,7 +98,7 @@ Job titles, not sure where/if these are defined
 ### streetAddress
 
 ```HTML
-<span property="streetAddress">240, Sparks Street</span>,<br>
+<span property="streetAddress">240, Sparks Street</span>
 ```
 #### General instructions for completing	Complete street address location.
 
@@ -112,7 +112,7 @@ http://www.canadapost.ca/tools/pg/manual/pgaddress-e.asp
 ### addressLocality
 
 ```HTML
-<span property="addressLocality">Ottawa</span>,<br>
+<span property="addressLocality">Ottawa</span>
 ```
 #### General instructions for completing
 Complete city or town address location.
@@ -129,7 +129,7 @@ Use NRCan Geographical Names controlled vocabulary.
 
 ### addressRegion
 ```HTML
-<span property="addressRegion">Ontario</span><br>
+<span property="addressRegion">Ontario</span>
 ```
 
 #### General instructions for completing
@@ -147,7 +147,7 @@ Use NRCan Geographical Names controlled vocabulary.
 
 ### telephone
 ```HTML
-<span property="telephone">(888) 123-4567</span><br>
+<span property="telephone">(888) 123-4567</span>
 ```
 
 #### General instructions for completing
