@@ -1,3 +1,5 @@
+Return [[Draft HTML pilots guide]]
+
 # Event - Implementation guide draft 
 ##	Business example: CIC citizenship ceremonies
 
