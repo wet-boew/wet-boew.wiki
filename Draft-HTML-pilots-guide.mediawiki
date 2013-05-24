@@ -17,5 +17,5 @@ This is a guide to applying HTML data to various content on GC websites.
 *[[Proactive disclosure HTML data]]
 
 =Resources=
-*[[Glossary of definitions of standard GC formats]]
+*[[Glossary of definitions of standard GC and International formats]]
 
