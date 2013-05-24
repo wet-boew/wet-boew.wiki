@@ -295,7 +295,7 @@ basemap : {
 | ''
 | If true a "Zoom to feature" button will be added to each row in the feature table.
 |-
-| popup
+| popups
 | no
 | Boolean
 | ''
