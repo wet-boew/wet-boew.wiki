@@ -16,7 +16,7 @@ Having a share widget on your site enables users to quickly share content with t
 '''Global configuration example:'''
 ```js
 var wet_boew_share = {
-   sites : ['del.icio.us', 'digg', 'facebook', 'google', 'linkedin', 'reddit', 'stumbleupon', 'twitter', 'yahoobuzz']
+   "sites" : ["del.icio.us", "digg", "facebook", "google", "linkedin", "reddit", "stumbleupon", "twitter", "yahoobuzz"]
 };
 ```
 [http://wet-boew.github.io/wet-boew/demos/share/share-filtered-eng.html Global configuration example]
@@ -27,9 +27,15 @@ var wet_boew_share = {
 ```
 === Adding additional social media sites ===
 
-If a social media site is not in the list of supported sites, there is a way to add your own. Use the following line in your settings.js file:
+If a social media site is not in the list of supported sites, there are two ways to add your own.
+
+In settings.js (using the form 'id': {display, icon, lang, category, url}): 
 ```js
-$.bookmark.addSite('example', 'Example', 'img/example.png', 'en', 'other', 'http://www.example.net/?url={u}&title={t}');
+var wet_boew_share = {"pinterest": {"display": "Pinterest", "icon": "/img/pinterest.jpg", "lang": "en", "category": "other", "url": "http://pinterest.com/pin/create/button/url={u}&title={t}"}}
+```
+Using data-wet-boew:
+```html
+data_wet_boew='{"pinterest": {"display": "Pinterest", "icon": "/img/pinterest.jpg", "lang": "en", "category": "other", "url": "http://pinterest.com/pin/create/button/url={u}&amp;title={t}"}}'
 ```
 ===Configuration options===
 
