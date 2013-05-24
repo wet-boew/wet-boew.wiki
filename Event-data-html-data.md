@@ -1,5 +1,6 @@
 Return [[Draft HTML pilots guide]]
-*This Wiki page is a draft of work being done by the Web Interoperability Working Group.
+
+This Wiki page is a draft of work being done by the Web Interoperability Working Group.
 
 # Event - Implementation guide draft 
 ##	Business example: CIC citizenship ceremonies
