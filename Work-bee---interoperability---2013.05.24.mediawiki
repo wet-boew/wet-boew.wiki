@@ -1,5 +1,7 @@
-*[[Open data HTML data]]
 *[[News releases HTML data]]
+*[[Contact Us HTML data]]
+*[[Open data HTML data]]
+*[[Event data HTML data]]
 *[[Proactive disclosure HTML data]]
 
 # Event - Implementation guide draft 
