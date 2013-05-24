@@ -1,9 +1,9 @@
 # Event - Implementation guide draft 
-1.	Business example: CIC citizenship ceremonies
+##	Business example: CIC citizenship ceremonies
 
 Here's the context, I want to mark up the ceremony data my department has on its site:
 http://www.cic.gc.ca/citcer/english/search_recherche_eng.aspx
-2.	Event data: HTML data mark-up
+##	Event data: HTML data mark-up
 ```HTML
 <!doctype html>
 <html>
@@ -34,7 +34,7 @@ http://www.cic.gc.ca/citcer/english/search_recherche_eng.aspx
 </html>
 ```
 
-3.	Specific rules for each element:
+##	Specific rules for each element:
 
 ```HTML
 <span property="description">Corner Brook, Newfoundland & Labrador City Hall</span><br>
