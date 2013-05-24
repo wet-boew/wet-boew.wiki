@@ -46,49 +46,59 @@ A free-text description of the location of the event.
 If the location is a government building or if the building has an official name, the official name of the building must be used.
 
 #### TBS Policy	
-Namespace, if applicable	
+#### Namespace
 
 ### streetAddress
 
 ```HTML
 <span property="streetAddress">5, rue Park Street</span>,<br>
 ```
-
-Element	streetAddress
-General instructions for completing	Complete street address location.
+#### General instructions for completing	Complete street address location.
 
 For guidance, suggest following Canada Post Addressing Guidelines.
 
-TBS Policy	
-Namespace, if applicable	CANDA POSTS ADDRESSING GUIDELINES
+http://www.canadapost.ca/tools/pg/manual/pgaddress-e.asp
 
+#### TBS Policy	
+#### Namespace
+
+### addressLocality
 
 ```HTML
 <span property="addressLocality">Corner Brook</span>,<br>
 ```
-
-Element	addressLocality
-General instructions for completing	Complete city or town address location.
+#### General instructions for completing
+Complete city or town address location.
 
 For guidance, suggest following Canada Post Addressing Guidelines.
 
-TBS Policy	Standard on Metadata mandates using abbreviations for geographic locations.
-Namespace, if applicable	Use NRCan Geographical Names controlled vocabulary.
+http://www.canadapost.ca/tools/pg/manual/pgaddress-e.asp
 
+#### TBS Policy
+Standard on Metadata mandates using abbreviations for geographic locations.
 
+#### Namespace
+Use NRCan Geographical Names controlled vocabulary.
+
+### addressRegion
 ```HTML
 <span property="addressRegion">Newfoundland and Labrador</span><br>
 ```
 
-Element	addressRegion
-General instructions for completing	Complete province or territory address location.
+#### General instructions for completing
+Complete province or territory address location.
 
 For guidance, suggest following Canada Post Addressing Guidelines.
 
-TBS Policy	Standard on Metadata mandates using abbreviations for geographic locations.
-Namespace, if applicable	Use NRCan Geographical Names controlled vocabulary.
+http://www.canadapost.ca/tools/pg/manual/pgaddress-e.asp
 
+#### TBS Policy
+Standard on Metadata mandates using abbreviations for geographic locations.
 
+#### Namespace
+Use NRCan Geographical Names controlled vocabulary.
+
+### startDate
 
 ```HTML
 <time property="startDate" datetime="2012-12-07T15:00:00-04:00">
@@ -96,27 +106,28 @@ Namespace, if applicable	Use NRCan Geographical Names controlled vocabulary.
 	Time: 3:00 p.m.<br>
 </time>
 ```
+#### General instructions for completing
+ISO 8601 date time such as 2012-12-07T15:00:00-04:00 representing December 7th 2012 at 15:00:00 with a time zone definition of -4 GMT ( EST ) 
 
-Element	startDate
-General instructions for completing	ISO 8601 date time such as 2012-12-07T15:00:00-04:00 representing December 7th 2012 at 15:00:00 with a time zone definition of -4 GMT ( EST ) 
-TBS Policy	TBS requirement 
-W3 date time definition
-ISO 8601 date time with time zone or local time will be assumed
+#### TBS Policy
+TBS requirement : http://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=18909&section=text#sec9.4
+W3 date time definition : http://www.w3.org/TR/NOTE-datetime
+ISO 8601 date time with time zone or local time will be assumed: http://en.wikipedia.org/wiki/ISO_8601 & http://en.wikipedia.org/wiki/ISO_8601#Time_zone_designators
 
-Namespace, if applicable	
+#### Namespace, if applicable	
 
+### duration
 
 ```HTML
 <time property="duration" datetime="PT3H00M">3h</time><br>
 ```
 
-Element	duration
-General instructions for completing	ISO 8601 duration such as PT3H00M for 3 hours or PT6H35M for 6 hours and 35 minutes.
+#### General instructions for completing
+ISO 8601 duration such as PT3H00M for 3 hours or PT6H35M for 6 hours and 35 minutes.
 
-TBS Policy	TBS requirement 
-ISO 8601 duration definition
+TBS requirement : http://en.wikipedia.org/wiki/ISO_8601#Durations
+ISO 8601 duration definition : http://en.wikipedia.org/wiki/ISO_8601#Durations
 
-Namespace, if applicable	
-
+#### Namespace
 
 
