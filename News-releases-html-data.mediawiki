@@ -1,5 +1,4 @@
-Return to [[Guide to HTML data pilot]]
-
+Return to [[Draft HTML pilots guide ]]
 {| style="width: 819px; height: 72px" border="1" cellspacing="1" cellpadding="1" width="819"
 |-
 ! scope="col"| Information Required 
