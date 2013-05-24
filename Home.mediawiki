@@ -65,8 +65,10 @@ Past events related to WET are listed here with links to more information where 
 * [[Sub project testing schedule (v3.1)]] These components need to be tested. Any takers?
 * [[Job Descriptions]] What are the skills and roles needed to produce usable, accessible websites? Add a sample public sector job description or help write one.
 * [[Testing]] Repository of on-going and planned testing efforts.
-*[[HTML data for basic Web page template]]
-*[[Proactive disclosure HTML data]]
+* [[HTML data for basic Web page template]]
+** [[Work Bee - Interoperability - 2013.05.24]]
+
+* [[Proactive disclosure HTML data]]
 * [[Component reviews]]
 
 ===Past projects===
