@@ -17,6 +17,7 @@ Multiple and individual contacts in a "Contact Us" page.
 
 <p vocab="http://schema.org" typeof="Person">
     <span property="givenName">Jeremy</span> <span property="additional"></span> <span property="familyName">Shada</span>
+    <span property="jobTitle">Manager</span>
  
    <span property="location" typeof="Place">
         <span property="address" typeof="PostalAddress">
@@ -27,13 +28,14 @@ Multiple and individual contacts in a "Contact Us" page.
     </span>
 
     <span property="telephone">(888) 123-4567</span><br>
-    <span property="email"><a href="mailto:john-doe@xyz.edu">finn@adtime.com</a></span>
+    <span property="email"><a href="mailto:finn@adtime.com">finn@adtime.com</a></span>
 </p>
 
 <hr>
 
 <p vocab="http://schema.org" typeof="Person">
     <span property="givenName">John</span> <span property="additionalName"></span> <span property="familyName">DiMaggio</span>
+    <span property="jobTitle">Software Developer</span>
  
     <span property="location" typeof="Place">
         <span property="address" typeof="PostalAddress">
@@ -44,7 +46,7 @@ Multiple and individual contacts in a "Contact Us" page.
     </span>
 
     <span property="telephone">(888) 765-4321</span><br>
-    <span property="email"><a href="mailto:john-doe@xyz.edu">jake@adtime.com</a></span>
+    <span property="email"><a href="mailto:jake@adtime.com">jake@adtime.com</a></span>
 </p>
 
 </body>
@@ -83,13 +85,13 @@ A free-text description of contact's familly ( last ) name.
 #### TBS Policy	
 #### Namespace
 
-### familyName
+### jobTitle
 ```HTML
-<span property="familyName"></span>
+<span property="jobTitle">Manager</span>
 ```
 
 #### General instructions for completing
-A free-text description of contact's familly ( last ) name.
+Job titles, not sure where/if these are defined
 #### TBS Policy	
 #### Namespace
 
@@ -142,3 +144,23 @@ Standard on Metadata mandates using abbreviations for geographic locations.
 
 #### Namespace
 Use NRCan Geographical Names controlled vocabulary.
+
+### telephone
+```HTML
+<span property="telephone">(888) 123-4567</span><br>
+```
+
+#### General instructions for completing
+http://www.noslangues-ourlanguages.gc.ca/bien-well/fra-eng/typographie-typography/telephone-eng.html
+#### TBS Policy
+#### Namespace
+
+### email
+```HTML
+<span property="email"><a href="mailto:finn@adtime.com">finn@adtime.com</a></span>
+```
+
+#### General instructions for completing
+A free-text field in stanard email format.
+#### TBS Policy
+#### Namespace
