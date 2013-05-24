@@ -63,8 +63,8 @@ Displays a dynamic map over which information from additinal sources can be over
 Note that specific element attributes must be present the row (i.e. &lt;tr&gt;) for Geomap to render the features. See below for configuration.
 
 <pre>
-<div id="mygeomap" class="wet-boew-geomap"> 
-    <div class="wet-boew-geomap-map" data-wet-boew='{ "tables": [ { "id": "myTable", "style": { ... } } ] }'></div>    
+<div id="mygeomap" class="wet-boew-geomap" data-wet-boew='{ "tables": [ { "id": "myTable", "style": { ... } } ] }'> 
+    <div class="wet-boew-geomap-map"></div>    
     <div class="wet-boew-geomap-legend"></div>       
     <div class="wet-boew-geomap-layers"></div>       
 </div>
@@ -72,8 +72,8 @@ Note that specific element attributes must be present the row (i.e. &lt;tr&gt;) 
 
 ''Adding features from local and remote data sources via a configuration file''
 <pre>
-<div id="mygeomap" class="wet-boew-geomap"> 
-    <div class="wet-boew-geomap-map" data-wet-boew='{ "layersFile": "data/config-en.js" }'></div>    
+<div id="mygeomap" class="wet-boew-geomap" data-wet-boew='{ "layersFile": "data/config-en.js" }'> 
+    <div class="wet-boew-geomap-map"></div>    
     <div class="wet-boew-geomap-legend"></div>       
     <div class="wet-boew-geomap-layers"></div>       
 </div>
