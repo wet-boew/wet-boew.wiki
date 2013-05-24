@@ -1,7 +1,21 @@
+=Introduction to HTML data=
+This is a guide to applying HTML data to various content on GC websites.
+
+=What is HTML data and why is it useful?=
+*
+
+=Why you should build HTML data into your business processes?=
+
+=Why should I care to participate in a pilot?=
+
+
+=Content types=
 *[[News releases HTML data]]
 *[[Contact Us HTML data]]
 *[[Open data HTML data]]
 *[[Event data HTML data]]
 *[[Proactive disclosure HTML data]]
 
+=Resources=
+*[[Glossary of definitions of standard GC formats]]
 
