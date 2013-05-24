@@ -1,8 +1,8 @@
 # Event - Implementation guide draft 
-##	Business example: CIC citizenship ceremonies
+##	Business example: Contact us page
 
-Here's the context, I want to mark up the ceremony data my department has on its site:
-http://www.cic.gc.ca/citcer/english/search_recherche_eng.aspx
+Individual contacts, or more specifically people, in a contact us page.
+
 ##	Event data: HTML data mark-up
 ```HTML
 <!doctype html>
@@ -12,25 +12,37 @@ http://www.cic.gc.ca/citcer/english/search_recherche_eng.aspx
 </head>
 <body>
 
-<..givenName>John<> <..additional><> <..familyName>Doe<>
+<p vocab="http://schema.org" typeof="Person">
+    <span property="givenName">Jeremy</span> <span property="additional"></span> <span property="familyName">Shada</span>
  
-Professor 
-20342 Whitworth Institute 
-406 Whitworth 
-Seattle WA 98052 
-(425) 123-4568 
-<a href="mailto:john-doe@xyz.edu">jane-doe@illinois.edu</a> 
+   <span property="location" typeof="Place">
+        <span property="address" typeof="PostalAddress">
+            <span property="streetAddress">240, Sparks Street</span>,<br>
+            <span property="addressLocality">Ottawa</span>,<br>
+            <span property="addressRegion">Ontario</span><br>
+        </span>
+    </span>
+
+    <span property="telephone">(888) 123-4567</span><br>
+    <span property="email"><a href="mailto:john-doe@xyz.edu">finn@adtime.com</a></span>
+</p>
 
 <hr>
 
-Jane Doe 
+<p vocab="http://schema.org" typeof="Person">
+    <span property="givenName">John</span> <span property="additional"></span> <span property="familyName">DiMaggio</span>
  
-Professor 
-20341 Whitworth Institute 
-405 Whitworth 
-Seattle WA 98052 
-(425) 123-4567 
-<a href="mailto:jane-doe@xyz.edu">jane-doe@illinois.edu</a> 
+    <span property="location" typeof="Place">
+        <span property="address" typeof="PostalAddress">
+            <span property="streetAddress">240, Sparks Street</span>,<br>
+            <span property="addressLocality">Ottawa</span>,<br>
+            <span property="addressRegion">Ontario</span><br>
+        </span>
+    </span>
+
+    <span property="telephone">(888) 765-4321</span><br>
+    <span property="email"><a href="mailto:john-doe@xyz.edu">jake@adtime.com</a></span>
+</p>
 
 </body>
 </html>
