@@ -17,7 +17,7 @@ http://www.cic.gc.ca/citcer/english/search_recherche_eng.aspx
     <span property="location" typeof="Place">
         <span property="description">Corner Brook, Newfoundland & Labrador City Hall</span><br>
         <span property="address" typeof="PostalAddress">
-            <span property="streetAddress">5, rue Park Street</span>,<br>
+            <span property="streetAddress">5, Park Street</span>,<br>
             <span property="addressLocality">Corner Brook</span>,<br>
             <span property="addressRegion">Newfoundland and Labrador</span><br>
         </span>
@@ -51,7 +51,7 @@ If the location is a government building or if the building has an official name
 ### streetAddress
 
 ```HTML
-<span property="streetAddress">5, rue Park Street</span>,<br>
+<span property="streetAddress">5, Park Street</span>,<br>
 ```
 #### General instructions for completing	Complete street address location.
 
