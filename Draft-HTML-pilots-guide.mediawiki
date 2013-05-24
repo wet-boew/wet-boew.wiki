@@ -12,7 +12,7 @@ This is a guide to applying HTML data to various content on GC websites.
 =Content types=
 *[[News releases HTML data]]
 *[[Contact Us HTML data]]
-*[[Open data HTML data]]
+*[[Open data dataset HTML data]]
 *[[Event data HTML data]]
 *[[Proactive disclosure HTML data]]
 
