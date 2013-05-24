@@ -38,7 +38,7 @@ http://www.cic.gc.ca/citcer/english/search_recherche_eng.aspx
 
 ### description
 ```HTML
-<span property="description">Corner Brook, Newfoundland & Labrador City Hall</span><br>
+<span property="description">Corner Brook, Newfoundland & Labrador City Hall</span>
 ```
 
 #### General instructions for completing
@@ -51,7 +51,7 @@ If the location is a government building or if the building has an official name
 ### streetAddress
 
 ```HTML
-<span property="streetAddress">5, Park Street</span>,<br>
+<span property="streetAddress">5, Park Street</span>
 ```
 #### General instructions for completing	Complete street address location.
 
@@ -65,7 +65,7 @@ http://www.canadapost.ca/tools/pg/manual/pgaddress-e.asp
 ### addressLocality
 
 ```HTML
-<span property="addressLocality">Corner Brook</span>,<br>
+<span property="addressLocality">Corner Brook</span>
 ```
 #### General instructions for completing
 Complete city or town address location.
@@ -82,7 +82,7 @@ Use NRCan Geographical Names controlled vocabulary.
 
 ### addressRegion
 ```HTML
-<span property="addressRegion">Newfoundland and Labrador</span><br>
+<span property="addressRegion">Newfoundland and Labrador</span>
 ```
 
 #### General instructions for completing
@@ -119,7 +119,7 @@ ISO 8601 date time such as 2012-12-07T15:00:00-04:00 representing December 7th 2
 ### duration
 
 ```HTML
-<time property="duration" datetime="PT3H00M">3h</time><br>
+<time property="duration" datetime="PT3H00M">3h</time>
 ```
 
 #### General instructions for completing
