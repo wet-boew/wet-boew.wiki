@@ -1,5 +1,5 @@
 Return to [[Draft HTML pilots guide ]]
-This Wiki page is a draft of work being done by the Web Interoperability Working Group.
+*This Wiki page is a draft of work being done by the Web Interoperability Working Group.
 
 
 {| style="width: 819px; height: 72px" border="1" cellspacing="1" cellpadding="1" width="819"
