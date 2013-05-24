@@ -1,3 +1,6 @@
+# NOTES
+* Not validated
+
 # Event - Implementation guide draft 
 ##	Business example: Contact us page
 
