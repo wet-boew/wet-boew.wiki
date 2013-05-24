@@ -110,9 +110,9 @@ Use NRCan Geographical Names controlled vocabulary.
 ISO 8601 date time such as 2012-12-07T15:00:00-04:00 representing December 7th 2012 at 15:00:00 with a time zone definition of -4 GMT ( EST ) 
 
 #### TBS Policy
-TBS requirement : http://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=18909&section=text#sec9.4
-W3 date time definition : http://www.w3.org/TR/NOTE-datetime
-ISO 8601 date time with time zone or local time will be assumed: http://en.wikipedia.org/wiki/ISO_8601 & http://en.wikipedia.org/wiki/ISO_8601#Time_zone_designators
+* TBS requirement : http://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=18909&section=text#sec9.4
+* W3 date time definition : http://www.w3.org/TR/NOTE-datetime
+* ISO 8601 date time with time zone or local time will be assumed: http://en.wikipedia.org/wiki/ISO_8601 & * http://en.wikipedia.org/wiki/ISO_8601#Time_zone_designators
 
 #### Namespace, if applicable	
 
@@ -123,10 +123,9 @@ ISO 8601 date time with time zone or local time will be assumed: http://en.wikip
 ```
 
 #### General instructions for completing
-ISO 8601 duration such as PT3H00M for 3 hours or PT6H35M for 6 hours and 35 minutes.
-
-TBS requirement : http://en.wikipedia.org/wiki/ISO_8601#Durations
-ISO 8601 duration definition : http://en.wikipedia.org/wiki/ISO_8601#Durations
+* ISO 8601 duration such as PT3H00M for 3 hours or PT6H35M for 6 hours and 35 minutes.
+* TBS requirement : http://en.wikipedia.org/wiki/ISO_8601#Durations
+* ISO 8601 duration definition : http://en.wikipedia.org/wiki/ISO_8601#Durations
 
 #### Namespace
 
