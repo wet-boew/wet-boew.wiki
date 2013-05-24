@@ -1,3 +1,7 @@
+[[Open data HTML data]]
+[[News releases HTML data]]
+[[Proactive disclosure HTML data]]
+
 # Event - Implementation guide draft 
 ##	Business example: CIC citizenship ceremonies
 
