@@ -12,7 +12,117 @@ Here's the context, I want to mark up the ceremony data my department has on its
 </head>
 <body>
 
+	<section vocab="http://schema.org/" typeof="DataCatalog">
+		<h1 property="name">Title of Dataset</h1>
+		<div property="description">
+			Description of Dataset.
+		</div>
+	</section>
+	<section>
+		<p>Licence: <a href="http://link.to.licence">Open Government Licence - Canada</a></p>
+	</section>
+    
+	<section>
+		<h2>Data and Resources</h2>
+		<table>
+			<thead>
+				<tr>
+					<th>Resource Name</th>
+					<th>Format</th>
+					<th>Language</th>
+					<th>Link</th>
+				</tr>
+			</thead>
+          
+			<tr typeof="Dataset"> 
+				<td>
+					<span class="empty" property="name">Name of resource/data</span>
+				</td>
+				<td>
+					CSV
+				</td>
+				<td property="inLanguage">
+					English
+				</td>
+				<td>
+					<a property="distribution" href="http://link.to.resource" target="_blank">Download</a>
+				</td>
+			</tr>
+			<tr typeof="Dataset"> 
+				<td>
+					<span class="empty" property="name">Name of resource/data</span>
+				</td>
+				<td>
+					CSV
+				</td>
+				<td property="inLanguage">
+					French
+				</td>
+				<td>
+					<a property="distribution" href="http://link.to.resource" target="_blank">Download</a>
+				</td>
+			</tr>
+		</table>
+	</section>
+    
+	<section>
+		<h2>Additional Information</h2>
+      
+		<ul>
+			<li>Openness rating: ***</li>
+			<li>Frequency: As Needed</li>
+		</ul>
+      
+		<h2>Developer Tools</h2>
+		<ul>
+			<li>The information on this page (the dataset metadata) is also available in JSON format<br/>
+			<a href="http://link.to.json.format">Link to JSON format</a></li>
+			<li>Read more about this site's API: <a href="http://docs.ckan.org">About the API</a></li>
+		</ul>
+	</section>
 
+	<section>
+		<h2>Geographic Information</h2>
+		<p typeof="GeoShape"> <span property="name">Name of Location</span>
+			<span property="polygon">
+				POLYGON -133.2375260000000026 63.4294859999999971, -133.2364230000000020 63.4474269999999976,
+					-133.1963450000000080 63.4469270000000023, -133.1974730000000022 63.4289869999999993, 
+					-133.2375260000000026 63.4294859999999971
+			</span>
+		</p>
+
+	</section>      
+    
+	<section>
+		<h2> Comments</h2>
+		<ul>
+			<li><a href="http://link.to.comments">Comment</a></li>
+		</ul>
+	</section>
+
+	<aside>
+		<h3>Have your say</h3>
+		<ul>
+			<li>*****</li>
+			<li><a href="http://link.tocomments">Comments: (1)</a></li>
+		</ul>
+		<h3>About this Dataset</h3>
+		<ul>
+			<li>Publisher:Organization Name</li>
+			<li>Keywords:
+				<ul>
+					<li><a href="#">Geomatics</a></li>
+					<li><a href="#">Geographic data</a></li>
+					<li><a href="#">Photography</a></li>
+					<li><a href="#">Aerial photography</a></li>
+					<li><a href="#">Imagery and basemaps</a></li>
+				</ul>
+			</li>      
+			<li>Date Published:1969-12-31</li>
+			<li>Date Modified:</li>
+			<li>Homepage URL:<a href="#">Program Page</a></li>
+		</ul>
+	</aside>
 
 </body>
 </html>
