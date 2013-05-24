@@ -41,7 +41,7 @@ Rather than automatically including the share button on every page of your site,
 
 === Adding additional social media sites ===
 
-'''Needs translation:''' If a social media site is not in the list of supported sites, there are two ways to add your own.
+'''Needs translation:''' If a social media site is not in the list of supported sites, there are two ways to add your own starting in v3.0.8 and v3.1.2.
 
 In settings.js (using the form 'id': {display, icon, lang, category, url}): 
 ```js
