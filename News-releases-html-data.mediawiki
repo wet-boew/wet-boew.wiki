@@ -111,7 +111,7 @@ Comments about this entry
 | property:telephone
 | *
 | *
-'''HTML
+|}
 <div itemscope itemtype="http://schema.org/Article">
 <span itemprop="title">Minister Lebel reiterated Canada’s position on the International Civil Aviation Organization at the International Transport Forum’s 2013 Summit</span>  
 No. H065/13
@@ -143,5 +143,3 @@ This news release may be made available in alternative formats for persons livin
 
 
 <span itemprop="image">http://www.gcpedia.gc.ca/gcwiki/images/thumb/d/d9/368_-_DPI_2013_-_Awards_2.JPG/250px-368_-_DPI_2013_-_Awards_2.JPG</span>
-HTML'''
-|}
