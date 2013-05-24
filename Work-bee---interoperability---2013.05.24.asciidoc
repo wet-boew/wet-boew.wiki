@@ -4,7 +4,7 @@
 Here's the context, I want to mark up the ceremony data my department has on its site:
 http://www.cic.gc.ca/citcer/english/search_recherche_eng.aspx
 2.	Event data: HTML data mark-up
-
+```HTML
 <!doctype html>
 <html>
 <head>
@@ -32,11 +32,11 @@ http://www.cic.gc.ca/citcer/english/search_recherche_eng.aspx
 
 </body>
 </html>
-
+```
 
 3.	Specific rules for each element:
 
-1.	<span property="description">Corner Brook, Newfoundland & Labrador City Hall</span><br>
+1.	```HTML <span property="description">Corner Brook, Newfoundland & Labrador City Hall</span><br> ```
 
 Element 	description
 General instructions for completing	A free-text description of the location of the event.
