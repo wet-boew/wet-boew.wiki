@@ -509,13 +509,13 @@ In 3.1.0 (DEPRECATED):
 <div class="wet-boew-geomap" data-wet-boew='{ ... }'></div>
 </pre>
 
-Starting with version 3.1.1:
+Starting with version 3.1.2:
 
 All Geomap components are nested in a div with the '''wet-boew-geomap''' class which '''must''' include an '''id'''.
 
 <pre>
-<div id="mygeomap" class="wet-boew-geomap"> 
-    <div class="wet-boew-geomap-map" data-wet-boew='{ ... }'></div>    
+<div id="mygeomap" class="wet-boew-geomap" data-wet-boew='{ ... }'> 
+    <div class="wet-boew-geomap-map"></div>    
     <div class="wet-boew-geomap-legend"></div>       
     <div class="wet-boew-geomap-layers"></div>       
 </div>
