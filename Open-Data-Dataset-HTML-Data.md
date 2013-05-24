@@ -12,23 +12,7 @@ Here's the context, I want to mark up the ceremony data my department has on its
 </head>
 <body>
 
-<p vocab="http://schema.org" typeof="Event">
-    Location: 
-    <span property="location" typeof="Place">
-        <span property="description">Corner Brook, Newfoundland & Labrador City Hall</span><br>
-        <span property="address" typeof="PostalAddress">
-            <span property="streetAddress">5, rue Park Street</span>,<br>
-            <span property="addressLocality">Corner Brook</span>,<br>
-            <span property="addressRegion">Newfoundland and Labrador</span><br>
-        </span>
-    </span>
 
-    <time property="startDate" datetime="2012-12-07T15:00:00-04:00">
-        Date: 2012-12-07<br>
-        Time: 3:00 p.m.<br>
-    </time>
-    Duration:<time property="duration" datetime="PT3H00M">3h</time><br>
-</p>
 
 </body>
 </html>
