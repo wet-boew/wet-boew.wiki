@@ -129,7 +129,7 @@ Note: all plugin configuration parameters are optional.
 |}
 
 '''Configuration class example'''
-<pre><div class="wet-boew-geomap-map position scaleline"> ... </div> </pre>
+<pre><div id="mygeomap" class="wet-boew-geomap position scaleline"> ... </div> </pre>
 
 ===Basemap configuration options===
 
