@@ -36,17 +36,19 @@ http://www.cic.gc.ca/citcer/english/search_recherche_eng.aspx
 
 ##	Specific rules for each element:
 
+### description
 ```HTML
 <span property="description">Corner Brook, Newfoundland & Labrador City Hall</span><br>
 ```
 
-Element 	description
-General instructions for completing	A free-text description of the location of the event.
-
+#### General instructions for completing
+A free-text description of the location of the event.
 If the location is a government building or if the building has an official name, the official name of the building must be used.
 
-TBS Policy	
+#### TBS Policy	
 Namespace, if applicable	
+
+### streetAddress
 
 ```HTML
 <span property="streetAddress">5, rue Park Street</span>,<br>
