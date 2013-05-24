@@ -1,7 +1,6 @@
 # NOTES
 * Not validated
 
-# Event - Implementation guide draft 
 ##	Business example: Contact us page
 
 Multiple and individual contacts in a "Contact Us" page.
