@@ -390,7 +390,7 @@ Note that attribute names for features rendered from an inline HTML table are ta
 
 ====Style configuration options====
 
-'''Basic style examples - all features using the same style.'''
+'''Basic style example - all features using the same style.'''
 
 <pre>
 
@@ -408,6 +408,17 @@ style: {
                  
 </pre>
 
+'''Style example with override for selected feature.'''
+
+<pre>
+
+style: {
+    type: 'symbol',
+    init: { 'pointRadius': '15', 'externalGraphic': '../icon.png' },
+    select: { 'pointRadius': '15', 'externalGraphic': '../icon_selected.png' }
+}
+                 
+</pre>
 
 '''Rule based example - features are styled according to specified rules.'''
 
