@@ -104,17 +104,17 @@ data_wet_boew='{"pinterest": {"display": "Pinterest", "icon": "/img/pinterest.jp
 
 === Configuring emailBody and emailSubject text ===
 Add the following to settings.js:
-```
+```js
 var wet_boew_share;
-if ($('html').attr('lang') === 'en')
-    wet_boew_share = {
-        'emailSubject': 'English subject of the email',
-        'emailBody': 'English body of the email. Use {t} for the page title, {u} for the page URL and {d} for the page description.'
-    };
-else {
+if ($('html').attr('lang') === 'fr')
     wet_boew_share = {
         'emailSubject': 'French subject of the email',
         'emailBody': 'French body of the email. Use {t} for the page title, {u} for the page URL and {d} for the page description.'
+    };
+else {
+    wet_boew_share = {
+        'emailSubject': 'English subject of the email',
+        'emailBody': 'English body of the email. Use {t} for the page title, {u} for the page URL and {d} for the page description.'
     };
 }
 ```
