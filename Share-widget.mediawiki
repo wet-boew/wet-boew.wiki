@@ -37,6 +37,7 @@ Using data-wet-boew:
 ```html
 data_wet_boew='{"pinterest": {"display": "Pinterest", "icon": "/img/pinterest.jpg", "lang": "en", "category": "other", "url": "http://pinterest.com/pin/create/button/url={u}&amp;title={t}"}}'
 ```
+
 ===Configuration options===
 
 {|
@@ -100,6 +101,23 @@ data_wet_boew='{"pinterest": {"display": "Pinterest", "icon": "/img/pinterest.jp
 | n/a
 | URL to bookmark. Leave blank for the current page.
 |}
+
+=== Configuring emailBody and emailSubject text ===
+In settings.js:
+```
+var wet_boew_share;
+if ($('html').attr('lang') === 'en')
+    wet_boew_share = {
+        'emailSubject': 'English subject of the email',
+        'emailBody': 'English body of the email. Use {t} for the page title, {u} for the page URL and {d} for the page description.'
+    };
+else {
+    wet_boew_share = {
+        'emailSubject': 'French subject of the email',
+        'emailBody': 'French body of the email. Use {t} for the page title, {u} for the page URL and {d} for the page description.'
+    };
+}
+```
 
 ==Examples==
 * [http://wet-boew.github.io/wet-boew/demos/share/share-eng.html English example]
