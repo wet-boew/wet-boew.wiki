@@ -103,7 +103,7 @@ data_wet_boew='{"pinterest": {"display": "Pinterest", "icon": "/img/pinterest.jp
 |}
 
 === Configuring emailBody and emailSubject text ===
-In settings.js:
+Add the following to settings.js:
 ```
 var wet_boew_share;
 if ($('html').attr('lang') === 'en')
