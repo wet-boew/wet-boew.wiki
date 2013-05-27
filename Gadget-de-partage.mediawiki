@@ -116,6 +116,23 @@ data_wet_boew='{"pinterest": {"display": "Pinterest", "icon": "/img/pinterest.jp
 | URL à partager. Laisser vide pour utiliser l'URL de la page actuelle.
 |}
 
+=== Configuring emailBody and emailSubject text ===
+'''Needs translation:''' Add the following to settings.js:
+```
+var wet_boew_share;
+if ($('html').attr('lang') === 'en')
+    wet_boew_share = {
+        'emailSubject': 'English subject of the email',
+        'emailBody': 'English body of the email. Use {t} for the page title, {u} for the page URL and {d} for the page description.'
+    };
+else {
+    wet_boew_share = {
+        'emailSubject': 'French subject of the email',
+        'emailBody': 'French body of the email. Use {t} for the page title, {u} for the page URL and {d} for the page description.'
+    };
+}
+```
+
 ==Exemples==
 * [http://wet-boew.github.io/wet-boew/demos/share/share-eng.html Exemple en anglais]
 * [http://wet-boew.github.io/wet-boew/demos/share/share-fra.html Exemple en français]
