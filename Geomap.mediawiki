@@ -390,16 +390,24 @@ Note that attribute names for features rendered from an inline HTML table are ta
 
 ====Style configuration options====
 
-'''Basic style example - all features using the same style.'''
+'''Basic style examples - all features using the same style.'''
 
 <pre>
+
+style: { 
+    'strokeColor': '#ff0000',
+    'fillColor': '#ff0000',
+    'fillOpacity': '0.4' 
+}
 
 style: {
     type: 'symbol',
     init: { 'pointRadius': '15', 'externalGraphic': '../icon.png' },
     select: { 'pointRadius': '15', 'externalGraphic': '../icon_selected.png' }
 }
+                 
 </pre>
+
 
 '''Rule based example - features are styled according to specified rules.'''
 
