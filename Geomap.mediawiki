@@ -399,12 +399,6 @@ style: {
     'fillColor': '#ff0000',
     'fillOpacity': '0.4' 
 }
-
-style: {
-    type: 'symbol',
-    init: { 'pointRadius': '15', 'externalGraphic': '../icon.png' },
-    select: { 'pointRadius': '15', 'externalGraphic': '../icon_selected.png' }
-}
                  
 </pre>
 
