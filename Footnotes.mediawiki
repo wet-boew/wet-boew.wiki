@@ -25,6 +25,12 @@ Working examples of an implementation (based on this section's guidance) can be 
 * [[English examples | http://wet-boew.github.io/wet-boew/demos/footnotes/footnotes-eng.html]]
 * [[French examples | http://wet-boew.github.io/wet-boew/demos/footnotes/footnotes-fra.html]]
 
+===Footnote Indicators===
+
+Footnotes are generally denoted by numbers, but may also be represented by other kinds of indicators, such as single letters or symbols.
+
+The numbers used throughout this documentation's footnote examples (including numbers within IDs) can be safely subsituted with alternate kinds of indicators.
+
 ===Linking to Footnotes===
 
 This section discusses how to link to footnotes.
@@ -46,6 +52,16 @@ Use the following code as a basis to link to a particular footnote.
 </pre>
 
 '''Note:''' The ID attributes of links to a multi-referenced footnote should contain an alphabetically-ordered letter just after the number (e.g. <code>id="fnb2a-ref"</code>,  <code>id="fnb2b-ref"</code>, <code>id="fnb2c-ref"</code>, etc) to make it possible to programmatically distinguish one referrer link from another.
+
+====Link to Multiple Footnotes====
+
+Use the following code as a basis to consecutively link to multiple footnotes.
+
+<pre>
+<sup id="fnb2-ref"><a class="footnote-link" href="#fnb2"><span class="wb-invisible">Footnote </span>2</a></sup>&#160;<sup id="fnb3-ref"><a class="footnote-link" href="#fnb3"><span class="wb-invisible">Footnote </span>3</a></sup>
+</pre>
+
+'''Note:''' Non-breaking spaces (i.e. <code>&#160;</code>) should be used to separate each link.
 
 ===Footnotes Section===
 
