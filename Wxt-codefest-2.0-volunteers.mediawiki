@@ -21,6 +21,7 @@ Volunteers are needed to ensure [http://wet-codefest-boew.eventbrite.com/ WxT Co
 
 ===Volunteers===
 # '''Laila Martin''' (GitHub: [https://github.com/LailaMartin @LailaMartin], Twitter: [http://twitter.com/#!/pr1ncesslaila @pr1ncesslaila]) - Royal Canadian Mounted Police (Ottawa, Ontario)
+# '''Solange Sari''' (GitHub: [https://github.com/ssari @ssari], Twitter: [http://twitter.com/#!/solange_sari @solange_sari]) - Independent Developer (Ottawa, Ontario)
 
 == Registration (: - :) ==
 ===Activities===
