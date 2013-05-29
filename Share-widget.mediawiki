@@ -31,11 +31,11 @@ If a social media site is not in the list of supported sites, there are two ways
 
 In settings.js (using the form 'id': {display, icon, lang, category, url}): 
 ```js
-var wet_boew_share = {"addSites": {"pinterest": {"display": "Pinterest", "icon": "/img/pinterest.jpg", "lang": "en", "category": "other", "url": "http://pinterest.com/pin/create/button/url={u}&title={t}"}}};
+var wet_boew_share = {"addSites": {"pinterest": {"display": "Pinterest", "icon": "/img/pinterest.jpg", "lang": "en", "category": "other", "url": "http://pinterest.com/pin/create/button/?url={u}&title={t}"}}};
 ```
 Using data-wet-boew:
 ```html
-data_wet_boew='{"addSites": {"pinterest": {"display": "Pinterest", "icon": "/img/pinterest.jpg", "lang": "en", "category": "other", "url": "http://pinterest.com/pin/create/button/url={u}&amp;title={t}"}}}'
+data_wet_boew='{"addSites": {"pinterest": {"display": "Pinterest", "icon": "/img/pinterest.jpg", "lang": "en", "category": "other", "url": "http://pinterest.com/pin/create/button/?url={u}&amp;title={t}"}}}'
 ```
 
 ===Configuration options===
