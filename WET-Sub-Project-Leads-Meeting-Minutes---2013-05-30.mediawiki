@@ -11,6 +11,7 @@
 * @nschonni
 * @cfarquharson
 * @andrew_nordlund
+@duboisp
 
 '''Item 1:''' ''WET v4.0 sneak peak/brainstorming''
 
