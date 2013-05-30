@@ -5,13 +5,13 @@
 '''Presences:'''
 * @pjackson28
 * @masterbee
-* @EricDunsworth…
+* @EricDunsworth
 * @patheard
 * @thomasgohard
 * @nschonni
 * @cfarquharson
-* @andrew_nordlund
-@duboisp
+* @andrewnordlund
+* @duboisp
 
 '''Item 1:''' ''WET v4.0 sneak peak/brainstorming''
 
@@ -47,7 +47,39 @@
 
 …
 
-'''Item N:''' ''Item title''
+'''Item 2:''' ''Codefest''
+
+''Item description''
+
+'''''Decisions:'''''
+* ''Decision 1''
+* ''Decision 2''
+* …
+* ''Decision N''
+
+'''''Action items:'''''
+* ''Action item 1 (Assigned to)''
+* ''Action item 2 (Assigned to)''
+* …
+* ''Action item N (Assigned to)''
+
+'''Item 3:''' ''Versioning''
+
+''Item description''
+
+'''''Decisions:'''''
+* ''Decision 1''
+* ''Decision 2''
+* …
+* ''Decision N''
+
+'''''Action items:'''''
+* ''Action item 1 (Assigned to)''
+* ''Action item 2 (Assigned to)''
+* …
+* ''Action item N (Assigned to)''
+
+'''Item 4:''' ''Alternate Support channels''
 
 ''Item description''
 
