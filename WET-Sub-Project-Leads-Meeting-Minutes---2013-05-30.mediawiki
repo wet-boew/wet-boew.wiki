@@ -27,7 +27,7 @@ The new approach of the grid would reduce consedarably the number of CSS line of
 N/A
 
 '''''Action items:'''''
-* Take a look at the WET v4.0 issue for the details #1275
+* Take a look at the [https://github.com/wet-boew/wet-boew/issues/1275 WET v4.0 issue for the details]
 
 '''Item 2:''' ''Item title''
 
