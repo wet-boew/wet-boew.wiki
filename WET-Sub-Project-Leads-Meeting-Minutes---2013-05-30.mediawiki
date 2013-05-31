@@ -4,7 +4,7 @@
 
 '''Duration:''' 13h00 until 16h00
 
-'''Presences:'''
+'''Attendees:'''
 * @pjackson28
 * @masterbee
 * @EricDunsworth
@@ -15,15 +15,15 @@
 * @andrewnordlund
 * @duboisp
 
-'''Item 1:''' ''WET v4.0 sneak peak/brainstorming''
+==Item 1: WET v4.0 sneak peak/brainstorming==
 
 ''@masterbee WET v4.0 presentation''
 
 @masterbee presented a quick overview of the new WET v4.0. Showed us the difference and the improvement of the new CSS grid system. Also it was noted that the plugin would listen to events (DOM and jQuery). He invited us to explore his source code repository or the branch 4.0 of the wet-boew.
 
-@masterbee and @cfarquharson specified that the new grid system would require a separation of the positionament and the decoration. So, instead of decorating a cell "span-2" along with a "module" in the same div, they will be in 2 separate div where the decoration will be on the inner div. Also the new grid system will be able to support an infinity of sub grid.
+@masterbee and @cfarquharson specified that the new grid system would require a separation of the structure and the decoration. So, instead of decorating a cell "span-2" along with a "module" in the same div, they will be in 2 separate div where the decoration will be on the inner div. Also the new grid system will be able to support an infinity of sub grid.
 
-The new approach of the grid would reduce consedarably the number of CSS line of code. apprx ~400 for the WET 3.1 to appx ~ 120 for the WET 4.0
+The new approach of the grid would reduce considerably the number of CSS line of code. approx ~400 for the WET 3.1 to approx ~ 120 for the WET 4.0
 
 '''''Decisions:'''''
 N/A
@@ -31,13 +31,13 @@ N/A
 '''''Action items:'''''
 * Take a look at the [https://github.com/wet-boew/wet-boew/issues/1275 WET v4.0 issue for the details]
 
-'''Item 2:''' ''Codefest and WET 4.0''
+==Item 2: CodeFest and WET 4.0==
 
-''General discussion about the subjects to be aborded in the codefest''
+''General discussion about the subjects to be covered at CodeFest''
 
 We discussed together to find an agree on a series of streams of the WET 4.0 that we would have a lead on.
 
-Quick parralel discussion happened about the requirement for the mobile first design and to have "touch" device supported as per a recent GoC Standards. The WET 4.0 is there to better support the mobile first design and to benefit of a bost in the general performance. Unofficially, a possible goal is to have the WET loaded and executed to have a webpage ready to be used, on a mobile device, within 2 seconds.
+Quick parallel discussion happened about the requirement for the mobile first design and to have "touch" device supported as per a recent Government of Canada Web Standards. The WET 4.0 is there to better support the mobile first design and to benefit of a boost in the general performance. Unofficially, a possible goal is to have the WET loaded and executed to have a webpage ready to be used, on a mobile device, within 2 seconds.
 
 '''''Decisions:'''''
 * Take a look at the [https://github.com/wet-boew/wet-boew/issues/1275 leads and streams for the WET v4.0 tasks in the issue for details]
@@ -49,11 +49,11 @@ For each streams:
 * resource requirements.
 
 
-'''Item 3:''' ''Versioning''
+==Item 3: Versioning==
 
-''Discussion about why the WET are not using sementic versioning.''
+''Discussion about why the WET are not using Semantic Versioning.''
 
-Conclusion: we would not use sementic versioning but it was recommended to offer alternative way on supporting migration between 2 different and distant version. Like migrating directly from WET v3.0.2 to WET v3.1.1
+Conclusion: we would not use Semantic Versioning but it was recommended to offer alternative way on supporting migration between 2 different and distant version. Like migrating directly from WET v3.0.2 to WET v3.1.1
 
 '''''Decisions:'''''
 N/A
@@ -61,14 +61,14 @@ N/A
 '''''Action items:'''''
 N/A
 
-'''Item 4:''' ''Alternate Support channels''
+==Item 4: Alternate Support channels==
 
-''Quick discussion on about using stackoverflow for providing an alternative support for user.''
+''Quick discussion on about using StackOverflow for providing an alternative support for user.''
 
-It was mentioned that by using stackoverflow could help with the visility of the wet-boew project and ease support request comming from outside the GoC.
+It was mentioned that by using StackOverflow could help with the visibility of the wet-boew project and ease support request coming from outside the GoC.
 
 '''''Decisions:'''''
-We will unofficially explore the proposition and try to find if there is any related issue. Like is stackoverflow could support french question.
+We will unofficially explore the proposition and try to find if there is any related issue. Like is StackOverflow could support french question.
 
 '''''Action items:'''''
 To be re-discuss if pertinent
