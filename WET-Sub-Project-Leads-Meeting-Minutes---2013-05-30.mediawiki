@@ -61,12 +61,20 @@ For each streams:
 
 ==Item 4: Alternate Support channels==
 
-''Quick discussion on about using StackOverflow for providing an alternative support for user.''
+''Quick discussion on about using StackOverflow for WET-related questions to free up the GitHub issue tracker for actual issues.''
 
-It was mentioned that by using StackOverflow could help with the visibility of the wet-boew project and ease support request coming from outside the GoC.
+Pros:
+* Reduces the load and maintenance effort on the issues tracker
+* Increases visibility for WET
+* Questions and answers can be found through Google searches
+
+Cons:
+* Does not permit non-English questions or answers (will be shut down right away)
+* StackOverflow participants can at times be harsh and rude to non-technical people which could discourage participation.
+* Takes 1500+ reputation points to set up tags (none in attendance had that number of reputation points)
 
 '''''Decisions:'''''
-We will unofficially explore the proposition and try to find if there is any related issue. Like is StackOverflow could support french question.
+Can't be a main option because of French not being permitted. Also does not seem possible to set up the necessary tags because of insufficient reputation points.
 
 '''''Action items:'''''
-To be re-discuss if pertinent
+Search for alternatives to StackOverflow.
