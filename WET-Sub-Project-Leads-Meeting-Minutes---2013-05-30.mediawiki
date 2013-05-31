@@ -2,6 +2,8 @@
 
 '''Title:''' WET Sub-Project Leads Meeting Minutes - 2013/05/30
 
+'''Duration:''' 13h00 until 16h00
+
 '''Presences:'''
 * @pjackson28
 * @masterbee
@@ -29,68 +31,44 @@ N/A
 '''''Action items:'''''
 * Take a look at the [https://github.com/wet-boew/wet-boew/issues/1275 WET v4.0 issue for the details]
 
-'''Item 2:''' ''Item title''
+'''Item 2:''' ''Codefest and WET 4.0''
 
-''Item description''
+''General discussion about the subjects to be aborded in the codefest''
 
-'''''Decisions:'''''
-* ''Decision 1''
-* ''Decision 2''
-* …
-* ''Decision N''
+We discussed together to find an agree on a series of streams of the WET 4.0 that we would have a lead on.
 
-'''''Action items:'''''
-* ''Action item 1 (Assigned to)''
-* ''Action item 2 (Assigned to)''
-* …
-* ''Action item N (Assigned to)''
-
-…
-
-'''Item 2:''' ''Codefest''
-
-''Item description''
+Quick parralel discussion happened about the requirement for the mobile first design and to have "touch" device supported as per a recent GoC Standards. The WET 4.0 is there to better support the mobile first design and to benefit of a bost in the general performance. Unofficially, a possible goal is to have the WET loaded and executed to have a webpage ready to be used, on a mobile device, within 2 seconds.
 
 '''''Decisions:'''''
-* ''Decision 1''
-* ''Decision 2''
-* …
-* ''Decision N''
+* Take a look at the [https://github.com/wet-boew/wet-boew/issues/1275 leads and streams for the WET v4.0 tasks in the issue for details]
 
 '''''Action items:'''''
-* ''Action item 1 (Assigned to)''
-* ''Action item 2 (Assigned to)''
-* …
-* ''Action item N (Assigned to)''
+For each streams:
+* identify tasks, 
+* timelines and 
+* resource requirements.
+
 
 '''Item 3:''' ''Versioning''
 
-''Item description''
+''Discussion about why the WET are not using sementic versioning.''
+
+Conclusion: we would not use sementic versioning but it was recommended to offer alternative way on supporting migration between 2 different and distant version. Like migrating directly from WET v3.0.2 to WET v3.1.1
 
 '''''Decisions:'''''
-* ''Decision 1''
-* ''Decision 2''
-* …
-* ''Decision N''
+N/A
 
 '''''Action items:'''''
-* ''Action item 1 (Assigned to)''
-* ''Action item 2 (Assigned to)''
-* …
-* ''Action item N (Assigned to)''
+N/A
 
 '''Item 4:''' ''Alternate Support channels''
 
-''Item description''
+''Quick discussion on about using stackoverflow for providing an alternative support for user.''
+
+It was mentioned that by using stackoverflow could help with the visility of the wet-boew project and ease support request comming from outside the GoC.
 
 '''''Decisions:'''''
-* ''Decision 1''
-* ''Decision 2''
-* …
-* ''Decision N''
+We will unofficially explore the proposition and try to find if there is any related issue. Like is stackoverflow could support french question.
 
 '''''Action items:'''''
-* ''Action item 1 (Assigned to)''
-* ''Action item 2 (Assigned to)''
-* …
-* ''Action item N (Assigned to)''
+To be re-discuss if pertinent
