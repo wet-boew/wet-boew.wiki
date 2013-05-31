@@ -19,37 +19,33 @@
 
 ''@masterbee WET v4.0 presentation''
 
-@masterbee presented a quick overview of the new WET v4.0. Showed us the difference and the improvement of the new CSS grid system. Also it was noted that the plugin would listen to events (DOM and jQuery). He invited us to explore his source code repository or the branch 4.0 of the wet-boew.
+@masterbee presented a quick overview of the new WET v4.0 codebase. Showed us the difference and the improvement of the new CSS grid system. Also it was noted that the plugin would listen to events (DOM and jQuery). He invited us to explore his source code repository or the branch 4.0 of the wet-boew.
 
 @masterbee and @cfarquharson specified that the new grid system would require a separation of the structure and the decoration. So, instead of decorating a cell "span-2" along with a "module" in the same div, they will be in 2 separate div where the decoration will be on the inner div. Also the new grid system will be able to support an infinity of sub grid.
 
 The new approach of the grid would reduce considerably the number of CSS line of code. approx ~400 for the WET 3.1 to approx ~ 120 for the WET 4.0
 
 '''''Decisions:'''''
-N/A
+* Move @masterbee's code to the wet-boew/wet-boew v4.0 branch so others could work on it.
+* Divide up work into stream and assign leads.
+* Work divided up as follows:
+** Build: @nschonni
+** Core + Loader: @masterbee
+** Plugin/polyfill architecture: @patheard
+** CSS structure: @cfarquharson
+** Presentation CSS: @thomasgohard
+** Quality Assurance: @EricDunsworth
+** Markup + Auto-Generation: @LaurentGoderre
+** Documentation: @jeresiv
+** Migration: @duboisp
+* Further planning details: [https://github.com/wet-boew/wet-boew/issues/1275 WET v4.0 issue for the details]
 
 '''''Action items:'''''
-* Take a look at the [https://github.com/wet-boew/wet-boew/issues/1275 WET v4.0 issue for the details]
+* Leads to identify tasks, timelines and resource requirements.
+* Plan pre-CodeFest information sessions to help ramp people up for work on the stream and to prepare them for CodeFest.
+* Build a working prototype for CodeFest in August. 
 
-==Item 2: CodeFest and WET 4.0==
-
-''General discussion about the subjects to be covered at CodeFest''
-
-We discussed together to find an agree on a series of streams of the WET 4.0 that we would have a lead on.
-
-Quick parallel discussion happened about the requirement for the mobile first design and to have "touch" device supported as per a recent Government of Canada Web Standards. The WET 4.0 is there to better support the mobile first design and to benefit of a boost in the general performance. Unofficially, a possible goal is to have the WET loaded and executed to have a webpage ready to be used, on a mobile device, within 2 seconds.
-
-'''''Decisions:'''''
-* Take a look at the [https://github.com/wet-boew/wet-boew/issues/1275 leads and streams for the WET v4.0 tasks in the issue for details]
-
-'''''Action items:'''''
-For each streams:
-* identify tasks, 
-* timelines and 
-* resource requirements.
-
-
-==Item 3: Versioning==
+==Item 2: Versioning==
 
 ''Discussion about whether or not Semantic Versioning is appropriate for WET.''
 
@@ -59,7 +55,7 @@ For each streams:
 '''''Action items:'''''
 * @nschonni to propose a model for a central change log to help inform implementers of breaking changes when skipping over multiple version when updating (e.g., v3.0.2 to v3.1.1)
 
-==Item 4: Alternate Support channels==
+==Item 3: Alternate support channels==
 
 ''Quick discussion on about using StackOverflow for WET-related questions to free up the GitHub issue tracker for actual issues.''
 
@@ -74,7 +70,7 @@ Cons:
 * Takes 1500+ reputation points to set up tags (none in attendance had that number of reputation points)
 
 '''''Decisions:'''''
-Can't be a main option because of French not being permitted. Also does not seem possible to set up the necessary tags because of insufficient reputation points.
+* Can't be a main option because of French not being permitted. Also does not seem possible to set up the necessary tags because of insufficient reputation points.
 
 '''''Action items:'''''
-Search for alternatives to StackOverflow.
+* Search for alternatives to StackOverflow.
