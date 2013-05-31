@@ -15,19 +15,19 @@
 
 '''Item 1:''' ''WET v4.0 sneak peak/brainstorming''
 
-''Item description''
+''@masterbee WET v4.0 presentation''
+
+@masterbee presented a quick overview of the new WET v4.0. Showed us the difference and the improvement of the new CSS grid system. Also it was noted that the plugin would listen to events (DOM and jQuery). He invited us to explore his source code repository or the branch 4.0 of the wet-boew.
+
+@masterbee and @cfarquharson specified that the new grid system would require a separation of the positionament and the decoration. So, instead of decorating a cell "span-2" along with a "module" in the same div, they will be in 2 separate div where the decoration will be on the inner div. Also the new grid system will be able to support an infinity of sub grid.
+
+The new approach of the grid would reduce consedarably the number of CSS line of code. apprx ~400 for the WET 3.1 to appx ~ 120 for the WET 4.0
 
 '''''Decisions:'''''
-* ''Decision 1''
-* ''Decision 2''
-* …
-* ''Decision N''
+N/A
 
 '''''Action items:'''''
-* ''Action item 1 (Assigned to)''
-* ''Action item 2 (Assigned to)''
-* …
-* ''Action item N (Assigned to)''
+* Take a look at the WET v4.0 issue for the details #1275
 
 '''Item 2:''' ''Item title''
 
