@@ -5,14 +5,18 @@
 
 ==What's New==
 ===Changes That Break Things===
-* The GC Web Usability theme home page example markup and CSS have changed. The example was only intended to demonstrate the priorities section and the other sections (headlines, video, keep connected and minister) were only meant as filler content (not meant to be implemented). To minimize confusion, all the home page specific markup and CSS has been removed except for the markup and CSS related to the priorities section. In addition, the layout has been switched over to straight grids. If the old CSS is still needed, then it can be found in demos/theme-gcwu-fegc/css/old-homepage.css. The following ids and classes have been affected:
+* '''GC Web Usability theme home page:''' The example markup and CSS has changed. The example was only intended to demonstrate the priorities section and the other sections (headlines, video, keep connected and minister) were only meant as filler content (not meant to be implemented). To minimize confusion, all the home page specific markup and CSS has been removed except for the markup and CSS related to the priorities section. In addition, the layout has been switched over to straight grids. If the old CSS is still needed, then it can be found in demos/theme-gcwu-fegc/css/old-homepage.css. The following ids and classes have been affected:
 ** gcwu-content (replaced with span-6)
 ** gcwu-aside (replaced with span-2)
 ** gcwu-headlines (removed along with the associated section)
 ** gcwu-video (removed along with the associated section)
 ** gcwu-connected (removed along with the associated section)
 ** gcwu-minister (removed along with the associated section)
-
+* '''[http://wet-boew.github.io/wet-boew/demos/tabs/tabs-eng.html Tabbed interface:]''' The tabbed interface's mobile view now uses the URL hash to determine the tab panel to display when the plugin loads.  Prior to this change, the last tab panel opened during a user's browsing session would be displayed (if the user's web browser natively supported [http://caniuse.com/#feat=namevalue-storage sessionStorage ]).  The order of precedence used to determine which tab panel to display is now as follows:
+*# URL hash that matches a tab panel ID.
+*# Previously opened tab panel from a user's browsing session (if the user's browser supports sessionStorage).
+*# Tab with the <code>.default</code> CSS class.
+*# First tab panel of the tabbed interface.
 
 ==Under the Hood (list of commits)==
 * '''Number of commits:'''
