@@ -1,5 +1,10 @@
 <p align="right">''[[Passages en revue des composants | français]]''</p>
 
+== Tools ==
+* [[List of heuristics]]
+
+== Reviews ==
+
 * [[Archiving Content (Component review)]]
 * [[Charts and Graphs (Component review)]]
 * [[Events calendar (Component review)]]
