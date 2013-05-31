@@ -51,15 +51,13 @@ For each streams:
 
 ==Item 3: Versioning==
 
-''Discussion about why the WET are not using Semantic Versioning.''
-
-Conclusion: we would not use Semantic Versioning but it was recommended to offer alternative way on supporting migration between 2 different and distant version. Like migrating directly from WET v3.0.2 to WET v3.1.1
+''Discussion about whether or not Semantic Versioning is appropriate for WET.''
 
 '''''Decisions:'''''
-N/A
+* Pure Semantic Versioning is not appropriate for WET but a more flexible approach based upon Semantic Versioning would be a good fit. [https://github.com/wet-boew/wet-boew/wiki/Versioning New versioning approach]  
 
 '''''Action items:'''''
-N/A
+* @nschonni to propose a model for a central change log to help inform implementers of breaking changes when skipping over multiple version when updating (e.g., v3.0.2 to v3.1.1)
 
 ==Item 4: Alternate Support channels==
 
