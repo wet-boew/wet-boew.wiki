@@ -8,12 +8,11 @@
 * Usability testing results maybe shared (Information exchanged during sessions and design jam will encourage the sharing of Usability principles, test results and best practices)
 
 =Work plan=
-# Secure a location (in progress)
+# Secure a location (done)
 # Proposal + Schedule (in progress)
 # [[Communications plan]] (in progress)
-# Eventbrite (waiting for location)
-# Site visit (waiting for location
-# Volunteer call (in progress)
+# Eventbrite (drafted)
+# Volunteer call (needs to be drafted)
 # Schedule confirmation (June)
 # Supplies (June)
 # Prep meeting (late June)
@@ -21,43 +20,29 @@
 
 ==Structure of day==
 :* 4 keynote speakers; 2 per day 
-:* break tutorials with lightning introduction talks (3 at time)
+:* break tutorials with one slide wonders introductions to the talks (3 at time)
 :* coding space (open at all points during the codefest)
-:* debugging board
-:* moving to mobile design jam (see proposal by Tomasz)
-:* before each keynote: ice breaker/community building (craziness)
+:* debugging issues (approach to how to get started on this)
+:* moving to mobile design jam (Need volunteers)
+:* before each keynote: ice breaker/community building
 
 *Focus of keynotes
 :* Mobile
 :* Vapour (version 4)
-:* Inspiration from speakers
+:* Inspiration from speakers 
 
 =Target audience=
-*developers
-*designers
-*user experience and service design people
-*interaction designers
-*users of WET
-*A11y community
-*regional participants (collaboration via github/gcpedia)
-*content owners
+*implementation developers
+*Implementation managers
+*contributing developers
+*Usability contributors
+*Accessibility reviewers
+*Working group members
+*Watchers
+*Project reviewers with Push priviledges
+*potential community members
 
-=Ongoing discussions=
-*How to help satellite events on East Coast, Toronto and BC?
+
+=Content needing to be developed=
+*How to organize a satellite events
 :*Toolkits and code links, piratepads for them to contribute
-* '''Possible Location'''
-:* How many people?
-:* City Hall
-:* Canada School (Old city Hall building)
-:* Department of Foreign Affairs
-
-
-* '''Requirements''' 
-:* Date: August 8-9th
-:* Location must have Wifi to serve 300 people
-:* Registration via bilingual eventbrite 
-:* Invitations to partners and open call
-::* Ottawa U
-::* City of Ottawa
-::* NeoInsight
-::* Last year we partnered with Eliquo
