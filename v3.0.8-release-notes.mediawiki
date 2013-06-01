@@ -5,7 +5,7 @@
 
 ==What's New==
 ===Changes That Break Things===
-* '''GC Web Usability theme home page:''' The example markup and CSS has changed. The example was only intended to demonstrate the priorities section and the other sections (headlines, video, keep connected and minister) were only meant as filler content (not meant to be implemented). To minimize confusion, all the home page specific markup and CSS has been removed except for the markup and CSS related to the priorities section. In addition, the layout has been switched over to straight grids. If the old CSS is still needed, then it can be found in demos/theme-gcwu-fegc/css/old-homepage.css. The following ids and classes have been affected:
+* '''GC Web Usability theme home page:''' The example markup and CSS has changed. The example was only intended to demonstrate the priorities section and the other sections (headlines, video, keep connected and minister) were only meant as filler content (not meant to be implemented). To minimize confusion, all the home page specific markup and CSS has been removed except for the markup and CSS related to the priorities section. In addition, the layout has been switched over to straight grids. If the old CSS is still needed, then it can be found in [https://github.com/wet-boew/wet-boew/blob/v3.0/demos/theme-gcwu-fegc/css/old-homepage.css demos/theme-gcwu-fegc/css/old-homepage.css]. The following ids and classes have been affected:
 ** gcwu-content (replaced with span-6)
 ** gcwu-aside (replaced with span-2)
 ** gcwu-headlines (removed along with the associated section)
