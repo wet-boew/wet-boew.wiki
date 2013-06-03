@@ -172,7 +172,7 @@ Certain webservers (e.g. IIS 6, 7.x) do not serve .svg files by default. If not 
 ===IE Compatibility Mode===
 By default, IE displays Intranet web pages using Compatibility View (IE7 standards mode).  This causes display and JavaScript problems with the WET template.  To fix the problem, configure your web server to send the '''"X-UA-Compatible" "IE=Edge"''' HTTP header. Instructions on configuring IIS ([http://msdn.microsoft.com/en-ca/cc817572.aspx English] / [http://msdn.microsoft.com/fr-ca/cc817572.aspx French]) or Apache ([http://msdn.microsoft.com/en-ca/library/cc817573.aspx English] / [http://msdn.microsoft.com/fr-ca/library/cc817573.aspx French]) can be found on MSDN.  The HTTP header ensures that IE 8, 9, and 10 use their most recent rendering engine, as opposed to Compatibility View.
 
-'''Note: Setting the <meta http-equiv="X-UA-Compatible:IE=Edge" ... > tag doesn't work for WET because of the conditional comments that set the <html> element at the top of the page. These conditional comments force IE's rendering engine and the meta tag can't override it:
+'''Note: Setting the ```<meta http-equiv="X-UA-Compatible:IE=Edge" ... >``` tag doesn't work for WET because of the conditional comments that set the <html> element at the top of the page. These conditional comments force IE's rendering engine and the meta tag can't override it:
 ```html
 <!--[if IE 7]><html lang="en" class="no-js ie7"><![endif]-->
 <!--[if IE 8]><html lang="en" class="no-js ie8"><![endif]-->
