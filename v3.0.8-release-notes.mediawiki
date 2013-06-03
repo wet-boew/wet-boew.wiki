@@ -12,7 +12,7 @@
 ** gcwu-video (removed along with the associated section)
 ** gcwu-connected (removed along with the associated section)
 ** gcwu-minister (removed along with the associated section)
-* '''[http://wet-boew.github.io/wet-boew/demos/tabs/tabs-eng.html Tabbed interface:]''' The tabbed interface's mobile view now uses the URL hash to determine the tab panel to display when the plugin loads.  Prior to this change, the last tab panel opened during a user's browsing session would be displayed (if the user's web browser natively supported [http://caniuse.com/#feat=namevalue-storage sessionStorage ]).  The order of precedence used to determine which tab panel to display is now as follows:
+* '''[http://wet-boew.github.io/wet-boew/demos/tabs/tabs-eng.html Tabbed interface:]''' The tabbed interface's mobile view now gives priority to the URL hash when determining which tab panel to display on plugin load.  Prior to this change, the last tab panel opened during a user's browsing session would be displayed (if the user's web browser natively supported [http://caniuse.com/#feat=namevalue-storage sessionStorage ]).  The order of precedence used to determine which tab panel to display is as follows:
 *# URL hash that matches a tab panel ID.
 *# Previously opened tab panel from a user's browsing session (if the user's browser supports sessionStorage).
 *# Tab with the <code>.default</code> CSS class.
