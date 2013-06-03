@@ -176,7 +176,7 @@ By default, IE displays Intranet web pages using Compatibility View (IE7 standar
 ```html
 <http-equiv="X-UA-Compatible" content="IE=edge" />
 ```
-will '''not''' work for WET because of the conditional comments that set the <html> element at the top of the page. These conditional comments force IE's rendering engine and the meta tag can't override it:
+will '''not''' work for WET because of the conditional comments that configure the HTML element at the top of the page. These conditional comments force IE's rendering engine and the meta tag can't override it:
 ```html
 <!--[if IE 7]><html lang="en" class="no-js ie7"><![endif]-->
 <!--[if IE 8]><html lang="en" class="no-js ie8"><![endif]-->
