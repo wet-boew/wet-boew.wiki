@@ -14,6 +14,9 @@ example:  #YOW #WxTCodefest2013
 * A page on github so people can review your schedule
 * Community expertise that can share information about Accessibility, Usability, Interoperability, Web design, User Experience and Mobile web content
 
+=How to stream the keynotes=
+[Instructions to be developed]
+
 =Potential Event topics=
 * learn WET: organize a WET workshop in your community that introduces everyone to the Web Experience Toolkit
 * stream the key note speakers from the Codefest being held in Ottawa and discuss the aspects of incorporating Usability standards and mobile-friendly websites among other topics 
