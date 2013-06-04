@@ -3,10 +3,19 @@
 =Introduction=
 So you are planning on hosting a WET community codefest satellite event? Here are some details from our experience hosting the first event that might help you make your own event a great collaborative event.
 
+=Communication=
+Get the word out!  Communicate your local event through Twitter using your city hashtag
+example:  #YOW #WxTCodefest2013
+
 =Logistics=
 * access to github, the internet are vital
 * a meeting space that can hold your community
 * potential spaces for breaking out and discussing Wxt(this could get loud)
 * A page on github so people can review your schedule
 * Community expertise that can share information about Accessibility, Usability, Interoperability, Web design, User Experience and Mobile web content
+
+=Potential Event topics=
+* learn WET: organize a WET workshop in your community that introduces everyone to the Web Experience Toolkit
+* stream the key note speakers from the Codefest being held in Ottawa and discuss the aspects of incorporating Usability standards and mobile-friendly websites among other topics 
+* code/design WET: organize a WET codefest where a WET component is redesigned for mobile
 
