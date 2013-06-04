@@ -1,9 +1,9 @@
-BACKGROUND/SUMMARY
+===BACKGROUND/SUMMARY===
 Through collaboration with the Government's Web communities, the Web Experience toolkit is being developed for use by all departments to build accessible, usable and interoperable websites.
 
- GOAL OF WEB EXPERIENCE TOOLKIT CODEFEST 2.0 
+===GOAL OF WEB EXPERIENCE TOOLKIT CODEFEST 2.0 ===
 [To be developed]  
-OBJECTIVES
+===OBJECTIVES===
 1.	Raise awareness of the Web Experience toolkit within key stakeholder groups. 
 2.	Educate and engage stakeholders in order to effect smooth and efficient adoption and implementation of the tool. 
 3.	Develop an understanding of the need for shared technical tools by informing stakeholders of the benefits associated with adoption. 
@@ -11,11 +11,7 @@ OBJECTIVES
 5.	Maintain accountability and transparency by providing clarity on details and documentation to ensure key stakeholders and user community have a clear and comprehensive understanding of the Web Experience toolkit, and more specifically the changes in version 4. 
  
  TARGET AUDIENCES 
-•	Senior Managers
-•	Functional Managers & Communications strategists 
-•	Web Programmers & Developers 
-•	Vendors & external collaborators 
-•	Media
+*
 
 ACTION PLAN 
 1.	Develop messaging for specified target audiences. Messaging will be consistent across audiences and hierarchal levels; however, level of detail may vary. A matrix is presented in Appendix A to illustrate the messaging based on each of the components of the new update. 
