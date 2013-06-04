@@ -6,6 +6,7 @@ So you are planning on hosting a WET community codefest satellite event? Here ar
 =Communication=
 Get the word out!  Communicate your local event through Twitter using your city hashtag
 example:  #YOW #WxTCodefest2013
+* We'll be watching the hashtag the day of the event, so you might see us retweet what you're up too at your event.
 
 =Logistics=
 * access to github, the internet are vital
