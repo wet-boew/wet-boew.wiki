@@ -88,6 +88,22 @@
 # Are elements placed and grouped together in a logical fashion in order to reduce the time spent assimilating raw data?
 # Are meaningful, relevant and appropriate images, icons or graphic elements used to ‘fast-track’ the information being processed and presented to the user by providing added value? (e.g. a graphic image says a thousand words)
 
+14. Reduce Uncertainty
+
+# Is the layout of information presented in a simple meaningful manner that is clear and obvious for interpretation? (e.g. avoiding computer jargon, esp. for errors)
+# Does the component use familiar frameworks and everyday terms to make it easier to absorb and to understand for intended user comfort levels?
+# Does the system gray out or delete labels of currently inactive functions while leaving active functions, choices and options available for selection?
+# Is the text legible, readable, clear, concise and relevant using functional key care words? (e.g. words that users care about and relate to)
+# Are graphic elements familiar and immediately recognizable as to what they mean and what they represent?
+
+15. Mobile Usage  (with the ‘mobile-show’ component turned on)
+
+# Does the component display and work on different major operating systems? (e.g. Android, iOS, Windows, BB10/QNX, Chrome, etc.)
+# Does it display and work in different major mobile web browsers?
+# Does the component appropriately, properly and accordingly resize to fit the desired hand-held mobile screen? (e.g. viewable in its entirety)
+# Do all the functions work properly on the smaller screen environment?
+# Is there a sufficient amount of space and/or “hotspot” area to efficiently and effectively select an item (e.g. input field, slider, etc.) on the component?
+# Does the component provide a positive and comparable user experience on hand-held mobile devices, compared to their desktop counterparts?
 
 
 
