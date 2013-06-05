@@ -2,7 +2,7 @@
 '''Creator:''' Ivan Chan ([[@ivan4 | https://github.com/ivan4]])
 
 ==Description and Intended Usage==
-The following list represents a quick and brief heuristics’ evaluation of one(1) individual Web Experience Toolkit (WET) component. The purpose of this evaluation is to provide immediate usability feedback, proper implementation and developmental guidance for the component. 
+The following list represents a '''quick and brief''' heuristics’ evaluation of one(1) individual Web Experience Toolkit (WET) component. The purpose of this evaluation is to provide immediate usability feedback, proper implementation and developmental guidance for the component. 
 
 For the evaluation, a separate review must be conducted for each component, and that in some instances, multiple reviews of the same component will be conducted by several evaluators. Since WET components, its usage and implementations vary considerably in different environments and scenarios, some of the heuristics below may not apply to specific components.
 </b>
@@ -114,6 +114,5 @@ For the evaluation, a separate review must be conducted for each component, and 
 # Do all the functions work properly on the smaller screen environment?
 # Is there a sufficient amount of space and/or “hotspot” area to efficiently and effectively select an item (e.g. input field, slider, etc.) on the component?
 # Does the component provide a positive and comparable user experience on hand-held mobile devices, compared to their desktop counterparts?
-
 
 
