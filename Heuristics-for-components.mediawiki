@@ -1,0 +1,5 @@
+Visibility and Sensory Feedback of Component Status 
+
+# Does the component always keep users informed about what is going on, with obvious and immediate sensory feedback? (e.g. moving sliders, button-over states, haptic feedback)
+# Does it provide visual cues for easy task processing? (e.g. using text, colour, size, shape, location to draw attention)
+# Does the layout establish and communicate situational relationships? (e.g. status changes, alerts)
