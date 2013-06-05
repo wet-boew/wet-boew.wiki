@@ -1,4 +1,0 @@
-# Does the component always keep users informed about what is going on, through appropriate feedback within reasonable time?
-# Is there some form of obvious visual feedback for every user interaction when objects are selected or moved? (e.g. sliders, button-over states) 
-# Does the component provide visual cues for easy task processing? 
-# Has text and/or colour been used specifically to draw attention, establish relationships, communicate organization and indicate status changes?
