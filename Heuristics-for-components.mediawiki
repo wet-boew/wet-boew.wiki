@@ -1,5 +1,94 @@
-Visibility and Sensory Feedback of Component Status 
+1. Visibility and Sensory Feedback of Component Status 
 
 # Does the component always keep users informed about what is going on, with obvious and immediate sensory feedback? (e.g. moving sliders, button-over states, haptic feedback)
 # Does it provide visual cues for easy task processing? (e.g. using text, colour, size, shape, location to draw attention)
 # Does the layout establish and communicate situational relationships? (e.g. status changes, alerts)
+
+
+2. Match between Component and the Real World
+
+# Does the overall presentation of information correspond to common expectations and real-world conventions?
+# Do the various elements function as one would expect?
+# If shape or form is used as a visual cue, does it match cultural conventions and associations? (e.g. triangle = play button, yellow triangle = caution)
+# If colour is used, do the colours correspond to common expectations about color codes and relational values reflected in the real-world? (e.g. red = alert)
+# Do text styles and fonts conform to existing industry applications and usage? (e.g. bold text = important)
+
+3. User Control and Freedom
+
+# Do users have the liberty to make clear choices from the information provided?
+# Do users have the ability to cancel, ‘back out’ or undo an action?
+# Do users have control to freely select items in a timely fashion? (e.g. clicking on buttons anytime, tabbing entry fields)
+
+4. Consistency, Standards and Naming Conventions
+
+# Have industry and/or WET formatting standards been followed consistently in all applications? (e.g. the WET “Correct Use” method)
+# Does the WET component use other lateral WET approved components like icons, buttons, text, colours, borders, etc. in a consistent manner?
+# Is information appropriately grouped together using common themes?
+# Is plain language correctly represented in context so that it resonates with the intended target?
+# Do character identifiers/labelling avoid "naming collisions" that might occur when similar but different words are placed in close proximity?
+# Is the first word of each item the most important – being simple, brief, functional and descriptive enough – to facilitate user decision-making and task processing in a consistent manner?
+
+5. Error Prevention and Recovery
+
+# Does the component prevent users from making errors whenever possible? (e.g. typeahead)
+# Does it warn users if they are about to make a potentially serious error?
+# Are prompts and error messages brief, unambiguous, grammatically correct and explained in plain language?
+# Does the component precisely indicate the problem, and constructively suggest a solution?
+
+6. Visible Recognition Rather Than Memory Recall
+
+# Are instructions, objects, actions and options visible or easily retrievable whenever appropriate?
+# Is there a common expectation for the placement of graphic elements, text, prompts and cues where the eye is likely to be looking on the component?
+# Have items been grouped into logical zones using proximity, spaces, lines, colours, fonts and/or headings for improved recognition?
+# Is common colour coding and highlighting consistently and appropriately used to improve recognition as expected?
+# Does the component immediately facilitate a common identification and understanding of its purpose and function against real-world conventions?
+
+7. Flexibility and Efficiency of Use
+
+# Does the component provide or allow for accelerators? (e.g. such as keyboard shortcuts for high-frequency commands)
+# Are alternative operational options provided and visually displayed for user selection? (e.g. providing choices for the user)
+# Does the component use the fewest number of effective steps to shorten the amount of time for user understanding and tasking?
+# Are appropriate data or information grouped in meaningful ways to decrease search time?
+
+8. Aesthetics and Minimalist Design
+
+# Is there only, and all, the essential information for decision-making displayed on the component?
+# Has excessive detail in component design and layout been avoided while removing extraneous, unnecessary and competing information?
+# Is the visual layout and graphic elements presented naturally and intuitively in a logical and common fashion? (e.g. good design layout)
+# Are meaningful groups of items separated by adequate white space so that it creates symmetry while leading the eye in the appropriate direction?
+
+9. Help and Documentation
+
+# Is the information relevant, current, accurate, complete, to the point and in plain language?
+# Navigation: Is information easy to find?
+# Does the information being presented focus on and follow the sequence of user actions? (e.g. giving users what they ask for)
+
+10. Skills
+
+# Does the component support, extend, supplement, or enhance the user’s skills, background knowledge, and expertise -- not replace them?
+# Is the component presentation and/or operations easy to learn, use and understand? (e.g. simple and intuitive)
+
+11. Pleasing Interaction with Users
+
+# Is the design layout visually pleasing while providing functional value?
+# Has the simplified language and the use of colour been used with discretion?
+# Is the most frequently used function and/or piece of information in the most common, accessible and notable position?
+# Does the component display only the information needed by the user at any given point in time?
+# Does the component do what it is suppose to do in a simple, timely and expected manner?
+
+12. Privacy
+
+# For data entry, does the component help the user to protect personal or private information?
+# Does the component in context of its surrounding environment make users feel secure in accessing and/or interacting with it?
+
+13. Limit Data-Driven Tasks
+
+# Does the component reduce cognitive load by summarizing the data?
+# Processing: Are the number of steps taken by the user to fully understand, comprehend and reach the desired information kept to an effective minimum?
+# Are elements placed and grouped together in a logical fashion in order to reduce the time spent assimilating raw data?
+# Are meaningful, relevant and appropriate images, icons or graphic elements used to ‘fast-track’ the information being processed and presented to the user by providing added value? (e.g. a graphic image says a thousand words)
+
+
+
+
+
