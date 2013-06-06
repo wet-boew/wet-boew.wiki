@@ -27,8 +27,7 @@ Atlantic Technology Centre (needs to be confirmed)
 :* moving to mobile design jam (Need volunteers)
 :* before each keynote: ice breaker/community building
 
-:* CLF 
-:* WET (mobile focus)
+:* WET (mobile focus? Basics of WET and using GIT for WET?)
 :* Inspiration from speakers 
 
 ==Target audience==
