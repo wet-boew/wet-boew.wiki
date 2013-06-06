@@ -43,12 +43,6 @@
 *potential community members
 
 
-==Content needing to be developed==
-*How to organize a satellite events
-:*Toolkits and code links, piratepads for them to contribute
-
-
-
 == Potential Project/ Discussion Points ==
 *Using Github for WET 
 
