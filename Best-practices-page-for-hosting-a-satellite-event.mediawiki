@@ -12,7 +12,7 @@ example:  #YOW #WxTCodefest2013
 * access to github, the internet are vital
 * a meeting space that can hold your community
 * potential spaces for breaking out and discussing Wxt(this could get loud)
-* A page on github so people can review your schedule [http://www.mediawiki.org/wiki/Help:Formatting MediaWiki Tutorial]
+* A page on github so people can review your schedule (Refer to this  [http://www.mediawiki.org/wiki/Help:Formatting MediaWiki Tutorial])
 
 * Community expertise that can share information about Accessibility, Usability, Interoperability, Web design, User Experience and Mobile web content
 
