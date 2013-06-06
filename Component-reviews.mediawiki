@@ -1,7 +1,7 @@
 <p align="right">''[[Passages en revue des composants | français]]''</p>
 
 == Tools ==
-* [[List of heuristics]]
+* [[Heuristics for component reviews]]
 
 == Reviews ==
 
