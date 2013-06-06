@@ -34,7 +34,7 @@ For the evaluation, a separate review must be conducted for each component, and 
 # Have industry and/or WET formatting standards been followed consistently in all applications? (e.g. the WET “Correct Use” method)
 # Does the WET component use other lateral WET approved components like icons, buttons, text, colours, borders, etc. in a consistent manner?
 # Is information appropriately grouped together using common themes?
-# Is plain language correctly represented in context so that it resonates with the intended target?
+# Is plain language correctly represented in context so that it resonates with the intended target audience?
 # Do character identifiers/labelling avoid "naming collisions" that might occur when similar but different words are placed in close proximity?
 # Is the first word of each item the most important – being simple, brief, functional and descriptive enough – to facilitate user decision-making and task processing in a consistent manner?
 
@@ -103,7 +103,7 @@ For the evaluation, a separate review must be conducted for each component, and 
 # Is the layout of information presented in a simple meaningful manner that is clear and obvious for interpretation? (e.g. avoiding computer jargon, esp. for errors)
 # Does the component use familiar frameworks and everyday terms to make it easier to absorb and to understand for intended user comfort levels?
 # Does the system gray out or delete labels of currently inactive functions while leaving active functions, choices and options available for selection?
-# Is the text legible, readable, clear, concise and relevant using functional key care words? (e.g. words that users care about and relate to)
+# Is the text legible, readable, clear, concise and relevant using functional key care words? (e.g. words that users care about and can relate to)
 # Are graphic elements familiar and immediately recognizable as to what they mean and what they represent?
 
 '''15. Mobile Usage'''  (with the ‘mobile-show’ component turned on)
