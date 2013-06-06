@@ -3,41 +3,37 @@
 
 = Planning =
 ==Intended outcomes==
-* Redesigned mobile first WET widgets (via the design jam)
+* Desin Jam (Project TBD)
 * Strengthen the community and overcome barriers to collaboration (meeting face to face, sharing ideas, fixing bugs together)
-* Significant work towards building the beta for version 4 (1 slide wonder/break out session will be held to help communicate and get collaboration on version 4)
-* Increased knowledge for implementers (Implementers exchange session will be on-site both days during lunch - implementers can share issues and swap experiences)
-* skill sharing (gives WET project members and community a chance to work together and learn from each other)
-* # of closed issues/bugs (debugging session KPI will be taken before codefest and after codefest)
+* Provide basic knowledge for implementers (Implementers exchange session will be on-site both days during lunch - implementers can share issues and swap experiences)
+* Skill sharing (gives WET project members and community a chance to work together and learn from each other)
 * Usability testing results maybe shared (Information exchanged during sessions and design jam will encourage the sharing of Usability principles, test results and best practices)
 
 ==Work plan==
-# Secure a location (done)
+# Secure a location (potentiall Atlantic Technology Centre)
 # Proposal + Schedule (in progress)
-# [[Communications plan]] (in progress)
-# Eventbrite (drafted)
+# [[Communications plan]] (needs to be drafted)
 # Volunteer call (needs to be drafted)
-# Schedule confirmation (June)
-# Supplies (June)
-# Prep meeting (late June)
+# Schedule confirmation (July 15)
+# Supplies (July 15)
+# Prep meeting (July 31)
 # Follow up (after event)
 
 ===Structure of day===
-:* 4 keynote speakers; 2 per day 
-:* break tutorials with one slide wonders introductions to the talks (3 at time)
+:* 2 keynote speakers
+:* tutorials
 :* coding space (open at all points during the codefest)
 :* debugging issues (approach to how to get started on this)
 :* moving to mobile design jam (Need volunteers)
 :* before each keynote: ice breaker/community building
 
-*Focus of keynotes
-:* Mobile
-:* Vapour (version 4)
+:* CLF 
+:* WET (mobile focus)
 :* Inspiration from speakers 
 
 ==Target audience==
 *implementation developers
-*Implementation managers
+*implementation managers
 *contributing developers
 *Usability contributors
 *Accessibility reviewers
