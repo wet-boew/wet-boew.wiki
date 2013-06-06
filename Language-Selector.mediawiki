@@ -26,6 +26,7 @@ The language selector is available in both client side and server side implement
 
 ===Server Side Implementation (PHP, Perl, ASP)===
 * Modify the language link on your web page so that its URL points to the location of this project's server-side script (e.g. /demos/langselect/lang.php).   The language selector scripts rely on the HTTP_REFERER value but you can append the current URL to the query string when calling the script to improve accuracy:
+<pre>http://www.gc.ca/cgi-bin/lang?http://www.gc.ca/index-eng.htm</pre>
 
 ===Server Side Implementation (Server Side Includes)===
 * See the WET-BOEW-SSI project where the language selector has been directly integrated into it.
