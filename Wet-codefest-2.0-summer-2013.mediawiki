@@ -55,7 +55,7 @@ For more information:
 | colspan="2"| Keynote 4 - Overarching theme
 |}
 
-
+==One slide wonders; proposals for codesprints and other activities==
 {|
 ! Location
 ! Session
