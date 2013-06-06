@@ -3,7 +3,7 @@
 
 = Planning =
 ==Intended outcomes==
-* Desin Jam (Project TBD)
+* Design Jam (Project TBD)
 * Strengthen the community and overcome barriers to collaboration (meeting face to face, sharing ideas, fixing bugs together)
 * Provide basic knowledge for implementers (Implementers exchange session will be on-site both days during lunch - implementers can share issues and swap experiences)
 * Skill sharing (gives WET project members and community a chance to work together and learn from each other)
