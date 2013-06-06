@@ -18,7 +18,7 @@ __TOC__
 
 ==Implementation==
 
-The language selector is available in both client side and server side implementations.   The server side implementation is only required if you want the language selector functionality to working without the use of Javascript.
+The language selector is available in both client side and server side implementations.   The server side implementation is only required if you want the language selector functionality to work without the use of Javascript.
 
 ===Client Side Implementation (Javascript/Jquery)===
 * To enable secondary jQuery support, add '''class="wet-boew-langselect"''' to the language link.
@@ -29,7 +29,7 @@ The language selector is available in both client side and server side implement
 <pre>http://www.gc.ca/cgi-bin/lang?http://www.gc.ca/index-eng.htm</pre>
 
 ===Server Side Implementation (Server Side Includes)===
-* See the WET-BOEW-SSI project where the language selector has been directly integrated into it.
+* See the WET-BOEW/WET-BOEW-SSI project where the language selector has been directly integrated into it.
 
 
 
