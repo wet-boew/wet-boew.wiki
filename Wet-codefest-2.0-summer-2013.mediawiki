@@ -41,13 +41,7 @@ For more information:
 | colspan="2"| Lunch break
 |-
 | 1:00 - 1:20
-| One slide wonders (6x) + people direction
-* contributor 1
-* contributor 2
-* contributor 3
-* contributor 4
-* contributor 5
-* contributor 6
+| One slide wonders (6x) + people direction (see table below)
 | Design jam (continues)
 | Codesprint (continues)
 |-
@@ -63,13 +57,11 @@ For more information:
 
 
 {|
-! Time 
-! Date
 ! Location
 ! Session
 ! Organizer
+! Date, time
 |-
-|
 |
 |
 |
