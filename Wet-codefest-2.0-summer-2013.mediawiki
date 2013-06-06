@@ -62,7 +62,32 @@ For more information:
 ! Organizer
 ! Date, time
 |-
+| Lamoureux 106
 |
+|
+|
+|-
+| Lamoureux 339
+|
+|
+|
+|-
+| Lamoureux 342
+|
+|
+|
+|-
+| Lamoureux 360
+|
+|
+|
+|-
+| Lamoureux 405
+|
+|
+|
+|-
+| Lamoureux 107
 |
 |
 |
@@ -137,5 +162,4 @@ For more information:
 | 
 | 
 |}
-
 
