@@ -49,5 +49,8 @@
 
 
 
-= How to get involved =
+== Potential Project/ Discussion Points ==
+*Using Github for WET 
+
+
 
