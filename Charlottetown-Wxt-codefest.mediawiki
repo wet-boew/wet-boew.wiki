@@ -1,7 +1,55 @@
 = Location =
 
 
-= Event schedule =
+= Planning =
+==Intended outcomes==
+* Redesigned mobile first WET widgets (via the design jam)
+* Strengthen the community and overcome barriers to collaboration (meeting face to face, sharing ideas, fixing bugs together)
+* Significant work towards building the beta for version 4 (1 slide wonder/break out session will be held to help communicate and get collaboration on version 4)
+* Increased knowledge for implementers (Implementers exchange session will be on-site both days during lunch - implementers can share issues and swap experiences)
+* skill sharing (gives WET project members and community a chance to work together and learn from each other)
+* # of closed issues/bugs (debugging session KPI will be taken before codefest and after codefest)
+* Usability testing results maybe shared (Information exchanged during sessions and design jam will encourage the sharing of Usability principles, test results and best practices)
+
+==Work plan==
+# Secure a location (done)
+# Proposal + Schedule (in progress)
+# [[Communications plan]] (in progress)
+# Eventbrite (drafted)
+# Volunteer call (needs to be drafted)
+# Schedule confirmation (June)
+# Supplies (June)
+# Prep meeting (late June)
+# Follow up (after event)
+
+===Structure of day===
+:* 4 keynote speakers; 2 per day 
+:* break tutorials with one slide wonders introductions to the talks (3 at time)
+:* coding space (open at all points during the codefest)
+:* debugging issues (approach to how to get started on this)
+:* moving to mobile design jam (Need volunteers)
+:* before each keynote: ice breaker/community building
+
+*Focus of keynotes
+:* Mobile
+:* Vapour (version 4)
+:* Inspiration from speakers 
+
+==Target audience==
+*implementation developers
+*Implementation managers
+*contributing developers
+*Usability contributors
+*Accessibility reviewers
+*Working group members
+*Watchers
+*Project reviewers with Push priviledges
+*potential community members
+
+
+==Content needing to be developed==
+*How to organize a satellite events
+:*Toolkits and code links, piratepads for them to contribute
 
 
 
