@@ -1,5 +1,9 @@
 <p align="right">''[[Component reviews | English]]''</p>
 
+== Outils ==
+* [[Modèle de cas d'utilisation]]
+
+== Passages en revue ==
 * [[Agrandir/réduire tout le contenu (passage en revue du composant)]]
 * [[Augmentation des tableaux (passage en revue du composant)]]
 * [[Barre de menu (passage en revue du composant)]]
