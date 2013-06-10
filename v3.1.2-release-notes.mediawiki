@@ -24,6 +24,10 @@
 ** getMap function needs an id parameter.
 ** The old way still works (for a single Geomap instance) but is deprecated in version 3.1.2.
 ** For more information, read Geomap documentation.
+* Updated WET and Base theme hidden h2 text for full-width header and footer 
+** Changed "Languages" (WET theme) and "Full-width header area" (Base theme) to "Header bar"
+** Changed "Full-width footer area" (Base theme) to "Footer bar".
+** Same changes made in other languages.
 
 ==Under the Hood (list of commits)==
 * '''Number of commits:'''
