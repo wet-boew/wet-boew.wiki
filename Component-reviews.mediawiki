@@ -2,6 +2,7 @@
 
 == Tools ==
 * [[Heuristics for component reviews]]
+* [[Use case template]]
 
 == Reviews ==
 
