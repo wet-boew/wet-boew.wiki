@@ -4,7 +4,7 @@ Return to [[Component reviews | component reviews index]]
 
 == Function ==
 
-What does the component do?
+The events calendar plugin creates a calendar to navigate a list of events.
 
 == When to use ==
 
