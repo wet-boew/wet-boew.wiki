@@ -4,7 +4,7 @@ Return to [[Component reviews | component reviews index]]
 
 == Function ==
 
-What does the component do?
+The slide-out tab adds a tab to the right side of the page to toggle the display of hidden content.
 
 == When to use ==
 
