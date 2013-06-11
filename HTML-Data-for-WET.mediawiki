@@ -1,4 +1,4 @@
-<p align="right">''[[Donn%C3%A9es-html-pour-la-boew | français]]''</p>
+<p align="right">''[[Données html pour la boew | français]]''</p>
 
 *Back to the wiki page [https://github.com/wet-boew/wet-boew/wiki/WxT-CodeFest-Collaborative-Activities WxT CodeFest Collaborative Activities]
 <hr>
