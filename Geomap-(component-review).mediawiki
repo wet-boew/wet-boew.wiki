@@ -4,7 +4,7 @@ Return to [[Component reviews | component reviews index]]
 
 == Function ==
 
-What does the component do?
+The geomap plugin displays a dynamic map over which information from additional sources can be overlaid.
 
 == When to use ==
 
