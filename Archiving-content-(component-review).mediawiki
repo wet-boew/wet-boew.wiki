@@ -4,7 +4,7 @@ Return to [[Component reviews | component reviews index]]
 
 == Function ==
 
-What does the component do?
+The archiving content plugin identifies a Web page as being archived.
 
 == When to use ==
 
