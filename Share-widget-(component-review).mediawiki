@@ -4,7 +4,7 @@ Return to [[Component reviews | component reviews index]]
 
 == Function ==
 
-What does the component do?
+The share widget plugin allows the user to share the page on social media.
 
 == When to use ==
 
