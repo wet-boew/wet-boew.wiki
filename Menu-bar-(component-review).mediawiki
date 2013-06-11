@@ -4,7 +4,7 @@ Return to [[Component reviews | component reviews index]]
 
 == Function ==
 
-What does the component do?
+The menu bar plugin adds a navigation menu to the page and includes optional mega menus.
 
 == When to use ==
 
