@@ -4,7 +4,7 @@ Return to [[Component reviews | component reviews index]]
 
 == Function ==
 
-What does the component do?
+The footnotes plugin makes footnotes accessible.
 
 == When to use ==
 
