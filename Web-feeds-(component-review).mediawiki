@@ -4,7 +4,7 @@ Return to [[Component reviews | component reviews index]]
 
 == Function ==
 
-What does the component do?
+The Web feeds plugin aggregates and displays Web feeds on a Web page.
 
 == When to use ==
 
