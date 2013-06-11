@@ -4,7 +4,7 @@ Return to [[Component reviews | component reviews index]]
 
 == Function ==
 
-What does the component do?
+The multimedia player plugin adds a multimedia player to the page.
 
 == When to use ==
 
