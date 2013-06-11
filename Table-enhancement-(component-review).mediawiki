@@ -4,7 +4,7 @@ Return to [[Component reviews | component reviews index]]
 
 == Function ==
 
-What does the component do?
+The table enhancement plugin add searching, sorting, filtering, pagination and other advanced features to tables.
 
 == When to use ==
 
