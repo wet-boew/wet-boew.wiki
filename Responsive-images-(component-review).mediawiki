@@ -4,7 +4,7 @@ Return to [[Component reviews | component reviews index]]
 
 == Function ==
 
-What does the component do?
+The responsive images plugin emulates the proposed <code><nowiki><picture></nowiki></code> element.
 
 == When to use ==
 
