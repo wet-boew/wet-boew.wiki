@@ -4,7 +4,7 @@ Return to [[Component reviews | component reviews index]]
 
 == Function ==
 
-What does the component do?
+The zebra striping plugin adds alternating highlights to rows in lists or tables.
 
 == When to use ==
 
