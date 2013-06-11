@@ -4,7 +4,7 @@ Return to [[Component reviews | component reviews index]]
 
 == Function ==
 
-What does the component do?
+The lightbox plugin builds an image gallery on the page.
 
 == When to use ==
 
