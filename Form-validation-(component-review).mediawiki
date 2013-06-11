@@ -4,7 +4,7 @@ Return to [[Component reviews | component reviews index]]
 
 == Function ==
 
-What does the component do?
+The form validation plugin provides basic validation and error message handling for Web forms.
 
 == When to use ==
 
