@@ -4,7 +4,7 @@ Return to [[Component reviews | component reviews index]]
 
 == Function ==
 
-What does the component do?
+The tabbed interface plugin collapses multiple sections of content and allows selecting which section to display using a series of tabs.
 
 == When to use ==
 
