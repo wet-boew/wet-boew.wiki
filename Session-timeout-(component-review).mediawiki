@@ -4,7 +4,7 @@ Return to [[Component reviews | component reviews index]]
 
 == Function ==
 
-What does the component do?
+The session timeout plugin warns the user when their session is about to time out due to inactivity.
 
 == When to use ==
 
