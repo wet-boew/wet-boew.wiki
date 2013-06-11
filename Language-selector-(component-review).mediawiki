@@ -4,7 +4,7 @@ Return to [[Component reviews | component reviews index]]
 
 == Function ==
 
-What does the component do?
+The language selector provides a links to versions of the page in other languages.
 
 == When to use ==
 
