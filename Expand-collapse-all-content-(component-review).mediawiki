@@ -4,7 +4,7 @@ Return to [[Component reviews | component reviews index]]
 
 == Function ==
 
-What does the component do?
+The expand/collapse all content plugin creates a set of buttons to allow expanding and collapsing all ```<details>``` elements on a page.
 
 == When to use ==
 
