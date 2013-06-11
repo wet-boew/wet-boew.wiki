@@ -4,7 +4,7 @@ Return to [[Component reviews | component reviews index]]
 
 == Function ==
 
-The charts and graphs component creates charts and graphs from data tables.
+The charts and graphs plugin creates charts and graphs from data tables.
 
 == When to use ==
 
