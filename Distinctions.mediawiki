@@ -114,4 +114,7 @@ Le but de cette page est de compiler une liste de distinctions et mentions posit
 |-
 | a11yQC
 | http://www.a11yqc.org/
+|-
+| Plan de surveillance générale du Nunavut (PSGN)
+| http://ngmp.ca/
 |}
