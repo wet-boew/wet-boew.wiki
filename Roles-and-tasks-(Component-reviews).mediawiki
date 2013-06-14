@@ -1,3 +1,5 @@
+Return to [[Component reviews | component reviews index]]
+
 == Code Change Reviewer ==
 # Looks for new pull requests.
 # Analyses the code changes, for each new pull request, to see if the code changes affect the structure, presentation or behaviour of one or more existing component or implement one or more new components.
@@ -23,3 +25,5 @@
 # Reviews that the implementation of the usability recommendation is done correctly and:
 ## If the implementation is done correctly, indicates that the implementation is OK from a usability perspective.
 ## If the implementation is not done correctly, indicates where the implementation fails and works with the developer to remedy the problem.
+
+Return to [[Component reviews | component reviews index]]
