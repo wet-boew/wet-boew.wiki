@@ -1,5 +1,8 @@
 <p align="right">''[[Passages en revue des composants | français]]''</p>
 
+== Planning ==
+* [[Roles and tasks (Component reviews)]]
+
 == Tools ==
 * [[Heuristics for component reviews]]
 * [[Use case template]]
