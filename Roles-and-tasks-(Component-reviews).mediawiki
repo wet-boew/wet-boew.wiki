@@ -1,7 +1,7 @@
 == Code Change Reviewer ==
 # Looks for new pull requests.
-# Analyses the code changes, for each new pull request, to see if the code changes affect the structure, presentation or behaviour of one or more components.
-# Creates an issue requesting a component review for each component for which the code changes affect the structure, presentation or behaviour.
+# Analyses the code changes, for each new pull request, to see if the code changes affect the structure, presentation or behaviour of one or more existing component or implement one or more new components.
+# Creates an issue requesting a component review for each component for which the code changes affect the structure, presentation or behaviour and for each new component.
 
 == Component Reviewer ==
 # Looks for new issues requesting a component review.
