@@ -1,6 +1,3 @@
-{{CLFBreadCrumb|lang=eng|override-level1=yes|level1=[[Web Experience Toolkit Codefest 2]]|level2=0|level3=0|level4=0|level5=0}} 
-[[fr:BOEW 101]]
-
 The WET 101 sessions are designed to prepare particpants to contribute during Codefest. Topics covered include Github, implementing WET and creating a plugin or theme for WET. The goal at the end of these sessions is for attendees to have a working environment and understanding of WET.
  
 ==Requirements==
@@ -35,7 +32,7 @@ More events may be added should there be demand.
 |}
 
 == Registration List ==
-If you are interested in contributing to WET, plan on attending [[Web Experience Toolkit Codefest 2 | Codefest 2.0]] and would like to prepare by attending these sessions, please add your information to the table.
+If you are interested in contributing to WET, plan on attending Codefest 2.0 and would like to prepare by attending these sessions, please add your information to the table.
 
 {| class="wikitable" border="1"
 |-
