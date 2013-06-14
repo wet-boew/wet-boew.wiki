@@ -117,7 +117,7 @@ Comments about this entry
 
 ===News release: HTML data mark-up===
 
-```HTML
+```html
 <!doctype html>
 <html>
 <head>
