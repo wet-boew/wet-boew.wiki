@@ -1,3 +1,4 @@
+<p align="right">''[[BOEW 101| français]]''</p>
 The WET 101 sessions are designed to prepare particpants to contribute during Codefest. Topics covered include Github, implementing WET and creating a plugin or theme for WET. The goal at the end of these sessions is for attendees to have a working environment and understanding of WET.
 
 ==Requirements==
