@@ -13,6 +13,9 @@ For more information:
 *Find out more about this event by reviewing our [[Codefest Draft Proposal]].
 *If you're contributing to the event planning, see our [[Codefest Planning]] section.
 
+=Pre-Codefest Events=
+* [[WET 101]]
+
 =Schedule=
 {|
 ! Time 
