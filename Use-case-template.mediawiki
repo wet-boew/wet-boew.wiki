@@ -1,5 +1,7 @@
 <p align="right">''[[Modèle de cas d'utilisation | français]]''</p>
 
+Return to [[Component reviews | component reviews index]]
+
 == Name ==
 
 The name of the use case. The name should be based on the interaction described by the use case.
@@ -72,3 +74,5 @@ Issues that need to be resolved with the use case or be the subject of another u
 * The use case does not consider the use of assistive technologies to navigate the sign-in process and input the application credentials.
 * The use case does not consider the use of credentials other than a username and password. For example, an email address and a cryptographic token, or a fingerprint.
 * What if the user has forgotten their username and/or password?
+
+Return to [[Component reviews | component reviews index]]
