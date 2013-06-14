@@ -1,5 +1,5 @@
 The WET 101 sessions are designed to prepare particpants to contribute during Codefest. Topics covered include Github, implementing WET and creating a plugin or theme for WET. The goal at the end of these sessions is for attendees to have a working environment and understanding of WET.
- 
+
 ==Requirements==
 In order to be prepared for these sessions please:
 * Create an account on [https://github.com/ Github]
