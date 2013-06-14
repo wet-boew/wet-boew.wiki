@@ -10,11 +10,18 @@ This is a guide to applying HTML data to various content on GC websites.
 
 
 =Content types=
+
+==Layout==
+*[[Web Page Layout HTML Data]]
+
+==Existing Scenarios
 *[[News releases HTML data]]
 *[[Contact Us HTML data]]
+*[[Proactive disclosure HTML data]]
+
+==Generic Entities
 *[[Open data dataset HTML data]]
 *[[Event data HTML data]]
-*[[Proactive disclosure HTML data]]
 
 =Resources=
 *[[Glossary of definitions of standard GC and International formats]]
