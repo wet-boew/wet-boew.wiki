@@ -13,7 +13,7 @@ This is a guide to applying HTML data to various content on GC websites.  HTML D
 
 
 ===Layout===
-*[[Web Page Layout HTML Data]]
+*[[HTML data for basic Web page template]]
 
 ===Existing Scenarios===
 *[[News releases HTML data]]
