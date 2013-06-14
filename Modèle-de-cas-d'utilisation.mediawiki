@@ -1,5 +1,7 @@
 <p align="right">''[[Use case template | English]]''</p>
 
+Returner à [[Passages en revue des composants | l'index des passages en revue des composants]]
+
 == Nom ==
 
 Le nom du cas d'utilisation. Le nom devrait se baser sur l'interaction décrite dans le cas d'utilisation.
@@ -72,3 +74,5 @@ Les problèmes avec le cas d'utilisation qui doivent être corrigés ou qui doiv
 * Le cas d'utilisation ne considère pas la possibilité que l'utilisateur se serve de technologies assistives pour naviguer le processus d'ouverture de session et pour saisir les justificatifs d'identité pour l'application.
 * Le cas d'utilisation ne considère pas l'utilisation de justificatifs d'identité autres qu'un nom d'utilisateur et d'un mot de passe. Par exemple, une adresse courriel et un jeton cryptographique, ou encore une empreinte digitale.
 * Que ce passe-t-il si l'utilisateur a oublié son nom d'utilisateur ou son mot de passe?
+
+Returner à [[Passages en revue des composants | l'index des passages en revue des composants]]
