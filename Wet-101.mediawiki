@@ -2,7 +2,7 @@ The WET 101 sessions are designed to prepare particpants to contribute during Co
 
 ==Requirements==
 In order to be prepared for these sessions please:
-* Create an account on [https://github.com/ Github]
+* Create an account on Github
 * Bring a laptop computer (recommended) or at the very least a tablet
 ** If you are bringing a laptop install an IDE (i.e. [https://netbeans.org/ Netbeans], [http://www.eclipse.org/ Eclipse] ... etc.) or code editor (i.e. [http://notepad-plus-plus.org/ Notepad++])
 ** Install [http://git-scm.com/ Git]
