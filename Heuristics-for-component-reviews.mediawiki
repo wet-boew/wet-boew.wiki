@@ -1,3 +1,5 @@
+Return to [[Component reviews | component reviews index]]
+
 ==Overview==
 '''Creator:''' Ivan Chan ([[@ivan4 | https://github.com/ivan4]])
 
@@ -115,4 +117,4 @@ For the evaluation, a separate review must be conducted for each component, and 
 # Is there a sufficient amount of space and/or “hotspot” area to efficiently and effectively select an item (e.g. input field, slider, etc.) on the component?
 # Does the component provide a positive and comparable user experience on hand-held mobile devices, compared to their desktop counterparts?
 
-
+Return to [[Component reviews | component reviews index]]
