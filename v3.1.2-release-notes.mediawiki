@@ -28,6 +28,8 @@
 ** Changed "Languages" (WET theme) and "Full-width header area" (Base theme) to "Header bar"
 ** Changed "Full-width footer area" (Base theme) to "Footer bar".
 ** Same changes made in other languages.
+* Changed order of site footer sections (switched News and Contact Us)
+* Corrected Government of Canada navigation bar and footer links
 
 ==Under the Hood (list of commits)==
 * '''Number of commits:'''
