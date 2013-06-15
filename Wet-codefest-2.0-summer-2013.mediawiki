@@ -5,11 +5,9 @@ The Web Experience Toolkit community will be hosting a second CodeFest (followin
 
 =Contact=
 ==For more information, instead of contacting us directly:==
-*"Watch" this page
-*visit our [http://wet-boew.github.io/codefest2.0/ website]
-*Post on this issue: https://github.com/wet-boew/wet-boew/issues/1521 
-*message us on Twitter: https://twitter.com/webexptoolkit
-*Find out more about this event by reviewing our [[Codefest Draft Proposal]].
+* Visit the event's [http://wet-boew.github.io/codefest2.0/ website]
+* Post on this issue: https://github.com/wet-boew/wet-boew/issues/1521 
+* Message us on Twitter: https://twitter.com/webexptoolkit
 
 =Attend a Pre-Codefest Meetup=
 * Register for a [[WET 101]] session; this meetup will get you ready for participating in August. If you're new to the community or looking to brush up on your skills beforehand.
