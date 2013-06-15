@@ -18,5 +18,8 @@
 *# Tab with the <code>.default</code> CSS class.
 *# First tab panel of the tabbed interface.
 
+===Other changes===
+* Corrected Government of Canada navigation bar and footer links
+
 ==Under the Hood (list of commits)==
 * '''Number of commits:'''
