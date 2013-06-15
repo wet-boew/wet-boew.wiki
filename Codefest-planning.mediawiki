@@ -1,12 +1,3 @@
-==Intended outcomes==
-* Redesigned mobile first WET widgets (via the design jam)
-* Strengthen the community and overcome barriers to collaboration (meeting face to face, sharing ideas, fixing issues and writing code together)
-* Significant work towards building the beta for version 4 (break out session will be held to help communicate and increase participation on version 4)
-* Increased knowledge for implementers (Implementers exchange session will be on-site both days during lunch - implementers can share issues and swap experiences)
-* Skill sharing (gives WET project members and community a chance to work together and learn from each other)
-* # of closed issues (KPI will be taken before codefest and after codefest via github)
-* Usability testing results maybe shared (Information exchanged during sessions and design jam will encourage the sharing of Usability principles, test results and best practices)
-
 =Work plan=
 # Schedule (in progress)
 # [[Communications plan]] (in progress)
