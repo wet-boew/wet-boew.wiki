@@ -30,6 +30,8 @@
 ** Same changes made in other languages.
 * Changed order of site footer sections (switched News and Contact Us)
 * Corrected Government of Canada navigation bar and footer links
+* Aligned GC Web Usability theme with other themes by merging the application examples with the other examples and stopping the use of target='_blank' (still a valid approach but there are other equally valid approaches as well. The previous code can still be used.
+
 
 ==Under the Hood (list of commits)==
 * '''Number of commits:'''
