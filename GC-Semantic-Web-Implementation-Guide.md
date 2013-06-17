@@ -2,7 +2,7 @@
 
 This is an implementation guide for [W3C's "semantic web"](http://www.w3.org/standards/semanticweb/) attribute level extensions for the Government of Canada's Web Interoperability standard.  This guide includes descriptions of [core types](#l3-CoreTypes), their key properties, type examples, general [property standards](#l2-PropertyStd) and [full page samples](#l2-FullPageSamp).
 
-This document is written for implementers with an understanding of the [Lite Resource Description Framework (RDFa Lite)](http://www.w3.org/TR/rdfa-lite/) and the [schema.org vocabulary](schema.org).  Use examples directly from below. If you need a variation, modification, extension or less detail for your context, you should understand the proper syntax. You will also be required to follow all [base design choices](#l2-StrictKeyDef).
+This document is written for implementers with an understanding of the [Lite Resource Description Framework (RDFa Lite)](http://www.w3.org/TR/rdfa-lite/) and the [schema.org vocabulary](http://www.schema.org).  Use examples directly from below. If you need a variation, modification, extension or less detail for your context, you should understand the proper syntax. You will also be required to follow all [base design choices](#l2-StrictKeyDef).
 
 ## <a id="l2-StrictKeyDef"></a>Base design choices
 
