@@ -388,7 +388,7 @@ Undefined as of yet
 
 It would be preferable to have a central authority defining the email address but the [Government Electronic Directory Service ( GEDS )](http://sage-geds.tpsgc-pwgsc.gc.ca/cgi-bin/direct500/eng/TE?FN=index.htm) does not consistantly expose email.
 
-Till such a time as an an authoritative source exists it's up to the implementor to ensure the email used is fully qualified.
+Until an authoritative source exists, implementers should ensure any email addresses are fully qualified.
 
 ### <a id="std-AuthLegalName"></a>Authoritative legalName
 
@@ -398,18 +398,18 @@ Undefined
 
 A TBS mandated ISO 8601 date time such as 2012-12-07T15:00:00-04:00 representing December 7th 2012 at 15:00:00 with a time zone definition of -4 GMT ( EST )
 
-If the timezone is not specified a local time assumption is made.
+If the timezone is not specified, assume it's local time.
 
-* TBS Policy : http://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=18909&section=text#sec9.4
+* Tresury Board policy : http://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=18909&section=text#sec9.4
 * W3 date time definition : http://www.w3.org/TR/NOTE-datetime
 * ISO 8601 date time with time zone or local time will be assumed:
     * http://en.wikipedia.org/wiki/ISO_8601
 	* http://en.wikipedia.org/wiki/ISO_8601#Time_zone_designators
 
 
-## Full Page Samples 
+## Full page samples 
 
-## Known Issues
+## Known issues
 
 * None
 
