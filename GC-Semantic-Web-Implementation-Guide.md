@@ -16,7 +16,7 @@ To make application easy and to encourage consistent results schema.org objects 
 
 ### <a id="l3-StrictKeyDef"></a>Strict key definitions
 
-Key properties are the links between objects, the interoperability of exposed data relies on the existence and data consistency in those key fields.  Authoritative sources and/or standards will be required for key fields to ensure consistency and maximize reliable links (linkages?).
+Key properties are the links between objects, the interoperability of exposed data relies on the existence and data consistency in those key fields.  Authoritative sources and/or standards will be required for key fields to ensure consistency and maximize reliable linkages.
 
 ## Implementation
 
@@ -420,3 +420,6 @@ If the timezone is not specified, assume it's local time.
 
 * 0.1 Initial draft
 <span vocab="http://schema.org" typeof="Person"><span property="givenName">Christopher</span> <span property="familyName">Majewski</span>, <span property="email"><a href="mailto:Christopher.Majewski@NRCan-RNCan.gc.ca">Christopher.Majewski@NRCan-RNCan.gc.ca</a></span></span>
+
+== References
+* [HTML data for basic Web page template](https://github.com/wet-boew/wet-boew/wiki/HTML-data-for-basic-Web-page-template)
