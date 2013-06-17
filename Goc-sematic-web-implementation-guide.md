@@ -1,11 +1,10 @@
-
 # GoC Sematic Web Implementation Guide
 
 ## Introduction
 
 This document is intended to be an implementation guide for [W3C's "sematic web"](http://www.w3.org/standards/semanticweb/) attribute level extensions.  Included in this guide are descriptions of [core types], their key properties, type examples, general [property standards] and [full page samples].
 
-This document assumes the implementor has a fundemental understanding of the [lite Resource Description Framework (RDFa lite)](http://www.w3.org/TR/rdfa-lite/) and the [schema.org schema.org vocabulary].  Examples are intended to be used directly from this guide but varying from examples either by substraction, modification or extension will require an understanding of proper syntax and useage.  The implementor will also be required to follow [base design choices].
+This document assumes the implementor has a fundemental understanding of the [lite Resource Description Framework (RDFa lite)](http://www.w3.org/TR/rdfa-lite/) and the [schema.org schema.org vocabulary].  Examples are intended to be used directly from this guide but varying from examples either by substraction, modification or extension will require an understanding of proper syntax and usage.  The implementor will also be required to follow [base design choices].
 
 ## Base design choices
 
