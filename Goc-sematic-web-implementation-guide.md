@@ -12,7 +12,7 @@ Interoperability and resiliance of exposed data will rely on a consistent implem
 
 ### Explicit type definitions
 
-Implicit definitons of elements, and the assumptions there in, can lead to unexpected consequences.  Consistent results from implicit definitons require a more indepth understanding of the technology than requiering explicit tags.
+Implicit definitons of elements, and the assumptions therein, can lead to unexpected consequences.  Consistent results from implicit definitons require a more indepth understanding of the technology than requiring explicit tags.
 
 To lower the barrier of entry to consistent results schema.org objects are to be defined, as recomneded, explicitly with use of the "typeof" attribute and proper nesting.
 
