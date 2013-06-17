@@ -49,16 +49,16 @@ Content should focus on users' top tasks. Users tend to navigate through the con
 # Correct the '''Terms and conditions/Avis''' link(s) 
 
 === Content page-specific instructions (cont&#42;.html) ===
-# Correct the menu bar links or [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-fegc/application-nositemenubc-eng.html remove the menu bar (where permitted by the ''Standard on Web Usability'')]
+# Correct the menu bar links or [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-fegc/cont-nositemenubc-eng.html remove the menu bar (where permitted by the ''Standard on Web Usability'')]
 # Correct the mega menu links or [http://wet-boew.github.io/wet-boew/demos/menubar/hsitenavbar-eng.html remove the mega menus]
-# Correct the '''English/français''' link or [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-fegc/application-nosearchlang-eng.html remove the language selection link (where permitted by the ''Standard on Web Usability'')]
+# Correct the '''English/français''' link or [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-fegc/cont-nosearchlang-eng.html remove the language selection link (where permitted by the ''Standard on Web Usability'')]
 # [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-fegc/cont-mult-eng.html Add additional language selection links]
 # '''Optional:''' Implement either [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-fegc/cont-secnav1-eng.html secondary navigation version 1] (maximum of 3 levels) or [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-fegc/cont-secnav2-eng.html secondary navigation version 2] (maximum of 4 levels)
-# Correct the search field or [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-fegc/application-nosearchlang-eng.html remove the search field (where permitted by the ''Standard on Web Usability'']
-# Correct the breadcrumb or [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-fegc/application-nositemenubc-eng.html  remove the breadcrumb (where permitted by the ''Standard on Web Usability'')]
+# Correct the search field or [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-fegc/cont-nosearchlang-eng.html remove the search field (where permitted by the ''Standard on Web Usability'']
+# Correct the breadcrumb or [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-fegc/cont-nositemenubc-eng.html  remove the breadcrumb (where permitted by the ''Standard on Web Usability'')]
 # Correct the '''Transparency/Transparence''' link
 # Correct the site footer links
-# Correct the '''Date modified/Date de modification''' or [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-fegc/application-eng.html change to '''Version''' (where permitted by the ''Standard on Web Usability'')]
+# Correct the '''Date modified/Date de modification''' or change to '''Version''' (where permitted by the ''Standard on Web Usability'')
 # '''Optional:''' [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-fegc/cont-fixedmobileheader-eng.html Fix the mobile view header navigation bar to the top of the viewport] by adding the following to settings.js:
 ```js
 // Mobile view
