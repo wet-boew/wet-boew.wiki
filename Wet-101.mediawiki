@@ -47,7 +47,7 @@ If you are interested in contributing to WET, plan on attending Codefest 2.0 and
 | colspan="6" align="center" | Example
 |-
 | 10
-| [mailto:jeremy.sivaneswaran@tbs-sct.gc.ca Jeremy Sivaneswaran]
+| <a href="mailto:jeremy.sivaneswaran@tbs-sct.gc.ca">Jeremy Sivaneswaran</a>
 | Treasury Board Secretariat
 Web Standards Office
 | | [https://github.com/jeresiv @jeresiv]
