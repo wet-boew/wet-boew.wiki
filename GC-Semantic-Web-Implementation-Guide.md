@@ -22,7 +22,7 @@ Key properties are the links between objects, the interoperability of exposed da
 
 ### <a id="l3-CoreTypes"></a>Core types
 
-#### <a id="type-WebPage"></a>WebPage [schema.org](http://schema.org/WebPage)
+#### <a id="type-WebPage"></a>WebPage [[schema.org](http://schema.org/WebPage)]
 
 The WebPage type is intended to expose HTML delivery platform properties. Exposed properties are fixed and uniquely identify the page, page contents and last modification to that page. Primary site navigation is also identified with the expectation top tasks will be defined in WET version 4.
 
@@ -56,7 +56,7 @@ The WebPage type is intended to expose HTML delivery platform properties. Expose
 		</body>
 	</html>
 ```
-#### <a id="type-PostalAddress"></a>PostalAddress [schema.org](http://schema.org/PostalAddress)
+#### <a id="type-PostalAddress"></a>PostalAddress [[schema.org](http://schema.org/PostalAddress)]
 
 Description of a postal address
 
@@ -110,7 +110,7 @@ Post office box:
 		<span property="postalCode">V8X 3X4</span>
 	</span>
 ```
-#### <a id="type-Person"></a>Person [schema.org](http://schema.org/Person)
+#### <a id="type-Person"></a>Person [[schema.org](http://schema.org/Person)]
 
 Description of an individual extendable for biographies, relationships and additional properties as described by schema.org.
 
@@ -147,7 +147,7 @@ General contact sheet:
 	</p>
 ```
 
-#### <a id="type-Organization"></a>Organization [schema.org](http://schema.org/Organization)
+#### <a id="type-Organization"></a>Organization [[schema.org](http://schema.org/Organization)]
 
 Description of an organization, may be extended to create an architecture.
 
@@ -185,7 +185,7 @@ Base example:
 
 	</p>
 ```
-#### <a id="type-Place"></a>Place [schema.org](http://schema.org/Place)
+#### <a id="type-Place"></a>Place [[schema.org](http://schema.org/Place)]
 
 Description of a place, extendable from an office to a conference center with multiple events.
 
@@ -212,7 +212,7 @@ Base example:
 		<span property="email"><a href="mailto:info@parl.gc.ca">info@parl.gc.ca</a></span>		
 	</span>
 ```
-#### <a id="type-Place"></a>Event [schema.org](http://schema.org/Event)
+#### <a id="type-Place"></a>Event [[schema.org](http://schema.org/Event)]
 
 Description of an event extendable to meetings with attendees to large scale events with performers. 
 
@@ -244,7 +244,7 @@ Base example:
 	    Duration:<time property="duration" datetime="PT3H00M">3h</time><br>
 	</span>
 ```
-#### <a id="type-DataSet"></a>DataSet [schema.org](http://schema.org/Dataset)
+#### <a id="type-DataSet"></a>DataSet [[schema.org](http://schema.org/Dataset)]
 ##### Key properties
 
 * publisher -> [Organization](#type-Organization)
@@ -284,7 +284,7 @@ Base example:
 
 	</span>
 ```
-#### <a id="type-DataCatalog"></a>DataCatalog [schema.org](http://schema.org/DataCatalog)
+#### <a id="type-DataCatalog"></a>DataCatalog [[schema.org](http://schema.org/DataCatalog)]
 ##### Key Properties
 
 * publisher -> [Organization](#type-Organization)
