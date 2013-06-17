@@ -421,5 +421,5 @@ If the timezone is not specified, assume it's local time.
 * 0.1 Initial draft
 <span vocab="http://schema.org" typeof="Person"><span property="givenName">Christopher</span> <span property="familyName">Majewski</span>, <span property="email"><a href="mailto:Christopher.Majewski@NRCan-RNCan.gc.ca">Christopher.Majewski@NRCan-RNCan.gc.ca</a></span></span>
 
-== References
+## References
 * [HTML data for basic Web page template](https://github.com/wet-boew/wet-boew/wiki/HTML-data-for-basic-Web-page-template)
