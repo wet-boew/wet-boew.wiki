@@ -2,9 +2,9 @@
 
 ## Introduction
 
-This is an implementation guide for [W3C's "sematic web"](http://www.w3.org/standards/semanticweb/) attribute level extensions for the Government of Canada's Web Interoperability standard.  This guide includes descriptions of [core types], their key properties, type examples, general [property standards] and [full page samples].
+This is an implementation guide for [W3C's "semantic web"](http://www.w3.org/standards/semanticweb/) attribute level extensions for the Government of Canada's Web Interoperability standard.  This guide includes descriptions of [core types], their key properties, type examples, general [property standards] and [full page samples].
 
-This document is written for implementors with an understanding of the [Lite Resource Description Framework (RDFa Lite)](http://www.w3.org/TR/rdfa-lite/) and the [schema.org schema.org vocabulary].  Use examples directly from below. If you need a variation, modification, extention or less detail for your context, you should understand the proper syntax. You will also be required to follow all [base design choices].
+This document is written for implementers with an understanding of the [Lite Resource Description Framework (RDFa Lite)](http://www.w3.org/TR/rdfa-lite/) and the [schema.org schema.org vocabulary].  Use examples directly from below. If you need a variation, modification, extension or less detail for your context, you should understand the proper syntax. You will also be required to follow all [base design choices].
 
 ## Base design choices
 
@@ -12,7 +12,7 @@ Interoperability and resilient exposed data relies on a consistent implementatio
 
 ### Explicit type definitions
 
-Implicit definitons of elements, and the assumptions therein, can lead to unexpected consequences.  Consistent results from implicit definitons require an indepth understanding of the technology (rather?) than requiring explicit tags.
+Implicit definitions of elements, and the assumptions therein, can lead to unexpected consequences.  Consistent results from implicit definitions require an in-depth understanding of the technology (rather?) than requiring explicit tags.
 
 To make application easy and to encourage consistent results schema.org objects should be defined, as recommended, explicitly with use of the "typeof" attribute and proper nesting.
 
@@ -396,11 +396,11 @@ Undefined
 
 ### <a id="std-ISO8601"></a>ISO 8601 date time
 
-The Tresury Board mandated ISO 8601 date time such as 2012-12-07T15:00:00-04:00 representing December 7th 2012 at 15:00:00 with a time zone definition of -4 GMT ( EST )
+The Treasury Board mandated ISO 8601 date time such as 2012-12-07T15:00:00-04:00 representing December 7th 2012 at 15:00:00 with a time zone definition of -4 GMT ( EST )
 
 If the timezone is not specified, assume it's local time.
 
-* Tresury Board policy : http://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=18909&section=text#sec9.4
+* Treasury Board policy : http://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=18909&section=text#sec9.4
 * W3C date time definition : http://www.w3.org/TR/NOTE-datetime
 * ISO 8601 date time with time zone or local time will be assumed:
     * http://en.wikipedia.org/wiki/ISO_8601
