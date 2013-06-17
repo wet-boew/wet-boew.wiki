@@ -1,4 +1,4 @@
-# GC Sematic Web Implementation Guide
+# GC Semantic Web Implementation Guide
 
 ## Introduction
 
