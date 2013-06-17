@@ -1,28 +1,28 @@
-# GoC Sematic Web Implementation Guide
+# GC Sematic Web Implementation Guide
 
 ## Introduction
 
-This document is intended to be an implementation guide for [W3C's "sematic web"](http://www.w3.org/standards/semanticweb/) attribute level extensions.  Included in this guide are descriptions of [core types], their key properties, type examples, general [property standards] and [full page samples].
+This is an implementation guide for [W3C's "sematic web"](http://www.w3.org/standards/semanticweb/) attribute level extensions for Government of Canada's Web Interoperability working group.  This guide includes descriptions of [core types], their key properties, type examples, general [property standards] and [full page samples].
 
-This document assumes the implementor has a fundemental understanding of the [lite Resource Description Framework (RDFa lite)](http://www.w3.org/TR/rdfa-lite/) and the [schema.org schema.org vocabulary].  Examples are intended to be used directly from this guide but varying from examples either by substraction, modification or extension will require an understanding of proper syntax and usage.  The implementor will also be required to follow [base design choices].
+This document is written for implementors with a fundemental understanding of the [lite Resource Description Framework (RDFa lite)](http://www.w3.org/TR/rdfa-lite/) and the [schema.org schema.org vocabulary].  Use examples directly from below. If you need a variation, modification, extention or less detail for your context, you should understand the proper syntax. You will also be required to follow all [base design choices].
 
 ## Base design choices
 
-Interoperability and resiliance of exposed data will rely on a consistent implementation of the structure and the data used for key elements.
+Interoperability and resilience of exposed data relies on a consistent implementation of the structure and the data used for key elements.
 
 ### Explicit type definitions
 
-Implicit definitons of elements, and the assumptions therein, can lead to unexpected consequences.  Consistent results from implicit definitons require a more indepth understanding of the technology than requiring explicit tags.
+Implicit definitons of elements, and the assumptions therein, can lead to unexpected consequences.  Consistent results from implicit definitons require an indepth understanding of the technology than requiring explicit tags.
 
-To lower the barrier of entry to consistent results schema.org objects are to be defined, as recomneded, explicitly with use of the "typeof" attribute and proper nesting.
+To make application easy and to encourage consistent results schema.org objects should be defined, as recommended, explicitly with use of the "typeof" attribute and proper nesting.
 
 ### Strict key definitions
 
-Key properties are the links between objects, the interoperability of exposed data relies on the existance and data consistantancy in those key fields.  Authoritative sources or tight standards will be required for all key fields to ensure consistancy and in turn maximize reliable links.
+Key properties are the links between objects, the interoperability of exposed data relies on the existence and data consistantancy in those key fields.  Authoritative sources or tight standards will be required for key fields to ensure consistency and maximize reliable links.
 
 ## Implementation
 
-### Core Types
+### Core types
 
 #### <a id="type-WebPage"></a>WebPage [schema.org](http://schema.org/WebPage)
 
@@ -62,7 +62,7 @@ The WebPage type is intended to expose HTML delivery platform properties.  Expos
 
 Description of a postal address
 
-##### Key Properties
+##### Key properties
 
 For street address
 
@@ -73,7 +73,7 @@ For street address
 
 OR 
 
-For post office Box
+For post office box
 
 * [postOfficeBoxNumber](#std-CPAG)
 * [addressLocality](#std-CPAG)
@@ -92,7 +92,7 @@ Street address
 		<span property="postalCode">K1A 0G6</span>
 	</span>
 
-Rural Route
+Rural route
 
 	<span vocab="http://schema.org" typeof="PostalAddress">
 		<span property="streetAddress">RR 6 STN Main</span>,
@@ -116,7 +116,7 @@ Post office box
 
 Description of an individual extendable for biographies, relationships and additional properties as described by schema.org.
 
-##### Key Properties
+##### Key properties
 
 * [email](#std-AuthEmail)
 
@@ -153,7 +153,7 @@ General contact sheet
 
 Description of an organization, may be extended to create an architecutre.
 
-##### Key Properties
+##### Key properties
 
 * [legalName](#std-AuthLegalName)
 
@@ -165,7 +165,7 @@ Minimal description
 		<span property="legalName">Parliament of Canada - Parlement du Canada</span>
 	</p>
 
-Base Example
+Base example
 
 	<p vocab="http://schema.org" typeof="Organization">
 		<span property="legalName">Parliament of Canada - Parlement du Canada</span>
@@ -191,7 +191,7 @@ Base Example
 
 Description of a place, extendable from an office to a conference center with multiple events.
 
-##### Key Properties
+##### Key properties
 
 * address -> [PostalAddress](#type-PostalAddress)
 
@@ -218,7 +218,7 @@ Base example
 
 Description of an event extendable to meetings with attendees to large scale events with performers 
 
-##### Key Properties
+##### Key properties
 
 * [startDate](#std-ISO8601)
 * Location -> [Place](#type-Place) or [PostalAddress](#type-PostalAddress)
@@ -247,7 +247,7 @@ Base example
 	</span>
 
 #### <a id="type-DataSet"></a>DataSet [schema.org](http://schema.org/Dataset)
-##### Key Properties
+##### Key properties
 
 * publisher -> [Organization](#type-Organization)
 * name
@@ -372,11 +372,11 @@ Base example
 
 	</span>
 
-## Key Property interactions
+## Key property interactions
 
 Undefined as of yet
 
-## Property Standards
+## Property standards
 
 ### <a id="std-CPAG"></a>Canada Post Addressing Guidelines
 * http://www.canadapost.ca/tools/pg/manual/pgaddress-e.asp
@@ -396,12 +396,12 @@ Undefined
 
 ### <a id="std-ISO8601"></a>ISO 8601 date time
 
-A TBS mandated ISO 8601 date time such as 2012-12-07T15:00:00-04:00 representing December 7th 2012 at 15:00:00 with a time zone definition of -4 GMT ( EST )
+A Tresury Board mandated ISO 8601 date time such as 2012-12-07T15:00:00-04:00 representing December 7th 2012 at 15:00:00 with a time zone definition of -4 GMT ( EST )
 
 If the timezone is not specified, assume it's local time.
 
 * Tresury Board policy : http://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=18909&section=text#sec9.4
-* W3 date time definition : http://www.w3.org/TR/NOTE-datetime
+* W3C date time definition : http://www.w3.org/TR/NOTE-datetime
 * ISO 8601 date time with time zone or local time will be assumed:
     * http://en.wikipedia.org/wiki/ISO_8601
 	* http://en.wikipedia.org/wiki/ISO_8601#Time_zone_designators
