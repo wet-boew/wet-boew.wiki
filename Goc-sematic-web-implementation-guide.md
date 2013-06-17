@@ -2,7 +2,7 @@
 
 ## Introduction
 
-This is an implementation guide for [W3C's "semantic web"](http://www.w3.org/standards/semanticweb/) attribute level extensions for the Government of Canada's Web Interoperability standard.  This guide includes descriptions of [core types], their key properties, type examples, general [property standards] and [full page samples].
+This is an implementation guide for [W3C's "semantic web"](http://www.w3.org/standards/semanticweb/) attribute level extensions for the Government of Canada's Web Interoperability standard.  This guide includes descriptions of [core types](#core-types), their key properties, type examples, general [property standards] and [full page samples].
 
 This document is written for implementers with an understanding of the [Lite Resource Description Framework (RDFa Lite)](http://www.w3.org/TR/rdfa-lite/) and the [schema.org schema.org vocabulary].  Use examples directly from below. If you need a variation, modification, extension or less detail for your context, you should understand the proper syntax. You will also be required to follow all [base design choices].
 
