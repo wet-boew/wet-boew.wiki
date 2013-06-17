@@ -36,7 +36,7 @@ The WebPage type is intended to expose HTML delivery platform properties. Expose
 * SiteNavigationElement
 
 ##### Template
-
+```html
 	<html>
 		<body vocab="http://schema.org/" typeof="WebPage">
 			
@@ -57,7 +57,7 @@ The WebPage type is intended to expose HTML delivery platform properties. Expose
 
 		</body>
 	</html>
-
+```
 #### <a id="type-PostalAddress"></a>PostalAddress [schema.org](http://schema.org/PostalAddress)
 
 Description of a postal address
@@ -83,7 +83,7 @@ For post office box:
 ##### Examples
 
 Street address:
-
+```html
 	<span vocab="http://schema.org" typeof="PostalAddress">
 		<span property="streetAddress">240, Sparks Street</span>,
 		<span property="addressLocality">Ottawa</span>, 
@@ -91,9 +91,9 @@ Street address:
 		<span property="addressCountry">CANADA</span>
 		<span property="postalCode">K1A 0G6</span>
 	</span>
-
+```
 Rural route:
-
+```html
 	<span vocab="http://schema.org" typeof="PostalAddress">
 		<span property="streetAddress">RR 6 STN Main</span>,
 		<span property="addressLocality">Millarville</span>, 
@@ -101,9 +101,9 @@ Rural route:
 		<span property="addressCountry">CANADA</span>
 		<span property="postalCode">T0L 1K0</span>
 	</span>
-
+```
 Post office box:
-
+```html
 	<span vocab="http://schema.org" typeof="PostalAddress">
 		<span property="postOfficeBoxNumber">PO BOX 4001 STN A</span>,
 		<span property="addressLocality">Ottawa</span>, 
@@ -111,7 +111,7 @@ Post office box:
 		<span property="addressCountry">CANADA</span>
 		<span property="postalCode">V8X 3X4</span>
 	</span>
-
+```
 #### <a id="type-Person"></a>Person [schema.org](http://schema.org/Person)
 
 Description of an individual extendable for biographies, relationships and additional properties as described by schema.org.
@@ -123,13 +123,13 @@ Description of an individual extendable for biographies, relationships and addit
 ##### Examples
 
 Minimal contact:
-
+```html
 	<p vocab="http://schema.org" typeof="Person">
 	    <span property="email"><a href="mailto:John.Doe@parl.gc.ca">John.Doe@parl.gc.ca</a></span>		
 	</p>
-
+```
 General contact sheet:
-
+```html
 	<p vocab="http://schema.org" typeof="Person">
 		<span property="givenName">John</span> <span property="additional">D</span> <span property="familyName">Doe</span>
 		<span property="jobTitle">Manager</span>
@@ -147,7 +147,7 @@ General contact sheet:
 		<span property="telephone">(888) 123-4567</span><br>
 		<span property="email"><a href="mailto:John.Doe@parl.gc.ca">John.Doe@parl.gc.ca</a></span>		
 	</p>
-
+```
 
 #### <a id="type-Organization"></a>Organization [schema.org](http://schema.org/Organization)
 
@@ -160,13 +160,13 @@ Description of an organization, may be extended to create an architecture.
 ##### Examples
 
 Minimal description:
-
+```html
 	<p vocab="http://schema.org" typeof="Organization">
 		<span property="legalName">Parliament of Canada - Parlement du Canada</span>
 	</p>
-
+```
 Base example:
-
+```html
 	<p vocab="http://schema.org" typeof="Organization">
 		<span property="legalName">Parliament of Canada - Parlement du Canada</span>
 	 
@@ -186,7 +186,7 @@ Base example:
 		</span>
 
 	</p>
-
+```
 #### <a id="type-Place"></a>Place [schema.org](http://schema.org/Place)
 
 Description of a place, extendable from an office to a conference center with multiple events.
@@ -198,7 +198,7 @@ Description of a place, extendable from an office to a conference center with mu
 ##### Examples
 
 Base example:
-
+```html
 	<span vocab="http://schema.org" typeof="Place">
 		<span property="address" typeof="PostalAddress">
 			<span property="streetAddress">Parliament of Canada</span>,
@@ -213,7 +213,7 @@ Base example:
 		TTY: <span property="telephone">(613) 995-2266</span><br>
 		<span property="email"><a href="mailto:info@parl.gc.ca">info@parl.gc.ca</a></span>		
 	</span>
-
+```
 #### <a id="type-Place"></a>Event [schema.org](http://schema.org/Event)
 
 Description of an event extendable to meetings with attendees to large scale events with performers. 
@@ -226,7 +226,7 @@ Description of an event extendable to meetings with attendees to large scale eve
 ##### Examples
 
 Base example:
-
+```html
 	<span vocab="http://schema.org" typeof="Event">
 	    Location: 
 	    <span property="location" typeof="Place">
@@ -245,7 +245,7 @@ Base example:
 
 	    Duration:<time property="duration" datetime="PT3H00M">3h</time><br>
 	</span>
-
+```
 #### <a id="type-DataSet"></a>DataSet [schema.org](http://schema.org/Dataset)
 ##### Key properties
 
@@ -255,7 +255,7 @@ Base example:
 ##### Examples
 
 Minimum example:
-
+```html
 	<span vocab="http://schema.org" typeof="DataSet">
 
 		<span property="publisher" typeof="Organization">
@@ -264,9 +264,9 @@ Minimum example:
 		<span property="name">Mean visitors attendance by hour</span>
 
 	</span>
-
+```
 Base example:
-
+```html
 	<span vocab="http://schema.org" typeof="DataSet">
 
 		<meta property="url" content="http://www.parl.gc.ca/Visitors/example.php?set=mean"/>
@@ -285,7 +285,7 @@ Base example:
 		</span>
 
 	</span>
-
+```
 #### <a id="type-DataCatalog"></a>DataCatalog [schema.org](http://schema.org/DataCatalog)
 ##### Key Properties
 
@@ -295,7 +295,7 @@ Base example:
 ##### Examples
 
 Minimum example:
-
+```html
 	<span vocab="http://schema.org" typeof="DataCatalog">
 
 		<span property="publisher" typeof="Organization">
@@ -304,9 +304,9 @@ Minimum example:
 		<span property="name">Visitor data</span>
 
 	</span>
-
+```
 Base example:
-
+```html
 	<span vocab="http://schema.org" typeof="DataCatalog">
 
 		<meta property="url" content="http://www.parl.gc.ca/Visitors/example.php"/>
@@ -371,7 +371,7 @@ Base example:
 		<span property="email"><a href="mailto:info@parl.gc.ca">info@parl.gc.ca</a></span>
 
 	</span>
-
+```
 ## Key property interactions
 
 Undefined as of yet
