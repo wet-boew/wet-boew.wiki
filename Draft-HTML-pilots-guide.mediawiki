@@ -24,7 +24,7 @@ List of benefits
 *[[Event data HTML data]]
 
 =Resources=
-*[[GoC Sematic Web Implementation Guide]]
+*[GC Semantic Web Implementation Guide]]
 *[[Glossary of definitions of standard GC and International formats]]
 *[[http://www.google.com/webmasters/tools/richsnippets]]
 *[[http://www.schema.org/]]
