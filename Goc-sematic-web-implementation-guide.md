@@ -4,21 +4,21 @@
 
 This is an implementation guide for [W3C's "sematic web"](http://www.w3.org/standards/semanticweb/) attribute level extensions for the Government of Canada's Web Interoperability standard.  This guide includes descriptions of [core types], their key properties, type examples, general [property standards] and [full page samples].
 
-This document is written for implementors with a fundemental understanding of the [lite Resource Description Framework (RDFa lite)](http://www.w3.org/TR/rdfa-lite/) and the [schema.org schema.org vocabulary].  Use examples directly from below. If you need a variation, modification, extention or less detail for your context, you should understand the proper syntax. You will also be required to follow all [base design choices].
+This document is written for implementors with an understanding of the [lite Resource Description Framework (RDFa lite)](http://www.w3.org/TR/rdfa-lite/) and the [schema.org schema.org vocabulary].  Use examples directly from below. If you need a variation, modification, extention or less detail for your context, you should understand the proper syntax. You will also be required to follow all [base design choices].
 
 ## Base design choices
 
-Interoperability and resilience of exposed data relies on a consistent implementation of the structure and the data used for key elements.
+Interoperability and resilient exposed data relies on a consistent implementation of the structure and the data used for key elements.
 
 ### Explicit type definitions
 
-Implicit definitons of elements, and the assumptions therein, can lead to unexpected consequences.  Consistent results from implicit definitons require an indepth understanding of the technology than requiring explicit tags.
+Implicit definitons of elements, and the assumptions therein, can lead to unexpected consequences.  Consistent results from implicit definitons require an indepth understanding of the technology (rather?) than requiring explicit tags.
 
 To make application easy and to encourage consistent results schema.org objects should be defined, as recommended, explicitly with use of the "typeof" attribute and proper nesting.
 
 ### Strict key definitions
 
-Key properties are the links between objects, the interoperability of exposed data relies on the existence and data consistantancy in those key fields.  Authoritative sources or tight standards will be required for key fields to ensure consistency and maximize reliable links.
+Key properties are the links between objects, the interoperability of exposed data relies on the existence and data consistency in those key fields.  Authoritative sources and/or standards will be required for key fields to ensure consistency and maximize reliable links (linkages?).
 
 ## Implementation
 
@@ -26,7 +26,7 @@ Key properties are the links between objects, the interoperability of exposed da
 
 #### <a id="type-WebPage"></a>WebPage [schema.org](http://schema.org/WebPage)
 
-The WebPage type is intended to expose HTML delivery platform properties.  Exposed properties are fixed as a means to uniquely identify the page, page contents and last modification.  Primary site navigation is also identified with the expectation top tasks will be defined in WET version 4.
+The WebPage type is intended to expose HTML delivery platform properties. Exposed properties are fixed and uniquely identify the page, page contents and last modification to that page. Primary site navigation is also identified with the expectation top tasks will be defined in WET version 4.
 
 ##### Sole properties and additional navigational element
 
@@ -64,7 +64,7 @@ Description of a postal address
 
 ##### Key properties
 
-For street address
+For street address:
 
 * [streetAddress](#std-CPAG)
 * [addressLocality](#std-CPAG)
@@ -73,7 +73,7 @@ For street address
 
 OR 
 
-For post office box
+For post office box:
 
 * [postOfficeBoxNumber](#std-CPAG)
 * [addressLocality](#std-CPAG)
@@ -82,7 +82,7 @@ For post office box
 
 ##### Examples
 
-Street address
+Street address:
 
 	<span vocab="http://schema.org" typeof="PostalAddress">
 		<span property="streetAddress">240, Sparks Street</span>,
@@ -92,7 +92,7 @@ Street address
 		<span property="postalCode">K1A 0G6</span>
 	</span>
 
-Rural route
+Rural route:
 
 	<span vocab="http://schema.org" typeof="PostalAddress">
 		<span property="streetAddress">RR 6 STN Main</span>,
@@ -102,7 +102,7 @@ Rural route
 		<span property="postalCode">T0L 1K0</span>
 	</span>
 
-Post office box
+Post office box:
 
 	<span vocab="http://schema.org" typeof="PostalAddress">
 		<span property="postOfficeBoxNumber">PO BOX 4001 STN A</span>,
@@ -122,13 +122,13 @@ Description of an individual extendable for biographies, relationships and addit
 
 ##### Examples
 
-Minimal contact
+Minimal contact:
 
 	<p vocab="http://schema.org" typeof="Person">
 	    <span property="email"><a href="mailto:John.Doe@parl.gc.ca">John.Doe@parl.gc.ca</a></span>		
 	</p>
 
-General contact sheet
+General contact sheet:
 
 	<p vocab="http://schema.org" typeof="Person">
 		<span property="givenName">John</span> <span property="additional">D</span> <span property="familyName">Doe</span>
@@ -151,7 +151,7 @@ General contact sheet
 
 #### <a id="type-Organization"></a>Organization [schema.org](http://schema.org/Organization)
 
-Description of an organization, may be extended to create an architecutre.
+Description of an organization, may be extended to create an architecture.
 
 ##### Key properties
 
@@ -159,13 +159,13 @@ Description of an organization, may be extended to create an architecutre.
 
 ##### Examples
 
-Minimal description
+Minimal description:
 
 	<p vocab="http://schema.org" typeof="Organization">
 		<span property="legalName">Parliament of Canada - Parlement du Canada</span>
 	</p>
 
-Base example
+Base example:
 
 	<p vocab="http://schema.org" typeof="Organization">
 		<span property="legalName">Parliament of Canada - Parlement du Canada</span>
@@ -197,7 +197,7 @@ Description of a place, extendable from an office to a conference center with mu
 
 ##### Examples
 
-Base example
+Base example:
 
 	<span vocab="http://schema.org" typeof="Place">
 		<span property="address" typeof="PostalAddress">
@@ -216,7 +216,7 @@ Base example
 
 #### <a id="type-Place"></a>Event [schema.org](http://schema.org/Event)
 
-Description of an event extendable to meetings with attendees to large scale events with performers 
+Description of an event extendable to meetings with attendees to large scale events with performers. 
 
 ##### Key properties
 
@@ -225,7 +225,7 @@ Description of an event extendable to meetings with attendees to large scale eve
 
 ##### Examples
 
-Base example
+Base example:
 
 	<span vocab="http://schema.org" typeof="Event">
 	    Location: 
@@ -254,7 +254,7 @@ Base example
 
 ##### Examples
 
-Minimum example
+Minimum example:
 
 	<span vocab="http://schema.org" typeof="DataSet">
 
@@ -265,7 +265,7 @@ Minimum example
 
 	</span>
 
-Base example
+Base example:
 
 	<span vocab="http://schema.org" typeof="DataSet">
 
@@ -294,7 +294,7 @@ Base example
 
 ##### Examples
 
-Minimum example
+Minimum example:
 
 	<span vocab="http://schema.org" typeof="DataCatalog">
 
@@ -305,7 +305,7 @@ Minimum example
 
 	</span>
 
-Base example
+Base example:
 
 	<span vocab="http://schema.org" typeof="DataCatalog">
 
@@ -386,7 +386,7 @@ Undefined as of yet
 
 ### <a id="std-AuthEmail"></a>Authoritative email
 
-It would be preferable to have a central authority defining the email address but the [Government Electronic Directory Service ( GEDS )](http://sage-geds.tpsgc-pwgsc.gc.ca/cgi-bin/direct500/eng/TE?FN=index.htm) does not consistantly expose email.
+It would be preferable to have a central authority defining the email address but the [Government Electronic Directory Service ( GEDS )](http://sage-geds.tpsgc-pwgsc.gc.ca/cgi-bin/direct500/eng/TE?FN=index.htm) does not consistently expose email.
 
 Until an authoritative source exists, implementers should ensure any email addresses are fully qualified.
 
@@ -396,7 +396,7 @@ Undefined
 
 ### <a id="std-ISO8601"></a>ISO 8601 date time
 
-A Tresury Board mandated ISO 8601 date time such as 2012-12-07T15:00:00-04:00 representing December 7th 2012 at 15:00:00 with a time zone definition of -4 GMT ( EST )
+The Tresury Board mandated ISO 8601 date time such as 2012-12-07T15:00:00-04:00 representing December 7th 2012 at 15:00:00 with a time zone definition of -4 GMT ( EST )
 
 If the timezone is not specified, assume it's local time.
 
@@ -408,6 +408,7 @@ If the timezone is not specified, assume it's local time.
 
 
 ## Full page samples 
+* Coming soon...
 
 ## Known issues
 
