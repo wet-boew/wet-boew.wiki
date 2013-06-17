@@ -386,7 +386,7 @@ Undefined as of yet
 
 ### <a id="std-AuthEmail"></a>Authoritative email
 
-It would be preferable to have a centrail authority defining the email address but the [Government Electronic Directory Service ( GEDS )](http://sage-geds.tpsgc-pwgsc.gc.ca/cgi-bin/direct500/eng/TE?FN=index.htm) does not consistantly expose email.
+It would be preferable to have a central authority defining the email address but the [Government Electronic Directory Service ( GEDS )](http://sage-geds.tpsgc-pwgsc.gc.ca/cgi-bin/direct500/eng/TE?FN=index.htm) does not consistantly expose email.
 
 Till such a time as an an authoritative source exists it's up to the implementor to ensure the email used is fully qualified.
 
