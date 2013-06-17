@@ -26,7 +26,7 @@ Key properties are the links between objects, the interoperability of exposed da
 
 #### <a id="type-WebPage"></a>WebPage [shema.org](http://schema.org/WebPage)
 
-The WebPage type is intended to expose HTML delivery platform properties.  Exposed properties are fixed as a means to uniquely identify the page, page contents and last modification.  Primary site navigation is also identified with the expectation top tasks will be defined there in starting in WET 4.
+The WebPage type is intended to expose HTML delivery platform properties.  Exposed properties are fixed as a means to uniquely identify the page, page contents and last modification.  Primary site navigation is also identified with the expectation top tasks will be defined in WET version 4.
 
 ##### Sole properties and additional navigational element
 
@@ -216,7 +216,7 @@ Base example
 
 #### <a id="type-Place"></a>Event [schema.org](http://schema.org/Event)
 
-Description of an event extendable to meetings with atendees to large scale events with performers 
+Description of an event extendable to meetings with attendees to large scale events with performers 
 
 ##### Key Properties
 
