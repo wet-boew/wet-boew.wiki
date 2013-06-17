@@ -1,5 +1,3 @@
-# GC Semantic Web Implementation Guide
-
 ## Introduction
 
 This is an implementation guide for [W3C's "semantic web"](http://www.w3.org/standards/semanticweb/) attribute level extensions for the Government of Canada's Web Interoperability standard.  This guide includes descriptions of [core types](#core-types), their key properties, type examples, general [property standards] and [full page samples].
