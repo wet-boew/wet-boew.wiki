@@ -120,7 +120,7 @@ Description of an individual extendable for biographies, relationships and addit
 
 ##### Examples
 
-Minimal contact:
+Minimum contact:
 ```html
 	<p vocab="http://schema.org" typeof="Person">
 	    <span property="email"><a href="mailto:John.Doe@parl.gc.ca">John.Doe@parl.gc.ca</a></span>		
@@ -157,7 +157,7 @@ Description of an organization, may be extended to create an architecture.
 
 ##### Examples
 
-Minimal description:
+Minimum description:
 ```html
 	<p vocab="http://schema.org" typeof="Organization">
 		<span property="legalName">Parliament of Canada - Parlement du Canada</span>
