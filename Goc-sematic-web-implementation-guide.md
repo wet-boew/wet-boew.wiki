@@ -24,7 +24,7 @@ Key properties are the links between objects, the interoperability of exposed da
 
 ### Core Types
 
-#### <a id="type-WebPage"></a>WebPage [shema.org](http://schema.org/WebPage)
+#### <a id="type-WebPage"></a>WebPage [schema.org](http://schema.org/WebPage)
 
 The WebPage type is intended to expose HTML delivery platform properties.  Exposed properties are fixed as a means to uniquely identify the page, page contents and last modification.  Primary site navigation is also identified with the expectation top tasks will be defined in WET version 4.
 
