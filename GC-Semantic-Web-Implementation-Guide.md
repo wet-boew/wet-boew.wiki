@@ -1,10 +1,10 @@
 ## Introduction
 
-This is an implementation guide for [W3C's "semantic web"](http://www.w3.org/standards/semanticweb/) attribute level extensions for the Government of Canada's Web Interoperability standard.  This guide includes descriptions of [core types], their key properties, type examples, general [property standards] and [full page samples].
+This is an implementation guide for [W3C's "semantic web"](http://www.w3.org/standards/semanticweb/) attribute level extensions for the Government of Canada's Web Interoperability standard.  This guide includes descriptions of [core types](#l3-CoreTypes), their key properties, type examples, general [property standards](#l2-PropertyStd) and [full page samples](#l2-FullPageSamp).
 
-This document is written for implementers with an understanding of the [Lite Resource Description Framework (RDFa Lite)](http://www.w3.org/TR/rdfa-lite/) and the [schema.org schema.org vocabulary].  Use examples directly from below. If you need a variation, modification, extension or less detail for your context, you should understand the proper syntax. You will also be required to follow all [base design choices].
+This document is written for implementers with an understanding of the [Lite Resource Description Framework (RDFa Lite)](http://www.w3.org/TR/rdfa-lite/) and the [schema.org vocabulary](schema.org).  Use examples directly from below. If you need a variation, modification, extension or less detail for your context, you should understand the proper syntax. You will also be required to follow all [base design choices](#l2-StrictKeyDef).
 
-## Base design choices
+## <a id="l2-StrictKeyDef"></a>Base design choices
 
 Interoperability and resilient exposed data relies on a consistent implementation of the structure and the data used for key elements.
 
@@ -14,13 +14,13 @@ Implicit definitions of elements, and the assumptions therein, can lead to unexp
 
 To make application easy and to encourage consistent results schema.org objects should be defined, as recommended, explicitly with use of the "typeof" attribute and proper nesting.
 
-### Strict key definitions
+### <a id="l3-StrictKeyDef"></a>Strict key definitions
 
 Key properties are the links between objects, the interoperability of exposed data relies on the existence and data consistency in those key fields.  Authoritative sources and/or standards will be required for key fields to ensure consistency and maximize reliable links (linkages?).
 
 ## Implementation
 
-### Core types
+### <a id="l3-CoreTypes"></a>Core types
 
 #### <a id="type-WebPage"></a>WebPage [schema.org](http://schema.org/WebPage)
 
@@ -374,7 +374,7 @@ Base example:
 
 Undefined as of yet
 
-## Property standards
+## <a id="l2-PropertyStd"></a>Property standards
 
 ### <a id="std-CPAG"></a>Canada Post Addressing Guidelines
 * http://www.canadapost.ca/tools/pg/manual/pgaddress-e.asp
@@ -405,7 +405,7 @@ If the timezone is not specified, assume it's local time.
 	* http://en.wikipedia.org/wiki/ISO_8601#Time_zone_designators
 
 
-## Full page samples 
+## <a id="l2-FullPageSamp"></a>Full page samples 
 * Coming soon...
 
 ## Known issues
