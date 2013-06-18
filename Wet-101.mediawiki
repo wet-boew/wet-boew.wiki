@@ -85,7 +85,11 @@ Web Standards Office
 * Using GitHub for policy development
 |-
 | 3
-| 
+| <a href="mailto:patrice.collin@tbs-sct.gc.ca">Patrice Collin</a>
+| Treasury Board Secretariat, Chief Information Officer Branch
+| [https://github.com/pcollin @pcollin]
+| Session 3 - July 23rd
+
 |
 |
 |
