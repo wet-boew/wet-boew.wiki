@@ -11,6 +11,6 @@ Droits d’auteur (c) 2011 Coopérative AccessibilitéWeb.
 
 Par la présente, la permission est accordée, gratuitement, à toute personne qui obtient une copie de ce logiciel et des dossiers de documentation connexes (le « Logiciel »). Aucune limite n’est imposée et la personne peut utiliser, copier, modifier, fusionner et distribuer le contenu, accorder des sous-licences et/ou vendre des copies du Logiciel. Elle peut également accorder les mêmes droits à la personne qui reçoit le Logiciel en vertu des conditions suivantes : 
 
-l’avis de droits d’auteur susmentionné ainsi que l’avis de permission doivent être inclus dans chaque copie ou portion importante du Logiciel. 
+L’avis de droits d’auteur susmentionné ainsi que l’avis de permission doivent être inclus dans chaque copie ou portion importante du Logiciel. 
 
 CE LOGICIEL EST OFFERT « TEL QUEL », SANS AUCUNE GARANTIE, EXPLICITE OU IMPLICITE, Y COMPRIS, ET SANS S’Y LIMTER, LES GARANTIES DE COMMERCIABILITÉ, D’ADAPTABILITÉ À CERTAINES FINS ET D’ABSENCE DE CONTREFAÇON. LES AUTEURS OU DÉTENTEURS DE DROITS NE PEUVENT, EN AUCUNE FAÇON, RÉCLAMER DES DOMMAGES OU AUTRES INTÉRÊTS, SOIT EN VERTU D’UN CONTRAT, D’UN DÉLIT OU AUTRE DÉCOULANT DU LOGICIEL OU EN LIEN AVEC CELUI-CI, OU DE L’UTILISATION ET AUTRES ACTIVITÉS EN LIEN AVEC LE LOGICIEL.  
