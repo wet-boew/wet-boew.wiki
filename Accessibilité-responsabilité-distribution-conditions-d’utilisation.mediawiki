@@ -1,14 +1,13 @@
 <p align="right">''[[Accessibility Responsibility Breakdown Terms and Conditions of Use | english]]''</p>
-À moins d’avis contraire, le code source du programme informatique pour la distribution des responsabilités en lien avec l’accessibilité est protégé par des droits d’auteurs, Coopérative 
 
-AccessibilitéWeb, et est distribué en vertu de la licence MIT. 
+À moins d’avis contraire, le code source du programme informatique pour la distribution des responsabilités en lien avec l’accessibilité est protégé par des droits d’auteurs, Coopérative AccessibilitéWeb, et est distribué en vertu de la licence MIT. 
 
 Le logo Coopérative Accessibilité et les graphiques connexes associés à cette distribution sont protégés en vertu du droit des marques de commerce et de la loi sur le droit d’auteur. 
 
 Les droits d’auteur pour tous les logiciels de tiers distribués selon la distribution des responsabilités pour l’accessibilité appartient aux titulaires des droits d’auteur respectifs, tel que noté dans ces dossiers. On demande aux utilisateurs de lire les licences de tiers en lien avec ces biens.   
 
 ==Licence MIT==
-Droits d’auteur (c) 2011 Coopérative AccessibilitéWeb.<br/>
+Droits d’auteur (c) 2011 Coopérative AccessibilitéWeb.
 
 Par la présente, la permission est accordée, gratuitement, à toute personne qui obtient une copie de ce logiciel et des dossiers de documentation connexes (le « Logiciel »). Aucune limite n’est imposée et la personne peut utiliser, copier, modifier, fusionner et distribuer le contenu, accorder des sous-licences et/ou vendre des copies du Logiciel. Elle peut également accorder les mêmes droits à la personne qui reçoit le Logiciel en vertu des conditions suivantes : 
 
