@@ -81,6 +81,8 @@ Web Standards Office
 | [https://github.com/kentdaitken @kentdaitken]
 | Session 3 - July 23rd
 |
+* GitHub 101 - overview, basic functionality, etc.
+* Using GitHub for policy development
 |-
 | 3
 | 
