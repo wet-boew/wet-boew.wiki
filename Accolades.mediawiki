@@ -103,7 +103,7 @@ The goal of this page is to compile a list of accolades and positive mentions fo
 ! Name
 ! URL
 |-
-|colspan="2"! Government of Canada implementations
+!colspan="2"| Government of Canada implementations
 |-
 | data.gc.ca
 | http://www.data.gc.ca/eng
@@ -111,7 +111,7 @@ The goal of this page is to compile a list of accolades and positive mentions fo
 | 40+ Government of Canada departments
 | Various
 |-
-|colspan="2"! Other implementations
+!colspan="2"| Other implementations
 |-
 | City of Ottawa website
 | http://ottawa.ca/en
