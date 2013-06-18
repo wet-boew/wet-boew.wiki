@@ -76,10 +76,10 @@ Web Standards Office
 * Using GitHub for policy development
 |-
 | 2
-| 
-|
-|
-|
+| <a href="mailto:kent.aitken@tbs-sct.gc.ca">Kent Aitken</a>
+| Treasury Board Secretariat, Chief Information Officer Branch
+| [https://github.com/kentdaitken @kentdaitken]
+| Session 3 - July 23rd
 |
 |-
 | 3
