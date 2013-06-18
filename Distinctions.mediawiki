@@ -103,7 +103,7 @@ Le but de cette page est de compiler une liste de distinctions et mentions posit
 ! Nom
 ! URL
 |-
-! colspan="2" align="2" | Implémentations du gouvernement du Canada
+! colspan="2" align="left" | Implémentations du gouvernement du Canada
 |-
 | data.gc.ca
 | http://www.data.gc.ca/fra
@@ -111,7 +111,7 @@ Le but de cette page est de compiler une liste de distinctions et mentions posit
 | 40+ minstères du gouvernement du Canada
 | Divers
 |-
-! colspan="2" align="2" | Autres implémentations
+! colspan="2" align="left" | Autres implémentations
 |-
 | Site Web de la ville d'Ottawa
 | http://ottawa.ca/fr
