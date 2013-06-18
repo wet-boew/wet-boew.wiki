@@ -67,11 +67,13 @@ Web Standards Office
 | colspan="6" align="center" | Example
 |-
 | 1
+| <a href="mailto:ryan.androsoff@tbs-sct.gc.ca">Ryan Androsoff</a>
+| Treasury Board Secretariat, Chief Information Officer Branch
+| [https://github.com/ryanandrosoff @RyanAndrosoff]
+| Session 3 - July 23rd
 | 
-|
-|
-|
-|
+* GitHub 101 - overview, basic functionality, etc.
+* Using GitHub for policy development
 |-
 | 2
 | 
