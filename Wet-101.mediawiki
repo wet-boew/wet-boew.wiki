@@ -89,11 +89,9 @@ Web Standards Office
 | Treasury Board Secretariat, Chief Information Officer Branch
 | [https://github.com/pcollin @pcollin]
 | Session 3 - July 23rd
-
 |
-|
-|
-|
+* GitHub 101 - overview, basic functionality, etc.
+* Using GitHub for policy development
 |-
 | 4
 |
