@@ -48,7 +48,7 @@ S’il vous intéresse de contribuer à la BOEW, songez à participer à Codefes
 | colspan="6" align="center" | Exemple
 |-
 | 10
-| [mailto:jeremy.sivaneswaran@tbs-sct.gc.ca Jeremy Sivaneswaran]
+| <a href="mailto:jeremy.sivaneswaran@tbs-sct.gc.ca">Jeremy Sivaneswaran</a>
 | Secrétariat du Conseil du Trésor
 Bureau des normes Web
 | | [https://github.com/jeresiv @jeresiv]
