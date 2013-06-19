@@ -61,6 +61,10 @@ The goal of this page is to compile a list of accolades and positive mentions fo
 ! Event
 ! Time of WET reference
 |-
+| [https://socialcam.com/v/us8JTfi6?autostart=true&fs=twitter&fsk=AisVCfse @TonyclementCPC speaking about the new open gig platform used on www.data.gc.ca... With a throw out to #wxt] 
+| socialcam (Richard Pietro)
+| Whole video
+|-
 | [http://www.howto.gov/training/classes/canada-web-experience-toolkit Exploring Canada's Web Experience Toolkit]
 | HowTo.gov Webinar
 | Whole video. There's also a <a href="http://blog.howto.gov/2013/04/19/how-canada-is-revolutionizing-digital-governance/">blog post about it</a>.
