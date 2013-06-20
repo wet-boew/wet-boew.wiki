@@ -1,4 +1,4 @@
-<p align="right">[[Développer pour la BOEW | français]]</p>
+<p align="right">''[[Développer pour la BOEW | français]]''</p>
 
 ==Folders Structure==
 '''root''' - The most important file to note in the root is the build.xml file.  This is what you will run to build the project. See [Building WET](#buildwet).
