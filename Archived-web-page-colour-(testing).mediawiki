@@ -1,3 +1,5 @@
+<p align="right">''[[Couleur des pages Web archivées (évaluations) | français]]''</p>
+
 == Archived Web page colour ==
 
 '''Scope:''' Determine what colour to use for the archived Web page template.
