@@ -1,3 +1,5 @@
+<p align="right">''[[Évaluation | français]]''</p>
+
 {|
 |-
 ! Test item
