@@ -109,7 +109,6 @@ Session 2 - July 9th
 | <a href="mailto:ghayas.syed@rcmp-grc.gc.ca">Ghayas Syed</a>
 | RCMP
 Application Development Branch
-|
 | 
 | 
 Session 2 - July 9th
@@ -124,7 +123,6 @@ Session 2 - July 9th
 | RCMP
 Application Development Branch
 |
-| 
 | 
 Session 2 - July 9th
 |
