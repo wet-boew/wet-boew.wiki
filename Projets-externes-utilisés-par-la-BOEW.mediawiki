@@ -1,4 +1,4 @@
-<p align="right">[[External Projects used in WET | english]]</p>
+<p align="right">''[[External Projects used in WET | english]]''</p>
 
 == Construction ==
 * [http://ant.apache.org Ant]
