@@ -1,3 +1,5 @@
+<p align="right">''[[Plan de communications | français]]''</p>
+
 ===BACKGROUND/SUMMARY===
 Through collaboration with the Government's Web communities, the Web Experience toolkit is being developed for use by all departments to build accessible, usable and interoperable websites.
 
