@@ -1,3 +1,5 @@
+<p align="right">''[[Analyseur syntaxique de tableaux pour la BOEW 3.0 | français]]''</p>
+
 ==Overview==
 '''Project Lead: '''Pierre Dubois ([https://github.com/duboisp @duboisp]) - ''Industry Canada, Canadian Intellectual Property Office''
 
