@@ -1,4 +1,4 @@
-<p align="right">[[Bénévoles pour la Journée de codage de la BOEW 2.0 | français]]</p>
+<p align="right">''[[Bénévoles pour la Journée de codage de la BOEW 2.0 | français]]''</p>
 
 [[WxT-CodeFest-2.0|Back to main codefest 2.0 page]]
 
