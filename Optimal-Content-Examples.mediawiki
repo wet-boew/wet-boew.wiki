@@ -1,4 +1,4 @@
-<p align="right">[[  | français]]</p>
+<p align="right">''[[  | français]]''</p>
 
 The focus of this project is to provide optimal examples for various types of Web content to help Web developers to make their Web content accessible, usable and interoperable.
 
