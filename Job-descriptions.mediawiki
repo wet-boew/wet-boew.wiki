@@ -1,3 +1,5 @@
+<p align="right">''[[Descriptions de tâches | français]]''</p>
+
 What are the skills required to create usable, accessible, interoperable websites? How do these translate into job descriptions and positions within an organization? This page has been creating as a starting point to developing sample job descriptions, specific to UX and usability-related roles, though I hope someone will take up the challenge to expand it to Accessibility and Interoperability roles as well.
 
 ==UX Activities Required==
