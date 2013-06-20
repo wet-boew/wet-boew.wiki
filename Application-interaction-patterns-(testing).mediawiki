@@ -1,3 +1,5 @@
+<p align="right">''[[Modèles d'interaction avec les applications (évaluations) | français]]''</p>
+
 == Use cases ==
 '''Please use the [[Use case template]] when adding new use cases for consideration.'''
 
