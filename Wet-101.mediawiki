@@ -94,11 +94,16 @@ Web Standards Office
 * Using GitHub for policy development
 |-
 | 4
+| <a href="mailto:stephen.viens@ps-sp.gc.ca">Stephen Viens</a>
+| Public Safety Canada
+Communications Services, Web
+| | [https://github.com/sviens @sviens]
+| 
+Session 2 - July 9th
 |
-|
-|
-|
-|
+* Github 101
+* adding a plugin
+* adding documentation 
 |-
 | 5
 |
