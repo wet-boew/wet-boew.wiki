@@ -1,4 +1,4 @@
-<p align="right">[[Getting started with WET | english]]</p>
+<p align="right">''[[Getting started with WET | english]]''</p>
 
 '''Needs translation'''
 
