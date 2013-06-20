@@ -1,5 +1,5 @@
-<p align="right">''[[WxT CodeFest Web Interoperability booth | English]''</p>
-----
+<p align="right">''[[WxT CodeFest Web Interoperability booth | English]]''</p>
+
 Le Gouvernement du Canada s’est engagé à rendre possible la réutilisation et la portabilité de l’information et des données du GC entre les sites Web et les appareils mobiles.  
 
 == Interopérabilité Web au GC ==
