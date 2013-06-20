@@ -1,4 +1,4 @@
-<p align="right">''[[Accessibilité responsabilité distribution conditions d’utilisation  | français]]''</p>
+<p align="right">''[[Conditions régissant l'utilisation de la répartition des responsabilités d'accessibilité | français]]''</p>
 
 Unless otherwise noted, computer program source code of the Accessibility responsibility breakdown is covered under copyright, Coopérative AccessibilitéWeb, and is distributed under the MIT License.
 
