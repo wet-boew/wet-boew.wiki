@@ -1,3 +1,5 @@
+<p align="right">''[[Ajouter de nouvelles fonctionnalités | français]]''</p>
+
 In order to add new functionality, such as a JQuery plugin, you will want to develop within the appropriate src folder and build the finished code with an ant script.
 
 ==jQuery Plugins==
