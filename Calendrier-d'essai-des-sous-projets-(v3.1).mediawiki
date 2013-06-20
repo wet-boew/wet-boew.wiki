@@ -1,4 +1,4 @@
-<p align="right">[[Sub project testing schedule (v3.1) | english]]</p>
+<p align="right">''[[Sub project testing schedule (v3.1) | english]]''</p>
 
 Dates de début pour les examens des sous-projets de la BOEW v3.1 par des pairs et par les groupes de travail principaux.
 
