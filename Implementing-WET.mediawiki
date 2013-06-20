@@ -1,4 +1,4 @@
-<p align="right">[[Mise en œuvre de la BOEW | français]]</p>
+<p align="right">''[[Mise en œuvre de la BOEW | français]]''</p>
 
 The following is a short overview for people who want to use WET for their websites. 
 
