@@ -1,3 +1,5 @@
+<p align="right">''[[WxT CodeFest | english]]''</p>
+
 * [http://wet-codefest-boew.eventbrite.com/ WxT CodeFest event details and signup (Eventbrite)] (anglais seulement)
 * [https://github.com/wet-boew/wet-boew/wiki/Calendrier-des-%C3%A9v%C3%A9nements-de-la-Journ%C3%A9e-de-codage-de-la-BOEW Calendrier des événements de la Journée de codage de la BOEW]
 * [https://github.com/wet-boew/wet-boew/wiki/Activit%C3%A9s-de-collaboration-de-la-Journ%C3%A9e-de-codage-de-la-Bo%C3%AEte-%C3%A0-outils-de-l%E2%80%99exp%C3%A9rience-Web-%28BOEW%29 Activités de collaboration de la Journée de codage de la Boîte à outils de l’expérience Web (BOEW)]
