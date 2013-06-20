@@ -1,5 +1,6 @@
+<p align="right">''[[Pratiques examplaires pour les activités de collaboration pour la Journée de codage de la BOEW 2.0 | français]]''</p>
+
 [[WxT-CodeFest-2.0|Back to main codefest 2.0 page]]
-<p align="right">[[  | français]]</p>
 
 The following are the recommended best practices for leading a collaborative activity at WxT CodeFest 2.0. These best practices were suggested by the leads of the various collaborative activities. Please feel free to add more best practices.
 
