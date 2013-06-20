@@ -1,3 +1,5 @@
+<p align="right">''[[Style 4 de l'interface à onglets (évaluation) | français]]''</p>
+
 '''Scope:''' Determine whether people understand that the images are links.
 
 '''Related issues:'''
