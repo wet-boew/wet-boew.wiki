@@ -1,3 +1,5 @@
+<p align="right">''[[Fonction « aller à » du sélecteur de date (évaluation) | français]]''</p>
+
 == Date picker Go To ==
 
 '''Research question(s):'''
