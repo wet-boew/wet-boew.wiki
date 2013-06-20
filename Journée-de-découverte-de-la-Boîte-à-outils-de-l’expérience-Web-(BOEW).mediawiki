@@ -1,4 +1,4 @@
-[https://github.com/wet-boew/wet-boew/wiki/WET-Discovery-Day English]
+<p align="right">''[[WET Discovery Day | english]]''</p>
 
 '''Quoi:''' Journée de découverte de la Boîte à outils de l’expérience Web (BOEW) – séance technique<br />
 '''Quand:''' Le vendredi 17 août 2012, de 12 h à 17 h HNE (UTC – 05 h 00)<br />
