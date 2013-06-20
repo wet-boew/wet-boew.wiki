@@ -1,4 +1,4 @@
-<p align="right">[[Guide d'utilisation de GitHub pour la BOEW | français]]</p>
+<p align="right">''[[Guide d'utilisation de GitHub pour la BOEW | français]]''</p>
 
 ==Contributing in Git==
 
