@@ -170,9 +170,9 @@
 |[https://github.com/mblondin @MBlondin]
 |[https://github.com/wet-boew/wet-boew-dotnet wet-boew-dotnet]
 |-
-| rowspan="2" |[https://github.com/wet-boew/wet-boew-drupal/wiki Drupal variant]
+| rowspan="2" | [https://github.com/wet-boew/wet-boew-drupal/wiki Drupal variant]
 |[https://github.com/sylus @sylus]
-| rowspan="2" |[https://github.com/wet-boew/wet-boew-drupal wet-boew-drupal]
+| rowspan="2" | [https://github.com/wet-boew/wet-boew-drupal wet-boew-drupal]
 |-
 |[https://github.com/sinkinsona @sinkinsona]
 |-
