@@ -1,3 +1,5 @@
+<p align="right">''[[WxT CodeFest Schedule of Events | English]]''</p>
+
 La Journée de codage de la Boîte à outils de l’expérience Web (BOEW) sera remplie de surprises, mais voici quelques-uns des événements prévus&#160;: 
 
 {|
