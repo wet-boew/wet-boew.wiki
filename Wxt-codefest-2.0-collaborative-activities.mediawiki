@@ -1,3 +1,5 @@
+<p align="right">''[[Activités de collaboration pour la Journée de codage de la BOEW 2.0 | français]]''</p>
+
 [[WxT-CodeFest-2.0|Back to main codefest 2.0 page]]
 
 Enter collaborative activities here
