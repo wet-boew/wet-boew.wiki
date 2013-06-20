@@ -1,3 +1,5 @@
+<p align="right">''[[Évaluation heuristique du style 4 de l'interface à onglets | français]]''</p>
+
 '''We evaluated Style 4 of the tabbed interface plugin against Nielsen's usability heuristics to identify potential usability problems that should be tested with users.'''
 </br>
 
