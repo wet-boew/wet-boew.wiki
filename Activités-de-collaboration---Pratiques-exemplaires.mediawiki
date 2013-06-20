@@ -1,3 +1,5 @@
+<p align="right">''[[ WxT CodeFest Collaboration Activity best practices | English]]''</p>
+
 Voici les pratiques exemplaires qui sont recommandées pour mener une activité de collaboration lors de la Journée de codage de la Boîte à outils de l'expérience Web (BOEW). Ces pratiques ont été proposées par les responsables des diverses activités de collaboration. N'hésitez pas à en ajouter d'autres.
 
 == Pratiques exemplaires ==
