@@ -1,3 +1,5 @@
+<p align="right">''[[Création d'artefactes pour Maven | français]]''</p>
+
 __TOC__
 ==Packaging, staging, and releasing Maven Artifacts for WET==
 
