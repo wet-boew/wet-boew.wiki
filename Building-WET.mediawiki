@@ -1,3 +1,5 @@
+<p align="right">''[[Compiler la BOEW | français]]''</p>
+
 ==About==
 The build process allow developers to add new functionality (such as jQuery plugins) to an initial source folder and process these files into a final build folder.  Publishers and developers are also free to add new functionality without using the build process.  However, there are many benefits to adding code to the src folder and building it:
 * Automate optimization tasks
