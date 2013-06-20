@@ -1,3 +1,5 @@
+<p align="right">''[[Projet pour la Journée de codage | français]]''</p>
+
 ==Introduction==
 *The first ever WET Codefest was a hands on event to support the continuing work of the Web Experience Toolkit project. It was successful in building a stronger community in an effort to increase adoption rates and engage new project leaders.
 *This is a proposal to hold a two day WET Codefest 2.0 early in August 2013. 
