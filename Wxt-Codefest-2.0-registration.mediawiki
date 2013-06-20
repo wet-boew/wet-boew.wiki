@@ -1,5 +1,6 @@
+<p align="right">''[[Inscription à la Journée de codage de la BOEW 2.0 | français]]''</p>
+
 [[WxT-CodeFest-2.0|Back to main codefest 2.0 page]]
-<p align="right">[[  | français]]</p>
 
 A major goal of the WxT CodeFest 2.0 is to enable and encourage collaboration on various activities involving the Web Experience Toolkit. As part of that goal, we want to help people to actively participate in those activities. Please let us know who you are by registering your name, GitHub and Twitter handles as well as your department/company and location below. If you are participating remotely, please sign up on the [[WxT CodeFest 2.0 Remote participant registration]].
 
