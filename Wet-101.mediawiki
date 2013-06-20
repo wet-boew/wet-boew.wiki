@@ -106,25 +106,40 @@ Session 2 - July 9th
 * adding documentation 
 |-
 | 5
+| <a href="mailto:ghayas.syed@rcmp-grc.gc.ca">Ghayas Syed</a>
+| RCMP
+Application Development Branch
+| | [https://github.com/ ]
+| 
+Session 2 - July 9th
 |
-|
-|
-|
-|
+* Github 101
+* adding a plugin
+* adding documentation 
 |-
 | 6
+| <a href="mailto:kai.wang@rcmp-grc.gc.ca">Kai Wang
+</a>
+| RCMP
+Application Development Branch
+| | [https://github.com/ ]
 | 
+Session 2 - July 9th
 |
-|
-|
-|
-|-
+* Github 101
+* adding a plugin
+* adding documentation|-
 | 7
+| <a href="mailto:laila.martin@rcmp-grc.gc.ca">Laila Martin</a>
+| RCMP
+Application Development Branch
+| | [https://github.com/ @]
+| 
+Session 2 - July 9th
 |
-|
-|
-|
-|
+* git
+* adding a plugin
+* adding documentation 
 |-
 | 8
 |
