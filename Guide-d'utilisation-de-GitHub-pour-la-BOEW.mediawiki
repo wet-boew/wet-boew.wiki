@@ -1,1 +1,1 @@
-<p align="right">[[Using-Github-for-WET | english]]</p>
+<p align="right">''[[Using-Github-for-WET | english]]''</p>
