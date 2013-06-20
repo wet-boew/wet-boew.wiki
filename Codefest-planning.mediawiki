@@ -1,3 +1,5 @@
+<p align="right">''[[Plannification de la Journée de codage | français]]''</p>
+
 =Work plan=
 # Schedule (in progress)
 # [[Communications plan]] (in progress)
