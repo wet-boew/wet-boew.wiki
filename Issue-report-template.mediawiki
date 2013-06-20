@@ -1,3 +1,5 @@
+<p align="right">''[[Gabarit de rapport sur une question | français]]''</p>
+
 == Name ==
 
 The name of the issue being reported. The name should be descriptive of the issue being reported.
