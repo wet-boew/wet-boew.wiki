@@ -1,4 +1,4 @@
-<p align="right">[[Implementing WET | english]]</p>
+<p align="right">''[[Implementing WET | english]]''</p>
 
 The following is a short overview for people who want to use WET for their websites. 
 
