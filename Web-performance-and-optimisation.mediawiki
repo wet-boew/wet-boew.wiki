@@ -1,3 +1,5 @@
+<p align="right">''[[Performance et optimisation Web | français]]''</p>
+
 This page is a stub for any information related to Web performance. Please add to it.
 
 == Resources ==
