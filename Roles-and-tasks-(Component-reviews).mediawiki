@@ -1,3 +1,5 @@
+<p align="right">''[[Rôles et tâches | français]]''</p>
+
 Return to [[Component reviews | component reviews index]]
 
 == Code Change Reviewer ==
