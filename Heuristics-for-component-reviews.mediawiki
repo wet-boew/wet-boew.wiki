@@ -1,3 +1,5 @@
+<p align="right">''[[Heuristiques pour les passages en revue des composants | français]]''</p>
+
 Return to [[Component reviews | component reviews index]]
 
 ==Overview==
