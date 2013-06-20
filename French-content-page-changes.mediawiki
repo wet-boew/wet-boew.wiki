@@ -1,3 +1,5 @@
+<p align="right">''[[Modifications apportées aux page de contenu en français | français]]''</p>
+
 Below is the diff between the v3.0 release and v3.1 release versions of demos/theme-gcwu-fegc/cont-fra.html. Additions are preceded by '''+''' and deletions are preceded by '''-'''.
 
 ```html
