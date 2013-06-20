@@ -1,0 +1,96 @@
+<p align="right">''[[ Sub project testing schedule (v3.0) | English]]''</p>
+
+Dates de début pour les examens des sous-projets de la BOEW v3.0 par des pairs et par les groupes de travail principaux.
+
+{|
+|-
+! Date
+! Projets
+|-
+| rowspan="7" | 11 mai, 2012
+| Cadre fondamental (HTML5+CSS+jQuery
+|-
+| Barre de menu
+|-
+| Gadget des fils de syndication
+|-
+| Interface à onglets
+|-
+| Rayage du zèbre
+|-
+| Système de grille CSS
+|-
+| Thème de la facilité d'emploi Web GC
+|-
+| rowspan="2" | 24 mai, 2012
+| Modèle de page Web archivée
+|-
+| Mise en surbrillance de texte
+|-
+| 4 juin, 2012
+| Gadget de partage
+|-
+| rowspan="2" | 25 juin, 2012
+| Feuille de réponse
+|-
+| Validation de formulaire
+|-
+| 26 juin, 2012
+| Thème d'intranet GC
+|-
+| 18 juillet, 2012
+| Contenu en arborescence affichable/masquable
+|-
+| 19 juillet, 2012
+| Sélecteur de langue
+|-
+| rowspan="2" | 26 juillet, 2012
+| Effet Lightbox
+|-
+| Gadget d'onglet coulissant
+|-
+| rowspan="2" | 30 juillet, 2012
+| Méthodologie d’évaluation sur l’accessibilité des sites Web
+|-
+| Prettify (code source)
+|-
+| 3 août, 2012
+| Soutien des graphiques
+|-
+| 7 août, 2012
+| Interface du calendrier
+|-
+| 10 août, 2012
+| Variant pour WordPress
+|-
+| 15 août, 2012
+| Notes en bas de page accessibles
+|-
+| rowspan="2" | 17 août, 2012
+| Barre de progression
+|-
+| Commande de barre coulissante
+|-
+| 22 août, 2012
+| Lecteur multimédia
+|-
+| rowspan="3" | 23 août, 2012
+| Exemples optimaux de contenu
+|-
+| Variant pour PHP
+|-
+| Variant pour SSI
+|-
+| 27 août, 2012
+| Remplissage automatique des champs de saisie
+|-
+| rowspan="3" | 29 août, 2012
+| Expiration de la session
+|-
+| Thème de la NSI
+|-
+| Variant pour Drupal
+|-
+| 10 septembre, 2012
+| Affichage des formules mathématiques ou scientifiques
+|}
