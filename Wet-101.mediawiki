@@ -109,7 +109,7 @@ Session 2 - July 9th
 | <a href="mailto:ghayas.syed@rcmp-grc.gc.ca">Ghayas Syed</a>
 | RCMP
 Application Development Branch
-| | [https://github.com/ ]
+| | []
 | 
 Session 2 - July 9th
 |
@@ -122,7 +122,7 @@ Session 2 - July 9th
 </a>
 | RCMP
 Application Development Branch
-| | [https://github.com/ ]
+| | []
 | 
 Session 2 - July 9th
 |
@@ -133,7 +133,7 @@ Session 2 - July 9th
 | <a href="mailto:laila.martin@rcmp-grc.gc.ca">Laila Martin</a>
 | RCMP
 Application Development Branch
-| | [https://github.com/ @]
+| | [https://github.com/LailaMartin @LailaMartin]
 | 
 Session 2 - July 9th
 |
