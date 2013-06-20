@@ -1,4 +1,4 @@
-<p align="right">[[Géocarte | français]]</p>
+<p align="right">''[[Géocarte | français]]''</p>
 
 == Overview ==
 Displays a dynamic map over which information from additinal sources can be overlaid.
