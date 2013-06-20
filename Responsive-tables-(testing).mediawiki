@@ -1,3 +1,5 @@
+<p align="right">''[[Tableaux réactifs (évaluation) | français]]''</p>
+
 '''Scope:''' Determine whether combining the jQuery Mobile column selector and reflow functionality is a usable solution to creating responsive tables.
 
 '''Related issues:'''
