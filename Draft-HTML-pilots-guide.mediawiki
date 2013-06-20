@@ -1,3 +1,5 @@
+<p align="right">''[[Projet du guide relatif aux données HTML | français]]''</p>
+
 =Introduction to HTML data=
 This is a guide to applying HTML data to various content on GC websites.  HTML Data within the GC should comply to the schema described on [[http://www.schema.org]] and should validate using Google's Rich Snippet Validator [[http://www.google.com/webmasters/tools/richsnippets]].
 
