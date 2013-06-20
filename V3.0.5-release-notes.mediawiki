@@ -1,3 +1,5 @@
+<p align="right">''[[Notes de version pour la version 3.0.5 | français]]''</p>
+
 * '''Release date:''' 2013-02-15
 * '''Downloads'''
 ** [https://github.com/wet-boew/wet-boew/archive/v3.0.5-release-src.zip Source code] ('''Git tag:''' v3.0.5-release-src)
