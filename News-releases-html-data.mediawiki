@@ -1,3 +1,5 @@
+<p align="right">''[[Données HTML pour les articles de nouvelles | français]]''</p>
+
 Return to [[Draft HTML pilots guide ]]
 *This Wiki page is a draft of work being done by the Web Interoperability Working Group.
 
