@@ -1,3 +1,5 @@
+<p align="right">''[[Design jam de la journée de codage de la BOEW | français]]''</p>
+
 This year’s Code Fest (August 8-9) will include a Design Jam to give the design oriented individuals in attendance an event where they can fully participate. The central theme will be “Mobile Usability”. More specifically the event will aim to brain-storm and develop ideas for making existing WET widgets mobile-friendly either by modifying existing designs or developing new ones.
 <br><br>
 The event could take many forms and we are looking for feedback and ideas.
