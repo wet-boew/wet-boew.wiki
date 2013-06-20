@@ -1,3 +1,5 @@
+<p align="right">''[[Données HTML pour le modèle de page Web de base | français]]''</p>
+
 HTML data markup for the basic Web page template in RDFa lite 1.1.
 
 == Specify the vocabulary and identify the basic Web page template as type "WebPage" ==
