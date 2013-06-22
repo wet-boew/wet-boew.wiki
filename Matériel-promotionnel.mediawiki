@@ -4,6 +4,13 @@ Servez-vous du matériel disponible sur cette page lorsque vous faite la promoti
 
 Si vous développez du matériel promotionnel additionnel, veuillez le partager sur cette page pour que d'autres puissent s'en servir.
 
+==Marchandise==
+
+Faire ou acheter un t-shirt!
+*[http://www.cafepress.com/cp/customize/product2.aspx?number=845431608 Exemple d'un t-shirt d'homme sur CafePress] (en anglais seulement)
+*[http://www.cafepress.com/cp/customize/product2.aspx?number=845440330 Exemple d'un t-shirt de femme sur CafePress] (en anglais seulement)
+
+
 == Logo ==
 
 [[https://raw.github.com/wet-boew/wet-boew-attachments/master/Promo/WET_Logo.png|width=200px|alt=Logo pour la Boîte à outils de l'expérience Web.]]
