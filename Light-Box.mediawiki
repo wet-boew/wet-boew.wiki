@@ -14,13 +14,13 @@ Each picture gallery groups and single pictures must be inside its own <code><di
 
 Example:
 
-<pre>
+```html
 <div class="wet-boew-lightbox">
   <a class="lb-item" href="image/image_source.jpg" title="Alt text for the image">
     <img src="image/image_source.jpg" alt="Alt text for the image">
   </a>
 </div>
-</pre>
+```
 
 '''Note:''' The class "lb-item" is used here as an example. Bellow are the options to implement the Light box.
 
@@ -28,18 +28,18 @@ Example:
 
 ===Single Items===
 To implement Light box to a '''single image/picture''' on your page you need to use the class lb-item on the <code><a></code> tags. 
-<pre>
+```html
 <div class="wet-boew-lightbox">
   <a class="lb-item" href="images/image_source.jpg" title="Alt text for the image">
     <img src="images/image_source.jpg" alt="Alt text for the image" class="image-actual" />
   </a>
 </div>
-</pre>
+```
 [[Working Demo | http://wet-boew.github.io/wet-boew/demos/lightbox/lightbox-eng.html#examples1]]
 
 ===Item Gallery===
 To implement Light box to a '''group of images/pictures''' on your page you need to use this code:
-<pre>
+```html
 <div class="wet-boew-lightbox">
   <ul class="lb-gallery">
     <li>
@@ -51,12 +51,12 @@ To implement Light box to a '''group of images/pictures''' on your page you need
     <li>...</li>
   </ul>
 </div>
-</pre>
+```
 [[Working Demo | http://wet-boew.github.io/wet-boew/demos/lightbox/lightbox-eng.html#examples2]]
 
 ===Hidden Item Gallery===
 To implement Light box to a '''group of hidden images/pictures''' on your page you need to use this code:
-<pre>
+```html
 <div class="wet-boew-lightbox">
   <ul class="lb-hidden-gallery">
     <li>
@@ -68,26 +68,26 @@ To implement Light box to a '''group of hidden images/pictures''' on your page y
     <li>...</li>
   </ul>
 </div>
-</pre>
+```
 [[Working Demo | http://wet-boew.github.io/wet-boew/demos/lightbox/lightbox-eng.html#examples3]]
 
 ===Alternative Image Title (v3.1)===
 To implement an '''alternative image title for a light box''' use the light box link's <code>data-title</code> attribute to specify a page element by its ID: 
-<pre>
+```html
 <div class="wet-boew-lightbox">
   <a class="lb-item" href="image/image_source.jpg" title="Alt text for the image" data-title="element_id">
     <img src="image/image_source.jpg" alt="Alt text for the image">
   </a>
 </div>
 <p id="element_id">Alternative light box title for the image</p>
-</pre>
+```
 [[Working Demo | http://wet-boew.github.io/wet-boew/demos/lightbox/lightbox-eng.html#examples4]]
 
 === Styling ===
 
 By default, there are no additional classes used to style the gallery as it appears in the [[working demo| http://wet-boew.github.io/wet-boew/demos/lightbox/lightbox-eng.html]]. In order to style the lightbox gallery to look like it does in the demo, some extra classes can be used to remove the bullets, indentation and resize the images:
 
-<pre>
+```html
 <div class="wet-boew-lightbox">
    <ul class="lb-gallery equalize list-bullet-none indent-none">
       <li class="span-2 float-left margin-right-none" >
@@ -102,20 +102,20 @@ By default, there are no additional classes used to style the gallery as it appe
       </li>
 [...]
 </ul></div>
-</pre>
+```
 
 === Force Photo Link  ===
 Applying the <code>force-photo</code> class on the div containing <code>wet-boew-lightbox</code> forces Light Box to display a link as a photo. Use this when automatic photo detection fails (such as using a url like 'photo.php' or '&photo=1234' instead of 'photo.jpg')
 
 Example:
 
-<pre>
+```html
 <div class="wet-boew-lightbox force-photo">
   <a class="lb-item" href="photo.php" title="Alt text for the image">
     <img src="image/image_source.jpg" alt="Alt text for the image">
   </a>
 </div>
-</pre>
+```
 
 ==Examples==
 * [http://wet-boew.github.io/wet-boew/demos/lightbox/lightbox-eng.html English examples]
