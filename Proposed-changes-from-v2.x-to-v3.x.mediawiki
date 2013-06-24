@@ -1,4 +1,4 @@
-<p align="right">[[Modifications proposées visant la mise à niveau de la version 2.x à la version 3.x | français]]</p>
+<p align="right">''[[Modifications proposées visant la mise à niveau de la version 2.x à la version 3.x | français]]''</p>
 
 * Dynamically optimizing navigation and content of Web pages based upon screen size and device capabilities (mobile-first approach)
 * Leveraging native HTML5 features first wherever possible (with polyfill solutions to support browsers with insufficient HTML5 support)
