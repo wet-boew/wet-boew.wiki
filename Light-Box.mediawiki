@@ -58,7 +58,7 @@ To implement Light box to a '''group of images/pictures''' on your page you need
 To implement Light box to a '''group of hidden images/pictures''' on your page you need to use this code:
 <pre>
 <div class="wet-boew-lightbox">
-  <ul class="lb-gallery-hidden">
+  <ul class="lb-hidden-gallery">
     <li>
       <a class="lb-item-gal" href="images/image_source.jpg" title="Alt text for the image">
         <img src="images/image_source.jpg" alt="Alt text for the image" class="image-actual" />
