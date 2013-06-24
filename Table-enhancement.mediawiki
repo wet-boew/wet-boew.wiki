@@ -1,4 +1,4 @@
-<p class="right">''[[ Augmentation des tableaux | français]]''</p>
+<p align="right">''[[ Augmentation des tableaux | français]]''</p>
 
 The table enhancement plugin adds advanced functionality such as sorting, filtering, pagination to tables.
 
