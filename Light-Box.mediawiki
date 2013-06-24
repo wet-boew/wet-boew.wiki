@@ -71,7 +71,7 @@ To implement Light box to a '''group of hidden images/pictures''' on your page y
 </pre>
 [[Working Demo | http://wet-boew.github.io/wet-boew/demos/lightbox/lightbox-eng.html#examples3]]
 
-===Alternative Image Title (v3.1 alpha)===
+===Alternative Image Title (v3.1)===
 To implement an '''alternative image title for a light box''' use the light box link's <code>data-title</code> attribute to specify a page element by its ID: 
 <pre>
 <div class="wet-boew-lightbox">
