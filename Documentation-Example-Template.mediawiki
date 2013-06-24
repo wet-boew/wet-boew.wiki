@@ -1,4 +1,4 @@
-<p class="right">''[[ Modèle de documentation | français]]''</p>
+<p align="right">''[[ Modèle de documentation | français]]''</p>
 * one line description/intro.
 
 ==Overview==
