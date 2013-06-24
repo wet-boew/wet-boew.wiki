@@ -1,4 +1,4 @@
-<p class="right">''[[lecteur multimédia | français]]''</p>
+<p align="right">''[[lecteur multimédia | français]]''</p>
 This feature provides a multimedia player for embedding accessible video and audio into web pages.
 
 ==Overview==
