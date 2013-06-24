@@ -416,40 +416,31 @@
 
 == Thèmes de la BOEW ==
 
-<table>
-<thead>
-<tr class="header">
-<th align="left">Projet</th>
-<th align="left">Modifications proposées</th>
-<th align="left">Réduction de la maintenance (estimation)</th>
-<th align="left">Date cible</th>
-<th align="left">État</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td align="left">Thème de la facilité d’emploi Web GC</td>
-<td align="left">'''DONE:''' Adding mobile-specific layout and design</td>
-<td align="left">0%</td>
-<td align="left">May 11, 2012</td>
-<td align="left">Released</td>
-</tr>
-<tr class="even">
-<td align="left">Thème d’intranet de la facilité d’emploi Web GC</td>
-<td align="left">'''DONE:''' Adding mobile-specific layout and design</td>
-<td align="left">0%</td>
-<td align="left">June 26, 2012</td>
-<td align="left">Released</td>
-</tr>
-<tr class="odd">
-<td align="left">Thème de la NSI 2.0</td>
-<td align="left">'''DONE:''' Create CLF 2.0 theme to smooth transition to the GC Web Usability theme</td>
-<td align="left">0%</td>
-<td align="left">August 29, 2012</td>
-<td align="left">Released</td>
-</tr>
-</tbody>
-</table>
+{|
+! Projet
+! Modifications proposées
+! Réduction de la maintenance (estimation)
+! Date cible
+! État
+|-
+| Thème de la facilité d’emploi Web GC
+| '''DONE:''' Adding mobile-specific layout and design
+| 0%
+| May 11, 2012
+| Released
+|-
+| Thème d’intranet de la facilité d’emploi Web GC
+| '''DONE:''' Adding mobile-specific layout and design
+| 0%
+| June 26, 2012
+| Released
+|-
+| Thème de la NSI 2.0
+| '''DONE:''' Create CLF 2.0 theme to smooth transition to the GC Web Usability theme
+| 0%
+| August 29, 2012
+| Released
+|}
 
 == Variants ==
 
