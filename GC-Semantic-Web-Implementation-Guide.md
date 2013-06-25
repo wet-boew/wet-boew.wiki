@@ -270,7 +270,7 @@ Base example:
 
 		<span property="publisher" typeof="Organization">
 			<span property="legalName">Parliament of Canada - Parlement du Canada</span>
-		</p>
+		</span>
 		<span property="name">Mean visitors attendance by hour</span>
 
 		<i>License:</i>
@@ -297,7 +297,7 @@ Minimum example:
 
 		<span property="publisher" typeof="Organization">
 			<span property="legalName">Parliament of Canada - Parlement du Canada</span>
-		</p>
+		</span>
 		<span property="name">Visitor data</span>
 
 	</span>
@@ -310,7 +310,7 @@ Base example:
 
 		<span property="publisher" typeof="Organization">
 			<span property="legalName">Parliament of Canada - Parlement du Canada</span>
-		</p>
+		</span>
 		<span property="name">Visitor data</span>
 
 
@@ -319,7 +319,7 @@ Base example:
 			<meta property="url" content="http://www.parl.gc.ca/Visitors/example.php?set=mean"/>
 			<span property="publisher" typeof="Organization">
 				<span property="legalName">Parliament of Canada - Parlement du Canada</span>
-			</p>
+			</span>
 			<span property="name">Mean visitors attendance by hour</span>
 
 		</span>
@@ -329,7 +329,7 @@ Base example:
 			<meta property="url" content="http://www.parl.gc.ca/Visitors/example.php?set=average"/>
 			<span property="publisher" typeof="Organization">
 				<span property="legalName">Parliament of Canada - Parlement du Canada</span>
-			</p>
+			</span>
 			<span property="name">Average visitors attendance by hour</span>
 
 		</span>
@@ -339,7 +339,7 @@ Base example:
 			<meta property="url" content="http://www.parl.gc.ca/Visitors/example.php?set=max"/>
 			<span property="publisher" typeof="Organization">
 				<span property="legalName">Parliament of Canada - Parlement du Canada</span>
-			</p>
+			</span>
 			<span property="name">Maximum visitors attendance by hour</span>
 
 		</span>
@@ -349,7 +349,7 @@ Base example:
 			<meta property="url" content="http://www.parl.gc.ca/Visitors/example.php?set=min"/>
 			<span property="publisher" typeof="Organization">
 				<span property="legalName">Parliament of Canada - Parlement du Canada</span>
-			</p>
+			</span>
 			<span property="name">Minimum visitors attendance by hour</span>
 
 		</span>
