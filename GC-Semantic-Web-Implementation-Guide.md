@@ -258,9 +258,8 @@ Minimum example:
 
 		<span property="publisher" typeof="Organization">
 			<span property="legalName">Parliament of Canada - Parlement du Canada</span>
-		</p>
+		</span>
 		<span property="name">Mean visitors attendance by hour</span>
-
 	</span>
 ```
 Base example:
