@@ -155,11 +155,16 @@ Session 2 - July 9th
 * adding documentation
 |-
 | 9
+| <a href="mailto:joshua.scharf@ssc-spc.gc.ca">Josh Scharf</a>
+| SSC
+Innovation & Collaboration
+| | [https://github.com/jscharf @jscharf]
+| 
+Session 2 - July 9th
 |
-|
-|
-|
-|
+* Github 101
+* Developing a theme
+* Contributing to WET
 |-
 | 10
 |
