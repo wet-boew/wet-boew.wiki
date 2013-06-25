@@ -34,6 +34,7 @@
 * Corrected Government of Canada navigation bar and footer links
 * Aligned GC Web Usability theme with other themes by merging the application examples with the other examples and stopping the use of target='_blank' (still a valid approach but there are other equally valid approaches as well. The previous code can still be used.
 * Added splash and server message pages to the WET and Base themes
+* Added the Open Government Platform (OGPL) theme
 
 ==Under the Hood (list of commits)==
 * '''Number of commits:'''
