@@ -143,11 +143,16 @@ Session 2 - July 9th
 * adding documentation 
 |-
 | 8
+| <a href="mailto:louis.galipeau@cic.gc.ca">Louis Galipeau</a>
+| CIC
+E-Communications Branch
+| | [https://github.com/LouisGalipeau @LouisGalipeau]
+| 
+Session 2 - July 9th
 |
-|
-|
-|
-|
+* Github 101
+* adding a plugin
+* adding documentation
 |-
 | 9
 |
