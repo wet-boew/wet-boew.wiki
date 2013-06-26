@@ -20,7 +20,7 @@ __TOC__
 * [[Accueil#Documentation|Documentation]]
 * [[Téléchargements]]
 * [https://github.com/wet-boew/wet-boew/ Projet principal]
-* [http://wet-boew.github.io/wet-boew/Licence-fra.txt Conditions régissant l'utilisation]
+* [http://wet-boew.github.io/wet-boew/Licence-fra.html Conditions régissant l'utilisation]
 * [[Développer-pour-la-boew#wiki-Lignes_directrices_pour_les_contributeurs|Lignes directrices pour les contributeurs]]
 * [[Contrôle des versions]]
 * [http://wet-boew.github.io/wet-boew/demos/index-eng.html#historique-des-versions Historique des versions]
