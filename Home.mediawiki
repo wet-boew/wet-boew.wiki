@@ -9,7 +9,7 @@ __TOC__
 ** [http://wet-boew.github.io/wet-boew/index-eng.html#multilingual Multilingual]
 * [http://wet-boew.github.io/wet-boew/index-eng.html#themeable-and-reusable Flexible and themeable templates and reusable components]
 * Open source software
-** Free to use for commercial and non-commercial purposes (MIT license - [http://wet-boew.github.io/wet-boew/License-eng.txt Terms and conditions])
+** Free to use for commercial and non-commercial purposes (MIT license - [http://wet-boew.github.io/wet-boew/License-eng.html Terms and conditions])
 ** [http://wet-boew.github.io/wet-boew/index-eng.html#collaborative-approach Developed openly by the community on GitHub]
 
 ==Key resources==
