@@ -81,6 +81,8 @@ Past events related to WET are listed here with links to more information where 
 *[[Accolades#wiki-ArticlesBlogs|Articles, blogs, videos, implementations of WET]]
 
 ==Version History==
+* [[v3.1.2 release notes]]
+* [[v3.0.8 release notes]]
 * [[v3.1.1 release notes]]
 * [[v3.0.7 release notes]]
 * [[v3.1.0 release notes]]
