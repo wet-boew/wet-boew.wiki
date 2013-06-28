@@ -37,7 +37,7 @@
 * Added the Open Government Platform (OGPL) theme
 
 ==Under the Hood (list of commits)==
-* '''Number of commits:''' 219
+* '''Number of commits:''' 291
 ** [https://github.com/pjackson28 @pjackson28]: 204 commits
 ** [https://github.com/nschonni @nschonni]: 30 commits
 ** [https://github.com/jolevesq @jolevesq]: 16 commits
