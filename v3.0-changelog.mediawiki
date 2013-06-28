@@ -1,0 +1,73 @@
+<p align="right">''[[Changelog de v3.0 | français]]''</p>
+==v3.0.8==
+* '''Release date:''' 2013-06-27 [[v3.0.8 release notes]]
+* '''Downloads'''
+** [https://github.com/wet-boew/wet-boew/archive/v3.0.8-release-src.zip Source code] ('''Git tag:''' v3.0.8-release-src)
+** [https://github.com/wet-boew/wet-boew-dist/archive/v3.0.8-release-dist.zip Production files] ('''Git tag:''' v3.0.8-release-dist)
+
+===What's New===
+====Changes That Break Things====
+* '''GC Web Usability theme home page:''' The example markup and CSS has changed. The example was only intended to demonstrate the priorities section and the other sections (headlines, video, keep connected and minister) were only meant as filler content (not meant to be implemented). To minimize confusion, all the home page specific markup and CSS has been removed except for the markup and CSS related to the priorities section. In addition, the layout has been switched over to straight grids. If the old CSS is still needed, then it can be found in [https://github.com/wet-boew/wet-boew/blob/v3.0/demos/theme-gcwu-fegc/css/old-homepage.css demos/theme-gcwu-fegc/css/old-homepage.css]. The following ids and classes have been affected:
+** gcwu-content (replaced with span-6)
+** gcwu-aside (replaced with span-2)
+** gcwu-headlines (removed along with the associated section)
+** gcwu-video (removed along with the associated section)
+** gcwu-connected (removed along with the associated section)
+** gcwu-minister (removed along with the associated section)
+* '''[http://wet-boew.github.io/wet-boew/demos/tabs/tabs-eng.html Tabbed interface:]''' The tabbed interface's mobile view now gives priority to the URL hash when determining which tab panel to display on plugin load.  Prior to this change, the last tab panel opened during a user's browsing session would be displayed (if the user's web browser natively supported [http://caniuse.com/#feat=namevalue-storage sessionStorage ]).  The order of precedence used to determine which tab panel to display is as follows:
+*# URL hash that matches a tab panel ID.
+*# Previously opened tab panel from a user's browsing session (if the user's browser supports sessionStorage).
+*# Tab with the <code>.default</code> CSS class.
+*# First tab panel of the tabbed interface.
+
+====Other changes====
+* Corrected Government of Canada navigation bar and footer links
+
+==v3.0.7==
+* '''Release date:''' 2013-05-16 [[v3.0.7 release notes]]
+* '''Downloads'''
+** [https://github.com/wet-boew/wet-boew/archive/v3.0.7-release-src.zip Source code] ('''Git tag:''' v3.0.7-release-src)
+** [https://github.com/wet-boew/wet-boew-dist/archive/v3.0.7-release-dist.zip Production files] ('''Git tag:''' v3.0.7-release-dist)
+
+==What's New==
+===Changes That Break Things===
+* Web Feeds widget Twitter feed now uses the Twitter Embedded Timeline since the Twitter API v1.0 is being discontinued. This means markup changes and requires timelines to be created in a Twitter account to be referenced by the widget.
+
+==v3.0.6==
+* '''Release date:''' 2013-04-11 [[v3.0.6 release notes]]
+* '''Downloads'''
+** [https://github.com/wet-boew/wet-boew/archive/v3.0.6-release-src.zip Source code] ('''Git tag:''' v3.0.6-release-src)
+** [https://github.com/wet-boew/wet-boew-dist/archive/v3.0.6-release-dist.zip Production files] ('''Git tag:''' v3.0.6-release-dist)
+
+==v3.0.5==
+* '''Release date:''' 2013-02-15 [[v3.0.5 release notes]]
+* '''Downloads'''
+** [https://github.com/wet-boew/wet-boew/archive/v3.0.5-release-src.zip Source code] ('''Git tag:''' v3.0.5-release-src)
+** [https://github.com/wet-boew/wet-boew-dist/archive/v3.0.5-release-dist.zip Production files] ('''Git tag:''' v3.0.5-release-dist)
+
+==v3.0.4==
+* '''Release date:''' 2013-01-24 [[v3.0.4 release notes]]
+* '''Downloads'''
+** [https://github.com/wet-boew/wet-boew/archive/v3.0.4-release-src.zip Source code] ('''Git tag:''' v3.0.4-release-src)
+** [https://github.com/wet-boew/wet-boew-dist/archive/v3.0.4-release-dist.zip Production files] ('''Git tag:''' v3.0.4-release-dist)
+
+==v3.0.3==
+* '''Release date:''' 2012-12-21 [[v3.0.3 release notes]]
+* '''Downloads'''
+** [https://github.com/wet-boew/wet-boew/archive/v3.0.3-release-src.zip Source code] ('''Git tag:''' v3.0.3-release-src)
+** [https://github.com/wet-boew/wet-boew-dist/archive/v3.0.3-release-dist.zip Production files] ('''Git tag:''' v3.0.3-release-dist)
+
+==v3.0.2==
+* '''Release date:''' 2012-11-15 [[v3.0.2 release notes]]
+* '''Downloads'''
+** [https://github.com/wet-boew/wet-boew/archive/v3.0.2-release.zip Source code + Production files] ('''Git tag:''' v3.0.2-release)
+
+==v3.0.1==
+* '''Release date:''' 2012-10-09 [[v3.0.1 release notes]]
+* '''Downloads'''
+** [https://github.com/wet-boew/wet-boew/archive/v3.0.1-release.zip Source code + Production files] ('''Git tag:''' v3.0.1-release)
+
+==v3.0.0==
+* '''Release date:''' 2012-09-17 [[v3.0 release notes]]
+* '''Downloads'''
+** [https://github.com/wet-boew/wet-boew/archive/v3.0.0-release.zip Source code + Production files] ('''Git tag:''' v3.0.0-release)
