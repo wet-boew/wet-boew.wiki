@@ -1,22 +1,100 @@
 ## Introduction
 
-This is an implementation guide for [W3C's "semantic web"](http://www.w3.org/standards/semanticweb/) attribute level extensions for the Government of Canada's Web Interoperability standard.  This guide includes descriptions of [core types](#l3-CoreTypes), their key properties, type examples, general [property standards](#l2-PropertyStd) and [full page samples](#l2-FullPageSamp).
+This is an implementation guide for the [W3C's "semantic web"](http://www.w3.org/standards/semanticweb/) attribute level extensions for the Government of Canada's Web Interoperability standard.  This guide includes descriptions of [core types](#l3-CoreTypes), their key properties, type examples, general [property standards](#l2-PropertyStd) and [full page samples](#l2-FullPageSamp).
 
-This document is written for implementers with an understanding of the [Lite Resource Description Framework (RDFa Lite)](http://www.w3.org/TR/rdfa-lite/) and the [schema.org vocabulary](http://www.schema.org).  Use examples directly from below. If you need a variation, modification, extension or less detail for your context, you should understand the proper syntax. You will also be required to follow all [base design choices](#l2-StrictKeyDef).
+This document is written for implementers with an understanding of the [Lite Resource Description Framework (RDFa Lite)](http://www.w3.org/TR/rdfa-lite/) and the [schema.org vocabulary](http://www.schema.org).  Use examples directly from below. If you need a variation, modification, extension or less detail for your context, you should understand the proper syntax. You will also be required to follow all [base design choices](#l2-StrictKeyDef) and [property standards](#l2-PropertyStd).
+
+Examples in this document were validated and measured with the most modern [tools](#l2-Tools) available which are subject to change.
 
 ## <a id="l2-StrictKeyDef"></a>Base design choices
 
-Interoperability and resilient exposed data relies on a consistent implementation of the structure and the data used for key elements.
+The interoperability and resiliancy of exposed data relies on a consistent implementation of the structure and the data used for key elements.
 
 ### Explicit type definitions
 
-Implicit definitions of elements, and the assumptions therein, can lead to unexpected consequences.  Consistent results from implicit definitions require an in-depth understanding of the technology (rather?) than requiring explicit tags.
+Data types can be defined implicitly or explicitly.  Implicit definitions do not specify type but instead rely on the parser to infer intent.  Without an in-depth understanding of what parsers will assume across all platforms unexpected consequences are inevitable.
 
-To make application easy and to encourage consistent results schema.org objects should be defined, as recommended, explicitly with use of the "typeof" attribute and proper nesting.
+To simplify the implementation and to encourage consistent results schema.org types are to be defined, as recommended, explicitly using the "typeof" attribute and proper nesting.
+
+The following example demonstrates proper nesting.  Each level's type is defined with "typeof".
+
+```html
+	<span typeof="MatryoshkaDoll">
+		<span typeof="name">Large Doll</span>
+
+		<span typeof="MatryoshkaDoll">
+			<span typeof="name">Medium Doll</span>
+
+			<span typeof="MatryoshkaDoll">
+				<span typeof="name">Small Doll</span>
+
+				<span typeof="MatryoshkaDoll">
+					<span typeof="name">Tiny Doll</span>
+				</span>
+			</span>
+		</span>
+	</span>
+```
 
 ### <a id="l3-StrictKeyDef"></a>Strict key definitions
 
 Key properties are the links between objects, the interoperability of exposed data relies on the existence and data consistency in those key fields.  Authoritative sources and/or standards will be required for key fields to ensure consistency and maximize reliable linkages.
+
+In the following example an Event defines three speakers which are linked to the three Person objects by matching email properties.
+
+```html
+	<span typeof="Event">
+		<span property="address" typeof="PostalAddress">...</span>
+
+		<span property="performer" typeof="Person">
+			<span property="givenName">John</span> <span property="additional">D</span> <span property="familyName">Doe</span>
+			<meta property="email" content="John.Doe@parl.gc.ca" />	
+		</span>
+
+		<span property="performer" typeof="Person">
+			<span property="givenName">Jane</span> <span property="additional">D</span> <span property="familyName">Doe</span>
+			<meta property="email" content="Jane.Doe@parl.gc.ca" />	
+		</span>
+
+		<span property="performer" typeof="Person">
+			<span property="givenName">Jim</span> <span property="additional">D</span> <span property="familyName">Doe</span>
+			<meta property="email" content="Jim.Doe@parl.gc.ca" />	
+		</span>
+	</span>
+
+	<p typeof="Person">
+		<span property="givenName">John</span> <span property="additional">D</span> <span property="familyName">Doe</span>
+		<span property="jobTitle">Manager</span>
+	 
+		<span property="location" typeof="Place">...</span>
+		</span>
+
+		<span property="telephone">(888) 123-4567</span>
+		<a href="mailto:John.Doe@parl.gc.ca"><span property="email">John.Doe@parl.gc.ca</span></a>
+	</p>
+
+	<p typeof="Person">
+		<span property="givenName">John</span> <span property="additional">D</span> <span property="familyName">Doe</span>
+		<span property="jobTitle">Manager</span>
+	 
+		<span property="location" typeof="Place">
+			<span property="address" typeof="PostalAddress">...</span>
+		</span>
+
+		<span property="telephone">(888) 123-4567</span>
+		<a href="mailto:John.Doe@parl.gc.ca"><span property="email">John.Doe@parl.gc.ca</span></a>
+	</p>
+
+	<p typeof="Person">
+		<span property="givenName">John</span> <span property="additional">D</span> <span property="familyName">Doe</span>
+		<span property="jobTitle">Manager</span>
+	 
+		<span property="location" typeof="Place">...</span>
+
+		<span property="telephone">(888) 123-4567</span>
+		<a href="mailto:John.Doe@parl.gc.ca"><span property="email">John.Doe@parl.gc.ca</span></a>
+	</p>
+```
 
 ## Implementation
 
@@ -24,18 +102,23 @@ Key properties are the links between objects, the interoperability of exposed da
 
 #### <a id="type-WebPage"></a>WebPage [[schema.org](http://schema.org/WebPage)]
 
-The WebPage type is intended to expose HTML delivery platform properties. Exposed properties are fixed and uniquely identify the page, page contents and last modification to that page. Primary site navigation is also identified with the expectation top tasks will be defined in WET version 4.
+The WebPage type is intended to expose the core elements HTML pages as to uniquely identify it, the freshness(need a better word) of it's content and the top task(s) it applies to.
 
 ##### Sole properties and additional navigational element
 
 * breadcrumb
 * mainContentOfPage
+* name
 * dateModified
 * SiteNavigationElement
 
 ##### Template
 ```html
+	<!DOCTYPE html>
 	<html>
+		<head>
+			<title>Title of the page</title>
+		</head>
 		<body vocab="http://schema.org/" typeof="WebPage">
 			
 			<span property="breadcrumb">
@@ -43,22 +126,27 @@ The WebPage type is intended to expose HTML delivery platform properties. Expose
 				<!-- breadcrumb elements -->
 			</span>
 
-			<span property="mainContentOfPage">
+			<div property="mainContentOfPage">
+				<h1 property="name">Name of document</h1>
+
 				mainContentOfPage
 				<!-- main content -->
-			</span>
+			</div>
 
 			<span typeof="SiteNavigationElement">
 				Navigation 
 				<!-- navigational elements -->
 			</span>
 
+			Date modified: <time property="dateModified" datetime="2013-07-01T00:00:01+00:00">2013-07-01</time>
+
 		</body>
 	</html>
 ```
+
 #### <a id="type-PostalAddress"></a>PostalAddress [[schema.org](http://schema.org/PostalAddress)]
 
-Description of a postal address
+The PostalAddress type is intended to encapsulate a postal address as defined by Canada Post.
 
 ##### Key properties
 
@@ -82,7 +170,7 @@ For post office box:
 
 Street address:
 ```html
-	<span vocab="http://schema.org" typeof="PostalAddress">
+	<span typeof="PostalAddress">
 		<span property="streetAddress">240, Sparks Street</span>,
 		<span property="addressLocality">Ottawa</span>, 
 		<span property="addressRegion">ON</span>,
@@ -92,7 +180,7 @@ Street address:
 ```
 Rural route:
 ```html
-	<span vocab="http://schema.org" typeof="PostalAddress">
+	<span typeof="PostalAddress">
 		<span property="streetAddress">RR 6 STN Main</span>,
 		<span property="addressLocality">Millarville</span>, 
 		<span property="addressRegion">AB</span>,
@@ -102,7 +190,7 @@ Rural route:
 ```
 Post office box:
 ```html
-	<span vocab="http://schema.org" typeof="PostalAddress">
+	<span typeof="PostalAddress">
 		<span property="postOfficeBoxNumber">PO BOX 4001 STN A</span>,
 		<span property="addressLocality">Ottawa</span>, 
 		<span property="addressRegion">ON</span>, 
@@ -112,23 +200,27 @@ Post office box:
 ```
 #### <a id="type-Person"></a>Person [[schema.org](http://schema.org/Person)]
 
-Description of an individual extendable for biographies, relationships and additional properties as described by schema.org.
+The Person type is intended to describe an individual.  It is extendable for biographies, relationships and additional properties as described by schema.org.
 
 ##### Key properties
 
+* name
 * [email](#std-AuthEmail)
 
 ##### Examples
 
 Minimum contact:
 ```html
-	<p vocab="http://schema.org" typeof="Person">
-	    <span property="email"><a href="mailto:John.Doe@parl.gc.ca">John.Doe@parl.gc.ca</a></span>		
+	<p typeof="Person">
+		<span property="name">John D. Doe</span>
+	    <a href="mailto:John.Doe@parl.gc.ca"><span property="email">John.Doe@parl.gc.ca</span></a>
 	</p>
 ```
 General contact sheet:
 ```html
-	<p vocab="http://schema.org" typeof="Person">
+	<p typeof="Person">
+		<meta property="name" content="John D. Doe"/>
+
 		<span property="givenName">John</span> <span property="additional">D</span> <span property="familyName">Doe</span>
 		<span property="jobTitle">Manager</span>
 	 
@@ -143,13 +235,13 @@ General contact sheet:
 		</span>
 
 		<span property="telephone">(888) 123-4567</span><br>
-		<span property="email"><a href="mailto:John.Doe@parl.gc.ca">John.Doe@parl.gc.ca</a></span>		
+		<a href="mailto:John.Doe@parl.gc.ca"><span property="email">John.Doe@parl.gc.ca</span></a>
 	</p>
 ```
 
 #### <a id="type-Organization"></a>Organization [[schema.org](http://schema.org/Organization)]
 
-Description of an organization, may be extended to create an architecture.
+The Organization type is intended to describe an organization and may be extended to describe architectures.
 
 ##### Key properties
 
@@ -157,15 +249,15 @@ Description of an organization, may be extended to create an architecture.
 
 ##### Examples
 
-Minimum description:
+Minimum organization description:
 ```html
-	<p vocab="http://schema.org" typeof="Organization">
+	<p typeof="Organization">
 		<span property="legalName">Parliament of Canada - Parlement du Canada</span>
 	</p>
 ```
-Base example:
+Expanded organization description:
 ```html
-	<p vocab="http://schema.org" typeof="Organization">
+	<p typeof="Organization">
 		<span property="legalName">Parliament of Canada - Parlement du Canada</span>
 	 
 		<span property="location" typeof="Place">
@@ -180,24 +272,50 @@ Base example:
 			Toll-free ( Canada ): <span property="telephone">(866) 599-4999</span><br>
 			Telephone :  <span property="telephone">(613) 992-4793</span><br>
 			TTY: <span property="telephone">(613) 995-2266</span><br>
-			<span property="email"><a href="mailto:info@parl.gc.ca">info@parl.gc.ca</a></span>		
+			<a href="mailto:info@parl.gc.ca"><span property="email">info@parl.gc.ca</span></a>
 		</span>
 
 	</p>
 ```
 #### <a id="type-Place"></a>Place [[schema.org](http://schema.org/Place)]
 
-Description of a place, extendable from an office to a conference center with multiple events.
+The Place type is intended to describe a place or venu.  It is extendable to anything from a small office to a conference center with multiple simultanious events.
 
 ##### Key properties
 
 * address -> [PostalAddress](#type-PostalAddress)
 
+OR
+
+* geo -> [GeoCoordinates](#type-GeoCoordinates)
+
 ##### Examples
 
-Base example:
+Minimum place address:
 ```html
-	<span vocab="http://schema.org" typeof="Place">
+	<span typeof="Place">
+		<span property="address" typeof="PostalAddress">
+			<span property="streetAddress">Parliament of Canada</span>,
+			<span property="addressLocality">Ottawa</span>, 
+			<span property="addressRegion">ON</span>,
+			<span property="addressRegion">CANADA</span>
+			<span property="postalCode">K1A 0A9</span>
+		</span>
+	</span>
+```
+Minimum place GeoCoordinates:
+```html
+	<span typeof="Place">
+		<span property="geo" typeof="GeoCoordinates">
+			Latitude:<span property="latitude">45.4249</span>
+			Longitude:<span property="longitude">75.6999</span>
+		</span>
+	</span>
+```
+
+Extended place example:
+```html
+	<span typeof="Place">
 		<span property="address" typeof="PostalAddress">
 			<span property="streetAddress">Parliament of Canada</span>,
 			<span property="addressLocality">Ottawa</span>, 
@@ -209,23 +327,47 @@ Base example:
 		Toll-free ( Canada ): <span property="telephone">(866) 599-4999</span><br>
 		Telephone :  <span property="telephone">(613) 992-4793</span><br>
 		TTY: <span property="telephone">(613) 995-2266</span><br>
-		<span property="email"><a href="mailto:info@parl.gc.ca">info@parl.gc.ca</a></span>		
+		<a href="mailto:info@parl.gc.ca"><span property="email">info@parl.gc.ca</span></a>		
 	</span>
 ```
-#### <a id="type-Place"></a>Event [[schema.org](http://schema.org/Event)]
 
-Description of an event extendable to meetings with attendees to large scale events with performers. 
+#### <a id="type-Event"></a>Event [[schema.org](http://schema.org/Event)]
+
+The Event type is intended to describe an evnet.  It is extendable from meetings with attendees to large scale events with performers. 
 
 ##### Key properties
 
+* name
 * [startDate](#std-ISO8601)
 * Location -> [Place](#type-Place) or [PostalAddress](#type-PostalAddress)
 
 ##### Examples
 
-Base example:
+Minimum Event example:
 ```html
-	<span vocab="http://schema.org" typeof="Event">
+	<span typeof="Event">
+		<span property="name">Citizenship Ceremony</span>
+	    Location: 
+	    <span property="location" typeof="Place">
+	        <span property="description">Corner Brook, Newfoundland & Labrador City Hall</span><br>
+	        <span property="address" typeof="PostalAddress">
+	            <span property="streetAddress">5, Park Street</span>,<br>
+	            <span property="addressLocality">Corner Brook</span>,<br>
+	            <span property="addressRegion">Newfoundland and Labrador</span><br>
+	        </span>
+	    </span><br>
+
+	    <time property="startDate" datetime="2012-12-07T15:00:00-04:00">
+	        Date: 2013-06-07 EST<br>
+	        Time: 3:00 p.m.<br>
+	    </time>
+	</span>
+```
+
+Event with duration:
+```html
+	<span typeof="Event">
+		<span property="name">Citizenship Ceremony</span>
 	    Location: 
 	    <span property="location" typeof="Place">
 	        <span property="description">Corner Brook, Newfoundland & Labrador City Hall</span><br>
@@ -244,7 +386,11 @@ Base example:
 	    Duration:<time property="duration" datetime="PT3H00M">3h</time><br>
 	</span>
 ```
+
 #### <a id="type-DataSet"></a>DataSet [[schema.org](http://schema.org/Dataset)]
+
+The DataSet type is intended to describe single pools of data.  It's extendable to include encoding, intended audience, geospacial effect and much more.
+
 ##### Key properties
 
 * publisher -> [Organization](#type-Organization)
@@ -252,9 +398,9 @@ Base example:
 
 ##### Examples
 
-Minimum example:
+Minimum dataset:
 ```html
-	<span vocab="http://schema.org" typeof="DataSet">
+	<span typeof="DataSet">
 
 		<span property="publisher" typeof="Organization">
 			<span property="legalName">Parliament of Canada - Parlement du Canada</span>
@@ -262,28 +408,23 @@ Minimum example:
 		<span property="name">Mean visitors attendance by hour</span>
 	</span>
 ```
-Base example:
+
+Extended dataset to include date modified:
 ```html
-	<span vocab="http://schema.org" typeof="DataSet">
-
-		<meta property="url" content="http://www.parl.gc.ca/Visitors/example.php?set=mean"/>
-
+	<span typeof="DataSet">
 		<span property="publisher" typeof="Organization">
 			<span property="legalName">Parliament of Canada - Parlement du Canada</span>
 		</span>
 		<span property="name">Mean visitors attendance by hour</span>
 
-		<i>License:</i>
-		<span property="license" tyepof="Webpage">
-			<a href="http://opendatacommons.org/licenses/pddl/1.0/">
-			<span property="name">ODC Public Domain Dedication and Licence (PDDL)</span>
-			</a>
-			<meta property="url" content="http://opendatacommons.org/licenses/pddl/1.0/" />
-		</span>
-
+		Date modified: <time property="dateModified" datetime="2013-07-01T00:00:01+00:00">2013-07-01 00:00:01</time>
 	</span>
 ```
+
 #### <a id="type-DataCatalog"></a>DataCatalog [[schema.org](http://schema.org/DataCatalog)]
+
+The DataCatalogue type is intended to describe collections of DataSets.
+
 ##### Key Properties
 
 * publisher -> [Organization](#type-Organization)
@@ -293,7 +434,7 @@ Base example:
 
 Minimum example:
 ```html
-	<span vocab="http://schema.org" typeof="DataCatalog">
+	<span typeof="DataCatalog">
 
 		<span property="publisher" typeof="Organization">
 			<span property="legalName">Parliament of Canada - Parlement du Canada</span>
@@ -302,11 +443,10 @@ Minimum example:
 
 	</span>
 ```
-Base example:
-```html
-	<span vocab="http://schema.org" typeof="DataCatalog">
 
-		<meta property="url" content="http://www.parl.gc.ca/Visitors/example.php"/>
+Extended datacatalog to include datasets, contact information and a modification date:
+```html
+	<span typeof="DataCatalog">
 
 		<span property="publisher" typeof="Organization">
 			<span property="legalName">Parliament of Canada - Parlement du Canada</span>
@@ -314,9 +454,8 @@ Base example:
 		<span property="name">Visitor data</span>
 
 
-		<span vocab="http://schema.org" typeof="DataSet">
+		<span typeof="DataSet">
 
-			<meta property="url" content="http://www.parl.gc.ca/Visitors/example.php?set=mean"/>
 			<span property="publisher" typeof="Organization">
 				<span property="legalName">Parliament of Canada - Parlement du Canada</span>
 			</span>
@@ -324,9 +463,8 @@ Base example:
 
 		</span>
 
-		<span vocab="http://schema.org" typeof="DataSet">
+		<span typeof="DataSet">
 
-			<meta property="url" content="http://www.parl.gc.ca/Visitors/example.php?set=average"/>
 			<span property="publisher" typeof="Organization">
 				<span property="legalName">Parliament of Canada - Parlement du Canada</span>
 			</span>
@@ -334,9 +472,8 @@ Base example:
 
 		</span>
 
-		<span vocab="http://schema.org" typeof="DataSet">
+		<span typeof="DataSet">
 
-			<meta property="url" content="http://www.parl.gc.ca/Visitors/example.php?set=max"/>
 			<span property="publisher" typeof="Organization">
 				<span property="legalName">Parliament of Canada - Parlement du Canada</span>
 			</span>
@@ -344,9 +481,8 @@ Base example:
 
 		</span>
 
-		<span vocab="http://schema.org" typeof="DataSet">
+		<span typeof="DataSet">
 
-			<meta property="url" content="http://www.parl.gc.ca/Visitors/example.php?set=min"/>
 			<span property="publisher" typeof="Organization">
 				<span property="legalName">Parliament of Canada - Parlement du Canada</span>
 			</span>
@@ -354,21 +490,45 @@ Base example:
 
 		</span>
 
-		<i>License:</i>
-		<span property="license" tyepof="Webpage">
-			<a href="http://opendatacommons.org/licenses/pddl/1.0/">
-			<span property="name">ODC Public Domain Dedication and Licence (PDDL)</span>
-			</a>
-			<meta property="url" content="http://opendatacommons.org/licenses/pddl/1.0/" />
-		</span>
+		Date modified: <time property="dateModified" datetime="2013-07-01T00:00:01+00:00">2013-07-01 00:00:01</time>
 
 		Toll-free ( Canada ): <span property="telephone">(866) 599-4999</span><br>
 		Telephone :  <span property="telephone">(613) 992-4793</span><br>
 		TTY: <span property="telephone">(613) 995-2266</span><br>
-		<span property="email"><a href="mailto:info@parl.gc.ca">info@parl.gc.ca</a></span>
+		<a href="mailto:info@parl.gc.ca"><span property="email">info@parl.gc.ca</span></a>
 
 	</span>
 ```
+
+#### <a id="type-GeoCoordinates"></a>GeoCoordinates [[schema.org](http://schema.org/GeoCoordinates)]
+
+The GeoCoordinates type is intended to describe a point on or above earth by decimal latitude, longitude and elevation.
+
+##### Key Properties
+
+* [latitude](#std-LatLon)
+* [longitude](#std-LatLon)
+
+##### Examples
+
+Minimum example:
+```html
+	<span typeof="GeoCoordinates">
+		Latitude:<span property="latitude">45.4249</span>
+		Longitude:<span property="longitude">75.6999</span>		
+	</span>
+```
+GeoCoordinates expanded to include elevation
+```html
+	<span typeof="Place">
+		<span property="geo" typeof="GeoCoordinates">
+			Latitude:<span property="latitude">43.6426</span>
+			Longitude:<span property="longitude">-79.3871</span>
+			Elevation:<span property="elevation">625.09m</span>
+		</span>
+	</span>
+```
+
 ## Key property interactions
 
 Undefined as of yet
@@ -391,21 +551,51 @@ Until an authoritative source exists, implementers should ensure any email addre
 
 Undefined
 
-### <a id="std-ISO8601"></a>ISO 8601 date time
+### <a id="std-ISO8601"></a>ISO8601 date, time or duration
 
-The Treasury Board mandated ISO 8601 date time such as 2012-12-07T15:00:00-04:00 representing December 7th 2012 at 15:00:00 with a time zone definition of -4 GMT ( EST )
+#### Datetime
 
-If the timezone is not specified, assume it's local time.
+A Treasury Board mandated ISO8601 date time such as 2012-12-07T15:00:00-04:00 representing December 7th 2012 at 15:00:00 with a time zone definition of -4 GMT ( EST ).  If the timezone is not specified, assume it's local time.
+
+#### Date
+
+A Treasury Board mandated ISO8601 date such as 2012-12-07 representing December 7th 2012.
+
+#### Time
+
+A Treasury Board mandated ISO8601 time such as 15:00:00-04:00 representing 15:00:00 with a time zone definition of -4 GMT ( EST ).  If the timezone is not specified, assume it's local time.
+
+#### Duration
+
+A Treasury Board mandated (ISO8601 duration)(http://en.wikipedia.org/wiki/ISO_8601#Durations) such as PT3H30M which describes 3 hours and 30 minutes.
+
+#### Date time policies
 
 * Treasury Board policy : http://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=18909&section=text#sec9.4
 * W3C date time definition : http://www.w3.org/TR/NOTE-datetime
-* ISO 8601 date time with time zone or local time will be assumed:
+* ISO8601 date time with time zone or local time will be assumed:
     * http://en.wikipedia.org/wiki/ISO_8601
 	* http://en.wikipedia.org/wiki/ISO_8601#Time_zone_designators
+	* http://en.wikipedia.org/wiki/ISO_8601#Durations
 
+### <a id="std-LatLon"></a> Latitude, Longitude and Elevation
+
+Latutude and Longitude are to be described, were possible, as decimal values.
+
+Till there is clarification on elevation standards the unit is to be added in as data adjacent to the numerical value 1234m or 1.2km.
 
 ## <a id="l2-FullPageSamp"></a>Full page samples 
-* Coming soon...
+
+* Coming soon... 
+
+## <a id="l2-Tools"></a>Tools
+
+### Code validator
+* http://validator.w3.org/nu/
+
+### Data visibility
+* https://www.google.com/webmasters/tools/richsnippets
+* http://linter.structured-data.org/
 
 ## Known issues
 
@@ -413,12 +603,14 @@ If the timezone is not specified, assume it's local time.
 
 ## Notes
 
-* This is an alpha document solely intended for Web Interoperability Working Group review
+* This is an beta document solely for internal use
 
 ## Version
 
+* 0.5 Multiple updates, code validation, 
+<span vocab="http://schema.org" typeof="Person"><span property="givenName">Christopher</span> <span property="familyName">Majewski</span>, <a href="mailto:Christopher.Majewski@NRCan-RNCan.gc.ca"><span property="email">Christopher.Majewski@NRCan-RNCan.gc.ca</span></a></span>
 * 0.1 Initial draft
-<span vocab="http://schema.org" typeof="Person"><span property="givenName">Christopher</span> <span property="familyName">Majewski</span>, <span property="email"><a href="mailto:Christopher.Majewski@NRCan-RNCan.gc.ca">Christopher.Majewski@NRCan-RNCan.gc.ca</a></span></span>
+<span vocab="http://schema.org" typeof="Person"><span property="givenName">Christopher</span> <span property="familyName">Majewski</span>, <a href="mailto:Christopher.Majewski@NRCan-RNCan.gc.ca"><span property="email">Christopher.Majewski@NRCan-RNCan.gc.ca</span></a></span>
 
 ## References
 * [HTML data for basic Web page template](https://github.com/wet-boew/wet-boew/wiki/HTML-data-for-basic-Web-page-template)
