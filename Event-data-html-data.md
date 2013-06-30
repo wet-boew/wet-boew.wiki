@@ -533,7 +533,7 @@ A Treasury Board mandated ISO8601 time such as 15:00:00-04:00 representing 15:00
 
 A Treasury Board mandated (ISO8601 duration)(http://en.wikipedia.org/wiki/ISO_8601#Durations) such as PT3H30M which describes 3 hours and 30 minutes.
 
-### Policy
+#### Date time policies
 
 * Treasury Board policy : http://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=18909&section=text#sec9.4
 * W3C date time definition : http://www.w3.org/TR/NOTE-datetime
@@ -544,7 +544,7 @@ A Treasury Board mandated (ISO8601 duration)(http://en.wikipedia.org/wiki/ISO_86
 
 ## <a id="l2-FullPageSamp"></a>Full page samples 
 
-* Coming soon...
+* Coming soon... 
 
 ## Known issues
 
