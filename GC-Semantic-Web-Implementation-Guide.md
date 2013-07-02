@@ -603,7 +603,7 @@ Till there is clarification on elevation standards the unit is to be added in as
 
 ## Notes
 
-* This is an beta document solely for internal use
+* This is a beta document solely for internal use
 
 ## Version
 
