@@ -84,7 +84,7 @@
 * [https://github.com/wet-boew/wet-boew/commit/e646b24e2a1469c6291dff61505582df71222dce Fixed the post build script not committing build results]
 * [https://github.com/wet-boew/wet-boew/commit/7eadff14785a8f7f0d0e13363fffd19abcd08d9b Fixed the post build script to committing the build result]
 * [https://github.com/wet-boew/wet-boew/commit/38259e353f9652ed50a7756328d7f205b4ae1898 Replaced force-wrap with white-space: pre-wrap;. Fixes issue #847.]
-* [https://github.com/wet-boew/wet-boew/commit/4cf836041490bd0cdabc343e4824c5e5c37c14db IE9 fix with commented <source> elements]
+* [https://github.com/wet-boew/wet-boew/commit/4cf836041490bd0cdabc343e4824c5e5c37c14db IE9 fix with commented <code><source></code> elements]
 * [https://github.com/wet-boew/wet-boew/commit/043120a650e72fba6d909777ef827501d6e72b24 Made button text more descriptive (requested by #846)]
 * [https://github.com/wet-boew/wet-boew/commit/89bff037ecf57600007e4e7bf7cc4c129c60822f Ordered zebra list styling with keeping support for module comment styling.]
 * [https://github.com/wet-boew/wet-boew/commit/6524152ced783969621745e4b603ae4e6f8ed81c $.get request for IE to get raw HTML]
