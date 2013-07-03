@@ -1205,7 +1205,7 @@
 * [https://github.com/wet-boew/wet-boew/commit/f0ca6f3074b0ca34b8f7dc5b9a1d8a5796bac7fe Corrected handling of links to elsewhere on the site with hashes. Now correctly gives focus and scrolls to the target.]
 * [https://github.com/wet-boew/wet-boew/commit/b446bcc4e572b7d932437e3b99cd70b3005a38f8 Preventing mega menu from closing on a click in the empty space in the submenu so tablet users can move the menu over without it closing on theme.]
 * [https://github.com/wet-boew/wet-boew/commit/e9c263b7888eea4ad40f24f5fc8edbb54e67ea26 Updated pluginTemplate.js to demonstrate how to do a conditional depends.]
-* [https://github.com/wet-boew/wet-boew/commit/393238789cbaac4bb1ab4b936ebbdd9e8caf8508 HTML markup - change "<colgroup />" for "<colgroup></colgroup>"]
+* [https://github.com/wet-boew/wet-boew/commit/393238789cbaac4bb1ab4b936ebbdd9e8caf8508 HTML markup - change <code><colgroup /></code> for <code><colgroup></colgroup></code>]
 * [https://github.com/wet-boew/wet-boew/commit/f445f211a60c0a67831008bebdecac36a80c4997 build of the pe js file]
 * [https://github.com/wet-boew/wet-boew/commit/b688a907ff722cea8643ed82d1db035b90368694 markup error fix]
 * [https://github.com/wet-boew/wet-boew/commit/ec3e9c1130ecc5434bfea40edcbcba7d3f15ff91 small fix about a variable initialization]
