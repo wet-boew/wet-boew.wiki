@@ -392,7 +392,7 @@
 * [https://github.com/wet-boew/wet-boew/commit/611562b9c1bc230a6cbf37686b876a6ff6596102 RTL Grid Demo Updates]
 * [https://github.com/wet-boew/wet-boew/commit/3d2c0f1c4774ed524033632fcd08f7c0691336fc SCSS Fixes for Grids]
 * [https://github.com/wet-boew/wet-boew/commit/69c53f17e9db4b58bebe45f354085c814a1ebdfa Indent and margin-left are the same]
-* [https://github.com/wet-boew/wet-boew/commit/053b4fa7a31ea1e507ccbba31fac0f11f49adb8a Fixed RTL <details> mis-alignment]
+* [https://github.com/wet-boew/wet-boew/commit/053b4fa7a31ea1e507ccbba31fac0f11f49adb8a Fixed RTL <code><details></code> mis-alignment]
 * [https://github.com/wet-boew/wet-boew/commit/9daedca407ebb1a20b6c6da12c910aa79b43612c Missed separating another section of disabled code for IE8]
 * [https://github.com/wet-boew/wet-boew/commit/9d713b26556504f85ad1192d30cd35f3c842d783 Removed duplicate documentation and issues links from English localStorage example.]
 * [https://github.com/wet-boew/wet-boew/commit/4d03e224b61cccdec8fab3c317fd14df3c9cf018 Added ol support for module-table-contents]
