@@ -108,6 +108,9 @@ Le but de cette page est de compiler une liste de distinctions et mentions posit
 | data.gc.ca
 | http://www.data.gc.ca/fra
 |-
+| Cour suprême du Canada
+| http://www.scc-csc.gc.ca/home-accueil/index-fra.aspx
+|-
 | 40+ minstères du gouvernement du Canada
 | Divers
 |-
