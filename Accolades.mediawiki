@@ -112,6 +112,9 @@ The goal of this page is to compile a list of accolades and positive mentions fo
 | data.gc.ca
 | http://www.data.gc.ca/eng
 |-
+| Supreme Court of Canada
+| http://www.scc-csc.gc.ca/home-accueil/index-eng.aspx
+|-
 | 40+ Government of Canada departments
 | Various
 |-
