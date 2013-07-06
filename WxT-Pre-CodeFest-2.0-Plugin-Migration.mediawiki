@@ -1,4 +1,4 @@
-<p align="right">''[[Pré-session au sujet de la migration de plugiciel pour la deuxième édition des Journées de codage de la BOEW]]''</p>
+<p align="right">''[[Pré-session au sujet de la migration de plugiciel pour la deuxième édition des Journées de codage de la BOEW | français]]''</p>
 
 The Pre CodeFest 2.0 Plugin Migration sessions are designed to prepare participant to contribute during Codefest. Topics convered include an overview of Javascript Event Programming (JEP), how to understand existing plugin code and how to identify code that need to be migrated.
 
