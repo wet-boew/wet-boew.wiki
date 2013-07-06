@@ -1,4 +1,4 @@
-<p align="right">''[[ | English]]''</p>
+<p align="right">''[[WxT Pre CodeFest 2.0 Plugin Migration | English]]''</p>
 
 Les pré-sessions au sujet de la migration de plugiciel sont conçu pour préparer les participants à contribuer au cours de la deuxième édition des Journées de codage. Les thèmes qui seront couvert comprennent un survol de la programmation d'événement JavaScript (JavaScript Event Programming ou JEP), une orientation au modèle de codage actuel des plugiciels et l'identification des codes qui doivent faire l'objet d'une migration.
 
