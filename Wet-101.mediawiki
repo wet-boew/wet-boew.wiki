@@ -167,11 +167,15 @@ Session 2 - July 9th
 * Contributing to WET
 |-
 | 10
+| <a href="mailto:brent.cartier@ic.gc.ca">Brent Cartier</a>
+| Industry Canada
+
+| | [https://github.com/bcartier @bcartier]
+| 
+Session 3 - July 23rd
 |
-|
-|
-|
-|
+* Developing a theme
+* Contributing to WET
 |-
 | 11
 |
