@@ -190,11 +190,15 @@ Session 3 - July 23rd
 * adding a plugin
 |-
 | 12
+|<a href="mailto:a.kuo@thebluefactor.com">An-Min Kuo</a>
+| The Blue Factor
+|| [https://github.com/thebluefactor @thebluefactor]
 |
+Session 2 - July 9th
 |
-|
-|
-|
+* Github 101
+* Developing a theme
+* Contributing to WET
 |-
 | 13
 |
