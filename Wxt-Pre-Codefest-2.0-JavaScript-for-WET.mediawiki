@@ -6,13 +6,13 @@ We'll also get into some simple performance testing and debugging using Chrome, 
 
 ==Requirements==
 * A laptop (recommended) or tablet
-* A code editor like Notepad++
-* A web browser (Chrome or Firefox with Firebug are recommended)
+* A code editor like [http://notepad-plus-plus.org/ Notepad++]
+* A web browser ([https://www.google.com/intl/en/chrome/browser/ Chrome] or [http://www.mozilla.org/en-US/firefox/new/ Firefox] with [https://getfirebug.com/ Firebug] are recommended)
 
 ===Pre-session===
 If you want to brush-up on your JavaScript and jQuery before the session, the following interactive lessons are a great way to do that:
-[http://www.codecademy.com/tracks/javascript | Codeacademy: JavaScript]
-[http://www.codecademy.com/tracks/jquery | Codeacademy: jQuery]
+* [http://www.codecademy.com/tracks/javascript Codeacademy: JavaScript]
+* [http://www.codecademy.com/tracks/jquery Codeacademy: jQuery]
 
 ==Events==
 
@@ -22,17 +22,15 @@ More events may be added should there be demand.
 |-
 ! Date
 ! Location
-! Description
 |-
-| TBD (~1-2 hours sessions)
-| TBD
-| TBD 
+| July 17th 1pm - 3pm
+| [http://goo.gl/maps/0v30v Rendez-Vous Room<br/>125 Sussex Drive, Ottawa]
 |}
 
 
 ==Registration List==
 
-If you are interested in contributing to WET, plan on attending Codefest 2.0 and would like to prepare by attending these sessions, please add your information to the table. 
+If you are interested in contributing to WET, plan on attending Codefest 2.0 and would like to prepare by attending this session, please add your information to the table. 
 
 
 {| 
@@ -41,27 +39,23 @@ If you are interested in contributing to WET, plan on attending Codefest 2.0 and
 ! Name and Email
 ! Department/Organization
 ! Github Handle
-! Availability
 ! Topics of Interest
 |-
 | colspan="6" align="center" | Example
 |-
 | 10
-| <a href="mailto:">Pat Heard</a>
-| Title
+| <a href="mailto:patrick.heard@tpsgc-pwgsc.gc.ca">Pat Heard</a>
+| Public Works and Government Services Canada
 | | [https://github.com/patheard @patheard]
 | 
-* Session 1
-* 1-3
-* all
-* etc.
-|
-TBD
+* JavaScript
+* jQuery
+* How WET uses JavaScript
+* Debugging JavaScript
 |-
-| colspan="6" align="center" | Example
+| colspan="5" align="center" | Example
 |-
 | 1
-|
 |
 |
 |
@@ -72,10 +66,8 @@ TBD
 |
 |
 |
-|
 |-
 | 3
-|
 |
 |
 |
@@ -86,17 +78,14 @@ TBD
 |
 |
 |
-|
 |-
 | 5
 |
 |
 | 
-| 
 |
 |-
 | 6
-|
 |
 |
 | 
@@ -105,19 +94,16 @@ TBD
 | 7
 |
 |
-| 
-| 
+|  
 |
 |-
 | 8
-|
 |
 |
 | 
 |
 |-
 | 9
-|
 |
 | 
 | 
@@ -128,10 +114,8 @@ TBD
 |
 |
 |
-|
 |-
 | 11
-|
 |
 |
 |
@@ -142,10 +126,8 @@ TBD
 |
 |
 |
-|
 |-
 | 13
-|
 |
 |
 |
@@ -156,7 +138,6 @@ TBD
 |
 |
 |
-|
 |-
-|colspan="6" align="center" | There is no maximum limit on this table, if it is full create a new row and add your information.
+|colspan="5" align="center" | There is no maximum limit on this table, if it is full create a new row and add your information.
 |}
