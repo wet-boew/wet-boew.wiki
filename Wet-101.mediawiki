@@ -178,11 +178,16 @@ Session 3 - July 23rd
 * Contributing to WET
 |-
 | 11
+|<a href="mailto:dan.kilty@hc-sc.gc.ca">Dan Kilty</a>
+| Health Canada
+
+|| [https://github.com/dkilty @dkilty]
 |
+Session 3 - July 23rd
 |
-|
-|
-|
+* Developing a theme
+* Contributing to WET
+* adding a plugin
 |-
 | 12
 |
