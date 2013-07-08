@@ -20,6 +20,8 @@ Event Description.
 
 ==Registration List==
 
+If you are interested in contributing to WET, plan on attending Codefest 2.0 and would like to prepare by attending this session, please add your information to the table. 
+
 {| 
 |-
 ! 
