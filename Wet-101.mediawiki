@@ -10,7 +10,7 @@ In order to be prepared for these sessions please:
 
 ==Events==
 More events may be added should there be demand.
-{| class="wikitable" border="1"
+{|
 |-
 ! Date
 ! Location
