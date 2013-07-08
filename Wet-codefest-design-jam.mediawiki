@@ -58,3 +58,10 @@ The event could take many forms and we are looking for feedback and ideas.
 ## Teams will need tables and/or surfaces and drafting paper and pens in sufficient quantity.
 ## Depending on the size of the event projectors may be helpful for the presentations at the end of the day.
 ## Have we missed anything?
+
+#'''Mentor Prep
+##Mentors and organizers should meet once prior to the event to review logistics and expectations
+##Materials for mentors?
+##Will they need to document anything? Are they judging the impromptu prizes?
+##Mentors should check in with each other during the jam
+##Post-mortem with mentors and organizers?
