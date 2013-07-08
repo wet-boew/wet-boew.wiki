@@ -68,8 +68,8 @@ The event could take many forms and we are looking for feedback and ideas.
 
 #'''Prizes
 Shall we award some random prizes using specific categories or via draw? Would we do separate prizes from the Codefest portion or would we just do a general give-away?
-#*Prize ideas
-##*UXCamp Ottawa ticket (confirmed :)
-##*Rosenfeld books
-##*WxT T-shirts?
-##Travel mugs/ swag from sponsors?
+#Prize ideas
+#*UXCamp Ottawa ticket (confirmed :)
+#*Rosenfeld books
+#*WxT T-shirts?
+#Travel mugs/ swag from sponsors?
