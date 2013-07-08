@@ -38,6 +38,7 @@ The event could take many forms and we are looking for feedback and ideas.
 ##**Use cases, scenarios, etc. (Provide context of use including user goals.)
 ##**Examples of the widgets being used in mobile and standard design.
 ##**Personas of expected users.
+##**Links to resources and tools? (heuristic evaluation guide, persona worksheet, etc)
 ##**Etc.
 ##A suggested framework for the process that would include stages and allotted times may be helpful in keeping the teams on track, although teams should be free to adopt a different process based on their collective experience and preferences. <br><br>
 
