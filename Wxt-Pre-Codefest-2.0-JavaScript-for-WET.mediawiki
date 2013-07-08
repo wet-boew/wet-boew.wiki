@@ -1,0 +1,162 @@
+<p align="right">''[[ | français]]''</p>
+
+This session will help you get ready to code and debug JavaScript during CodeFest. It's aimed at beginner to intermediate level programmers and will cover JavaScript, jQuery and how these are used by WET.
+
+We'll also get into some simple performance testing and debugging using Chrome, Firefox and IE. The goal at the end of the session is for attendees to feel more comfortable working with JavaScript and jQuery.
+
+==Requirements==
+* A laptop (recommended) or tablet
+* A code editor like Notepad++
+* A web browser (Chrome or Firefox with Firebug are recommended)
+
+===Pre-session===
+If you want to brush-up on your JavaScript and jQuery before the session, the following interactive lessons are a great way to do that:
+[http://www.codecademy.com/tracks/javascript | Codeacademy: JavaScript]
+[http://www.codecademy.com/tracks/jquery | Codeacademy: jQuery]
+
+==Events==
+
+More events may be added should there be demand. 
+
+{| class="wikitable" border="1"
+|-
+! Date
+! Location
+! Description
+|-
+| TBD (~1-2 hours sessions)
+| TBD
+| TBD
+|}
+
+
+==Registration List==
+
+If you are interested in contributing to WET, plan on attending Codefest 2.0 and would like to prepare by attending these sessions, please add your information to the table. 
+
+
+{| class="wikitable" border="1"
+|-
+! 
+! Name and Email
+! Department/Organization
+! Github Handle
+! Availability
+! Topics of Interest
+|-
+| colspan="6" align="center" | Example
+|-
+| 10
+| <a href="mailto:">Pat Heard</a>
+| Title
+| | [https://github.com/patheard @patheard]
+| 
+* Session 1
+* 1-3
+* all
+* etc.
+|
+TBD
+|-
+| colspan="6" align="center" | Example
+|-
+| 1
+|
+|
+|
+|
+|
+|-
+| 2
+|
+|
+|
+|
+|
+|-
+| 3
+|
+|
+|
+|
+|
+|-
+| 4
+|
+|
+|
+|
+|
+|-
+| 5
+|
+|
+| 
+| 
+|
+|-
+| 6
+|
+|
+|
+| 
+|
+|-
+| 7
+|
+|
+| 
+| 
+|
+|-
+| 8
+|
+|
+|
+| 
+|
+|-
+| 9
+|
+|
+| 
+| 
+|
+|-
+| 10
+|
+|
+|
+|
+|
+|-
+| 11
+|
+|
+|
+|
+|
+|-
+| 12
+|
+|
+|
+|
+|
+|-
+| 13
+|
+|
+|
+|
+|
+|-
+| 14
+|
+|
+|
+|
+|
+|-
+|colspan="6" align="center" | There is no maximum limit on this table, if it is full create a new row and add your information.
+|}
