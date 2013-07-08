@@ -66,8 +66,7 @@ The event could take many forms and we are looking for feedback and ideas.
 ##Mentors should check in with each other during the jam
 ##Post-mortem with mentors and organizers?<br><br>
 
-#'''Prizes
-Shall we award some random prizes using specific categories or via draw? Would we do separate prizes from the Codefest portion or would we just do a general give-away?
+#'''Prizes: Shall we award some random prizes using specific categories or via draw? Would we do separate prizes from the Codefest portion or would we just do a general give-away?
 #Prize ideas
 #*UXCamp Ottawa ticket (confirmed :)
 #*Rosenfeld books
