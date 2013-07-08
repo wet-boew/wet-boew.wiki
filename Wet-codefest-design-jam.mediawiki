@@ -25,7 +25,7 @@ The event could take many forms and we are looking for feedback and ideas.
 ## Teams should be arranged so that various levels of expertise and backgrounds are represented in each group. In particular, each team should have at least one seasoned designer to act as a leader.
 ##* This will require some form of registration and/or self-identification of level of experience and background from participants.
 ##* It will also require us to develop reasonable categories and general idea for preferable group composition before-hand to make sure group-formation runs smoothly.
-## Possible format: (based on http://www.designjams.org/wiki/Design_Jam_Handbook)
+## Possible format: (based on [http://www.designjams.org/wiki/Design_Jam_Handbook Design Jam Handbook])
 ##*Day 1
 ##**Research & Exploration - 1 hour max
 ##**Problem solving/ jamming
