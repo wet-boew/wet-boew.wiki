@@ -13,5 +13,5 @@ The Web Experience Toolkit community will be hosting a second CodeFest (followin
 
 =Attend a Pre-Codefest Meetup=
 * Register for a [[WET 101]] session; this meetup will get you ready for participating in August. If you're new to the community or looking to brush up on your skills beforehand, this session is for you.
-
+* The Pre CodeFest 2.0 [[WxT Pre CodeFest 2.0 Plugin Migration | Plugin Migration]] sessions are designed to prepare participant to contribute during Codefest. Topics convered include an overview of Javascript Event Programming (JEP), how to understand existing plugin code and how to identify code that need to be migrated. 
 
