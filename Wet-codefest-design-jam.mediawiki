@@ -24,7 +24,18 @@ The event could take many forms and we are looking for feedback and ideas.
 ##* This means details such as reasonable time limit, moderation of discussion, available aids such as white-boards, projectors, paper etc, and a template for the presentation structure. 
 ## Teams should be arranged so that various levels of expertise and backgrounds are represented in each group. In particular, each team should have at least one seasoned designer to act as a leader.
 ##* This will require some form of registration and/or self-identification of level of experience and background from participants.
-##* It will also require us to develop reasonable categories and general idea for preferable group composition before-hand to make sure group-formation runs smoothly. <br><br>
+##* It will also require us to develop reasonable categories and general idea for preferable group composition before-hand to make sure group-formation runs smoothly.
+## Possible format: (based on http://www.designjams.org/wiki/Design_Jam_Handbook)
+##*Day 1
+##**Research & Exploration - 1 hour max
+##**Problem solving/ jamming
+##**Interim presentations by all groups 
+##*Day 2
+##**Recap, host summarizes presentations from previous day
+##**Design phase
+##**Interim presentations
+##**Finalize solutions, build presentations
+##**Final presentations<br><br>
 #'''Not all widgets can be covered during the jam. Which widgets would benefit the most from a mobile redesign (and are the most susceptible to mobile issues that would not occur in stationary context and when a lot of screen real-estate is available)?
 ## This issue will be solved by crowd sourcing heuristic evaluations based on a heuristic evaluation guide currently in development by the Mobile User Experience Working Group (UX-WG). Widgets can then be arranged in order of priority/severity of usability issues and assigned to teams in that order. <br><br>
 #'''Participants will have to be introduced to WET, the context of their design task, and their particular widgets. 
