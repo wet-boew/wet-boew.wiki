@@ -201,13 +201,23 @@ Session 2 - July 9th
 * Contributing to WET
 |-
 | 13
+|<a href="mailto:james.a.ferris@hrsdc-rhdcc.gc.ca">James A Ferris</a>
+| HRSDC-RHDCC
+|| [https://github.com/Ferris842 @Ferris842]
+|
+Session 2 - July 9th
+|
+* Github 101 - overview, basic functionality, etc.
+* Developing a theme
+|-
+| 14
 |
 |
 |
 |
 |
 |-
-| 14
+| 15
 |
 |
 |
