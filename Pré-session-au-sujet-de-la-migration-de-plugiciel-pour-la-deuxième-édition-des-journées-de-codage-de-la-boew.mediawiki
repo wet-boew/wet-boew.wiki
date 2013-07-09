@@ -5,6 +5,7 @@ Les pré-sessions au sujet de la migration de plugiciel sont conçu pour prépar
 == Exigences ==
 
 Afin d'être près à participer à ces sessions, veuillez :
+* Connaissance du language de programmation Javascript
 * Apporter un ordinateur portatif (recommandé) ou au moins une tablette ou un carnet de notes pour prendre des notes.
 
 == Recommendation ==
