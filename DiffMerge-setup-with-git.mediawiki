@@ -1,4 +1,4 @@
-(Original instructions from [https://github.com/jeresiv @jeresiv]
+(Original instructions from [https://github.com/jeresiv @jeresiv])
 
 ==On Windows command line==
 
