@@ -1,6 +1,6 @@
-(Original instructions from @jeresiv - Jeremy S)
+(Original instructions from [https://github.com/jeresiv @jeresiv]
 
-#On Windows command line:
+==On Windows command line==
 
 >git config --global diff.tool sgdm
 
