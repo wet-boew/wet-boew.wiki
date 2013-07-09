@@ -43,8 +43,8 @@ If you are interested in contributing to WET, plan on attending Codefest 2.0 and
 | | [https://github.com/masterbee @masterbee]
 | 
 * [http://jade-lang.com/ JADE]
-* Node.js
-* Browserlive
+* [http://nodejs.org/ Nodejs]
+* [http://gruntjs.com/ Gruntjs] 
 |-
 | colspan="5" align="center" | Example
 |-
