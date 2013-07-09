@@ -211,11 +211,12 @@ Session 2 - July 9th
 * Developing a theme
 |-
 | 14
-|
-|
-|
-|
-|
+| <a href="mailto:margaret.fudali@nrc-cnrc.gc.ca">Margaret Fudali</a>
+| National Research Council
+| [https://github.com/mfudali @mfudali]
+| Session 2 - July 9th
+| 
+* WET, jQuery, GitHub, repositories, editing and contributing code
 |-
 | 15
 |
