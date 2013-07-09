@@ -1,0 +1,144 @@
+<p align="right">''[[Wxt Pre Codefest 2.0 JavaScript for WET | English]]''</p>
+
+Cette session vous aidera à vous préparer à coder et à déboguer en JavaScript au cours des Journées de codage. Cette session s'adresse aux programmeurs au niveau débutant ou intermédiaire et couvrira le langage JavaScript, la librairie de code jQuery et comment ils sont utilisés par la BOEW.
+
+Nous allons aussi explorer des méthodes de base de mise à l'essai et de débogage avec Chrome, Firefox et IE. D'ici la fin de la session, les participants devraient avoir accru leur niveau de confort avec le language JavaScript et la librairie de code jQuery.
+
+== Exigences ==
+
+* Un ordinateur portatif (recommandé) ou une tablette.
+* Un éditeur de code, par exemple [http://notepad-plus-plus.org/ Notepad++].
+* Un fureteur Web ([https://www.google.com/intl/en/chrome/browser/ Chrome] ou [http://www.mozilla.org/en-US/firefox/new/ Firefox] avec le plugiciel [https://getfirebug.com/ Firebug] de préférence).
+
+
+== Pré-session==
+
+Si vous désirez rafraîchir vos connaissances relatives au langage JavaScript ou à la librairie de code jQuery avant la session, les leçons interactives suivantes sont une excellente façon de la faire :
+
+* [http://www.siteduzero.com/informatique/tutoriels/dynamisez-vos-sites-web-avec-javascript#part_309955 Dynamisez vos sites web avec Javascript !]
+* [http://www.codecademy.com/tracks/javascript Codeacademy: JavaScript] (en anglais uniquement).
+* [http://www.codecademy.com/tracks/jquery Codeacademy: jQuery] (en anglais uniquement).
+
+== Événements ==
+
+Des événements additionnels pourraient être ajouté si la demande le justifie.
+
+{|
+|-
+! Date
+! Emplacement
+|-
+| le 17 juillet<br/> 13:00 - 15:00
+| [http://goo.gl/maps/0v30v Rendez-Vous Room<br/>125 Promenade Sussex, Ottawa]
+|}
+
+== Liste d'inscription ==
+
+Si vous désirez contribuer à la BOEW ou plannifiez participer à la deuxième édition des Journées de codage et voulez vous préparer à l'avance en participant à ces sessions, veuillez ajouter vos coordonnées au tableau ci-dessous.
+
+{| 
+|-
+! 
+! Nom et adresse courriel
+! Ministère ou organisme
+! Nom d'usager sur GitHub
+! Thème d'intérêt
+|-
+| colspan="6" align="center" | Exemple
+|-
+| 10
+| <a href="mailto:patrick.heard@tpsgc-pwgsc.gc.ca">Pat Heard</a>
+| Public Works and Government Services Canada
+| | [https://github.com/patheard @patheard]
+| 
+* JavaScript
+* jQuery
+|-
+| colspan="5" align="center" | Exemple
+|-
+| 1
+|
+|
+|
+|
+|-
+| 2
+|
+|
+|
+|
+|-
+| 3
+|
+|
+|
+|
+|-
+| 4
+|
+|
+|
+|
+|-
+| 5
+|
+|
+| 
+|
+|-
+| 6
+|
+|
+| 
+|
+|-
+| 7
+|
+|
+|  
+|
+|-
+| 8
+|
+|
+| 
+|
+|-
+| 9
+|
+| 
+| 
+|
+|-
+| 10
+|
+|
+|
+|
+|-
+| 11
+|
+|
+|
+|
+|-
+| 12
+|
+|
+|
+|
+|-
+| 13
+|
+|
+|
+|
+|-
+| 14
+|
+|
+|
+|
+|-
+|colspan="5" align="center" | Il n'y a pas de limite au nombre de rangées pour ce tableau. Si toutes les rangées sont remplies, ajouter une nouvelle rangées et saisissez y vos coordonnées.
+|}
