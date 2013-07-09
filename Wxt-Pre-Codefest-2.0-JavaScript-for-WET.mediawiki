@@ -1,4 +1,4 @@
-<p align="right">''[[Pré session au sujet du JavaScript et jQuery pour la deuxième édition des journées de codage de la BOEW | français]]''</p>
+<p align="right">''[[Atelier au sujet du JavaScript pour la BOEW | français]]''</p>
 
 This session will help you get ready to code and debug JavaScript during CodeFest. It's aimed at beginner to intermediate level programmers and will cover JavaScript, jQuery and how these are used by WET.
 
