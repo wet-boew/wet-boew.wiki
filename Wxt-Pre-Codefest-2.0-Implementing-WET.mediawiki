@@ -1,9 +1,12 @@
 <p align="right">''[[ | français]]''</p>
 
-Event Description.
+This session will give you a strong understanding of WET framework focusing on how to implement WET for your website. It's aimed at beginner to intermediate level web editors and will cover JavaScript, HTML5, CSS, and how these are used by WET.
 
+We'll also get into implementing various plugins and exploring the responsive nature of WET. The goal at the end of the session is for attendees to feel more comfortable working with core WET framework.
 ==Requirements==
-* List of Requirements
+* A laptop (recommended) or tablet
+* A code editor like [http://notepad-plus-plus.org/ Notepad++]
+* A web browser ([https://www.google.com/intl/en/chrome/browser/ Chrome] or [http://www.mozilla.org/en-US/firefox/new/ Firefox] with [https://getfirebug.com/ Firebug] are recommended)
 
 ==Events==
 
@@ -38,7 +41,11 @@ If you are interested in contributing to WET, plan on attending Codefest 2.0 and
 | Transport Canada
 | | [https://github.com/masterbee @masterbee]
 | 
-* List of Topics
+* HTML5
+* ARAI-WAI
+* JQuery
+* CSS
+* WET Themes
 |-
 | colspan="5" align="center" | Example
 |-
