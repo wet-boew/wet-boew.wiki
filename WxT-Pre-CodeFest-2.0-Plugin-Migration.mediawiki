@@ -7,7 +7,7 @@ The Pre CodeFest 2.0 Plugin Migration sessions are designed to prepare participa
 
 In order to be prepared for these sessions please:
 
-* Basic Javascript knowledge
+* Javascript knowledge
 * Bring a laptop computer (recommended) or at the very least a tablet or papers to take notes
 
 ==Recommendation==
