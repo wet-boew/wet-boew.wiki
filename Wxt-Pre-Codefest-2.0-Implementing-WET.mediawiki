@@ -2,7 +2,7 @@
 
 This session will give you a strong understanding of WET framework focusing on how to implement WET for your website. It's aimed at beginner to intermediate level web editors and will cover JavaScript, HTML5, CSS, and how these are used by WET.
 
-We'll also get into implementing various plugins and exploring the responsive nature of WET. The goal at the end of the session is for attendees to feel more comfortable working with core WET framework.
+We'll also get into implementing various plugins and exploring the responsive nature of WET. The goal at the end of the session is for attendees to feel more comfortable working with the WET framework.
 ==Requirements==
 * A laptop (recommended) or tablet
 * A code editor like [http://notepad-plus-plus.org/ Notepad++]
