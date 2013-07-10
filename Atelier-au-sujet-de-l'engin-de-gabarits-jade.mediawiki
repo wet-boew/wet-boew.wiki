@@ -1,0 +1,135 @@
+<p align="right">''[[Wxt Pre Codefest 2.0 Jade | English]]''</p>
+
+Cet atelier fournira une introduction à l'utilisation de l'engin [http://jade-lang.com/ JADE]. Cet atelier s'adresse aux éditeurs Web au niveau débutant ou intermédiaire et couvrira l'engin JADE et le HTML et comment la BOEW se sert de ces derniers.
+
+Nous toucherons aussi l'implementation de l'engin JADE dans le système de compilation de la BOEW version 4.0. L'objectif de cet atelier est de familiariser les participants à l'engin JADE.
+
+== Exigences ==
+* Un ordinateur portatif (recommandé) ou une tablette.
+* Un éditeur de code, par exemple [http://notepad-plus-plus.org/ Notepad++].
+* Grunt.js sur la ligne de commande.
+* Un fureteur Web ([https://www.google.com/intl/en/chrome/browser/ Chrome] ou [http://www.mozilla.org/en-US/firefox/new/ Firefox] avec le plugiciel [https://getfirebug.com/ Firebug] de préférence).
+
+== Événements ==
+
+{|
+|-
+! Date
+! Emplacement
+|-
+| July 22nd 12pm - 4pm
+| [http://goo.gl/maps/0v30v Rendez-Vous Room<br/>125 promenade Sussex, Ottawa]
+|}
+
+
+== Liste d'inscription ==
+
+Si vous désirez contribuer à la BOEW ou plannifiez participer à la deuxième édition des Journées de codage et voulez vous préparer à l'avance en participant à ces sessions, veuillez ajouter vos coordonnées au tableau ci-dessous.
+
+{| 
+|-
+! 
+! Nom et adresse courriel
+! Ministère ou organisme
+! Nom d'usager sur GitHub
+! Thème d'intérêt
+|-
+| colspan="6" align="center" | Example
+|-
+| 10
+| <a href="mailto:mario.bonito@tc.gc.ca">Mario Bonito</a>
+| Transport Canada
+| | [https://github.com/masterbee @masterbee]
+| 
+* [http://jade-lang.com/ JADE]
+* [http://nodejs.org/ Nodejs]
+* [http://gruntjs.com/ Gruntjs] 
+|-
+| colspan="5" align="center" | Example
+|-
+| 1
+|
+|
+|
+|
+|-
+| 2
+|
+|
+|
+|
+|-
+| 3
+|
+|
+|
+|
+|-
+| 4
+|
+|
+|
+|
+|-
+| 5
+|
+|
+| 
+|
+|-
+| 6
+|
+|
+| 
+|
+|-
+| 7
+|
+|
+|  
+|
+|-
+| 8
+|
+|
+| 
+|
+|-
+| 9
+|
+| 
+| 
+|
+|-
+| 10
+|
+|
+|
+|
+|-
+| 11
+|
+|
+|
+|
+|-
+| 12
+|
+|
+|
+|
+|-
+| 13
+|
+|
+|
+|
+|-
+| 14
+|
+|
+|
+|
+|-
+|colspan="5" align="center" | Il n'y a pas de limite au nombre de rangées pour ce tableau. Si toutes les rangées sont remplies, ajouter une nouvelle rangées et saisissez y vos coordonnées.
+|}
