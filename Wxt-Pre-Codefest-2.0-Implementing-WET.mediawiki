@@ -1,4 +1,4 @@
-<p align="right">''[[ | français]]''</p>
+<p align="right">''[[Atelier sur comment mettre en œuvre la boew | français]]''</p>
 
 This session will give you a strong understanding of WET framework focusing on how to implement WET for your website. It's aimed at beginner to intermediate level web editors and will cover JavaScript, HTML5, CSS, and how these are used by WET.
 
