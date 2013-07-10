@@ -45,7 +45,7 @@ Si vous désirez contribuer à la BOEW ou plannifiez participer à la deuxième 
 * [http://nodejs.org/ Nodejs]
 * [http://gruntjs.com/ Gruntjs] 
 |-
-| colspan="5" align="center" | Example
+| colspan="5" align="center" | Exemple
 |-
 | 1
 |
