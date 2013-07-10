@@ -1,4 +1,4 @@
-<p align="right">''[[ | français]]''</p>
+<p align="right">''[[Atelier au sujet de l'engin de gabarits jade | français]]''</p>
 
 This session will give introduction to how to work with [http://jade-lang.com/ JADE]. It's aimed at beginner to intermediate level web editors and will cover JADE, and HTML and how these are used by WET.
 
