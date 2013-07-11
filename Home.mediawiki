@@ -46,8 +46,7 @@ If you wish to [[Creating Documentation | create or edit the existing documentat
 
 ==Upcoming Events==
 Upcoming events related to WET are listed here with links to more information where available.
-* [[WET codefest 2.0 Summer 2013]] will be held August 8th and 9th, 2013 stay tuned for dates, registration and volunteer call
-
+* [http://wet-boew.github.io/codefest2.0/ Register today!] 
 ===Past Events===
 Past events related to WET are listed here with links to more information where available.
 * Exploring Canada's Web Experience Toolkit - webinar with Paul Jackson, Web Standards Office: http://www.howto.gov/training/classes/canada-web-experience-toolkit/ (April 17, 2013) - FREE
