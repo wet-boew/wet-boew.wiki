@@ -48,7 +48,8 @@ If you wish to [[Creating Documentation | create or edit the existing documentat
 Upcoming events related to WET are listed here with links to more information where available.
 
 * WET Codefest 2.0
-** [http://wet-boew.github.io/codefest2.0/ Register today!] 
+** [http://wet-boew.github.io/codefest2.0/ Register today!]
+** [[https://github.com/wet-boew/wet-boew/wiki/WET-PreCodefest-2.0-Events | Pre-Codefest Events]] 
 
 ===Past Events===
 Past events related to WET are listed here with links to more information where available.
