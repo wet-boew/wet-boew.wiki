@@ -46,7 +46,10 @@ If you wish to [[Creating Documentation | create or edit the existing documentat
 
 ==Upcoming Events==
 Upcoming events related to WET are listed here with links to more information where available.
-* [http://wet-boew.github.io/codefest2.0/ Register today!] 
+
+* WET Codefest 2.0
+** [http://wet-boew.github.io/codefest2.0/ Register today!] 
+
 ===Past Events===
 Past events related to WET are listed here with links to more information where available.
 * Exploring Canada's Web Experience Toolkit - webinar with Paul Jackson, Web Standards Office: http://www.howto.gov/training/classes/canada-web-experience-toolkit/ (April 17, 2013) - FREE
