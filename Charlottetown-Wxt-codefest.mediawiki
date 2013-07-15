@@ -2,9 +2,9 @@
 
 = Location =
 Atlantic Technology Centre
-Training Area (Lower Level)
-90 University Ave
-Charlottetown, PE
+:Training Area (Lower Level)
+:90 University Ave
+:Charlottetown, PE
 
 = Planning =
 ==Intended outcomes==
