@@ -1,7 +1,10 @@
 <p align="right">''[[Journée de codage de la BOEW de Charlottetown | français]]''</p>
 
 = Location =
-Atlantic Technology Centre (needs to be confirmed)
+Atlantic Technology Centre
+Training Area (Lower Level)
+90 University Ave
+Charlottetown, PE
 
 = Planning =
 ==Intended outcomes==
@@ -46,6 +49,5 @@ Atlantic Technology Centre (needs to be confirmed)
 
 == Potential Project/ Discussion Points ==
 *Using Github for WET 
-
 
 
