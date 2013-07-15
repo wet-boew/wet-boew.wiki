@@ -1,7 +1,7 @@
 <p align="right">''[[Journée de codage de la BOEW de Charlottetown | français]]''</p>
 
 = Location =
-Atlantic Technology Centre
+:Atlantic Technology Centre
 :Training Area (Lower Level)
 :90 University Ave
 :Charlottetown, PE
