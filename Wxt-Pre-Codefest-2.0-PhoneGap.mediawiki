@@ -1,0 +1,135 @@
+<p align="right">''[[ | français]]''</p>
+
+This pre-codefest session is meant to provide interested developers a chance to get acquainted with Phonegap development using WxT as the underlying Web Framework. The Device-based mobile application WET variant will host the hub for future developments.
+
+==Requirements==
+* Laptop with Windows XP+ or Macbook with OS X 10.6+
+* JDK 6
+
+==Events==
+
+
+{|
+|-
+! Date
+! Location
+|-
+| July 18th 1:30pm - 4pm
+| [http://goo.gl/maps/0v30v Rendez-Vous Room<br/>125 Sussex Drive, Ottawa]
+|}
+
+
+==Registration List==
+
+If you are interested in contributing to WET, plan on attending Codefest 2.0 and would like to prepare by attending this session, please add your information to the table. 
+
+{| 
+|-
+! 
+! Name and Email
+! Department/Organization
+! Github Handle
+! Topics of Interest
+|-
+| colspan="6" align="center" | Example
+|-
+| 10
+| <a href="mailto:Michel.raymond@international.gc.ca">Michel Raymond</a>
+| Department of Foreign Affairs, Trade and Development Canada
+| | [https://github.com/num3thod @num3thod]
+| 
+* Installing the Android SDK / Eclipse / Phonegap
+* Cloning a project from Github
+* Adding a feature to the app
+* Testing
+* Committing changes to Github
+
+|-
+| colspan="5" align="center" | Example
+|-
+| 1
+|
+|
+|
+|
+|-
+| 2
+|
+|
+|
+|
+|-
+| 3
+|
+|
+|
+|
+|-
+| 4
+|
+|
+|
+|
+|-
+| 5
+|
+|
+| 
+|
+|-
+| 6
+|
+|
+| 
+|
+|-
+| 7
+|
+|
+|  
+|
+|-
+| 8
+|
+|
+| 
+|
+|-
+| 9
+|
+| 
+| 
+|
+|-
+| 10
+|
+|
+|
+|
+|-
+| 11
+|
+|
+|
+|
+|-
+| 12
+|
+|
+|
+|
+|-
+| 13
+|
+|
+|
+|
+|-
+| 14
+|
+|
+|
+|
+|-
+|colspan="5" align="center" | There is no maximum limit on this table, if it is full create a new row and add your information.
+|}
