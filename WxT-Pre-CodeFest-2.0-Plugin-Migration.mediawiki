@@ -24,9 +24,7 @@ More events may be added should there be demand.
 ! Location
 ! Description
 |-
-| TBD (~1-2 hours sessions)
-| TBD
-| TBD
+| 
 |}
 
 
@@ -164,6 +162,4 @@ If you are interested in contributing to WET, plan on attending Codefest 2.0 and
 |
 |
 |
-|-
-|colspan="6" align="center" | There is no maximum limit on this table, if it is full create a new row and add your information.
 |}
