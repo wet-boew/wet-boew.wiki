@@ -43,19 +43,34 @@ Examples include; a new policy that has replaced an old policy, older versions o
 
 '''English pages:'''
 
-<pre><p><img src="/dist/js/images/archived/warning.gif" alt="Warning" title="Warning" class="image-actual margin-bottom-none" />The <a href="http://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=24227">Standard on Web Usability</a> replaces this content. This content is archived because Common Look and Feel 2.0 Standards have been rescinded.</p>
-<div id="archived" class="wet-boew-archived span-8"><section>
-<h2>Archived Content</h2>
-<p>Information identified as archived is provided for reference, research or record-keeping purposes. It is not subject to the Government of Canada Web Standards and has not been altered or updated since it was archived. Please contact us to request a format other than those available.</p>
-</section></div></pre>
+```html
+<p>
+  <img src="/dist/js/images/archived/warning.gif" alt="Warning" title="Warning" class="image-actual margin-bottom-none" />The <a href="http://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=24227">Standard on Web Usability</a> replaces this content. This content is archived because Common Look and Feel 2.0 Standards have been rescinded.
+</p>
+<div id="archived" class="wet-boew-archived span-8">
+  <section>
+    <h2>Archived Content</h2>
+    <p>
+      Information identified as archived is provided for reference, research or record-keeping purposes. It is not subject to the Government of Canada Web Standards and has not been altered or updated since it was archived. Please contact us to request a format other than those available.
+    </p>
+  </section>
+</div>
+```
 
 '''French pages:'''
 
-<pre><p><img src="/dist/js/images/archived/warning.gif" alt="Avertissement" title="Avertissement" class="image-actual margin-bottom-none" />La <a href="http://www.tbs-sct.gc.ca/pol/doc-fra.aspx?id=24227">Norme sur la facilité d'emploi des sites Web</a> remplace ce contenu. Cette page Web a été archivée parce que les Normes sur la normalisation des sites Internet 2.0 ont étés annulées.</p>
-<div id="archived" class="wet-boew-archived span-8"><section>
-<h2>Contenu archivé</h2>
-<p>L’information dont il est indiqué qu’elle est archivée est fournie à des fins de référence, de recherche ou de tenue de documents. Elle n’est pas assujettie aux normes Web du gouvernement du Canada et elle n’a pas été modifiée ou mise à jour depuis son archivage. Pour obtenir cette information dans un autre format, veuillez communiquer avec nous.</p>
-</section></div></pre>
+```html
+<p>
+  <img src="/dist/js/images/archived/warning.gif" alt="Avertissement" title="Avertissement" class="image-actual margin-bottom-none" />La <a href="http://www.tbs-sct.gc.ca/pol/doc-fra.aspx?id=24227">Norme sur la facilité d'emploi des sites Web</a> remplace ce contenu. Cette page Web a été archivée parce que les Normes sur la normalisation des sites Internet 2.0 ont étés annulées.
+</p>
+<div id="archived" class="wet-boew-archived span-8">
+  <section>
+    <h2>Contenu archivé</h2>
+    <p>L’information dont il est indiqué qu’elle est archivée est fournie à des fins de référence, de recherche ou de tenue de documents. Elle n’est pas assujettie aux normes Web du gouvernement du Canada et elle n’a pas été modifiée ou mise à jour depuis son archivage. Pour obtenir cette information dans un autre format, veuillez communiquer avec nous.
+    </p>
+  </section>
+</div>
+```
 
 ===Non-HTML pages===
 For archived non-HTML pages, (e.g. PDFs), include the following:
@@ -70,7 +85,7 @@ For archived non-HTML pages, (e.g. PDFs), include the following:
 ==Development==
 The code for archiving content is located in several places within the '''source''' folder of WET:
 * [[js/workers/archived.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/workers/archived.js]] - contains the JavaScript code for archiving content
-* [[js/sass/archived.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/archived.scss]] - contains the css for archiving content
+* [[js/sass/archived.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/includes/_archived.scss]] - contains the css for archiving content
 * [[js/images/archived/ | https://github.com/wet-boew/wet-boew/blob/master/src/js/images/archived/]] - contains the images for archiving content
 
 ==Known Issues==
@@ -79,7 +94,7 @@ The code for archiving content is located in several places within the '''source
 
 ==Version History==
 * [https://github.com/wet-boew/wet-boew/commits/master/src/js/workers/archived.js Archived.js] 
-* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/archived.scss Archived.scss] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/includes/_archived.scss Archived.scss] 
 
 ==Related documentation==
 * [[GC Web Usability theme]]
