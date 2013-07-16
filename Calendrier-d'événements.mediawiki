@@ -20,7 +20,7 @@ Cette fonctionnalité peut être utilisée pour afficher une liste d'événement
 # Ajouter un deuxième élément div à la page Web avec une valeur d’attribut à identification contenant votre classe unique ci-haut (e.g.: <code><div id="unique-class"></div></code>). Cela permettra de maintenir en place l’interface de calendrier.
 
 Exemple code:
-<pre>
+```html
 <div id="calendar1"></div>
 <div class="wet-boew-eventscalendar calendar1">
     <ol>
@@ -40,14 +40,14 @@ Exemple code:
         </li>
     </ol>
 </div>
-</pre>
+```
 
 * [[Exemple | http://wet-boew.github.io/wet-boew/demos/eventscalendar/eventscalendar-fra.html]]
 
 ===Liaison aux détails===
 Dans cette méthode, le calendrier lien avec les détails de l'événement. Ceci est utilisé quand un événement a des liens multiples.
 
-<pre>
+```html
 <div id="calendar2"></div>
 <div class="wet-boew-eventscalendar event-anchoring calendar2">
     <ol>
@@ -77,14 +77,14 @@ Dans cette méthode, le calendrier lien avec les détails de l'événement. Ceci
         </li>
     </ol>
 </div>
-</pre>
+```
 
 ===Filtrage de liste===
 Cette option filtre des événements de la liste qui ne sont pas pour le mois actuel. Activez cette option en ajoutant la classe <code>calender-display-onshow</code> à chaque événement qui devrait être filtré par le mois.
 
 Les événements qui n'ont pas la classe <code>calendar-display-onshow</code> seront visible toujours.
 
-<pre>
+```html
 <div id="calendar3"></div>
 <div class="wet-boew-eventscalendar event-anchoring calendar3">
     <section>
@@ -137,7 +137,7 @@ Les événements qui n'ont pas la classe <code>calendar-display-onshow</code> se
         </ol>
     </section>
 </div>
-</pre>
+```
 
 ==Exemples==
 * [http://wet-boew.github.io/wet-boew/demos/eventscalendar/eventscalendar-eng.html Exemples en anglais]
@@ -148,8 +148,8 @@ Le code pour le calendrier d'événements se trouve à plusieurs endroits dans l
 * [[eventscalendar.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/workers/eventscalendar.js]] - code JavaScript pour le calendrier d'événements
 * [[events-calendar.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/events-calendar.scss]] - CSS pour le calendrier d'événements
 * [[calendar.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/calendar.js]] - Code JavaScript pour la bibiliothèque de calendrier
-* [[calendar-base.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/calendar-base.scss]] - CSS de base pour la bibiliothèque de calendrier
-* [[calendar-theme.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/calendar-theme.scss]] - CSS de thème pour la bibiliothèque de calendrier
+* [[calendar-base.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/includes/_calendar-base.scss]] - CSS de base pour la bibiliothèque de calendrier
+* [[calendar-theme.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/includes/_calendar-theme.scss]] - CSS de thème pour la bibiliothèque de calendrier
 
 ==Problèmes connus==
 Il n’existe actuellement aucun problème connu.
@@ -159,10 +159,10 @@ N'hésitez pas à [[suggérer des améliorations | https://github.com/wet-boew/w
 
 ==Historique des versions==
 * [https://github.com/wet-boew/wet-boew/commits/master/src/js/workers/eventscalendar.js Eventscalendar.js]
-* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/events-calendar.scss Events-calendar.scss] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/includes/_events-calendar.scss Events-calendar.scss] 
 * [https://github.com/wet-boew/wet-boew/commits/master/src/js/dependencies/calendar.js Calendar.js]
 * [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/calendar-base.scss Calendar-base.scss] 
-* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/calendar-theme-ie7.scss Calendar-theme.scss] 
+* [https://github.com/wet-boew/wet-boew/commits/master/src/js/sass/calendar-theme.scss Calendar-theme.scss] 
 
 ==Pages connexes==
 [[Sélecteur de date (correctif pour input type='date', interface du calendrier)]]
