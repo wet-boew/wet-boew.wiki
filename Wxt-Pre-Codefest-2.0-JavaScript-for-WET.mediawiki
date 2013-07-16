@@ -62,7 +62,7 @@ If you are interested in contributing to WET, plan on attending Codefest 2.0 and
 |
 |-
 | 2
-|Dimitrios Samis
+|<a href="mailto:dimitrios.samis@international.gc.ca">Dimitrios Samis</a>
 |DFATD
 |@samisd
 |
