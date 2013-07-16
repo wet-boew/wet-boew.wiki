@@ -23,17 +23,18 @@ Displays a dynamic map over which information from additinal sources can be over
 '''NOTE:''' If you are implementing the working example on your development environment you may need to add the necessary support for the mime-types required by the various formats demonstrated (e.g. ".kml" " application/vnd.google-earth.kml+xml") to your web server.
 ----
 
-# Add '''&lt;div id="mygeomap" class="wet-boew-geomap"&gt;&lt;/div&gt;''' to the Web page. Note that since version 3.1.1 each instance of Geomap requires an id that is unique to the page.
-# Specify a width for the widget (e.g., '''class="span-5 margin-bottom-none"''')
-#Add '''&lt;div class="wet-boew-geomap-map"&gt;&lt;/div&gt;''' to the div created in step 1 where you want the map to be rendered.
-# Add '''&lt;div class="wet-boew-geomap-layers"&gt;&lt;/div&gt;''' to the div created in step 1 where you want the layer(s) listing to be rendered.
-# If a legend is required add '''&lt;div class="wet-boew-geomap-legend"&gt;&lt;/div&gt;''' to the div created in step 1 where you want it to be rendered.
-# Configure the options either globally or on a page-by-page basis. Options are configured globally by adding '''var wet_boew_geomap = { ... options ...};''' to '''settings.js'''. On a page-by-page approach a combination of applying configuration classes and/or using '''data_wet_boew_geomap='{"option1": value1, "option2": "value2", ...}' ''' of the widget element can be used. 
-# Overlays containing features to be added to the map can be configured by adding an array of overlay configurations '''(i.e. overlays: [...])''' to '''var wet_boew_geomap = { ... options ...};''' in '''settings.js''' or a layers file referenced in the '''data_wet_boew_geomap='{"layersFile": "data/config-en.js", ...}' ''' widget element.
+# Add <code><div id="mygeomap" class="wet-boew-geomap"></div></code> to the Web page. Note that since version 3.1.1 each instance of Geomap requires an id that is unique to the page.
+# Specify a width for the widget (e.g., <code>class="span-5 margin-bottom-none"</code>)
+#Add <code><div class="wet-boew-geomap-map"></div></code> to the div created in step 1 where you want the map to be rendered.
+# Add <code><div class="wet-boew-geomap-layers"></div></code> to the div created in step 1 where you want the layer(s) listing to be rendered.
+# If a legend is required add <code><div class="wet-boew-geomap-legend"></div></code> to the div created in step 1 where you want it to be rendered.
+# Configure the options either globally or on a page-by-page basis. Options are configured globally by adding <code>var wet_boew_geomap = { ... options ...};</code> to '''settings.js'''. On a page-by-page approach a combination of applying configuration classes and/or using <code>data_wet_boew_geomap='{"option1": value1, "option2": "value2", ...}'</code> of the widget element can be used. 
+# Overlays containing features to be added to the map can be configured by adding an array of overlay configurations (i.e. <code>overlays: [...]</code>) to <code>var wet_boew_geomap = { ... options ...};</code> in '''settings.js''' or a layers file referenced in the <code>data_wet_boew_geomap='{"layersFile": "data/config-en.js", ...}'</code> widget element.
 
-'''Global (settings.js) or file based (e.g. config-en.js) configuration example:'''
+=== Global (settings.js) or file based (e.g. config-en.js) configuration example: ===
 
-<pre>var wet_boew_geomap = {
+```js
+var wet_boew_geomap = {
     basemap : {
         title: 'CBMT',
         type: 'wms',
@@ -54,30 +55,31 @@ Displays a dynamic map over which information from additinal sources can be over
             ... 
         }
     ]
-};</pre>
+};
+```
 
-'''Page configuration example:'''
+=== Page configuration example: ===
 
 ''Adding features from an inline HTML table''
 
-Note that specific element attributes must be present the row (i.e. &lt;tr&gt;) for Geomap to render the features. See below for configuration.
+Note that specific element attributes must be present the row (i.e. <code><tr></code>) for Geomap to render the features. See below for configuration.
 
-<pre>
+```html
 <div id="mygeomap" class="wet-boew-geomap" data-wet-boew='{ "tables": [ { "id": "myTable", "style": { ... } } ] }'> 
     <div class="wet-boew-geomap-map"></div>    
     <div class="wet-boew-geomap-legend"></div>       
     <div class="wet-boew-geomap-layers"></div>       
 </div>
-</pre>
+```
 
 ''Adding features from local and remote data sources via a configuration file''
-<pre>
+```html
 <div id="mygeomap" class="wet-boew-geomap" data-wet-boew='{ "layersFile": "data/config-en.js" }'> 
     <div class="wet-boew-geomap-map"></div>    
     <div class="wet-boew-geomap-legend"></div>       
     <div class="wet-boew-geomap-layers"></div>       
 </div>
-</pre>
+```
 
 === Plugin configuration options===
 
@@ -129,7 +131,9 @@ Note: all plugin configuration parameters are optional.
 |}
 
 '''Configuration class example'''
-<pre><div id="mygeomap" class="wet-boew-geomap position scaleline"> ... </div> </pre>
+```html
+<div id="mygeomap" class="wet-boew-geomap position scaleline"> ... </div>
+```
 
 ===Basemap configuration options===
 
@@ -193,7 +197,7 @@ Note: Geomap does not require a base map configuration. A default base map will 
 
 ====Basemap configuration example====
 
-<pre>
+```js
 basemap : {
     title: 'CBMT',
     type: 'wms',
@@ -212,7 +216,7 @@ basemap : {
         numZoomLevels: 12
     }
 }
-</pre>
+```
 
 ===Overlay configuration options===
 
@@ -310,7 +314,7 @@ basemap : {
 
 ====Overylay configuration example====
 
-<pre>
+```js
 {
     title: 'Traffic Cameras',
     caption: 'Traffic cameras in the city of Ottawa.',
@@ -332,7 +336,7 @@ basemap : {
     tab: true,
     style: { ... }		
 }
-</pre>
+```
 
 ====Inline HTML table configuration====
 
@@ -340,20 +344,26 @@ Geomap can create features from HTML markup in the page. Geomap requires a '''da
 
 '''WKT examples'''
 
-<pre><tr data-geometry="POINT (-114.05879, 51.04668)" data-type="wkt"> ... </tr></pre>
-
-<pre><tr data-geometry="LINESTRING (30 10, 10 30, 40 40)" data-type="wkt"> ... </tr></pre>
-
-<pre><tr data-geometry="POLYGON ((30 10, 10 20, 20 40, 40 40, 30 10))" data-type="wkt"> ... </tr></pre>
+```html
+<tr data-geometry="POINT (-114.05879, 51.04668)" data-type="wkt"> ... </tr>
+```
+```html
+<tr data-geometry="LINESTRING (30 10, 10 30, 40 40)" data-type="wkt"> ... </tr>
+```
+```html
+<tr data-geometry="POLYGON ((30 10, 10 20, 20 40, 40 40, 30 10))" data-type="wkt"> ... </tr>
+```
 
 Other geometry types are supported. See [http://en.wikipedia.org/wiki/Well-known_text Well-Known-Text] for more examples.
 
 '''Bbox example'''
 
-<pre><tr data-geometry="-136, 61, -118, 70" data-type="bbox"> ... </tr></pre>
+```html
+<tr data-geometry="-136, 61, -118, 70" data-type="bbox"> ... </tr>
+```
 
 '''Inline HTML table configuration example'''
-<pre>
+```html
 <table id="cities" class="table-simplify width-100" aria-label="Cities">
     <caption>Major cities in Canada.</caption>
     <thead>
@@ -384,7 +394,7 @@ Other geometry types are supported. See [http://en.wikipedia.org/wiki/Well-known
         ...
     </tfoot>
 </table>
-</pre>
+```
 
 Note that attribute names for features rendered from an inline HTML table are taken from the table header. In the preceding example the table header would result in attributes named "Rank", "Census subdivision", and "Population 2011".
 
@@ -392,31 +402,27 @@ Note that attribute names for features rendered from an inline HTML table are ta
 
 '''Basic style example - all features using the same style.'''
 
-<pre>
-
+```js
 style: { 
     'strokeColor': '#ff0000',
     'fillColor': '#ff0000',
     'fillOpacity': '0.4' 
 }
-                 
-</pre>
+```
 
 '''Style example with override for selected feature.'''
 
-<pre>
-
+```js
 style: {
     type: 'symbol',
     init: { 'pointRadius': '15', 'externalGraphic': '../icon.png' },
     select: { 'pointRadius': '15', 'externalGraphic': '../icon_selected.png' }
 }
-                 
-</pre>
+```
 
 '''Rule based example - features are styled according to specified rules.'''
 
-<pre> 
+```js
 style: {
     type: 'rule',
     rule: [
@@ -440,11 +446,11 @@ style: {
          }
     ]
 }
-</pre>
+```
 
 '''Unique style example - features have unique style based on an attribute'''
 
-<pre>
+```js
 style: {
     type: 'unique',
     field: 'Location',
@@ -457,7 +463,7 @@ style: {
     // a feature is selected.
     select: {'fillColor': '#990000', 'label': '${Location}' }
 }
-</pre>
+```
 
 ====Popup Configuration Options====
 To add popup with no customization simply add "popups": true. By default popups contain the same information as that is displayed in the corresponding table row for the feature.
@@ -466,7 +472,7 @@ If you need more control over your popups, you can customize them by passing a c
 
 The following example shows all available configuration options:
 
-<pre> 
+```js 
 ...
 "popups": true,
 "popupsInfo": {
@@ -477,28 +483,28 @@ The following example shows all available configuration options:
     "content": "<h4>_Census subdivision</h4><p>_Population 2011</p>"
 },
 ...
-</pre>
+```
 
 === Advanced Configuration ===
 Geomap provides developers with a hook to access the OpenLayers Map object. This can be useful if you have specific functionality that Geomap does not support out of the box. Geomap fires an event when it has loaded called 'geomap-ready' that you can attach a listener to as follows:
 
-<pre>
+```js
 pe.document.on('geomap-ready', function() {
     // do something
 });
-</pre>
+```
 
 Once Geomap has loaded, the OpenLayers Map object can be requested using the getMap function as follows:
 
-<pre>
+```js
 var myMap = pe.fn.geomap.getMap('mygeomap');
-</pre>
+```
 
 Note that the id of the div that contains the instance of Geomap you are accessing must be passed into the getMap function.
 
 For example if you want Geomap to zoom to the extent of a specified layer once the document is loaded simply add the following to your markup:
 
-<pre>
+```html
 <script>
     pe.document.on('geomap-ready', function() {
         var myMap = pe.fn.geomap.getMap('mygeomap');
@@ -506,7 +512,7 @@ For example if you want Geomap to zoom to the extent of a specified layer once t
         myMap.zoomToExtent(myExtent, true);    
     });
 </script>
-</pre>
+```
 
 == Working examples ==
 
@@ -518,21 +524,21 @@ For example if you want Geomap to zoom to the extent of a specified layer once t
 Starting with version 3.1.1 multiple Geomap instances are supported in a page. As a result a minor markup update is required:
 
 In 3.1.0 (DEPRECATED):
-<pre>
+```html
 <div class="wet-boew-geomap" data-wet-boew='{ ... }'></div>
-</pre>
+```
 
 Starting with version 3.1.2:
 
 All Geomap components are nested in a div with the '''wet-boew-geomap''' class which '''must''' include an '''id'''.
 
-<pre>
+```html
 <div id="mygeomap" class="wet-boew-geomap" data-wet-boew='{ ... }'> 
     <div class="wet-boew-geomap-map"></div>    
     <div class="wet-boew-geomap-legend"></div>       
     <div class="wet-boew-geomap-layers"></div>       
 </div>
-</pre>
+```
 
 ==Development==
 The geomap widget is dependent on [http://openlayers.org/ OpenLayers] - [http://svn.openlayers.org/trunk/openlayers/license.txt Clear BSD License] and [http://trac.osgeo.org/proj4js/ Proj4js - LGPL license LGPL license].
