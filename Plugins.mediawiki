@@ -9,7 +9,7 @@ All plugins related to WET are available below.
 * [[Archiving Content]] - Helps users identify Web pages that have been archived online.
 * [[Charts and Graphs | Charts and Graphs]] - Dynamically generates charts from table data.
 * [[Events calendar]] - Dynamically generates a calendar interface for navigating a list of events.
-* [[Expand Collapse All Content | Expand/Collapse All Content]] - (v3.1 Beta) Creates buttons that expand and collapse all details elements on a page.
+* [[Expand Collapse All Content | Expand/Collapse All Content]] - (v3.1) Creates buttons that expand and collapse all details elements on a page.
 * [[Feedback Form | Feedback Form]] - Allows users to submit feedback for a specific Web page or the Web site in general.
 * [[Footnotes | Footnotes]] - Provides a consistent, accessible way of handling footnotes across websites.
 * [[Form Validation | Form Validation]] - Provides generic validation and error message handling for Web forms.
