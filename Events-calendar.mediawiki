@@ -19,7 +19,7 @@ This feature can be used on any page where displaying a list of events in a cale
 # Add a second div element to the Web page with an id attribute containing your unique class name from above (e.g.: <code><div id="unique-class"></div></code>). This will hold the calendar interface.
 
 Code example:
-<pre>
+```html
 <div id="calendar1"></div>
 <div class="wet-boew-eventscalendar calendar1">
     <ol>
@@ -39,14 +39,14 @@ Code example:
         </li>
     </ol>
 </div>
-</pre>
+```
 
 * [[Working example | http://wet-boew.github.io/wet-boew/demos/eventscalendar/eventscalendar-eng.html]]
 
 ===Details Linking===
 In this method, the calendar links to the details of the event. This is used when an event has multiple links.
 
-<pre>
+```html
 <div id="calendar2"></div>
 <div class="wet-boew-eventscalendar event-anchoring calendar2">
     <ol>
@@ -76,14 +76,14 @@ In this method, the calendar links to the details of the event. This is used whe
         </li>
     </ol>
 </div>
-</pre>
+```
 
 ===List Filtering===
 This option filters out events from the list that are not for the current month. Enable this option by adding the <code>calendar-display-onshow</code> class to each event that should be filtered by month.
 
 Events that do not have the <code>calendar-display-onshow</code> class will always be visible.
 
-<pre>
+```html
 <div id="calendar3"></div>
 <div class="wet-boew-eventscalendar event-anchoring calendar3">
     <section>
@@ -136,7 +136,7 @@ Events that do not have the <code>calendar-display-onshow</code> class will alwa
         </ol>
     </section>
 </div>
-</pre>
+```
 
 ==Examples==
 * [http://wet-boew.github.io/wet-boew/demos/eventscalendar/eventscalendar-eng.html English examples]
