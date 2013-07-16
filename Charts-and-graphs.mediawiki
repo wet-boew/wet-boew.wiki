@@ -89,7 +89,7 @@ The options in the Charts and graphs component need to be prefixed with a namesp
 * '''hide''': Boolean. This was replaced by a build in mechanism that use a details/summary element under the chart to provide an access to the tabular data.
 
 '''Technical Cheat'''
-* ''execdelay''': ''(new)'' Number. This set the amount of time (in milisecond) to wait before to create the second and subsequent charts. By default the value is set to 200 milisecond.
+* '''execdelay''': ''(new)'' Number. This set the amount of time (in milisecond) to wait before to create the second and subsequent charts. By default the value is set to 200 milisecond.
 
 ===="tbody" element====
 
@@ -178,7 +178,6 @@ It possible to overwrite all the default setting above by using the WET setting 
 * [http://wet-boew.github.io/wet-boew/demos/tableparser/layoutcell-techniques.html Defining a Layout Cell]
 
 ===Zebra striping===
-* [http://wet-boew.github.io/wet-boew/demos/zebra/columnhightlight.html Column Highlight Table]
 * [http://wet-boew.github.io/wet-boew/demos/zebra/simple.html Simple Table]
 * [http://wet-boew.github.io/wet-boew/demos/zebra/simplegrouping.html Simple Grouping Table]
 * [http://wet-boew.github.io/wet-boew/demos/zebra/invoice.html Invoice Table]
