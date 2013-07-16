@@ -85,7 +85,7 @@ For archived non-HTML pages, (e.g. PDFs), include the following:
 ==Development==
 The code for archiving content is located in several places within the '''source''' folder of WET:
 * [[js/workers/archived.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/workers/archived.js]] - contains the JavaScript code for archiving content
-* [[js/sass/archived.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/includes/_archived.scss]] - contains the css for archiving content
+* [[js/sass/includes/_archived.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/includes/_archived.scss]] - contains the css for archiving content
 * [[js/images/archived/ | https://github.com/wet-boew/wet-boew/blob/master/src/js/images/archived/]] - contains the images for archiving content
 
 ==Known Issues==
