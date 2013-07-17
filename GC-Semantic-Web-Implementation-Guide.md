@@ -12,7 +12,7 @@ The interoperability and resiliancy of exposed data relies on a consistent imple
 
 ### Explicit type definitions
 
-Data types can be defined implicitly or explicitly.  Implicit definitions do not specify type but instead rely on the parser to infer intent.  Without an in-depth understanding of what parsers will assume across all platforms unexpected consequences are inevitable.
+Data types can be defined implicitly or explicitly.  Implicit definitions do not specify type but instead rely on the Interpreter to infer intent.  Without an in-depth understanding of what Interpreters will assume across all platforms unexpected consequences are inevitable.
 
 To simplify the implementation and to encourage consistent results schema.org types are to be defined, as recommended, explicitly using the "typeof" attribute and proper nesting.
 
