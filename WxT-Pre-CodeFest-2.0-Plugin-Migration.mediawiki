@@ -73,10 +73,17 @@ If you are interested in contributing to WET, plan on attending Codefest 2.0 and
 * SASS
 |-
 | 2
+| <a href="mailto:brad.souster@cic.gc.ca">Brad Souster</a>
+| Citizenship and Immigration Canada
 |
 |
-|
-|
+* Specific plugin name 
+* Listen on Events
+* HTML/DOM/Mobile Events
+* Custom Events
+* JSON
+* SASS
+|-
 |-
 | 3
 |
