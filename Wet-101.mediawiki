@@ -215,7 +215,7 @@ Session 2 - July 9th
 * WET, jQuery, GitHub, repositories, editing and contributing code
 |-
 | 15
-|Brad Souster
+|<a href="mailto:brad.souster@cic.gc.ca">Brad Souster</a>
 |CIC E-Communications Branch
 |
 | Session 3 - July 23rd 
