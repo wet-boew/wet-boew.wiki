@@ -77,7 +77,6 @@ If you are interested in contributing to WET, plan on attending Codefest 2.0 and
 | Citizenship and Immigration Canada
 |
 |
-* Specific plugin name 
 * Listen on Events
 * HTML/DOM/Mobile Events
 * Custom Events
