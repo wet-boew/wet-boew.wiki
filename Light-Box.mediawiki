@@ -116,7 +116,11 @@ Example:
   </a>
 </div>
 ```
-
+=== Applying Additional Settings ===
+There are many behaviours for the Light Box plugin (based on the ColorBox project) which are documented [[ here|http://www.jacklmoore.com/colorbox/ ]]. To apply these additional settings, add a ''data-wet-boew'' attribute containing your additional settings like so:
+```html
+<div class="wet-boew-lightbox" data-wet-boew="speed:5000,opacity:0.1">
+```
 ==Examples==
 * [http://wet-boew.github.io/wet-boew/demos/lightbox/lightbox-eng.html English examples]
 * [http://wet-boew.github.io/wet-boew/demos/lightbox/lightbox-fra.html French examples]
