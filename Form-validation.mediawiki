@@ -74,7 +74,7 @@ __TOC__
 |type="email"
 |-
 |Range length x to y
-|data-rule-rangelenght="[x,y]"
+|data-rule-rangelength="[x,y]"
 |class="{validate:{rangelength:[x,y]}}"
 |-
 |Telephone number (US)
