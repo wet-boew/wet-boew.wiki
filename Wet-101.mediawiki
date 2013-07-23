@@ -33,6 +33,21 @@ More events may be added should there be demand.
 | [http://goo.gl/maps/3Pueu City of Ottawa <br /> City Hall <br /> Honeywell Room]
 |}
 
+=== Remote Attendance ===
+Here is the information for the WebEx connection: 
+
+==== To join the online meeting ====
+1. Go to https://gts-ee.webex.com/gts-ee/j.php?ED=221588392&UID=1640029522&PW=NZmRiZDQ5MjFm&RT=NCMxMQ%3D%3D 
+2. If requested, enter your name and email address. 
+3. If a password is required, enter the meeting password: wet101 
+4. Click "Join". 
+
+==== To join the teleconference only ====
+Call-in toll-free number: 1-877-413-4788  (Canada) 
+Call-in number: 1-613-960-7513  (Canada) 
+Attendee access code: 576 504 4 
+
+
 == Registration List ==
 If you are interested in contributing to WET, plan on attending Codefest 2.0 and would like to prepare by attending these sessions, please add your information to the table.
 
