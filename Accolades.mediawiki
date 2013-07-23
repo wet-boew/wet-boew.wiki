@@ -9,6 +9,11 @@ The goal of this page is to compile a list of accolades and positive mentions fo
 ! Author
 ! Publication
 |-
+| [http://myeinsteinjob.blogspot.ca/2013/07/the-non-stereoptypical-public-servant.html How the Web Experience Toolkit is changing how we view Public Servants]
+| 2013-07-23
+| Richard Pietro
+| My Einstein Job (Personal Blog)
+|-
 | [http://www.fiercegovernmentit.com/story/open-source-solutions-offered-through-canadas-web-experience-toolkit/2013-05-06 Open source solutions offered through Canada's web Experience Toolkit]
 | 2013-05-06
 | Molly Bernhart Walker
