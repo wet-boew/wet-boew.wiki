@@ -217,11 +217,14 @@ Session 2 - July 9th
 | 15
 |<a href="mailto:brad.souster@cic.gc.ca">Brad Souster</a>
 |CIC E-Communications Branch
-|
+|[https://github.com/bsouster @bsouster]
 | Session 3 - July 23rd 
 | *Github 101
 *adding a plugin
 *adding documentation
+*GitHub
+*repositories
+*editing and contributing code
 |-
 |colspan="6" align="center" | There is no maximum limit on this table, if it is full create a new row and add your information.
 |}
