@@ -37,14 +37,14 @@ More events may be added should there be demand.
 Here is the information for the WebEx connection: 
 
 ==== To join the online meeting ====
-1. Go to https://gts-ee.webex.com/gts-ee/j.php?ED=221588392&UID=1640029522&PW=NZmRiZDQ5MjFm&RT=NCMxMQ%3D%3D 
-2. If requested, enter your name and email address. 
-3. If a password is required, enter the meeting password: wet101 
-4. Click "Join". 
+# Go to https://gts-ee.webex.com/gts-ee/j.php?ED=221588392&UID=1640029522&PW=NZmRiZDQ5MjFm&RT=NCMxMQ%3D%3D 
+# If requested, enter your name and email address. 
+# If a password is required, enter the meeting password: wet101 
+# Click "Join". 
 
 ==== To join the teleconference only ====
-Call-in toll-free number: 1-877-413-4788  (Canada) 
-Call-in number: 1-613-960-7513  (Canada) 
+Call-in toll-free number: 1-877-413-4788  (Canada) <br />
+Call-in number: 1-613-960-7513  (Canada) <br />
 Attendee access code: 576 504 4 
 
 
