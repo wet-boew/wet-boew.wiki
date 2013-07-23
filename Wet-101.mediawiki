@@ -9,8 +9,9 @@ In order to be prepared for these sessions please:
 ** Install [http://git-scm.com/ Git]
 
 ==Materials==
-* [https://github.com/thomasgohard/git-cheat-sheet Github Cheat Sheet] created by [[@thomasgohard Thomas Gohard]]
-* 
+These are some materials that cover the topics handled in this session.
+* [https://github.com/thomasgohard/git-cheat-sheet Github Cheat Sheet] created by [https://github.com/thomasgohard Thomas Gohard]
+* [[Getting Started with WET]] - getting started documentation
 
 ==Events==
 More events may be added should there be demand.
