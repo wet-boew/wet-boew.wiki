@@ -11,7 +11,7 @@ In order to be prepared for these sessions please:
 ==Materials==
 These are some materials that cover the topics handled in this session.
 * [https://github.com/thomasgohard/git-cheat-sheet Github Cheat Sheet] created by [https://github.com/thomasgohard Thomas Gohard]
-* [[Getting Started with WET]] - getting started documentation
+* [[Getting Started with WET]]
 
 ==Events==
 More events may be added should there be demand.
