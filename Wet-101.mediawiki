@@ -8,6 +8,10 @@ In order to be prepared for these sessions please:
 ** If you are bringing a laptop install an IDE (i.e. [https://netbeans.org/ Netbeans], [http://www.eclipse.org/ Eclipse] ... etc.) or code editor (i.e. [http://notepad-plus-plus.org/ Notepad++])
 ** Install [http://git-scm.com/ Git]
 
+==Materials==
+* [https://github.com/thomasgohard/git-cheat-sheet Github Cheat Sheet] created by [[@thomasgohard Thomas Gohard]]
+* 
+
 ==Events==
 More events may be added should there be demand.
 {|
