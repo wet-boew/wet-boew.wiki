@@ -219,10 +219,9 @@ Session 2 - July 9th
 |CIC E-Communications Branch
 |[https://github.com/bsouster @bsouster]
 | Session 3 - July 23rd 
-| *Github 101
+| *GitHub
 *adding a plugin
 *adding documentation
-*GitHub
 *repositories
 *editing and contributing code
 |-
