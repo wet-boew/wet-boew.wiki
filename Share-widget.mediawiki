@@ -53,11 +53,23 @@ data_wet_boew='{"addSites": {"pinterest": {"display": "Pinterest", "icon": "/img
 | email (same as addEmail:true)
 | Controls the display of the email link. Related to the '''emailSubject''' and '''emailBody''' parameters.
 |-
+| addAnalytics
+| Boolean
+| False
+| analytics (same as addAnalytics:true)
+| Controls the enabling of Google Analytics for links. Related to the '''analyticsName''' parameter.
+|-
 | addFavorite
 | Boolean
 | False
 | favourite (same as addFavorite:true)
 | Controls the display of the favourite link.
+|-
+| analyticsName
+| String
+| '/share/{r}/{s}' where '{s'} is the site code, '{n}' is the site name, '{u}' is the full URL, '{r}' is the relative URL, and '{t}' is the title
+| n/a
+| The 'URL' that is passed to Google Analytics.
 |-
 | description
 | String
