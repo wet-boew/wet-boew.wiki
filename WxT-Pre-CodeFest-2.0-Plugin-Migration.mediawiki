@@ -89,10 +89,16 @@ If you are interested in contributing to WET, plan on attending Codefest 2.0 and
 |-
 |-
 | 3
+|<a href="mailto:webadmin@infc.gc.ca">Francois Dupras</a>
+|Infrastructure Canada
 |
 |
-|
-|
+* PHP
+* Listen on Events
+* HTML/DOM/Mobile Events
+* JSON
+* CSS3
+* SASS
 |-
 | 4
 |
