@@ -82,10 +82,12 @@ If you are interested in contributing to WET, plan on attending Codefest 2.0 and
 |
 |-
 | 6
-|
-|
+| Josh Scharf
+| Shared Services Canada
+| [https://github.com/jscharf @jscharf]
 | 
-|
+* HTML5
+* Implementing WET
 |-
 | 7
 |
