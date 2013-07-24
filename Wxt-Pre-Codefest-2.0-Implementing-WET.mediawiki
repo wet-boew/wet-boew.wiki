@@ -68,8 +68,8 @@ If you are interested in contributing to WET, plan on attending Codefest 2.0 and
 |Plugins and Accessibility
 |-
 | 4
-|
-|
+|Jim Gallagher
+|Shared Services Canada
 |
 |
 |-
