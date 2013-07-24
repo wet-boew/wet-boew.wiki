@@ -67,7 +67,7 @@ data_wet_boew='{"addSites": {"pinterest": {"display": "Pinterest", "icon": "/img
 |-
 | analyticsName
 | String
-| '/share/{r}/{s}' where '{s'} is the site code, '{n}' is the site name, '{u}' is the full URL, '{r}' is the relative URL, and '{t}' is the title
+| '/share/{r}/{s}' where '{s}' is the site code, '{n}' is the site name, '{u}' is the full URL, '{r}' is the relative URL, and '{t}' is the title
 | n/a
 | The 'URL' that is passed to Google Analytics.
 |-
