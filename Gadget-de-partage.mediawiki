@@ -67,11 +67,23 @@ data_wet_boew='{"addSites": {"pinterest": {"display": "Pinterest", "icon": "/img
 | email (même que addEmail:true)
 | Contr&ocirc;ole l'affichage du lien de courriel. C'est relié aux paramètres '''emailSubject''' et '''emailBody'''.
 |-
+| addAnalytics
+| Boolean
+| False
+| analytics (même que addAnalytics:true)
+| Contr&ocirc;le l'activation de Google Analytics pour les liens. C'est relié au paramètre '''analyticsName'''.
+|-
 | addFavorite
 | Booléen
 | False
 | favourite (même que addFavorite:true)
 | Contr&ocirc;le l'affichage du lien préféré.
+|-
+| analyticsName
+| String
+| '/share/{r}/{s}' où '{s}' est le code du site, '{n}' est le nom du site, '{u}' est l'URL complet, '{r}' est l'URL relatif et '{t}' est le titre
+| s/o
+| L'URL qui est renvoyé à Google Analytics.
 |-
 | description
 | Cha&icirc;ne
