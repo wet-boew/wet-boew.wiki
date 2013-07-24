@@ -65,7 +65,7 @@ If you are interested in contributing to WET, plan on attending Codefest 2.0 and
 |Stephane Moreau
 |Shared Services Canada
 |
-|
+|Plugins and Accessibility
 |-
 | 4
 |
