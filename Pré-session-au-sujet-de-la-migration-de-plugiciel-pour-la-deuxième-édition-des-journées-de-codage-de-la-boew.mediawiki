@@ -20,11 +20,10 @@ Des événements additionnels pourraient être ajouté si la demande le justifie
 |-
 ! Date
 ! Emplacement
-! Description
 |-
-| À déterminer (~1-2 heures par session)
-| À déterminer
-| À déterminer
+| 13h30 - 16h00
+| Conseil de recherches en sciences naturelles et en génie du Canada
+350 Albert, 2e étage, salle 450
 |}
 
 
