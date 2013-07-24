@@ -59,7 +59,11 @@ If you are interested in contributing to WET, plan on attending Codefest 2.0 and
 |Christopher Authier
 | Shared Services Canada
 | [https://github.com/christopherAuthier @christopherAuthier]
-|
+| 
+* HTML5
+* JQuery
+* CSS
+* WET Themes
 |-
 | 3
 |Stephane Moreau
