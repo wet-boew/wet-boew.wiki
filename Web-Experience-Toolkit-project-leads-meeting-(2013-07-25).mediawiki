@@ -19,19 +19,20 @@ Decision: Remove dependency on entire jQuery Mobile framework because of perform
 '''Item 2:''' ''CodeFest Strategy''
 
 ''Breakout (information) sessions''
-* Intro to Sass - @nschonni
-* Intro to v4.0 - @masterbee
-* WET 101 - @jeresiv
-* Intro to JS - @patheard
-* Intro to JADE (HTML templating) - @masterbee
-* Migrating to v4.0 - @duboisp
+* Intro to Sass (Day 1) - @nschonni
+* Intro to v4.0 (Day 1) - @masterbee
+* WET 101 (Day 1) - @jeresiv
+* Intro to JS (Day 1) - @patheard
+* Intro to JADE (Day 1) (HTML templating) - @masterbee
+* Migrating to v4.0 (Day 1) - @duboisp
 
 ''Code sprints/Breakout sessions''
-* appCache - @num3thod
-* pjax - @num3thod
-* phoneGap - @num3thod
-* Overlays (Popups/dialogs, panels, Lightbox) - @thomasgohard, @LaurentGoderre
-* Mobile menu/Mega menu - @thomasgohard, @LaurentGoderre
+* appCache (Day 1) - @num3thod
+* pjax (Day 1) - @num3thod
+* phoneGap (Day 2) - @num3thod
+* Responsive components and container-level media queries (Day 1) - @thomasgohard
+* Overlays (Popups/dialogs, panels, Lightbox) (Day 1) - @thomasgohard, @LaurentGoderre
+* Mobile menu/Mega menu (Day 2)- @thomasgohard, @LaurentGoderre
 * Tabbed interface/Pagination - @patheard, @gandyp
 * Share widget/Web Feeds - ?
 * Charts - @duboisp
