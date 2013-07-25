@@ -101,10 +101,15 @@ If you are interested in contributing to WET, plan on attending Codefest 2.0 and
 * SASS
 |-
 | 4
+|<a href="mailto:dan.kilty@hc-sc.gc.ca">Dan Kilty</a>
+|Health Canada
 |
 |
-|
-|
+* Listen on Events
+* HTML/DOM/Mobile Events
+* JSON
+* CSS3
+* SASS
 |-
 | 5
 |
