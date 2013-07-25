@@ -52,10 +52,11 @@ console.log((new Date()).getTime() - test);
 ==CSS code optimization==
 * '''Minimize class names.''' CSS class names are often reused multiple times within CSS and HTML files so can quickly add bulk to files if they are unnecessarily long. Keep class names as short as possible while ensuring they remain unique. A recent WET core framework class name shortening exercise resulted in a 10% to 30% decrease in file sizes.
 
-===Additional techniqus===
+===Additional techniques===
 * [http://www.queness.com/post/588/15-ways-to-optimize-css-and-reduce-css-file-size 15 Ways to Optimize CSS and Reduce CSS File Size]
 * [http://www.dailycoding.com/Posts/top_7_tip_for_optimizing_css.aspx Top 7 Tip for Optimizing CSS]
 * [http://perishablepress.com/how-to-micro-optimize-your-css/ How to Micro-Optimize Your CSS]
+* [http://oreilly.com/server-administration/excerpts/even-faster-websites/writing-efficient-javascript.html Writing Efficient JavaScript: Chapter 7 - Even Faster Websites]
 
 ==HTML code optimization==
 * '''Minimize the use of HTML comments.''' Every kilobyte counts when it comes to mobile devices so avoid unnecessarily bloating your code with HTML comments. Keep comments to the bare minimum by eliminating unnecessary comments and shortening the rest.
