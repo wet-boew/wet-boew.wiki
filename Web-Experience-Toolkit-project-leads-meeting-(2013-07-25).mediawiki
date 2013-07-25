@@ -11,7 +11,7 @@
 * ''@num3thod''
 * ''@thomasgohard''
 * ''@cfarquharson''
-* ''@anordlund''
+* ''@andrewnordlund''
 
 '''Item 1:''' ''Future of jQuery Mobile in WET''
 Decision: Remove dependency on entire jQuery Mobile framework because of performance, usability and conflict issues. Will instead only repurpose parts of jQuery Mobile where warranted.
@@ -25,6 +25,7 @@ Decision: Remove dependency on entire jQuery Mobile framework because of perform
 * Intro to JS (Day 1) - @patheard
 * Intro to JADE (Day 1) (HTML templating) - @masterbee
 * Migrating to v4.0 (Day 1) - @duboisp
+* Ask the expert (Designer, Coder, UX, Accessibility, QA) - Rotational
 
 ''Code sprints/Breakout sessions''
 * appCache (Day 1) - @num3thod
