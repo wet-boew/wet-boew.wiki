@@ -96,7 +96,7 @@ If you are interested in contributing to WET, plan on attending Codefest 2.0 and
 |
 * HTML5
 * Implementing WET
-* Wet Themes
+* WET Themes
 * CSS
 |-
 | 8
