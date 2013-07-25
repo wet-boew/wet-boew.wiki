@@ -1,0 +1,38 @@
+<p align="right">''[[Réunion des responsables de projet de la Boîte à outils de l'expérience Web (2013/07/25)) | français]]''</p>
+
+'''Title:''' Web Experience Toolkit project leads meeting (''2013/07/25'')
+
+'''Presences:'''
+* ''@pjackson28''
+* ''@masterbee''
+* ''@LaurentGoderre''
+* ''@EricDunsworth''
+* ''@nschonni''
+* ''@num3thod''
+* ''@thomasgohard''
+* ''@cfarquharson''
+* ''@anordlund''
+
+'''Item 1:''' ''Future of jQuery Mobile in WET''
+Decision: Remove dependency on entire jQuery Mobile framework because of performance, usability and conflict issues. Will instead only repurpose parts of jQuery Mobile where warranted.
+
+'''Item 2:''' ''CodeFest Strategy''
+
+''Breakout (information) sessions''
+* Intro to Sass - @nschonni
+* Intro to v4.0 - @masterbee
+* WET 101 - @jeresiv
+* Intro to JS - @patheard
+* Intro to JADE (HTML templating) - @masterbee
+* Migrating to v4.0 - @duboisp
+
+''Code sprints/Breakout sessions''
+* appCache - @num3thod
+* pjax - @num3thod
+* phoneGap - @num3thod
+* Overlays (Popups/dialogs, panels, Lightbox) - @thomasgohard, @LaurentGoderre
+* Mobile menu/Mega menu - @thomasgohard, @LaurentGoderre
+* Tabbed interface/Pagination - @patheard, @gandyp
+* Share widget/Web Feeds - ?
+* Charts - @duboisp
+* Geomap - @jolevesq
