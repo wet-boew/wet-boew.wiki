@@ -27,13 +27,32 @@ for (i = 0, len = myArray.length; i < len; i += 1) {
 }
 </pre>
 
-* '''Use if/else if/else instead of switch/case.''' Browsers tend to be faster at executing '''if/else if/else''' statements in comparison to '''switch/case''' statements so avoid using '''switch/case''' where possible.
+* '''if/else vs. switch statements.''' When deciding how to control your program flow, it's important to consider the number of different conditions you need to test.  If there are only 1 or 2 conditions, if/else statements are generally faster.  However, once you have 3 or more conditions to test, a switch statement is the faster option.  Your if/else and switch statements should also be organized so that the most common conditions appear at the top of the if/else block or switch statement ([[test case|http://jsperf.com/program-flow-statements]]).
 * '''Cache DOM elements, jQuery objects and object/array values.''' There is a lot of overhead to performing DOM searches, creating jQuery objects, and retrieving object/array values. Minimize the impact by caching the results where those results will be used more than once. It is best to store those results in local variables and reuse those variables.
 * '''Minimize reflow.''' Every change you make to the DOM has a significant performance cost as it causes page reflow. Minimize this cost by doing all the changes in a single operation to trigger reflow only once versus multiple operations which trigger reflow multiple times. This can be done in the following ways:
 ** Put all the changes in a string or object and then append it to the DOM or replace part of the DOM with that string or object.
 ** Detach an element from the DOM, make the changes to it, then reattach it to the DOM.
 * '''Avoid global DOM searches.''' The performance cost is much greater when searching the whole DOM rather than searching only a small part of it. If you already have a cached search, then take advantage of it and search from that point rather than searching the whole DOM again. For instance if you already have the search for the '''.button''' class already cached in the variable $buttons, then do $buttons.find('a.mybutton') to find the a elements versus $('a.mybutton'). Where possible, use native JavaScript for searching such as '''getElementById''' and '''getElementByTagName'''.
 * '''Optimized DOM searches first, filtering later.''' The fastest DOM searches in JavaScript are by id and tag name because of the native JavaScript function '''getElementById''' and '''getElementByTagName'''. Take advantage of this performance by doing optimized searches first then filtering later. For instance, instead of '''.find('a[href=*"url_fragment"]')''' do '''.find('a').filter('[href=*"url_fragment"])'''.
+* '''Binding multiple events to an element.'''  When binding multiple events to an element, it is faster to bind all events to a single event handler.  You can then use the event's type property to determine which event has been triggered ([[test case|http://jsperf.com/combined-or-separate-event-handlers]]):
+<pre>
+// Faster: single event handler for both events
+$('#elem').on('mouseover mouseout', function(event) {
+  if (event.type === 'mouseover') {
+    // mouseover
+  } else {
+    // mouseout
+  }
+});
+
+// Slower: separate event handler for each events
+$('#elem').on('mouseover', function() {
+  // mouseover
+});
+$('#elem').on('mouseout', function() {
+  // mouseout
+});
+</pre>
 ===Testing your optimizations===
 To test your optimization changes, wrap a block of code with the following two lines of code.
 <pre>
@@ -41,6 +60,13 @@ var test=(new Date()).getTime();
 //Code to test
 console.log((new Date()).getTime() - test);
 </pre>
+Another option is to use a site like [[jsPerf|http://jsperf.com/]] to benchmark different JavaScript code snippets.
+
+===jsPerf Test Cases===
+* [[if/else vs. switch statements|http://jsperf.com/program-flow-statements]]
+* [[Combined vs. Separate Event Binding|http://jsperf.com/combined-or-separate-event-handlers]]
+* [[jQuery Mobile Panel vs. Popup Open|http://jsperf.com/jquery-mobile-panel-popup]]
+
 ===Additional techniques===
 * [http://24ways.org/2011/your-jquery-now-with-less-suck Your jQuery: Now With 67% Less Suck]
 * [http://hungred.com/useful-information/jquery-optimization-tips-and-tricks/ 8 jQuery Optimization Tips and Tricks]
