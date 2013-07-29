@@ -121,6 +121,17 @@ There are many behaviours for the Light Box plugin (based on the ColorBox projec
 ```html
 <div class="wet-boew-lightbox" data-wet-boew="speed:5000,opacity:0.1">
 ```
+==== Sending Additional data to AJAX content ====
+It is possible to send additional data to AJAX content via the POST HTTP method. The data is specified on individual lightbox items using the data-wet-boew-lightbox attribute and the postData parameter. The data assigned to the postData parameter must be a valid JSON object.
+```html
+<div class="wet-boew-lightbox">
+	<ul>
+		<li class="box">
+			<a class="lb-item" title="Example of AJAX content" data-wet-boew-lightbox='{"postData": {"foo":"bar", "ping":"pong"}}' href="ajax/ajax-eng.html">AJAX content</a>
+		</li>
+	</ul>
+</div>
+```
 ==Examples==
 * [http://wet-boew.github.io/wet-boew/demos/lightbox/lightbox-eng.html English examples]
 * [http://wet-boew.github.io/wet-boew/demos/lightbox/lightbox-fra.html French examples]
