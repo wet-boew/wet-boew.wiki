@@ -100,9 +100,9 @@ If you are interested in contributing to WET, plan on attending Codefest 2.0 and
 * CSS
 |-
 | 8
-|
-|
-| 
+| Mark Ward
+| Agriculture and Agri-Food Canada
+| [https://github.com/mlward54 @mlward54]
 |
 |-
 | 9
