@@ -36,7 +36,7 @@ If you are interested in contributing to WET, plan on attending Codefest 2.0 and
 |-
 | colspan="6" align="center" | Example
 |-
-| 10
+| 11
 | <a href="mailto:">Mario Bonito</a>
 | Transport Canada
 | | [https://github.com/masterbee @masterbee]
@@ -112,9 +112,9 @@ If you are interested in contributing to WET, plan on attending Codefest 2.0 and
 |
 |-
 | 10
-|
-|
-|
+| Mario Garneau
+| Shared Services Canada
+| [https://github.com/mcman12 @mcman12]
 |
 |-
 | 11
