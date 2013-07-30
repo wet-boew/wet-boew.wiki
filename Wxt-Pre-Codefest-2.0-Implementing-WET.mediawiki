@@ -118,9 +118,9 @@ If you are interested in contributing to WET, plan on attending Codefest 2.0 and
 |
 |-
 | 11
-|
-|
-|
+| Vu Nguyen
+| Industry Canada
+| [https://twitter.com/vunguyen @vunguyen]
 |
 |-
 | 12
