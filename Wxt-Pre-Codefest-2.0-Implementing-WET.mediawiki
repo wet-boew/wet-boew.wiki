@@ -20,6 +20,32 @@ We'll also get into implementing various plugins and exploring the responsive na
 | [http://goo.gl/maps/0v30v Rendez-Vous Room<br/>125 Sussex Drive, Ottawa]
 |}
 
+==Agenda==
+
+{|
+|-
+! Time
+! Activity
+|-
+| 1pm - 1:30pm
+| Anatomy of WET
+|-
+| 1:30pm - 2:30pm
+| Plugin & Class Architecture
+|-
+| 2:30pm - 3:00pm
+| Health Break
+|-
+| 3:00pm - 4:00pm
+| Codesprint - Working with WET
+|-
+| 4:00pm - 4:30pm
+| Challenges in implementing WET
+|-
+| 4:30pm - 5:00pm
+| Road Ahead with WET 4.0
+|}
+
 
 ==Registration List==
 
