@@ -180,5 +180,11 @@ If you are interested in contributing to WET, plan on attending Codefest 2.0 and
 |
 |
 |-
+| 17
+|Wing Yin Ma
+|OSFI
+|[https://github.com/wingyin @wingyin]
+|
+|-
 |colspan="5" align="center" | There is no maximum limit on this table, if it is full create a new row and add your information.
 |}
