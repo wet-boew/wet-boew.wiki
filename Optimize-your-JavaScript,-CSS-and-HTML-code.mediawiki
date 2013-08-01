@@ -63,8 +63,9 @@ console.log((new Date()).getTime() - test);
 Another option is to use a site like [[jsPerf|http://jsperf.com/]] to benchmark different JavaScript code snippets.
 
 ===jsPerf Test Cases===
-* [[if/else vs. switch statements|http://jsperf.com/program-flow-statements]]
-* [[Combined vs. Separate Event Binding|http://jsperf.com/combined-or-separate-event-handlers]]
+* [[Combined vs. Separate Event Binding|http://jsperf.com/combined-or-separate-event-handlers]] 
+* [[if/else vs. switch statements|http://jsperf.com/program-flow-statements]] 
+* [[jQuery Event Binding: Document vs. Element|http://jsperf.com/jep-vs-direct-binding]]
 * [[jQuery Mobile Panel vs. Popup Open|http://jsperf.com/jquery-mobile-panel-popup]]
 
 ===Additional techniques===
