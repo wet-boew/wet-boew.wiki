@@ -14,6 +14,8 @@
 * Geomap: Added missing alt text
 * Tabbed interface: Fixed support for nested tabs in small screen view
 * Menu bar/Share widget: Improved WAI-ARIA support
+* Changed "Flux" to "Fils de nouvelles" in GC Web Usability theme footer
+* Fixed WCAG 2.0 issues with Grids form labels and .module-related links
 
 
 
