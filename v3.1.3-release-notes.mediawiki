@@ -17,9 +17,6 @@
 * Changed "Flux" to "Fils de nouvelles" in GC Web Usability theme footer
 * Fixed WCAG 2.0 issues with Grids form labels and .module-related links
 
-
-
-
 ==Under the Hood (list of commits)==
 * '''Number of commits:''' 175
 ** [https://github.com/pjackson28 @pjackson28]: 102 commits
