@@ -6,9 +6,17 @@
 ** [https://github.com/wet-boew/wet-boew-dist/archive/v3.1.3-release-dist.zip Production files] ('''Git tag:''' v3.1.3-release-dist)
 
 ==What's New==
-===Changes That Break Things===
+* Updated jQuery dependencies
+* Fixed focus loss when jQuery Mobile initializes
+* Fixed ghosting of the Canada Wordmark in the Internet and intranet theme splash pages
+* Fixed IE9 printing issue in GC Web Usability theme
+* Geomap: Fixed association between labels and checkboxes in the legend
+* Geomap: Added missing alt text
+* Tabbed interface: Fixed support for nested tabs in small screen view
+* Menu bar/Share widget: Improved WAI-ARIA support
 
-===Other changes===
+
+
 
 ==Under the Hood (list of commits)==
 * '''Number of commits:''' 175
