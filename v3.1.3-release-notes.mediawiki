@@ -1,0 +1,25 @@
+<p align="right">''[[Notes de version pour la version 3.1.3 | français]]''</p>
+
+* '''Release date:''' 2013-08-06
+* '''Downloads'''
+** [https://github.com/wet-boew/wet-boew/archive/v3.1.3-release-src.zip Source code] ('''Git tag:''' v3.1.3-release-src)
+** [https://github.com/wet-boew/wet-boew-dist/archive/v3.1.3-release-dist.zip Production files] ('''Git tag:''' v3.1.3-release-dist)
+
+==What's New==
+===Changes That Break Things===
+
+===Other changes===
+
+==Under the Hood (list of commits)==
+* '''Number of commits:'''
+** [https://github.com/pjackson28 @pjackson28]: 204 commits
+** [https://github.com/nschonni @nschonni]: 30 commits
+** [https://github.com/jolevesq @jolevesq]: 16 commits
+** [https://github.com/EricDunsworth @EricDunsworth]: 14 commits
+** [https://github.com/LaurentGoderre @LaurentGoderre]: 11 commits
+** [https://github.com/duboisp @duboisp]: 7 commits
+** [https://github.com/patheard @patheard]: 5 commits
+** [https://github.com/cfarquharson @cfarquharson]: 2 commits
+** [https://github.com/CalvinRodo @CalvinRodo]: 1 commit
+** [https://github.com/chyne @chyne]: 1 commit
+* [https://github.com/wet-boew/wet-boew/commit/7c5e716] Pierre Dubois, 2013-05-10 22:40:05 -0500, Charts working example - Number Formatting Support  - #2079
