@@ -28,7 +28,7 @@ More events may be added should there be demand.
 | [http://goo.gl/maps/wgbIC NSERC <br /> 350 Albert <br /> 2nd Floor <br /> Room 450]
 |}
 
-Presenter: <a href="mailto:pierre.dubois@ic.gc.ca">Pierre Dubois</a>
+Presenter: <a href="mailto:pierre.dubois@ic.gc.ca">Pierre Dubois</a> (Twitter: <a href="https://twitter.com/duboi5p">@duboi5p</a>, Github: <a href="https://github.com/duboisp">@duboisp</a>)
 
 ==Material==
 
