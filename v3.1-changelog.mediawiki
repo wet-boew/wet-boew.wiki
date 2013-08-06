@@ -1,4 +1,23 @@
 <p align="right">''[[Changelog de v3.1 | français]]''</p>
+
+==v3.1.3==
+* '''Release date:''' 2013-08-06 ([[v3.1.3 release notes]])
+* '''Downloads'''
+** [https://github.com/wet-boew/wet-boew/archive/v3.1.3-release-src.zip Source code] ('''Git tag:''' v3.1.3-release-src)
+** [https://github.com/wet-boew/wet-boew-dist/archive/v3.1.3-release-dist.zip Production files] ('''Git tag:''' v3.1.3-release-dist)
+
+===What's New===
+* Updated jQuery dependencies
+* Fixed focus loss when jQuery Mobile initializes
+* Fixed ghosting of the Canada Wordmark in the Internet and intranet theme splash pages
+* Fixed IE9 printing issue in GC Web Usability theme
+* Geomap: Fixed association between labels and checkboxes in the legend
+* Geomap: Added missing alt text
+* Tabbed interface: Fixed support for nested tabs in small screen view
+* Menu bar/Share widget: Improved WAI-ARIA support
+* Changed "Flux" to "Fils de nouvelles" in GC Web Usability theme footer
+* Fixed WCAG 2.0 issues with Grids form labels and .module-related links
+
 ==v3.1.2==
 * '''Release date:''' 2013-06-27 ([[v3.1.2 release notes]])
 * '''Downloads'''
