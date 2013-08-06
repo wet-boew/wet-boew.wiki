@@ -20,9 +20,8 @@ Prettify is dependent upon [http://code.google.com/p/google-code-prettify/ googl
 
 The code for Prettify is located in several places within the '''source''' folder of WET:
 * [[js/workers/prettify.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/workers/prettify.js]] - contains the JavaScript code for prettify
-* [[js/sass/prettify.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/prettify.scss]] - contains the CSS for prettify
+* [[js/sass/includes/_prettify.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/includes/_prettify.scss]] - contains the CSS for prettify
 * [[js/dependencies/prettify.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/prettify.js]] - main script file for google-code-prettify
-* [[js/dependencies/prettify/ | https://github.com/wet-boew/wet-boew/blob/master/src/js/dependencies/prettify.js]] - contains the syntax-specific script files for google-code-prettify
 
 ==Known Issues==
 There are no known issues at this point in time.
