@@ -1,4 +1,17 @@
 <p align="right">''[[Changelog de v3.0 | français]]''</p>
+
+==v3.0.9==
+* '''Release date:''' 2013-08-06 [[v3.0.9 release notes]]
+* '''Downloads'''
+** [https://github.com/wet-boew/wet-boew/archive/v3.0.9-release-src.zip Source code] ('''Git tag:''' v3.0.9-release-src)
+** [https://github.com/wet-boew/wet-boew-dist/archive/v3.0.9-release-dist.zip Production files] ('''Git tag:''' v3.0.9-release-dist)
+
+===What's New===
+* Tabbed interface: Fixed support for nested tabs in small screen view
+* Menu bar/Share widget: Improved WAI-ARIA support
+* Changed "Flux" to "Fils de nouvelles" in GC Web Usability theme footer
+* Fixed WCAG 2.0 issues with Grids form labels and .module-related links
+
 ==v3.0.8==
 * '''Release date:''' 2013-06-27 [[v3.0.8 release notes]]
 * '''Downloads'''
