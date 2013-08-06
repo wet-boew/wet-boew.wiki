@@ -1,0 +1,23 @@
+<p align="right">''[[Notes de version pour la version 3.0.9 | français]]''</p>
+
+* '''Release date:''' 2013-08-06
+* '''Downloads'''
+** [https://github.com/wet-boew/wet-boew/archive/v3.0.9-release-src.zip Source code] ('''Git tag:''' v3.0.9-release-src)
+** [https://github.com/wet-boew/wet-boew-dist/archive/v3.0.9-release-dist.zip Production files] ('''Git tag:''' v3.0.9-release-dist)
+
+==What's New==
+===Changes That Break Things===
+
+===Other changes===
+
+
+==Under the Hood (list of commits)==
+* '''Number of commits:'''
+** [https://github.com/pjackson28 @pjackson28]: 77 commits
+** [https://github.com/nschonni @nschonni]: 18 commits
+** [https://github.com/EricDunsworth @EricDunsworth]: 12 commits
+** [https://github.com/LaurentGoderre @LaurentGoderre]: 7 commits
+** [https://github.com/cfarquharson @cfarquharson]: 2 commits
+** [https://github.com/patheard @patheard]: 2 commits
+** [https://github.com/chyne @chyne]: 1 commit
+* [https://github.com/wet-boew/wet-boew/commit/23be73a] Paul Jackson, 2013-05-16 00:43:27 -0400, Updated version to v3.0.8-development.
