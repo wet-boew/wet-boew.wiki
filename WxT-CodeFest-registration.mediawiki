@@ -32,3 +32,4 @@ A major goal of the WxT CodeFest is to enable and encourage collaboration on var
 # '''Robin Galipeau''' (GitHub: [https://github.com/openplus @openplus], Twitter: [http://twitter.com/#!/openplussoft@openplussoft]) - [http://openplus.caOpenPlus.ca Enterprise Open Source] (Ottawa, Ontario)
 # '''Natasha Zabchuk''' (GitHub: [https://github.com/naptash @naptash], Twitter: [http://twitter.com/naptash @naptash] - Department of National Defence, [http://www.crs-csex.forces.gc.ca/index-eng.aspx Chief Review Services] (Ottawa, Ontario)
 # '''Mina Riad''' (GitHub: [https://github.com/minariad @minariad], Twitter: [http://twitter.com/minariad @minariad]) - Department of Human Resources and Skills Development Canada, [http://www.workingincanada.gc.ca/ Working in Canada] (Gatineau, Québec)
+# '''Mina Riad''' (GitHub: [https://github.com/VijiV @VijiV], Twitter: [N/A]) - IndustryCanada, [http://www.ic.gc.ca/] (Ottawa, Ontario)
