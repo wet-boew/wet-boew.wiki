@@ -234,7 +234,7 @@ It is here where your stack would be processed one at the time.
 	_pe.wb_load({'dep': ['parserTable']}, 'my-event-name');
 ```
 
-The [https://github.com/wet-boew/wet-boew/blob/master/src/js/workers/zebra.js#L357 Zebra Stripping plugin] have implanted this method
+The [https://github.com/wet-boew/wet-boew/blob/master/src/js/workers/zebra.js#L357 Zebra Stripping plugin] have implemented this method
 
 
 
