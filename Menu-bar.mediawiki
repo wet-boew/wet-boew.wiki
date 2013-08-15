@@ -66,9 +66,6 @@ On pages other than the home page, the item selected is visually indicated by th
 
 Read the [http://www.tbs-sct.gc.ca/fip-pcim/ts-st-eng.asp technical specifications for the horizontal site navigation bar prescribed by the Federal Identity Program].
 
-===Behaviour===
-The menu item for the currently active item is not linked when selected. That is, don't link the item when it would lead to the page the user is currently on. Exception - if the horizontal navigation menu has secondary navigation, it is triggered even on the target page of the menu item.
-
 ===Content===
 The horizontal site navigation bar items describe the scope of what is available on the site. The horizontal bar can accommodate between three and twelve items, depending on the length of the text of each item. Menu items should have short, clear labels that effectively convey the scope of what is available in that section.
 
