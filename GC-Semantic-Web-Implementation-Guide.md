@@ -118,7 +118,6 @@ The WebPage type is intended to expose the core elements HTML pages as to unique
 	<html>
 		<head>
 			<title>Title of the page</title>
-			<meta name="description" content="A description of the page">
 		</head>
 		<body vocab="http://schema.org/" typeof="WebPage">
 			
