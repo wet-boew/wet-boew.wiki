@@ -51,11 +51,7 @@ A mega menu can be used on some or all menu items. There is a visual indicator o
 ====Behaviour====
 
 =====Selecting a Menu Item=====
-When users follow the primary horizontal menu item that triggers the mega menu, a suitable landing page for that section loads. When the new page loads, the mega menu closes.  
-
-When users make a selection within the mega menu, the relevant page loads. When the new page loads, the mega menu closes. 
-
-When the landing page of the menu item is active, the mega menu continues to function (allowing users to continue to use the mega menu for navigation within that section).  
+When users make a selection within the mega menu, the relevant page loads. When the new page loads, the mega menu closes.
 
 =====Timing=====
 Actions are instantaneous. Once triggered, the menu appears almost instantaneously (within 0.1 seconds) so the user is not left waiting while it appears. It may be necessary to adjust the contents of the menu to ensure that it can load instantly on even low-end systems or over slow transmission speeds.
