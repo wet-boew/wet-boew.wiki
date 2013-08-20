@@ -26,7 +26,7 @@ Should be submitted to the v3.0 branch.
 ** git fetch upstream
 ** git checkout upstream/v3.0
 ** git checkout -b my-patch-description
-===Testing you PR before submitting===
+===Testing your PR before submitting===
 * [http://validator.w3.org/nu/ Validate your HTML markup]. Markup should be well-formed HTML5. 
 ** To test for well-formed markup, validate with an XHTML5 preset and a checkmark next to "Be lax about HTTP Content-Type". 
 * [http://jigsaw.w3.org/css-validator/#validate_by_uri+with_options Validate your CSS] with the following changes to the default settings:
