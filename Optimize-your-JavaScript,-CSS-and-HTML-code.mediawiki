@@ -11,19 +11,19 @@ The WET v3.0 framework is already heavily optimized using code minification, con
 * '''Minimize the use of jQuery.''' jQuery can be a big help with DOM traversal and complex scripting scenarios but can be sluggish when dealing with simple and straight forward coding scenarios. There is a performance cost to each jQuery object created and jQuery wrapper methods for native JavaScript operations. Avoid creating jQuery objects wherever possible, especially in loops.
 * '''Optimize your loops.''' The fastest loops in JavaScript are reverse while loops and cached for loops. Avoid using jQuery loops (e.g., each()) wherever possible as there is a lot of overhead. In the case of jQuery objects, use .get() to get an array of DOM objects upon which reverse while and cached for loops can be used.
 
-'''Reverse while (loops through array in reverse):'''
+'''Reverse while:''' 
 <pre>
-var len = myArray.length, myArrayItem;
+var len = myArray.length;
 while (len--) {
-	myArrayItem = myArray[len];
+	console.log(myArray[i]);  // do something with array item
 }
 </pre>
+''Note'' that this loops through an array backwards.  If you need to loop forwards, use a cached for loop.
 
 '''Cached for loop:'''
 <pre>
-var i, len;
-for (i = 0, len = myArray.length; i < len; i += 1) {
-	myArrayItem = myArray[i];
+for (var i = 0, len = myArray.length; i < len; i++) {
+	console.log(myArray[i]);  // do something with array item
 }
 </pre>
 
