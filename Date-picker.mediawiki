@@ -13,6 +13,7 @@ This feature can be used on any page where selecting a date in a form is require
 
 ==Implementation==
 # Add a text input field for each date that will be requested. Each text input field must have the "date" type applied to it.
+# '''Optional:''' Wrap the date format in the label with <code>&lt;span class="datepicker-format"&gt;&lt;/span&gt;</code> to hide it when the polyfill doesn't load (due to native support).
 # '''Optional:''' Change the value of '''max''' to the latest date that can be selected by the user
 # '''Optional:''' Change the value of '''min''' to the earliest date that can be selected by the user
 
@@ -20,11 +21,11 @@ This feature can be used on any page where selecting a date in a form is require
 
 <pre>
 <div>
-  <label for="startdate">Start Date (<abbr title="Four digits year">YYYY</abbr>-<abbr title="Two digits month">MM</abbr>-<abbr title="Two digits day">DD</abbr>):</label>
+  <label for="startdate">Start Date<span class="datepicker-format"> (<abbr title="Four digits year">YYYY</abbr>-<abbr title="Two digits month">MM</abbr>-<abbr title="Two digits day">DD</abbr>)</span>:</label>
   <input type="date" id="startdate" name="startdate" min="2008-01-01" max="2009-01-01" />
 </div>
 <div>
-  <label for="enddate">End Date (<abbr title="Four digits year">YYYY</abbr>-<abbr title="Two digits month">MM</abbr>-<abbr title="Two digits day">DD</abbr>):</label>
+  <label for="enddate">End Date<span class="datepicker-format"> (<abbr title="Four digits year">YYYY</abbr>-<abbr title="Two digits month">MM</abbr>-<abbr title="Two digits day">DD</abbr>)</span>:</label>
   <input type="date" id="enddate" name="enddate" min="2009-01-01" max="2010-01-01" />
 </div>
 </pre>
