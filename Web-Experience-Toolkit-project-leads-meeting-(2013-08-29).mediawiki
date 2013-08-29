@@ -5,7 +5,24 @@
 '''Present:'''
 * ''@pjackson28''
 * ''@masterbee''
+* ''@EricDunsworth''
+* ''@jeresiv''
+* ''@chrismajewski''
+* ''@patheard''
+* ''@rlambert27''
+* ''@andrewnordlund''
+* ''@sinkinsona''
+* ''@duboisp''
+* ''@nschonni''
 
 '''Item 1:''' ''CodeFest 2013 post-mortem''
 
 '''Item 2:''' ''WET v4.0 planning''
+* WET has an IRC channel on FreeNode.org (#wet-boew)
+* New folder structure pushed into v4.0 branch. Now have base, core, plugins and polyfills directories.
+* Now will have unminified, minified and source maps for all product lines
+* Using Bower for dependency management
+* Build can handle both CoffeeScript and JavaScript files (so take your pick)
+* Integrated jQuery Mobile touch events and transitions (without the rest of the framework)
+* Twitter BootStrap to add Grunt customization making it easy to correct contrast issues without directly altering Twitter Bootstrap source.
+* 
