@@ -41,7 +41,8 @@
 * Perhaps split WET 101 up into sub-sessions so people can go to the parts they need (e.g., WET building, GitHub 101, etc.).
 
 '''Item 2:''' ''WET v4.0 planning''
-* WET has an IRC channel on FreeNode.org (#wet-boew)
+* WET has an IRC (#wet-boew) channel on FreeNode.org 
+** https://webchat.freenode.net/ is a Java web client
 * New folder structure pushed into v4.0 branch. Now have base, core, plugins and polyfills directories.
 * Now will have unminified, minified and source maps for all product lines
 * Using Bower for dependency management
