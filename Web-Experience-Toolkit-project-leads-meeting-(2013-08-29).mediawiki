@@ -38,6 +38,7 @@
 * Be clearer about how sessions are scheduled.
 * Have WET 101 sessions running all day so people who are not prepared for codesprints can be redirected to WET 101 to get up to speed.
 * Have video tutorials (e.g., WET 101) that can be viewed in advance to prepare for codesprints. Can also reference existing GitHub video tutorials so can focus on WET in separate videos.
+* Perhaps split WET 101 up into sub-sessions so people can go to the parts they need (e.g., WET building, GitHub 101, etc.).
 
 '''Item 2:''' ''WET v4.0 planning''
 * WET has an IRC channel on FreeNode.org (#wet-boew)
