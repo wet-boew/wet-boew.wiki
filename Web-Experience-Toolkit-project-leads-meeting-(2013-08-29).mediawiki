@@ -1,0 +1,11 @@
+<p align="right">''[[Réunion des responsables de projet de la Boîte à outils de l'expérience Web (2013 08 25)) | français]]''</p>
+
+'''Title:''' Web Experience Toolkit project leads meeting (''2013/08/29'')
+
+'''Present:'''
+* ''@pjackson28''
+* ''@masterbee''
+
+'''Item 1:''' ''CodeFest 2013 post-mortem''
+
+'''Item 2:''' ''WET v4.0 planning''
