@@ -25,4 +25,11 @@
 * Build can handle both CoffeeScript and JavaScript files (so take your pick)
 * Integrated jQuery Mobile touch events and transitions (without the rest of the framework)
 * Twitter BootStrap to add Grunt customization making it easy to correct contrast issues without directly altering Twitter Bootstrap source.
-* 
+* Leveraging CSS3 instead of JavaScript wherever possible to reduce complexity
+* Jekyll for documentation with a Prose interface
+* More mini-CodeFests/Hackfests coming focused on speeding up and spreading out migration.
+* Rudimentatry working examples to be set up and automated and will be more fullsome when themes get integrated
+* Using QUnit or Mocha for automated unit testing (still determining which to use, see #800)
+* Still looking into automated performance testing solutions
+* Issue with Node Sass on Windows binary (old version that needs to be rebuilt to incorporate upstream placeholder bug fix)
+* Bower doesn't automatically download new dependencies when they become available. Need to run init to refresh dependencies.
