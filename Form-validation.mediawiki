@@ -97,11 +97,11 @@ __TOC__
 See [http://docs.jquery.com/Plugins/Validation jQuery Validation Plugin - Documentation] for more details.
 
 ==Examples==
-* [http://wet-boew.github.io/wet-boew/demos/formvalid/formvalid-eng.html English examples]
-* [http://wet-boew.github.io/wet-boew/demos/formvalid/formvalid-fra.html French examples]
+* [http://wet-boew.github.io/wet-boew/demos/formvalid/formvalid-en.html English examples]
+* [http://wet-boew.github.io/wet-boew/demos/formvalid/formvalid-fr.html French examples]
 
 ==Development==
-Form validation is dependent on [http://bassistance.de/jquery-plugins/jquery-plugin-validation/ jQuery Validation] ([[GPL license | http://www.gnu.org/licenses/gpl.html]]). It is also enhanced by the [[Date Picker | datepicker polyfill]] and the [http://wet-boew.github.io/wet-boew/demos/grids/grid-base-eng.html CSS Grid System].
+Form validation is dependent on [http://bassistance.de/jquery-plugins/jquery-plugin-validation/ jQuery Validation] ([[GPL license | http://www.gnu.org/licenses/gpl.html]]). It is also enhanced by the [[Date Picker | datepicker polyfill]] and the [http://wet-boew.github.io/wet-boew/demos/grids/grid-base-en.html CSS Grid System].
 
 The code for form validation is located in several places within the '''source''' folder of WET:
 * [[js/workers/formvalid.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/workers/formvalid.js]] - contains the JavaScript code for form validation
@@ -125,7 +125,7 @@ The code for form validation is located in several places within the '''source''
 
 ==Related Pages==
 * [[Date picker (input type='date' polyfill, calendar interface)]]
-* [http://wet-boew.github.io/wet-boew/demos/grids/grid-base-eng.html CSS Grid System]
+* [http://wet-boew.github.io/wet-boew/demos/grids/grid-base-en.html CSS Grid System]
 
 ==References==
 * [http://bassistance.de/jquery-plugins/jquery-plugin-validation/ jQuery Validation]

@@ -19,7 +19,7 @@ var wet_boew_share = {
    "sites" : ["del.icio.us", "digg", "facebook", "google", "linkedin", "reddit", "stumbleupon", "twitter", "yahoobuzz"]
 };
 ```
-[http://wet-boew.github.io/wet-boew/demos/share/share-filtered-eng.html Global configuration example]
+[http://wet-boew.github.io/wet-boew/demos/share/share-filtered-en.html Global configuration example]
 
 '''Page configuration example:'''
 ```html
@@ -132,10 +132,10 @@ else {
 ```
 
 ==Examples==
-* [http://wet-boew.github.io/wet-boew/demos/share/share-eng.html English example]
-* [http://wet-boew.github.io/wet-boew/demos/share/share-fra.html French example]
-* [http://wet-boew.github.io/wet-boew/demos/share/share-filtered-eng.html English example - Filtered sites]
-* [http://wet-boew.github.io/wet-boew/demos/share/share-filtered-fra.html French example - Filtered sites]
+* [http://wet-boew.github.io/wet-boew/demos/share/share-en.html English example]
+* [http://wet-boew.github.io/wet-boew/demos/share/share-fr.html French example]
+* [http://wet-boew.github.io/wet-boew/demos/share/share-filtered-en.html English example - Filtered sites]
+* [http://wet-boew.github.io/wet-boew/demos/share/share-filtered-fr.html French example - Filtered sites]
 
 ==Development==
 The share widget is dependent on [http://keith-wood.name/bookmark.html jQuery Bookmark] ([[MIT license | http://dev.jquery.com/browser/trunk/jquery/MIT-LICENSE.txt]], [[GPL license | http://dev.jquery.com/browser/trunk/jquery/GPL-LICENSE.txt]]).

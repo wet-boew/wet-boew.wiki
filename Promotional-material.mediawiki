@@ -1,6 +1,6 @@
 <p align="right">''[[Matériel promotionnel | français]]''</p>
 
-Use the material on this page when promoting the Web Experience Toolkit. Unless otherwise noted, all the material on this page is available under the same [https://raw.github.com/wet-boew/wet-boew/master/License-eng.txt terms and conditions] as the Web Experience Toolkit.
+Use the material on this page when promoting the Web Experience Toolkit. Unless otherwise noted, all the material on this page is available under the same [https://raw.github.com/wet-boew/wet-boew/master/License-en.html terms and conditions] as the Web Experience Toolkit.
 
 If you develop additional promotional material, please share it on this page for others to use.
 

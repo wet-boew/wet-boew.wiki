@@ -35,11 +35,11 @@ To use the polyfill, the standard '''input list''' attribute and '''datalist''' 
 </datalist>
 ```
 
-[[Working example | http://wet-boew.github.io/wet-boew/demos/datalist/datalist-eng.html]]
+[[Working example | http://wet-boew.github.io/wet-boew/demos/datalist/datalist-en.html]]
 
 ==Examples==
-* [http://wet-boew.github.io/wet-boew/demos/datalist/datalist-eng.html English example]
-* [http://wet-boew.github.io/wet-boew/demos/datalist/datalist-fra.html French example]
+* [http://wet-boew.github.io/wet-boew/demos/datalist/datalist-en.html English example]
+* [http://wet-boew.github.io/wet-boew/demos/datalist/datalist-fr.html French example]
 
 ==Development==
 Auto-complete functionality is dependent upon native support for the HTML5 '''input list''' attribute and the '''datalist''' element or the auto-complete for text input fields polyfill.

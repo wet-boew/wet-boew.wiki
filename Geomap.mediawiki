@@ -516,8 +516,8 @@ For example if you want Geomap to zoom to the extent of a specified layer once t
 
 == Working examples ==
 
-* [http://wet-boew.github.io/wet-boew/demos/geomap/geomap-eng.html English example]
-* [http://wet-boew.github.io/wet-boew/demos/geomap/geomap-fra.html French example]
+* [http://wet-boew.github.io/wet-boew/demos/geomap/geomap-en.html English example]
+* [http://wet-boew.github.io/wet-boew/demos/geomap/geomap-fr.html French example]
 
 ==Migrating from 3.1.0==
 

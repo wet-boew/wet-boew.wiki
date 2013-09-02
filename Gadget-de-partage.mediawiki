@@ -33,7 +33,7 @@ Rather than automatically including the share button on every page of your site,
 <pre>var wet_boew_share = {
    "sites" : ["del.icio.us", "digg", "facebook", "google", "linkedin", "reddit", "stumbleupon", "twitter", "yahoobuzz"]
 };</pre>
-[http://wet-boew.github.io/wet-boew/demos/share/share-filtered-fra.html Exemple d'une configuration globale]
+[http://wet-boew.github.io/wet-boew/demos/share/share-filtered-fr.html Exemple d'une configuration globale]
 
 '''Exemple d'une configuration unique à une page&#160;:'''
 
@@ -146,10 +146,10 @@ else {
 ```
 
 ==Exemples==
-* [http://wet-boew.github.io/wet-boew/demos/share/share-eng.html Exemple en anglais]
-* [http://wet-boew.github.io/wet-boew/demos/share/share-fra.html Exemple en français]
-* [http://wet-boew.github.io/wet-boew/demos/share/share-filtered-eng.html Exemple en anglais - Sites filtrés]
-* [http://wet-boew.github.io/wet-boew/demos/share/share-filtered-fra.html Exemple en français - Sites filtrés]
+* [http://wet-boew.github.io/wet-boew/demos/share/share-en.html Exemple en anglais]
+* [http://wet-boew.github.io/wet-boew/demos/share/share-fr.html Exemple en français]
+* [http://wet-boew.github.io/wet-boew/demos/share/share-filtered-en.html Exemple en anglais - Sites filtrés]
+* [http://wet-boew.github.io/wet-boew/demos/share/share-filtered-fr.html Exemple en français - Sites filtrés]
 
 ==Développement==
 Le gadget de partage est dépendentsur [http://keith-wood.name/bookmark.html jQuery Bookmark] ([[licence MIT | http://dev.jquery.com/browser/trunk/jquery/MIT-LICENSE.txt]], [[licence GPL | http://dev.jquery.com/browser/trunk/jquery/GPL-LICENSE.txt]]).

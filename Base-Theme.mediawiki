@@ -47,17 +47,17 @@ Content should focus on users' top tasks. Users tend to navigate through the con
 # Replace the metadata values 
 
 === Content page-specific instructions (cont&#42;.html) ===
-# Correct the menu bar links or [http://wet-boew.github.io/wet-boew/demos/theme-base/cont-nositemenubc-eng.html remove the menu bar]
-# Correct the mega menu links or [http://wet-boew.github.io/wet-boew/demos/menubar/hsitenavbar-eng.html remove the mega menus]
-# Correct the language selection link(s) or [http://wet-boew.github.io/wet-boew/demos/theme-base/cont-nosearchlang-eng.html remove the language selection links]
-# '''Optional:''' Implement either [http://wet-boew.github.io/wet-boew/demos/theme-base/cont-secnav1-eng.html secondary navigation version 1] (3 levels maximum) or [http://wet-boew.github.io/wet-boew/demos/theme-base/cont-secnav2-eng.html secondary navigation version 2] (4 levels maximum)
+# Correct the menu bar links or [http://wet-boew.github.io/wet-boew/demos/theme-base/cont-nositemenubc-en.html remove the menu bar]
+# Correct the mega menu links or [http://wet-boew.github.io/wet-boew/demos/menubar/hsitenavbar-en.html remove the mega menus]
+# Correct the language selection link(s) or [http://wet-boew.github.io/wet-boew/demos/theme-base/cont-nosearchlang-en.html remove the language selection links]
+# '''Optional:''' Implement either [http://wet-boew.github.io/wet-boew/demos/theme-base/cont-secnav1-en.html secondary navigation version 1] (3 levels maximum) or [http://wet-boew.github.io/wet-boew/demos/theme-base/cont-secnav2-en.html secondary navigation version 2] (4 levels maximum)
 # Correct the site title
-# '''Optional:''' [http://wet-boew.github.io/wet-boew/demos/theme-base/cont-subsite-eng.html Add the sub-site title]
-# Correct the search field or [http://wet-boew.github.io/wet-boew/demos/theme-base/cont-nosearchlang-eng.html remove the search field]
-# Correct the breadcrumb links or [http://wet-boew.github.io/wet-boew/demos/theme-base/cont-nositemenubc-eng.html remove the breadcrumb trail]
+# '''Optional:''' [http://wet-boew.github.io/wet-boew/demos/theme-base/cont-subsite-en.html Add the sub-site title]
+# Correct the search field or [http://wet-boew.github.io/wet-boew/demos/theme-base/cont-nosearchlang-en.html remove the search field]
+# Correct the breadcrumb links or [http://wet-boew.github.io/wet-boew/demos/theme-base/cont-nositemenubc-en.html remove the breadcrumb trail]
 # Correct the site footer links
 # Correct the '''Date modified/Date de modification''' or remove the '''Date modified/Date de modification'''
-# '''Optional:''' [http://wet-boew.github.io/wet-boew/demos/theme-base/cont-fixedmobileheader-eng.html Fix the mobile view header navigation bar to the top of the viewport] by adding the following to settings.js:
+# '''Optional:''' [http://wet-boew.github.io/wet-boew/demos/theme-base/cont-fixedmobileheader-en.html Fix the mobile view header navigation bar to the top of the viewport] by adding the following to settings.js:
 ```js
 // Mobile view
 var wet_boew_mobile_view = {
@@ -66,9 +66,9 @@ var wet_boew_mobile_view = {
 ```
 
 ==Examples==
-* [http://wet-boew.github.io/wet-boew/demos/theme-base/index-eng.html All working examples]
-* [http://wet-boew.github.io/wet-boew/demos/theme-base/index-eng.html#en English working examples]
-* [http://wet-boew.github.io/wet-boew/demos/theme-base/index-fra.html#fr French working examples]
+* [http://wet-boew.github.io/wet-boew/demos/theme-base/index-en.html All working examples]
+* [http://wet-boew.github.io/wet-boew/demos/theme-base/index-en.html#en English working examples]
+* [http://wet-boew.github.io/wet-boew/demos/theme-base/index-en.html#fr French working examples]
 
 ==Development==
 The code for the Base theme is located in several places within the '''source''' folder of WET:
@@ -82,7 +82,7 @@ The code for the Base theme is located in several places within the '''source'''
 
 ==Known Issues==
 * CSS styling will not be entirely consistent across all browsers since many of them will interpret CSS syntax differently. 
-* Usability testing is required on the [http://wet-boew.github.io/wet-boew/demos/grids/grid-base-eng.html styles in the CSS grid system].
+* Usability testing is required on the [http://wet-boew.github.io/wet-boew/demos/grids/grid-base-en.html styles in the CSS grid system].
 
 ==Version History==
 * [https://github.com/wet-boew/wet-boew/commits/master/src/theme-base/js/theme.js Theme.js] 

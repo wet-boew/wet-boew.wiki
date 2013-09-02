@@ -19,8 +19,8 @@ localStorage.setItem('variable', value);
 </pre>
 
 ==Examples==
-* [http://wet-boew.github.io/wet-boew/demos/webstorage/localstorage-eng.html English example]
-* [http://wet-boew.github.io/wet-boew/demos/webstorage/localstorage-fra.html French example]
+* [http://wet-boew.github.io/wet-boew/demos/webstorage/localstorage-en.html English example]
+* [http://wet-boew.github.io/wet-boew/demos/webstorage/localstorage-fr.html French example]
 
 ==Development==
 Persistent storage functionality is dependent upon native support for the HTML5 Web Storage '''localStorage''' object or the '''localStorage''' polyfill.

@@ -35,7 +35,7 @@ To implement Light box to a '''single image/picture''' on your page you need to 
   </a>
 </div>
 ```
-[[Working Demo | http://wet-boew.github.io/wet-boew/demos/lightbox/lightbox-eng.html#examples1]]
+[[Working Demo | http://wet-boew.github.io/wet-boew/demos/lightbox/lightbox-en.html#examples1]]
 
 ===Item Gallery===
 To implement Light box to a '''group of images/pictures''' on your page you need to use this code:
@@ -52,7 +52,7 @@ To implement Light box to a '''group of images/pictures''' on your page you need
   </ul>
 </div>
 ```
-[[Working Demo | http://wet-boew.github.io/wet-boew/demos/lightbox/lightbox-eng.html#examples2]]
+[[Working Demo | http://wet-boew.github.io/wet-boew/demos/lightbox/lightbox-en.html#examples2]]
 
 ===Hidden Item Gallery===
 To implement Light box to a '''group of hidden images/pictures''' on your page you need to use this code:
@@ -69,7 +69,7 @@ To implement Light box to a '''group of hidden images/pictures''' on your page y
   </ul>
 </div>
 ```
-[[Working Demo | http://wet-boew.github.io/wet-boew/demos/lightbox/lightbox-eng.html#examples3]]
+[[Working Demo | http://wet-boew.github.io/wet-boew/demos/lightbox/lightbox-en.html#examples3]]
 
 ===Alternative Image Title (v3.1)===
 To implement an '''alternative image title for a light box''' use the light box link's <code>data-title</code> attribute to specify a page element by its ID: 
@@ -81,11 +81,11 @@ To implement an '''alternative image title for a light box''' use the light box
 </div>
 <p id="element_id">Alternative light box title for the image</p>
 ```
-[[Working Demo | http://wet-boew.github.io/wet-boew/demos/lightbox/lightbox-eng.html#examples4]]
+[[Working Demo | http://wet-boew.github.io/wet-boew/demos/lightbox/lightbox-en.html#examples4]]
 
 === Styling ===
 
-By default, there are no additional classes used to style the gallery as it appears in the [[working demo| http://wet-boew.github.io/wet-boew/demos/lightbox/lightbox-eng.html]]. In order to style the lightbox gallery to look like it does in the demo, some extra classes can be used to remove the bullets, indentation and resize the images:
+By default, there are no additional classes used to style the gallery as it appears in the [[working demo| http://wet-boew.github.io/wet-boew/demos/lightbox/lightbox-en.html]]. In order to style the lightbox gallery to look like it does in the demo, some extra classes can be used to remove the bullets, indentation and resize the images:
 
 ```html
 <div class="wet-boew-lightbox">
@@ -127,14 +127,14 @@ It is possible to send additional data to AJAX content via the POST HTTP method.
 <div class="wet-boew-lightbox">
 	<ul>
 		<li class="box">
-			<a class="lb-item" title="Example of AJAX content" data-wet-boew-lightbox='{"postData": {"foo":"bar", "ping":"pong"}}' href="ajax/ajax-eng.html">AJAX content</a>
+			<a class="lb-item" title="Example of AJAX content" data-wet-boew-lightbox='{"postData": {"foo":"bar", "ping":"pong"}}' href="ajax/ajax-en.html">AJAX content</a>
 		</li>
 	</ul>
 </div>
 ```
 ==Examples==
-* [http://wet-boew.github.io/wet-boew/demos/lightbox/lightbox-eng.html English examples]
-* [http://wet-boew.github.io/wet-boew/demos/lightbox/lightbox-fra.html French examples]
+* [http://wet-boew.github.io/wet-boew/demos/lightbox/lightbox-en.html English examples]
+* [http://wet-boew.github.io/wet-boew/demos/lightbox/lightbox-fr.html French examples]
 
 ==Development==
 Lightbox depends on [http://www.jacklmoore.com/colorbox ColorBox] ([http://www.opensource.org/licenses/mit-license.php MIT license]).

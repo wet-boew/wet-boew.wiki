@@ -23,7 +23,7 @@ This parameter represent the state of the expansion/collapse of the '''details''
 ===Example Code===
 
 
-[[Working examples | http://wet-boew.github.io/wet-boew/demos/details/details-eng.html]]
+[[Working examples | http://wet-boew.github.io/wet-boew/demos/details/details-en.html]]
 
 ====Expanded details element====
 <pre>
@@ -42,8 +42,8 @@ This parameter represent the state of the expansion/collapse of the '''details''
 </pre>
 
 ==Exemples==
-* [http://wet-boew.github.io/wet-boew/demos/details/details-eng.html Exemples en anglais]
-* [http://wet-boew.github.io/wet-boew/demos/details/details-fra.html Exemples en français]
+* [http://wet-boew.github.io/wet-boew/demos/details/details-en.html Exemples en anglais]
+* [http://wet-boew.github.io/wet-boew/demos/details/details-fr.html Exemples en français]
 
 ==Développement==
 Le contenu affichable/masquable est dépendent sur le soutien natif pour les éléments '''details'' et '''summary''' de HTML5 et le correctif pour le contenu affichable/masquable.

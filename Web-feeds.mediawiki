@@ -51,8 +51,8 @@ The web feeds widget accept the following parameter: '''limit'''
 Each feed widget can specify a limit of element to display. To use this parameter add a class to the parent element (the div with the '''wet-boew-webwidget''' class) that start with "limit" followed by a dash then followed by the number of elements to limit the feed too. For a 5 items limit, use the following class: '''class="limit-5"'''. If no class is provided then no limit is set.
 
 ==Examples==
-* [http://wet-boew.github.io/wet-boew/demos/webfeeds/webfeeds-eng.html English examples]
-* [http://wet-boew.github.io/wet-boew/demos/webfeeds/webfeeds-fra.html French examples]
+* [http://wet-boew.github.io/wet-boew/demos/webfeeds/webfeeds-en.html English examples]
+* [http://wet-boew.github.io/wet-boew/demos/webfeeds/webfeeds-fr.html French examples]
 
 ==Development==
 The Web feeds widget is dependent upon [[Google Feed API | http://code.google.com/apis/feed/]] ([[Terms of Service | http://code.google.com/apis/feed/terms.html]]).

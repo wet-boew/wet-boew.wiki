@@ -23,7 +23,7 @@ __TOC__
 * [http://wet-boew.github.io/wet-boew/Licence-fr.html Conditions régissant l'utilisation]
 * [[Développer-pour-la-boew#wiki-Lignes_directrices_pour_les_contributeurs|Lignes directrices pour les contributeurs]]
 * [[Contrôle des versions]]
-* [http://wet-boew.github.io/wet-boew/demos/index-eng.html#historique-des-versions Historique des versions]
+* [http://wet-boew.github.io/wet-boew/demos/index-fr.html#historique-des-versions Historique des versions]
 * [[Feuille de route]]
 
 ==Documentation==

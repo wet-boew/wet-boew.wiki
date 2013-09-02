@@ -66,7 +66,7 @@ Load the following files at the bottom of the body:
 
 ===Grid System===
 The Grid System provides a layout grid for dividing up horizontal and vertical space. This helps to create visually appealing layouts by enabling consistent placement of content. The Grid System also enhances the appearance of standard Web page components and provides modules and other features building building and styling Web page content.
-[http://wet-boew.github.io/wet-boew/demos/grids/grid-base-eng.html How to use the Grid System]]
+[http://wet-boew.github.io/wet-boew/demos/grids/grid-base-en.html How to use the Grid System]]
 
 ===Plugins===
 All plugin calls in WET are done via the class tags using the format: class="wet-boew-''plugin-name'' ''parameter1'' ''parameter2'' ''etc''"

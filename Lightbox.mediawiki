@@ -34,7 +34,7 @@ Pour mettre en œuvre Lightbox à une seule image/photo sur votre page, vous dev
 </div>
 </pre>
 
-[[Exemple | http://wet-boew.github.io/wet-boew/demos/lightbox/lightbox-fra.html#examples1]]
+[[Exemple | http://wet-boew.github.io/wet-boew/demos/lightbox/lightbox-fr.html#examples1]]
 
 ===Gallerie de photos===
 Pour mettre en œuvre Lightbox à un '''groupe d'images ou de photos''' sur votre page, vous devez utiliser la classe '''lb-item-gal''' sur l'élément <code><a></code> ainsi que la classe '''lb-gallery''' sur l'élément <code><ul></code> :
@@ -53,7 +53,7 @@ Pour mettre en œuvre Lightbox à un '''groupe d'images ou de photos''' sur votr
 </div>
 </pre>
 
-[[Exemple | http://wet-boew.github.io/wet-boew/demos/lightbox/lightbox-fra.html#examples2]]
+[[Exemple | http://wet-boew.github.io/wet-boew/demos/lightbox/lightbox-fr.html#examples2]]
 
 ===Gallerie de photos cachée===
 Pour mettre en œuvre Lightbox à un '''groupe d'images ou de photos cachées''' sur votre page vous devez utiliser la classe '''lb-item-gal''' sur l'élément <code><a></code> ainsi que la classe '''lb-gallery-hidden''' sur l'élément <code><ul></code> :
@@ -71,7 +71,7 @@ Pour mettre en œuvre Lightbox à un '''groupe d'images ou de photos cachées'''
 </div>
 </pre>
 
-[[Exemple | http://wet-boew.github.io/wet-boew/demos/lightbox/lightbox-fra.html#examples3]]
+[[Exemple | http://wet-boew.github.io/wet-boew/demos/lightbox/lightbox-fr.html#examples3]]
 
 ===Titre de l'image alternative (v3.1 alpha)===
 Pour mettre en oeuvre '''un titre d'image alternative pour Lightbox''', utilisez l'attribut de lien <code>data-title</code> pour spécifier l'element de la page par son ID :
@@ -83,7 +83,7 @@ Pour mettre en oeuvre '''un titre d'image alternative pour Lightbox''', utilisez
 </div>
 <p id="element_id">Titre de l'image alternative</p>
 </pre>
-[[Exemple  | http://wet-boew.github.io/wet-boew/demos/lightbox/lightbox-fra.html#examples4]]
+[[Exemple  | http://wet-boew.github.io/wet-boew/demos/lightbox/lightbox-fr.html#examples4]]
 
 === Forcer un lien de photo  ===
 Vous pouvez forcer un lien de photo en ajoutant la classe <code>force-photo</code> à l'élément div qui contient <code>wet-boew-lightbox</code>. Utilisez cette fonction lorsque la détection automatique des photos échoue (p.ex., un url comme 'photo.php' ou '&photo=1234' au lieu de 'photo.jpg')
@@ -99,8 +99,8 @@ Example:
 </pre>
 
 ==Exemples==
-* [http://wet-boew.github.io/wet-boew/demos/lightbox/lightbox-eng.html Exemples en anglais]
-* [http://wet-boew.github.io/wet-boew/demos/lightbox/lightbox-fra.html Exemples en français]
+* [http://wet-boew.github.io/wet-boew/demos/lightbox/lightbox-en.html Exemples en anglais]
+* [http://wet-boew.github.io/wet-boew/demos/lightbox/lightbox-fr.html Exemples en français]
 
 ==Développement==
 Lightbox est dépendent sur [http://www.jacklmoore.com/colorbox ColorBox] ([http://www.opensource.org/licenses/mit-license.php licence MIT]).

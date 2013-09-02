@@ -42,7 +42,7 @@ Exemple code:
 </div>
 ```
 
-* [[Exemple | http://wet-boew.github.io/wet-boew/demos/eventscalendar/eventscalendar-fra.html]]
+* [[Exemple | http://wet-boew.github.io/wet-boew/demos/eventscalendar/eventscalendar-fr.html]]
 
 ===Liaison aux détails===
 Dans cette méthode, le calendrier lien avec les détails de l'événement. Ceci est utilisé quand un événement a des liens multiples.
@@ -140,8 +140,8 @@ Les événements qui n'ont pas la classe <code>calendar-display-onshow</code> se
 ```
 
 ==Exemples==
-* [http://wet-boew.github.io/wet-boew/demos/eventscalendar/eventscalendar-eng.html Exemples en anglais]
-* [http://wet-boew.github.io/wet-boew/demos/eventscalendar/eventscalendar-fra.html Exemples en français]
+* [http://wet-boew.github.io/wet-boew/demos/eventscalendar/eventscalendar-en.html Exemples en anglais]
+* [http://wet-boew.github.io/wet-boew/demos/eventscalendar/eventscalendar-fr.html Exemples en français]
 
 ==Développement==
 Le code pour le calendrier d'événements se trouve à plusieurs endroits dans le répertoire source de la BOEW&#160;:

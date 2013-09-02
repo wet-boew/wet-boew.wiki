@@ -59,8 +59,8 @@ Creates multiple buttons (toggle, expand and collapse), visually accents the fir
 ```
 
 ==Working Examples==
-* [http://wet-boew.github.io/wet-boew/demos/details/expandcollapseall-eng.html English]
-* [http://wet-boew.github.io/wet-boew/demos/details/expandcollapseall-fra.html French]
+* [http://wet-boew.github.io/wet-boew/demos/details/expandcollapseall-en.html English]
+* [http://wet-boew.github.io/wet-boew/demos/details/expandcollapseall-fr.html French]
 
 ==Development==
 The code for toggle details is located in several places within the '''source''' folder of WET:

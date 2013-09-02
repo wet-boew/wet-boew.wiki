@@ -12,8 +12,8 @@ Mise en surbrillance de syntaxe des extraits de code source dans une page html e
 # Ajouter le soutien supplémentaire de langage de programmation avec '''class="wet-boew-prettify lang-*"''' (p. ex., '''class="wet-boew-prettify lang-css"''') et en ajoutant '''class="lang-*"''' à chaque élément '''pre''' ou '''code''' applicable.
 
 ==Exemples==
-* [http://wet-boew.github.io/wet-boew/demos/prettify/prettify-eng.html Exemples en anglais]
-* [http://wet-boew.github.io/wet-boew/demos/prettify/prettify-fra.html Exemples en français]
+* [http://wet-boew.github.io/wet-boew/demos/prettify/prettify-en.html Exemples en anglais]
+* [http://wet-boew.github.io/wet-boew/demos/prettify/prettify-fr.html Exemples en français]
 
 ==Développement==
 Prettify est dépendent sur [http://code.google.com/p/google-code-prettify/ google-code-prettify]([http://www.apache.org/licenses/LICENSE-2.0 licence Apache 2.0]).

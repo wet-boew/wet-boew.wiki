@@ -7,7 +7,7 @@
 !Sub project
 !Lead(s)
 |-
-|[http://wet-boew.github.io/wet-boew/demos/grids/grid-base-eng.html CSS Grid System]
+|[http://wet-boew.github.io/wet-boew/demos/grids/grid-base-en.html CSS Grid System]
 |[https://github.com/cfarquharson @cfarquharson], [https://github.com/markrcmp @markrcmp]
 |-
 |jQuery integration
@@ -227,7 +227,7 @@
 |[[Language selector]]
 |[https://github.com/jeffdavidgordon @jeffdavidgordon]
 |-
-|[http://wet-boew.github.io/wet-boew/demos/opt-cont/index-eng.html Optimal content examples]
+|[http://wet-boew.github.io/wet-boew/demos/opt-cont/index-en.html Optimal content examples]
 |[https://github.com/jeffdavidgordon @jeffdavidgordon]
 |-
 |Optimal content development tools

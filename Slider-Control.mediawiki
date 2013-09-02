@@ -32,8 +32,8 @@ Set attribute data-fd-slider-vertical="v-s" to set the slider in vertical positi
 <pre><input type="range" data-fd-slider-vertical="v-s" min="0" max="100" step="1" value="1"/></pre>
 
 ===Example Code===
-* [http://wet-boew.github.io/wet-boew/demos/slider/slider-eng.html English examples]
-* [http://wet-boew.github.io/wet-boew/demos/slider/slider-fra.html French examples]
+* [http://wet-boew.github.io/wet-boew/demos/slider/slider-en.html English examples]
+* [http://wet-boew.github.io/wet-boew/demos/slider/slider-fr.html French examples]
 
 ==Development==
 The slider control is dependent upon native support for the HTML5 <code>input type-"range"</code> or the slider polyfill.

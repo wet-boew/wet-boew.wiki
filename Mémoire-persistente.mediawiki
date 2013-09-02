@@ -19,8 +19,8 @@ localStorage.setItem('variable', valeur);
 </pre>
 
 ==Exemples==
-* [http://wet-boew.github.io/wet-boew/demos/webstorage/localstorage-eng.html Exemple en anglais]
-* [http://wet-boew.github.io/wet-boew/demos/webstorage/localstorage-fra.html Exemple en français]
+* [http://wet-boew.github.io/wet-boew/demos/webstorage/localstorage-en.html Exemple en anglais]
+* [http://wet-boew.github.io/wet-boew/demos/webstorage/localstorage-fr.html Exemple en français]
 
 ==Développement==
 Le correctif pour '''localStorage''' est dépendent sur le soutien natif pour l'objet '''localStorage''' et le correctif pour '''localStorage'''.

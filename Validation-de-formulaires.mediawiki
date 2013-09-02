@@ -100,11 +100,11 @@ Ce composant fournit la validation générique et le soutien de message d'erreur
 Liser [http://docs.jquery.com/Plugins/Validation jQuery Validation Plugin - Documentation] pour des renseignements supplémentaires.
 
 ==Exemples==
-* [http://wet-boew.github.io/wet-boew/demos/formvalid/formvalid-eng.html Exemples en anglais]
-* [http://wet-boew.github.io/wet-boew/demos/formvalid/formvalid-fra.html Exemples en français]
+* [http://wet-boew.github.io/wet-boew/demos/formvalid/formvalid-en.html Exemples en anglais]
+* [http://wet-boew.github.io/wet-boew/demos/formvalid/formvalid-fr.html Exemples en français]
 
 ==Développement==
-La validation de formulaires est dépendent sur [http://bassistance.de/jquery-plugins/jquery-plugin-validation/ jQuery Validation] ([http://www.opensource.org/licenses/mit-license.php licence MIT], [http://www.gnu.org/licenses/gpl.html | licence GPL]). Elle est aussi améliorer par le [[Sélecteur de date (correctif pour input type='date', interface du calendrier) | correctif de sélecteur de date]] et le [http://wet-boew.github.io/wet-boew/demos/grids/grid-base-eng.html système de grille CSS].
+La validation de formulaires est dépendent sur [http://bassistance.de/jquery-plugins/jquery-plugin-validation/ jQuery Validation] ([http://www.opensource.org/licenses/mit-license.php licence MIT], [http://www.gnu.org/licenses/gpl.html | licence GPL]). Elle est aussi améliorer par le [[Sélecteur de date (correctif pour input type='date', interface du calendrier) | correctif de sélecteur de date]] et le [http://wet-boew.github.io/wet-boew/demos/grids/grid-base-en.html système de grille CSS].
 
 Le code pour la validation de formulaires est situé dans plusieurs endroits dans le dossier '''source''' de la BOEW&#160;:
 * [[js/workers/formvalid.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/workers/formvalid]] - contient le JavaScript pour la validation de formulaires
@@ -128,7 +128,7 @@ Le code pour la validation de formulaires est situé dans plusieurs endroits dan
 
 ==Pages reliés==
 * [[Sélecteur de date (correctif pour input type='date', interface du calendrier)]]
-* [http://wet-boew.github.io/wet-boew/demos/grids/grid-base-eng.html Système de grille CSS]
+* [http://wet-boew.github.io/wet-boew/demos/grids/grid-base-en.html Système de grille CSS]
 
 ==Références==
 * [http://bassistance.de/jquery-plugins/jquery-plugin-validation/ jQuery Validation]

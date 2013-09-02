@@ -22,8 +22,8 @@ Please refer to this section for guidance on how to implement this component.
 
 Working examples of an implementation (based on this section's guidance) can be found on the following pages:
 
-* [[English examples | http://wet-boew.github.io/wet-boew/demos/footnotes/footnotes-eng.html]]
-* [[French examples | http://wet-boew.github.io/wet-boew/demos/footnotes/footnotes-fra.html]]
+* [[English examples | http://wet-boew.github.io/wet-boew/demos/footnotes/footnotes-en.html]]
+* [[French examples | http://wet-boew.github.io/wet-boew/demos/footnotes/footnotes-fr.html]]
 
 ===Footnote Indicators===
 

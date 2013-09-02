@@ -12,16 +12,16 @@ The following are the only two folders you need to take from the WET project:
 ==Creating a WET site (example)==
 
 # Remove all of the files and folders from the "demos" folder except for:
-## index-eng.html
-## index-fra.html
+## index-en.html
+## index-fr.html
 ## theme-gcwu-fegc
 ## includes
 # Rename the "demos" folder to whatever you want.
-# Open theme-gcwu-fegc and remove all files except cont-secnav1-eng.html and cont-secnav1-fra.html ('''Note:''' You will have a lot more files here as you develop your website; but only two will be used in this example).
-# Open cont-secnav1-eng.html using any Web editor.  Notice where the style sheets and jQuery files are being called. The .js files are now all included at the bottom of the page.  All of these components are located in the dist folder.  These should not be changed, however, you can add your own style sheets as well. '''Note:''' The paths to the style sheets and jQuery will have to be changed depending upon where it's located in the folder structure.  Keep this in mind as you develop.
+# Open theme-gcwu-fegc and remove all files except cont-secnav1-en.html and cont-secnav1-fr.html ('''Note:''' You will have a lot more files here as you develop your website; but only two will be used in this example).
+# Open cont-secnav1-en.html using any Web editor.  Notice where the style sheets and jQuery files are being called. The .js files are now all included at the bottom of the page.  All of these components are located in the dist folder.  These should not be changed, however, you can add your own style sheets as well. '''Note:''' The paths to the style sheets and jQuery will have to be changed depending upon where it's located in the folder structure.  Keep this in mind as you develop.
 # Edit the metadata, page title, and content area.
 # Edit the menu bar located under: <pre><nav role="navigation"></pre> Change the link text and adding hyperlinks for the seven list items that represent the horizontal menu bar at the top of the page. You can add an remove list items as necessary, however, there is a limit to how much space the top menu bar has. 
-# The extended bar that displays when the mouse hovers over the horizontal menu bar is included in the code here: <pre><ul class="mb-menu" data-ajax-replace="../includes/menu-eng.inc"></pre>You can edit the menu-eng.inc file to include whatever links you like.
+# The extended bar that displays when the mouse hovers over the horizontal menu bar is included in the code here: <pre><ul class="mb-menu" data-ajax-replace="../includes/menu-en.txt"></pre>You can edit the menu-en.txt file to include whatever links you like.
 
 '''You now have a working WET Web page!'''
 
@@ -29,7 +29,7 @@ The following are the only two folders you need to take from the WET project:
 
 Plugins are created using a class-based system. In order to use a plugin in your html, just call the plugin using a class named '''wet-boew-''pluginname'''''.  For example, to use the zebra plugin, your table tag must include a class with the name "wet-boew-zebra": <pre><table class="wet-boew-zebra"></pre>  Plugins have a series of different classes that can be used to style and change the functionality.  View the sample pages in the demos folder to see how different plugins and functionality can be applied in your website.
 
-[http://wet-boew.github.io/wet-boew/demos/index-eng.html List of examples of plugins and how to use them].
+[http://wet-boew.github.io/wet-boew/demos/index-en.html List of examples of plugins and how to use them].
 
 ==Migrating Pages from WET 2.3 to WET 3==
 

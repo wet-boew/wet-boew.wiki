@@ -32,10 +32,10 @@ Voici une liste des activités de collaboration actuelles de la [http://wet-code
 À déterminer.
 
 '''Références&#160;:'''
-* [http://wet-boew.github.io/wet-boew/demos/arb-rra/arb-rra-eng.html Répartition des responsabilités d'accessibilité - Anglais]
-* [http://wet-boew.github.io/wet-boew/demos/arb-rra/arb-rra-fra.html Répartition des responsabilités d'accessibilité - Français]
-* [http://wet-boew.github.io/wet-boew/demos/arb-rra/arb-rra-planAccess-eng.html Planning accessibility - Répartition des responsabilités d'accessibilité - Anglais]
-* [http://wet-boew.github.io/wet-boew/demos/arb-rra/arb-rra-planAccess-fra.html Planning accessibility - Répartition des responsabilités d'accessibilité - Français]
+* [http://wet-boew.github.io/wet-boew/demos/arb-rra/arb-rra-en.html Répartition des responsabilités d'accessibilité - Anglais]
+* [http://wet-boew.github.io/wet-boew/demos/arb-rra/arb-rra-fr.html Répartition des responsabilités d'accessibilité - Français]
+* [http://wet-boew.github.io/wet-boew/demos/arb-rra/arb-rra-planAccess-en.html Planning accessibility - Répartition des responsabilités d'accessibilité - Anglais]
+* [http://wet-boew.github.io/wet-boew/demos/arb-rra/arb-rra-planAccess-fr.html Planning accessibility - Répartition des responsabilités d'accessibilité - Français]
 
 == Remue-méninges sur les nouveaux composants de la BOEW ==
 
@@ -60,7 +60,7 @@ Voici une liste des activités de collaboration actuelles de la [http://wet-code
 * [http://www.twiddla.com/869748 Tableau blanc électronique de Twiddla] 
 
 '''References:'''
-* [http://wet-boew.github.io/wet-boew/demos/opt-cont/index-eng.html Exemples de contenu optimal]
+* [http://wet-boew.github.io/wet-boew/demos/opt-cont/index-en.html Exemples de contenu optimal]
 
 '''Renseignements sur l’exercice d’essai '''
 * Des précisions seront bientôt disponibles! 

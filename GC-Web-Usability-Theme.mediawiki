@@ -28,9 +28,6 @@ The GC Web Usability theme was developed to comply with the Standard on Web Usab
 ====Appearance====
 The theme prescribes the look of the template for content pages, splash pages and server error pages. Content layout, including that of the home page, is not prescribed, except for the Priorities section that is right-aligned somewhere below the breadcrumbs.
 
-====Behaviour====
-The [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-fegc/application-eng.html application template] demonstrates a number of exceptions in the Standard on Web Usability. It opens many links in a new window to help prevent user error that may be caused by leaving a session during a transactional process.
-
 ====Content====
 Content should focus on users' top tasks. Users tend to navigate through the content area first and then to the menus. They are looking for keywords that will help them meet their information need. Write in active voice and use verbs. Users will often scan the information looking for things that stand out - like links. Each link must be descriptive and representative of the content to which it leads. This is especially pronounced when users are accessing the site via a mobile device. 
 
@@ -49,17 +46,17 @@ Content should focus on users' top tasks. Users tend to navigate through the con
 # Correct the '''Terms and conditions/Avis''' link(s) 
 
 === Content page-specific instructions (cont&#42;.html) ===
-# Correct the menu bar links or [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-fegc/cont-nositemenubc-eng.html remove the menu bar (where permitted by the ''Standard on Web Usability'')]
-# Correct the mega menu links or [http://wet-boew.github.io/wet-boew/demos/menubar/hsitenavbar-eng.html remove the mega menus]
-# Correct the '''English/français''' link or [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-fegc/cont-nosearchlang-eng.html remove the language selection link (where permitted by the ''Standard on Web Usability'')]
-# [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-fegc/cont-mult-eng.html Add additional language selection links]
-# '''Optional:''' Implement either [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-fegc/cont-secnav1-eng.html secondary navigation version 1] (maximum of 3 levels) or [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-fegc/cont-secnav2-eng.html secondary navigation version 2] (maximum of 4 levels)
-# Correct the search field or [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-fegc/cont-nosearchlang-eng.html remove the search field (where permitted by the ''Standard on Web Usability'']
-# Correct the breadcrumb or [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-fegc/cont-nositemenubc-eng.html  remove the breadcrumb (where permitted by the ''Standard on Web Usability'')]
+# Correct the menu bar links or [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-fegc/cont-nositemenubc-en.html remove the menu bar (where permitted by the ''Standard on Web Usability'')]
+# Correct the mega menu links or [http://wet-boew.github.io/wet-boew/demos/menubar/hsitenavbar-en.html remove the mega menus]
+# Correct the '''English/français''' link or [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-fegc/cont-nosearchlang-en.html remove the language selection link (where permitted by the ''Standard on Web Usability'')]
+# [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-fegc/cont-mult-en.html Add additional language selection links]
+# '''Optional:''' Implement either [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-fegc/cont-secnav1-en.html secondary navigation version 1] (maximum of 3 levels) or [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-fegc/cont-secnav2-en.html secondary navigation version 2] (maximum of 4 levels)
+# Correct the search field or [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-fegc/cont-nosearchlang-en.html remove the search field (where permitted by the ''Standard on Web Usability'']
+# Correct the breadcrumb or [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-fegc/cont-nositemenubc-en.html  remove the breadcrumb (where permitted by the ''Standard on Web Usability'')]
 # Correct the '''Transparency/Transparence''' link
 # Correct the site footer links
 # Correct the '''Date modified/Date de modification''' or change to '''Version''' (where permitted by the ''Standard on Web Usability'')
-# '''Optional:''' [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-fegc/cont-fixedmobileheader-eng.html Fix the mobile view header navigation bar to the top of the viewport] by adding the following to settings.js:
+# '''Optional:''' [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-fegc/cont-fixedmobileheader-en.html Fix the mobile view header navigation bar to the top of the viewport] by adding the following to settings.js:
 ```js
 // Mobile view
 var wet_boew_mobile_view = {
@@ -69,16 +66,16 @@ var wet_boew_mobile_view = {
 
 === Welcome page-specific instructions (sp-pe&#42;.html) ===
 # Correct the English and French language links
-# '''Optional:''' [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-fegc/sp-pe-mult-eng-fra.html Include language selection links for other languages]
+# '''Optional:''' [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-fegc/sp-pe-mult-en-fr.html Include language selection links for other languages]
 
 === Server message page-specific instructions (serv&#42;.html) ===
 # Replace the English and/or French messages.
-# '''Optional:''' [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-fegc/serv-mult-eng-fra.html Include messages for other languages]
+# '''Optional:''' [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-fegc/serv-mult-en-fr.html Include messages for other languages]
 
 ==Examples==
-* [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-fegc/index-eng.html All working examples]
-* [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-fegc/index-eng.html#en English working examples]
-* [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-fegc/index-eng.html#fr French working examples]
+* [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-fegc/index-en.html All working examples]
+* [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-fegc/index-en.html#en English working examples]
+* [http://wet-boew.github.io/wet-boew/demos/theme-gcwu-fegc/index-en.html#fr French working examples]
 
 ==Development==
 The code for the GC Web Usability theme is located in several places within the '''source''' folder of WET:
@@ -96,7 +93,7 @@ The code for the GC Web Usability theme is located in several places within the 
 
 ==Known Issues==
 * CSS styling will not be entirely consistent across all browsers since many of them will interpret CSS syntax differently. 
-* Usability testing is required on the [http://wet-boew.github.io/wet-boew/demos/grids/grid-base-eng.html styles in the CSS grid system].
+* Usability testing is required on the [http://wet-boew.github.io/wet-boew/demos/grids/grid-base-en.html styles in the CSS grid system].
 
 ==Future==
 Work is underway for the following scenarios:

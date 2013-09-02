@@ -59,7 +59,7 @@ To implement this feature, add the class <code>wet-boew-zebra</code> to the top 
 </pre>
 
 Working Example
-* [http://wet-boew.github.io/wet-boew/demos/zebra/zebra-eng.html Zebra striping]
+* [http://wet-boew.github.io/wet-boew/demos/zebra/zebra-en.html Zebra striping]
 * [http://wet-boew.github.io/wet-boew/demos/zebra/simple.html Simple Table]
 * [http://wet-boew.github.io/wet-boew/demos/zebra/simplegrouping.html Simple Group Table]
 
@@ -81,7 +81,7 @@ Removes the default left margin on list objects
 This is a '''table parser option''' not related to the zebra striping. But this option may change the default zebra stilling on complex table.
 
 
-That option is to let the table parser know if the table can contains summary group, by default each group is known as a data group. An example that show this new option is the [http://wet-boew.github.io/wet-boew/demos/zebra/invoice.html Invoice Table Working Examples]. Please read the [http://wet-boew.github.io/wet-boew/demos/tableparser/index-eng.html HTML Table techniques issued from the WET Toolbox 3.0] documentation for more details.
+That option is to let the table parser know if the table can contains summary group, by default each group is known as a data group. An example that show this new option is the [http://wet-boew.github.io/wet-boew/demos/zebra/invoice.html Invoice Table Working Examples]. Please read the [http://wet-boew.github.io/wet-boew/demos/tableparser/index-en.html HTML Table techniques issued from the WET Toolbox 3.0] documentation for more details.
 
 ====columnhighlight class====
 Applies column base striping. To get it working, your table must contain the <code>col</code> element.
@@ -177,4 +177,4 @@ WCAG 2.0 Technique
 
 
 ==Related Pages==
-* [http://wet-boew.github.io/wet-boew/demos/tableparser/index-eng.html HTML Tables and WET Table Parser]
+* [http://wet-boew.github.io/wet-boew/demos/tableparser/index-en.html HTML Tables and WET Table Parser]

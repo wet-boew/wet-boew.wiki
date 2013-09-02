@@ -7,7 +7,7 @@
 !Sous projet
 !Chef(s)
 |-
-|[http://wet-boew.github.io/wet-boew/demos/grids/grid-base-fra.html Système de grille de CSS]
+|[http://wet-boew.github.io/wet-boew/demos/grids/grid-base-en.html Système de grille de CSS]
 |[https://github.com/cfarquharson @cfarquharson], [https://github.com/markrcmp @markrcmp]
 |-
 |Intégration jQuery
@@ -222,7 +222,7 @@
 !Sous projet
 !Chef(s)
 |-
-|[http://wet-boew.github.io/wet-boew/demos/opt-cont/index-fra.html Exemples optimaux de contenu]
+|[http://wet-boew.github.io/wet-boew/demos/opt-cont/index-en.html Exemples optimaux de contenu]
 |[https://github.com/jeffdavidgordon @jeffdavidgordon]
 |-
 |Fonctionnalité de détection de la BOEW

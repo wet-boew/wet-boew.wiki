@@ -47,11 +47,11 @@ You need to use the grouping table element thead and tbody. Only the first data 
 
 Working Example
 
-* [http://wet-boew.github.io/wet-boew/demos/charts/simple-eng.html Charts - English examples]
-* [http://wet-boew.github.io/wet-boew/demos/charts/pie-eng.html Pie Chart - English examples - WxT 3.1]
-* [http://wet-boew.github.io/wet-boew/demos/charts/labels-eng.html Labels Chart - English examples - WxT 3.1]
-* [http://wet-boew.github.io/wet-boew/demos/charts/simpleCustomized-eng.html Charts - Customized - English examples]
-* [http://wet-boew.github.io/wet-boew/demos/charts/complex-eng.html Complex charts - English examples]
+* [http://wet-boew.github.io/wet-boew/demos/charts/simple-en.html Charts - English examples]
+* [http://wet-boew.github.io/wet-boew/demos/charts/pie-en.html Pie Chart - English examples - WxT 3.1]
+* [http://wet-boew.github.io/wet-boew/demos/charts/labels-en.html Labels Chart - English examples - WxT 3.1]
+* [http://wet-boew.github.io/wet-boew/demos/charts/simpleCustomized-en.html Charts - Customized - English examples]
+* [http://wet-boew.github.io/wet-boew/demos/charts/complex-en.html Complex charts - English examples]
 
 ===Parameters/Options===
 
@@ -135,7 +135,7 @@ For an implementation example, please take a look at the pie chart in the comple
 
 
 ====Working example using parameter====
-* [http://wet-boew.github.io/wet-boew/demos/charts/simpleCustomized-eng.html Charts - Customized - English examples]
+* [http://wet-boew.github.io/wet-boew/demos/charts/simpleCustomized-en.html Charts - Customized - English examples]
 
 ==Development==
 It possible to overwrite all the default setting above by using the WET setting mechanism. The variable to use is "wet_boew_charts". However the default color can not be overwritten.
@@ -182,8 +182,8 @@ It possible to overwrite all the default setting above by using the WET setting 
 * [http://wet-boew.github.io/wet-boew/demos/zebra/simplegrouping.html Simple Grouping Table]
 * [http://wet-boew.github.io/wet-boew/demos/zebra/invoice.html Invoice Table]
 * [http://wet-boew.github.io/wet-boew/demos/zebra/rowlevelwithsummary.html Row level with summary Table]
-* [http://wet-boew.github.io/wet-boew/demos/zebra/zebra-eng.html English working example]
-* [http://wet-boew.github.io/wet-boew/demos/zebra/zebra-fra.html French working example]
+* [http://wet-boew.github.io/wet-boew/demos/zebra/zebra-en.html English working example]
+* [http://wet-boew.github.io/wet-boew/demos/zebra/zebra-fr.html French working example]
 
 ===Complex Data Table===
 * [http://wet-boew.github.io/wet-boew/demos/tableparser/ExtendedDefinition.html Extended definition of HTML 5 table elements]

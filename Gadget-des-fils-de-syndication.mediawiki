@@ -43,8 +43,8 @@ Le gadget des fils de syndication soutien le paramètre suivant&#160;: '''limit'
 Chaque gadget des fils de syndication peut limité les éléments à afficher. Utiliser ce paramètre en ajoutant un classe limite a l'élément supérieur (l'élément '''div''' avec '''class="wet-boew-webwidget"'''). La classe doit commencé avec '''limit''', puis un trait d'union et finalement le nombre d'éléments de limite. Pour une limite de 5 éléments, utiliser la class '''limit-5'''. Il n'y aura pas une limite si une classe limite n'est pas utilisée.
 
 ==Exemples==
-* [http://wet-boew.github.io/wet-boew/demos/webfeeds/webfeeds-eng.html Exemples en anglais]
-* [http://wet-boew.github.io/wet-boew/demos/webfeeds/webfeeds-fra.html Exemples en français]
+* [http://wet-boew.github.io/wet-boew/demos/webfeeds/webfeeds-en.html Exemples en anglais]
+* [http://wet-boew.github.io/wet-boew/demos/webfeeds/webfeeds-fr.html Exemples en français]
 
 ==Développement==
 Le gadget des fils de syndication est dépendent sur [[Google Feed API | http://code.google.com/apis/feed/]] ([[Conditions de service | http://code.google.com/apis/feed/terms.html]]).

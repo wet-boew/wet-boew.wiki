@@ -16,7 +16,7 @@ It uses the data-wet-boew attribute to feed custom options to the dataTables plu
 * when should we not use it?
 
 ==Implementation==
-* All documentation for the Table enhancement plugin can be seen in the [http://wet-boew.github.io/wet-boew/demos/tables/tables-eng.html working examples].
+* All documentation for the Table enhancement plugin can be seen in the [http://wet-boew.github.io/wet-boew/demos/tables/tables-en.html working examples].
 
 ===Parameters/Options===
 * one line intro

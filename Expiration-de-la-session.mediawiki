@@ -37,8 +37,8 @@ Voici un outil qui vous aidera a convertir des minutes en millisecondes (anglais
 '''NOTE IMPORTANTE :''' Les paramètres '''sessionalive''' et '''inactivity''' devrait être égal à votre session sur le serveur web moins le temps de '''reactionTime'''. Si vous définissez paramètres '''sessionalive''' et '''inactivity''' avec le même temps que la session sur le serveur web, sans prendre en considération le temps '''reactionTime''', alors la session sur le serveur sera fini dès que la fenêtre contextuelle apparaît pour prolonger la session.
 
 ==Exemples==
-* [http://wet-boew.github.io/wet-boew/demos/sessiontimeout/sessiontimeout-eng.html Exemples en anglais]
-* [http://wet-boew.github.io/wet-boew/demos/sessiontimeout/sessiontimeout-fra.html Exemples en français]
+* [http://wet-boew.github.io/wet-boew/demos/sessiontimeout/sessiontimeout-en.html Exemples en anglais]
+* [http://wet-boew.github.io/wet-boew/demos/sessiontimeout/sessiontimeout-fr.html Exemples en français]
 
 ==Development==
 Le code pour l'expiration de la session se trouve à plusieurs endroits dans le répertoir '''source''' de la BOEW&#160;:

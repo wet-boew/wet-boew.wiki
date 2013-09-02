@@ -32,7 +32,7 @@ In your content, add a container with the '''wet-boew-slideout''' class:
 </div>
 ```
 
-* [[Working example | http://wet-boew.github.io/wet-boew/demos/slideout/slideout-eng.html]]
+* [[Working example | http://wet-boew.github.io/wet-boew/demos/slideout/slideout-en.html]]
 
 ===Parameters/Options===
 To change the images used in the tab, you can use the following parameters in the '''data-wet-boew''' attribute of the above container.
@@ -78,8 +78,8 @@ Should be replaced with the following in v3.1:
 ```
 
 ==Examples==
-* [http://wet-boew.github.io/wet-boew/demos/slideout/slideout-eng.html English example]
-* [http://wet-boew.github.io/wet-boew/demos/slideout/slideout-fra.html French example]
+* [http://wet-boew.github.io/wet-boew/demos/slideout/slideout-en.html English example]
+* [http://wet-boew.github.io/wet-boew/demos/slideout/slideout-fr.html French example]
 
 ==Development==
 The code for the slide out tab is located in several places within the '''source''' folder of WET: 

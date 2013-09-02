@@ -9,7 +9,7 @@ __TOC__
 ===Description===
 L’approche d’archivage permet aux utilisateurs d’identifier les pages Web qui ont été archivées en ligne.
 
-[http://wet-boew.github.io/wet-boew/demos/archived/archived-fra.html Modèle de page web archivée]
+[http://wet-boew.github.io/wet-boew/demos/archived/archived-fr.html Modèle de page web archivée]
 
 ===Avantages===
 * La convivialité de cette approche a fait l’objet d’essais auprès des utilisateurs 
@@ -80,7 +80,7 @@ Pour les pages archivées qui ne sont pas HTML (p. ex. PDF), ajouter une page in
 ** « ARCHIVÉ » dans le titre et 
 ** ARCHIVÉ dans le lien 
 
-[http://wet-boew.github.io/wet-boew/demos/archived/archived-fra.html Exemple]
+[http://wet-boew.github.io/wet-boew/demos/archived/archived-fr.html Exemple]
 
 ==Développement==
 Le code pour archiver du contenu se trouve à différents endroits dans le dossier '''source''' de la BOEW :
