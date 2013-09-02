@@ -28,7 +28,7 @@ Ce lecteur multimédia prend en charge plusieurs formats de fichiers, indiqués 
 Les exemples fonctionnels se trouvent ici. 
 
 =====Vidéo=====
-''[Lien] vers l’exemple de vidéo bientôt disponible. ''
+''[http://wet-boew.github.io/wet-boew/demos/multimedia/multimedia-fr.html#audio-only Exemple de vidéo]''
 <pre><div class="wet-boew-multimedia span-4">
 	<video width="480" height="270" poster="http://31591.vws.magma.ca/sct-tbs/wet-boew/thumbnail.png" title="Exemple de vidéo">
 		<source src="http://31591.vws.magma.ca/sct-tbs/wet-boew/demo-fra.webm" type="video/webm" />
@@ -38,7 +38,7 @@ Les exemples fonctionnels se trouvent ici.
 </div></pre>
 
 =====Audio=====
-''[Lien] vers l’exemple de fichier audio bientôt disponible.'' 
+''[http://wet-boew.github.io/wet-boew/demos/multimedia/multimedia-fr.html#audio-only Exemple de fichier audio]''
 <pre><div class="wet-boew-multimedia span-4">
 	<audio title="Exemple de fichier audio">
 		<source src="http://www.archive.org/download/RideOfTheValkyries/ride_of_the_valkyries.ogg" type="audio/ogg" />
