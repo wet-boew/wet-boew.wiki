@@ -4,21 +4,21 @@ __TOC__
 ==What is the Web Experience Toolkit?==
 * Collaborative open source project led by the Government of Canada
 * [[Accolades#wiki-Awards|Award winning]] code library for building innovative websites that are:
-** [http://wet-boew.github.io/wet-boew/index-eng.html#accessibility Accessible], [http://wet-boew.github.io/wet-boew/index-eng.html#usability usable] and [http://wet-boew.github.io/wet-boew/index-eng.html#interoperability interoperable]
-** [http://wet-boew.github.io/wet-boew/index-eng.html#mobile-friendly-responsive-design Mobile friendly]
-** [http://wet-boew.github.io/wet-boew/index-eng.html#multilingual Multilingual]
-* [http://wet-boew.github.io/wet-boew/index-eng.html#themeable-and-reusable Flexible and themeable templates and reusable components]
+** [http://wet-boew.github.io/wet-boew/index-en.html#accessibility Accessible], [http://wet-boew.github.io/wet-boew/index-en.html#usability usable] and [http://wet-boew.github.io/wet-boew/index-en.html#interoperability interoperable]
+** [http://wet-boew.github.io/wet-boew/index-en.html#mobile-friendly-responsive-design Mobile friendly]
+** [http://wet-boew.github.io/wet-boew/index-en.html#multilingual Multilingual]
+* [http://wet-boew.github.io/wet-boew/index-en.html#themeable-and-reusable Flexible and themeable templates and reusable components]
 * Open source software
-** Free to use for commercial and non-commercial purposes (MIT license - [http://wet-boew.github.io/wet-boew/License-eng.html Terms and conditions])
-** [http://wet-boew.github.io/wet-boew/index-eng.html#collaborative-approach Developed openly by the community on GitHub]
+** Free to use for commercial and non-commercial purposes (MIT license - [http://wet-boew.github.io/wet-boew/License-en.html Terms and conditions])
+** [http://wet-boew.github.io/wet-boew/index-en.html#collaborative-approach Developed openly by the community on GitHub]
 
 ==Key resources==
-* [http://wet-boew.github.io/wet-boew/index-eng.html#benefits Benefits]
-* [http://wet-boew.github.io/wet-boew/demos/index-eng.html Working examples]
+* [http://wet-boew.github.io/wet-boew/index-en.html#benefits Benefits]
+* [http://wet-boew.github.io/wet-boew/demos/index-en.html Working examples]
 * [[Home#documentation-for-implementers|Documentation]]
 * [[Downloads]]
 * [https://github.com/wet-boew/wet-boew/ Main project]
-* [http://wet-boew.github.io/wet-boew/License-eng.txt Terms and conditions]
+* [http://wet-boew.github.io/wet-boew/License-en.html Terms and conditions]
 * [[Contributor guidelines|]]
 * [[Versioning]]
 * [[Home#version-history|Version history]]
