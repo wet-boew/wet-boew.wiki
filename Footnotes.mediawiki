@@ -74,7 +74,7 @@ Use the following code as a basis to create the section:
 	<section>
 		<h2 id="fnb" class="wb-invisible">Footnotes</h2>
 		<dl>
-			<!<!---->--PLACE FOOTNOTES HERE-<!---->->
+			<!--PLACE FOOTNOTES HERE-->
 		</dl>
 	</section>
 </div>
