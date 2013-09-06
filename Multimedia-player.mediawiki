@@ -27,7 +27,7 @@ The media player supports several formats, listed below; however, we recommend a
 # Each media must be placed in its own <code><div></code> using the "wet-boew-multimedia" class: <pre><div class="wet-boew-multimedia"></pre>
 # Each container should contain one <code><video></code> or <code><audio></code> tag.
 # The <code><video></code> or <code><audio></code> tag should contain at least one <code><source></code> tag with a link to the media source: <pre><source src="http://31591.vws.magma.ca/sct-tbs/wet-boew/demo-eng.mp4" type="video/mp4" /></pre> '''Note:''' You may list multiple sources for the video, the player should play the first source that works (is available, compatible... etc.).
-# Finally, if using the <code><video></code> tag, you must include the <code><track></code> tag, which provides captions for the video: <pre><track kind="captions" data-type="text/html" src="mediaplayer-transcript_captions-en.html" /></pre>'''Note:''' If you are using the <code><audio></code> tag, you must include a link to a transcript of the audio file on the page.<br/>The media player accepts two formats for the captions specified by the <code>data-type</code> property. Those are: [[application/ttml+xml|http://www.w3.org/TR/ttaf1-dfxp/]] specified by the W3C and [[text/html | https://github.com/wet-boew/wet-boew/wiki/Multimedia-Player-Caption-Format]] developed for WET.
+# Finally, if using the <code><video></code> tag, you must include the <code><track></code> tag, which provides captions for the video: <pre><track src="mediaplayer-transcript_captions-en.html" kind="captions" data-type="text/html" srclang="en" label="English" /></pre>'''Note:''' If you are using the <code><audio></code> tag, you must include a link to a transcript of the audio file on the page.<br/>The media player accepts two formats for the captions specified by the <code>data-type</code> property. Those are: [[application/ttml+xml|http://www.w3.org/TR/ttaf1-dfxp/]] specified by the W3C and [[text/html | https://github.com/wet-boew/wet-boew/wiki/Multimedia-Player-Caption-Format]] developed for WET.
 
 '''Note:''' To take advantage of responsive-design, ensure that the video is placed in a container that leverages the grids functionality.
 
@@ -41,7 +41,7 @@ The working examples are located [[here | http://wet-boew.github.io/wet-boew/dem
 	<video width="480" height="270" poster="http://31591.vws.magma.ca/sct-tbs/wet-boew/thumbnail.png" title="Video Example">
 	    <source src="http://31591.vws.magma.ca/sct-tbs/wet-boew/demo-eng.webm" type="video/webm" />
 	    <source src="http://31591.vws.magma.ca/sct-tbs/wet-boew/demo-eng.mp4" type="video/mp4" />
-	    <track kind="captions" data-type="text/html" src="mediaplayer-transcript_captions-en.html" />
+	    <track src="mediaplayer-transcript_captions-en.html" kind="captions" data-type="text/html" srclang="en" label="English" />
 	</video>
 </div>
 </pre>
