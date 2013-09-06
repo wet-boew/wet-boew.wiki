@@ -17,20 +17,22 @@ This sub project will help web asset owners provide session timeout and inactivi
 
 ==Implementation==
 The code you're allowed to edit is:
-<pre><span class="wet-boew-sessiontimeout" data-wet-boew='{"inactivity": 1200000, "reactionTime": 30000, "sessionalive": 1200000, "logouturl": "./", "refreshCallbackUrl": "./"}'></span></pre>
+<pre><span class="wet-boew-sessiontimeout" data-wet-boew='{"ajaxLimiter": 200000, "inactivity": 1200000, "reactionTime": 30000, "sessionalive": 1200000, "logouturl": "./", "refreshOnClick": true, "refreshCallbackUrl": "./"}'></span></pre>
 
 This allows you to configure the component:
+* '''ajaxLimiter:''' This is the amount of time between ajax requests to refresh the server side session page.
 * '''inactivity:''' This is the inactivity period of time after which the dialog message will appear.
 * '''reactionTime:''' This is the period of time the user has to perform an action with the dialog message.
 * '''sessionalive:''' This is the period of time for the session to stay alive until the dialog message appears.
 * '''logouturl:''' This is the URL that users are sent to when the session has expired.
+* '''refreshOnClick:''' Setting this to true or false will enable or disable the ajax refresh using the refreshCallbackUrl parameter.
 * '''refreshCallbackUrl:''' This is the URL to perform an ajax refresh, must return true/false.
 
 The only required parameter is '''logouturl''', all other fields are optional. The default code would be:
 
 <pre><span class="wet-boew-sessiontimeout" data-wet-boew='{"logouturl": "./"}'></span></pre>
 
-'''IMPORTANT NOTE:''' The '''inactivity''', '''reactionTime''' and '''sessionalive''' parameters are set in milliseconds. The only required parameter is the '''logouturl'''. The default '''inactivity''' and '''sessionalive''' is set to 20 minutes with a 30 second confirmation time with the dialog message. The '''refreshCallbackUrl''' must not be a page containing the timeout function again as a loop will be created, it should be simply a viewless page that refreshes the session.
+'''IMPORTANT NOTE:''' The '''ajaxLimiter''', '''inactivity''', '''reactionTime''' and '''sessionalive''' parameters are set in milliseconds. The only required parameter is the '''logouturl'''. The default '''inactivity''' and '''sessionalive''' is set to 20 minutes with a 30 second confirmation time with the dialog message. The ajax request will be done every 2 minutes by default using the '''refreshCallbackUrl''' parameter. The '''refreshCallbackUrl''' must not be a page containing the timeout function again as a loop will be created, it should be simply a viewless page that refreshes the session.
 
 Need help with the conversion? See: http://www.calculateme.com/Time/Minutes/ToMilliseconds.htm
 
