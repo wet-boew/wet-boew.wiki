@@ -18,19 +18,21 @@ Ce sous-projet aidera les propriétaires d'actifs Web à configurer leurs actifs
 
 == Mise en oeuvre ==
 Le code que vous êtes autorisés à modifier (dans la page) est&#160;:
-<pre><span class="wet-boew-sessiontimeout" data-wet-boew='{"inactivity": 1200000, "reactionTime": 30000, "sessionalive": 1200000, "logouturl": "./", "refreshCallbackUrl": "./"}'></span></pre>
+<pre><span class="wet-boew-sessiontimeout" data-wet-boew='{"ajaxLimiter": 200000, "inactivity": 1200000, "reactionTime": 30000, "sessionalive": 1200000, "logouturl": "./", "refreshOnClick": true, "refreshCallbackUrl": "./"}'></span></pre>
 
 Les paramètres suivants vous permettent de configurer la fonction&#160;:
+* '''ajaxLimiter:''' Ceci est le lapse de temps entre les requêtes AJAX pour actualiser la page de session côté serveur.
 * '''inactivity :''' période de temps d'inactivité après laquelle la boîte de dialogue apparaîtra.
 * '''reactionTime :''' période de temps dont dispose l'utilisateur pour faire un choix lorsque la boîte de dialogue apparaît.
 * '''sessionalive :''' période de temps durant laquelle la session demeure active avant que la boîte de dialogue n’apparaisse.
 * '''logouturl :''' adresse URL à laquelle l’utilisateur est acheminé lorsque la session a expiré.
+* '''refreshOnClick:''' Mettre cette option à true ou false aura pour effet d'activer ou désactiver l'actualisation ajax à l'aide du paramètre refreshCallbackUrl.
 * '''refreshCallbackUrl :''' Ceci est l'URL pour effectuer une actualisation ajax, doit retourner true/false.
 
 Le seul paramètre requis est '''logouturl''', tous les autres champs sont facultatifs. Le JavaScript par défaut serait&#160;:
 <pre><span class="wet-boew-sessiontimeout" data-wet-boew='{"logouturl": "./"'}'></span></pre>
 
-'''NOTE IMPORTANTE :''' Les paramètres '''inactivity''', '''reactionTime''' et '''sessionAlive''' sont mis en millisecondes. Le seule paramètre obligatoire est le '''logouturl'''. Les paramètres '''inactivity''' et ''sessionalive''' est fixé à 20 minutes par défaut avec un temps de 30 secondes pour la confirmation du message de dialogue. Le paramètre '''refreshCallbackUrl''' ne doit pas être une page contenant la fonction d'expiration de la session de nouveau sinon une boucle sera créé, il devrait être tout simplement une page qui rafraîchit la session.
+'''NOTE IMPORTANTE :''' Les paramètres '''ajaxLimiter''', '''inactivity''', '''reactionTime''' et '''sessionAlive''' sont mis en millisecondes. Le seule paramètre obligatoire est le '''logouturl'''. Les paramètres '''inactivity''' et ''sessionalive''' est fixé à 20 minutes par défaut avec un temps de 30 secondes pour la confirmation du message de dialogue. La requête Ajax se fera toutes les 2 minutes par défaut en utilisant le paramètre '''refreshCallbackUrl'''. Le paramètre '''refreshCallbackUrl''' ne doit pas être une page contenant la fonction d'expiration de la session de nouveau sinon une boucle sera créé, il devrait être tout simplement une page qui rafraîchit la session.
 
 Voici un outil qui vous aidera a convertir des minutes en millisecondes (anglais seulement)&#160;: http://www.calculateme.com/Time/Minutes/ToMilliseconds.htm
 
@@ -41,7 +43,7 @@ Voici un outil qui vous aidera a convertir des minutes en millisecondes (anglais
 * [http://wet-boew.github.io/wet-boew/demos/sessiontimeout/sessiontimeout-fr.html Exemples en français]
 
 ==Development==
-Le code pour l'expiration de la session se trouve à plusieurs endroits dans le répertoir '''source''' de la BOEW&#160;:
+Le code pour l'expiration de la session se trouve à plusieurs endroits dans le répertoire '''source''' de la BOEW&#160;:
 * [[js/workers/sessiontimeout.js | https://github.com/wet-boew/wet-boew/blob/master/src/js/workers/sessiontimeout.js]] - contient le code JavaScript pour l'expiration de la session
 * [[js/sass/includes/_sessiontimeout.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/includes/_sessiontimeout.scss]] - contient le CSS pour l'expiration de la session
 * [[js/sass/includes/_sessiontimeout-ie.scss | https://github.com/wet-boew/wet-boew/blob/master/src/js/sass/includes/_sessiontimeout-ie.scss]] - contient le CSS spécifique à IE7/8 pour l'expiration de la session
