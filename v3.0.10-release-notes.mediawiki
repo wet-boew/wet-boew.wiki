@@ -1,4 +1,4 @@
-<p align="right">''[[Notes de version pour la version 3.0.9 | français]]''</p>
+<p align="right">''[[Notes de version pour la version 3.0.10 | français]]''</p>
 
 * '''Release date:''' YYYY-MM-DD
 * '''Downloads'''
