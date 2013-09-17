@@ -28,7 +28,7 @@ Run build.xml from the root by navigating to your wet-boew folder and run: > bui
 
 ==Running Ant script using Eclipse==
 
-If you’d prefer to use an IDE to run your scripts and view your files, download the "Eclipse IDE for Java EE Developers" as it will have everything you need to run your project. 
+If you’d prefer to use an IDE to run your scripts and view your files, download the "Eclipse IDE for Java EE Developers" as it will have everything you need to run your project.
 
 ===Software Requirements===
 
@@ -39,6 +39,29 @@ Open up eclipse and create a new general project. Right click on your project fo
 [[https://github.com/MaddyDaigle/Wiki_Images/raw/master/eclipsefun.JPG|right|frame|alt=The ant script being run using Eclipse.]]
 
 You can see the progress of the build below your code view in the Console window.  If you cannot see it, select Window > Show View > Console.  This view allows you to debug errors in the build.
+
+==Running Ant script using Notepad++==
+
+Use Notepad++? You can build WET right from within it by setting up a Run menu option.
+
+===Software Requirements===
+'''Notepad++''' - All recent versions - Download: http://notepad-plus-plus.org/download/ 
+
+1. Open Notepad++, press F5 and enter the following code:
+
+     cmd /c d: & cd "d:\Projects\GitHub\wet-boew" & ant & pause
+
+Be sure to modify:
+- The drive '''d:''' and the '''"d:\Projects\GitHub\wet-boew''' path to reflect the location of your wet-boew folder.
+- The '''c:\ant\bin\ant''' to the location of your ant files.
+
+2. Click the '''Save...''' button
+
+3. Enter '''Compile WET-BOEW''' and optionally choose a keyboard accelerator.
+
+4. Click '''OK'''.
+
+You will then be able to compile WET-BOEW anytime using the specified keyboard accelerator in Notepad++ or by clicking on '''Run''' > '''Build WET-BOEW'''.
 
 ==Proxy Issues==
 
