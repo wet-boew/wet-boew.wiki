@@ -52,8 +52,8 @@ Use Notepad++? You can build WET right from within it by setting up a Run menu o
      cmd /c d: & cd "d:\Projects\GitHub\wet-boew" & ant & pause
 
 Be sure to modify:
-- The drive '''d:''' and the '''"d:\Projects\GitHub\wet-boew''' path to reflect the location of your wet-boew folder.
-- The '''c:\ant\bin\ant''' to the location of your ant files.
+* The drive '''d:''' and the '''d:\Projects\GitHub\wet-boew''' path to reflect the location of your wet-boew folder.
+* The '''c:\ant\bin\ant''' to the location of your ant files.
 
 2. Click the '''Save...''' button
 
