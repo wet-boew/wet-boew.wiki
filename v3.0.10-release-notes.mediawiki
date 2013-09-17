@@ -10,6 +10,7 @@
 * Fixed handling of left mouse buttons clicks in IE8 on same-page links.
 * Multimedia player: Added srclang and label attributes to the caption track in the multimedia player working examples.
 * Tabbed interface: Reduced the screen reader "chatter" and improved Window Eyes support.
+* Added keyboard support for numbers through the numpad, punctuation and various symbols (affects Autocomplete, Menu bar, Share widget and Slideout tag)
 
 ==Under the Hood (list of commits)==
 * '''Number of commits:'''
