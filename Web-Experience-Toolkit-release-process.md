@@ -1,8 +1,10 @@
 1. Go to the project root in your fork (e.g., myname/wet-boew) and pull the latest files (e.g., git pull upstream master)
 2. Create a new branch (e.g., git checkout -b newrelease)
 3. Update README.md and root index-en.html and index-fr.html files with announcements about the new releases (parts in brackets are links to the actual release notes):
-* WET v3.1.4 was released on September 17, 2013 (v3.1.4 release notes)
-* La version 3.1.4 de la BOEW a été lancée le 17 septembre 2013 (v3.1.4 - notes d'utilisation)
+```
+WET v3.1.4 was released on September 17, 2013 (v3.1.4 release notes)
+La version 3.1.4 de la BOEW a été lancée le 17 septembre 2013 (v3.1.4 - notes d'utilisation)
+```
 4. Update the date modified values in the root index-en.html and index-fr.html files.
 5. Update the wet-boew-build.version value in build\build-tasks.xml to buildversion-release (e.g., v3.1.4-release)
 6. Commit the changes (e.g., git commit -m "Updated files for the v3.1.4 maintenance release")
@@ -22,7 +24,9 @@
 20. Push the changes (e.g., git push origin master)
 21. Build the release notes for the version. Highlight any important changes, especially any breaking changes.
 22. Include the tag and link to the zip file for the source code and production files (part before the brackets is linked to the associated zip file):
-    Source code (Git tag: v3.1.4-release-src)
-    Production files (Git tag: v3.1.4-release-dist)
+```
+Source code (Git tag: v3.1.4-release-src)
+Production files (Git tag: v3.1.4-release-dist)
+```
 22. Include the number of commits per author between tags and add to the release notes (e.g., git shortlog -s -n v3.1.3-release-src..v3.1.4-release-src > log.log)
 23. Generate the list of commits between tags (e.g., git log v3.1.3-release.src..v3.1.4-release-src "--pretty=format:* [https://github.com/wet-boew/wet-boew/commit/%h] %an, %ci, %s" --reverse --no-merges > changelog.log)
