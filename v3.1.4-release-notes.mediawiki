@@ -15,12 +15,12 @@
 * Updated Charts plugin to Flot v0.8.1
 
 ==Known Issue==
-Charts plugin - Undesirable inner white circle
-* '''What is the bug?''' An undesirable white circle that appearing in the middle of a pie chart.
-* '''What is the bug severity?''' Trivial bug that are happening in a very specific context. It's only about to be an undesirable visual effect. The information provided from the pie chart, the pie chart functionality, are out of scope of this bug.
-* '''When this bug occur?''' This trivial bug are only valid when, in that specific order (as appearing in the HTML), a donnut pie chart (with a hole in center) co-exist with a standard pie chart (with no hole in center) in the same page. Here, the specific order are not representing the same order comparing to the execution order in the WET context.
-* '''When this bug occur? (more specific and technical)''' It is when the CSS option pieinnerradius is used with multiple value on the same page. Also, in addition to this bug, you may notice that, when activated, the hovering effect could be altered. For more information about when this bug will be fix, see the Flot issue #1128: Pie Chart - Undesirable inner white circle.
-* '''What is the workaround?''' It is possible to order the pie chart, in the HTML, in a way to not reproduce this bug, like this working example. Standard pie chart followed by donnut pie chart. Or to use, by web pages, pie chart where the value of the pieinnerradius stay the same for each of them.
+'''Charts plugin - Inner white circle bug on certain pie charts'''
+* '''What is the bug?''' An inner white circle appears in the middle of certain pie charts.
+* '''What is the severity?''' The bug is trivial display glitch which occurs in very specific and limited scenarios.
+* '''Where does this bug occur?''' The bug only occurs when a donut pie chart (hole in the middle) precedes a regular pie chart (no hole in the middle) on the same Web page.
+* '''What is the root cause?''' The root cause is that Flot.js currently can't support more than one value per page for the pieinnerradius CSS option. More information can be found on the following issue filed with Flot.js: 1128: Pie Chart - Undesirable inner white circle.
+* '''What is the workaround?''' Either keep donut and regular pie charts on different Web pages or ensure that regular pie charts precede the donut pie charts.
 
 ==Under the Hood (list of commits)==
 * '''Number of commits:'''
