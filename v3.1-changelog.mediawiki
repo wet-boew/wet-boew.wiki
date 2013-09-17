@@ -18,7 +18,7 @@
 ===Known Issue===
 '''Charts plugin - Inner white circle bug on certain pie charts'''
 * '''What is the bug?''' An inner white circle appears in the middle of certain pie charts.
-* '''What is the severity?''' The bug is trivial display glitch which occurs in very specific and limited scenarios.
+* '''What is the severity?''' The bug is a trivial display glitch which occurs in very specific and limited scenarios.
 * '''Where does this bug occur?''' The bug only occurs when a donut pie chart (hole in the middle) precedes a regular pie chart (no hole in the middle) on the same Web page.
 * '''What is the root cause?''' The root cause is that Flot.js currently can't support more than one value per page for the pieinnerradius CSS option. More information can be found on the following issue filed with Flot.js: 1128: Pie Chart - Undesirable inner white circle.
 * '''What is the workaround?''' Either keep donut and regular pie charts on different Web pages or ensure that regular pie charts precede the donut pie charts.
