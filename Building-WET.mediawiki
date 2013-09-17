@@ -45,7 +45,7 @@ You can see the progress of the build below your code view in the Console window
 Use Notepad++? You can build WET right from within it by setting up a Run menu option.
 
 ===Software Requirements===
-'''Notepad++''' - All recent versions - Download: http://notepad-plus-plus.org/download/ 
+'''Notepad++''' - Any versions - Download: http://notepad-plus-plus.org/download/ 
 
 1. Open Notepad++, press F5 and enter the following code:
 
@@ -57,11 +57,11 @@ Be sure to modify:
 
 2. Click the '''Save...''' button
 
-3. Enter '''Compile WET-BOEW''' and optionally choose a keyboard accelerator.
+3. Enter '''Build WET-BOEW''' and optionally choose a keyboard accelerator.
 
 4. Click '''OK'''.
 
-You will then be able to compile WET-BOEW anytime using the specified keyboard accelerator in Notepad++ or by clicking on '''Run''' > '''Build WET-BOEW'''.
+You will then be able to build WET-BOEW anytime using the specified keyboard accelerator in Notepad++ or by clicking on '''Run''' > '''Build WET-BOEW'''.
 
 ==Proxy Issues==
 
