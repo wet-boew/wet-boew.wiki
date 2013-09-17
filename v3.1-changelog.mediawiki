@@ -1,5 +1,28 @@
 <p align="right">''[[Changelog de v3.1 | français]]''</p>
 
+==v3.1.4==
+* '''Release date:''' 2013-09-17
+* '''Downloads'''
+** [https://github.com/wet-boew/wet-boew/archive/v3.1.4-release-src.zip Source code] ('''Git tag:''' v3.1.4-release-src)
+** [https://github.com/wet-boew/wet-boew-dist/archive/v3.1.4-release-dist.zip Production files] ('''Git tag:''' v3.1.4-release-dist)
+
+==What's New==
+* Migration: Changed file name suffixes from -eng/-fra to -en/-fr to align with HTML5 conventions and to prepare for WET v4.0. The -eng/-fra files will be maintained for a period time to assist search engines with the transitions and to avoid breaking content.
+* Fixed handling of left mouse buttons clicks in IE8 on same-page links.
+* Multimedia player: Added srclang and label attributes to the caption track in the multimedia player working examples.
+* Tabbed interface: Reduced the screen reader "chatter" and improved Window Eyes support.
+* Added keyboard support for numbers through the numpad, punctuation and various symbols (affects Autocomplete, Menu bar, Share widget and Slideout tag)
+* Fixed rendering of site footer links in small/medium view
+* Updated Charts plugin to Flot v0.8.1
+
+==Known Issue==
+Charts plugin - Undesirable inner white circle
+* '''What is the bug?''' An undesirable white circle that appearing in the middle of a pie chart.
+* '''What is the bug severity?''' Trivial bug that are happening in a very specific context. It's only about to be an undesirable visual effect. The information provided from the pie chart, the pie chart functionality, are out of scope of this bug.
+* '''When this bug occur?''' This trivial bug are only valid when, in that specific order (as appearing in the HTML), a donnut pie chart (with a hole in center) co-exist with a standard pie chart (with no hole in center) in the same page. Here, the specific order are not representing the same order comparing to the execution order in the WET context.
+* '''When this bug occur? (more specific and technical)''' It is when the CSS option pieinnerradius is used with multiple value on the same page. Also, in addition to this bug, you may notice that, when activated, the hovering effect could be altered. For more information about when this bug will be fix, see the Flot issue #1128: Pie Chart - Undesirable inner white circle.
+* '''What is the workaround?''' It is possible to order the pie chart, in the HTML, in a way to not reproduce this bug, like this working example. Standard pie chart followed by donnut pie chart. Or to use, by web pages, pie chart where the value of the pieinnerradius stay the same for each of them.
+
 ==v3.1.3==
 * '''Release date:''' 2013-08-06 ([[v3.1.3 release notes]])
 * '''Downloads'''
