@@ -15,7 +15,7 @@
 * '''Number of commits:''' 64
 ** [https://github.com/pjackson28 @pjackson28]: 39 commits
 ** [https://github.com/nschonni @nschonni]: 9 commits
-** [https://github.com/pathear @patheard]: 8 commits
+** [https://github.com/patheard @patheard]: 8 commits
 ** [https://github.com/LaurentGoderre @LaurentGoderre]: 5 commits
 ** [https://github.com/EricDunsworth @EricDunsworth]: 2 commits
 ** Travis: 1 commit
