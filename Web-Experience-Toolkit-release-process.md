@@ -1,6 +1,6 @@
 1. Go to the project root in your fork (e.g., myname/wet-boew) and pull the latest files (e.g., git pull upstream master)
 2. Create a new branch (e.g., git checkout -b newrelease)
-3. Update README.md and root index-en.html and index-fr.html files with announcements about the new releases (parts in brackets are links to the actual release notes):
+3. Update README.md, the root index-en.html and index-fr.html files and the English and French top level wiki files with an announcement about the new release (parts in brackets are links to the actual release notes):
 ```
 WET v3.1.4 was released on September 17, 2013 (v3.1.4 release notes)
 La version 3.1.4 de la BOEW a été lancée le 17 septembre 2013 (v3.1.4 - notes d'utilisation)
@@ -30,3 +30,11 @@ Production files (Git tag: v3.1.4-release-dist)
 ```
 22. Include the number of commits per author between tags and add to the release notes (e.g., git shortlog -s -n v3.1.3-release-src..v3.1.4-release-src > log.log)
 23. Generate the list of commits between tags (e.g., git log v3.1.3-release.src..v3.1.4-release-src "--pretty=format:* [https://github.com/wet-boew/wet-boew/commit/%h] %an, %ci, %s" --reverse --no-merges > changelog.log)
+24. Update the changelog for the branch (e.g., v3.1 changelog) with the highlights for the new release, including breaking changes
+24. Update the WET roadmap to reflect the release date and the target for the next release.
+25. Update the tag for the release on the releases tab with a link to the production files and the following links:
+```
+v3.1.3 release notes
+v3.1 changelog
+```
+
