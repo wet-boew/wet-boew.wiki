@@ -6,7 +6,7 @@
 ** [https://github.com/wet-boew/wet-boew/archive/v3.1.4-release-src.zip Source code] ('''Git tag:''' v3.1.4-release-src)
 ** [https://github.com/wet-boew/wet-boew-dist/archive/v3.1.4-release-dist.zip Production files] ('''Git tag:''' v3.1.4-release-dist)
 
-==What's New==
+===What's New===
 * Migration: Changed file name suffixes from -eng/-fra to -en/-fr to align with HTML5 conventions and to prepare for WET v4.0. The -eng/-fra files will be maintained for a period time to assist search engines with the transitions and to avoid breaking content.
 * Fixed handling of left mouse buttons clicks in IE8 on same-page links.
 * Multimedia player: Added srclang and label attributes to the caption track in the multimedia player working examples.
@@ -15,7 +15,7 @@
 * Fixed rendering of site footer links in small/medium view
 * Updated Charts plugin to Flot v0.8.1
 
-==Known Issue==
+===Known Issue===
 '''Charts plugin - Inner white circle bug on certain pie charts'''
 * '''What is the bug?''' An inner white circle appears in the middle of certain pie charts.
 * '''What is the severity?''' The bug is trivial display glitch which occurs in very specific and limited scenarios.
