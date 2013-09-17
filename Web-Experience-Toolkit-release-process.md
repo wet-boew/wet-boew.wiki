@@ -37,4 +37,5 @@ Production files (Git tag: v3.1.4-release-dist)
 v3.1.3 release notes
 v3.1 changelog
 ```
+26. Update Downloads wiki page with an entry for the new release
 
