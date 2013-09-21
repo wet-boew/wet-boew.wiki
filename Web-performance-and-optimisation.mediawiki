@@ -24,3 +24,6 @@ This page is a stub for any information related to Web performance. Please add t
 * [http://wilsonpage.tumblr.com/post/58645936632/layout-boundaries Layout Boundaries]
 * [https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Writing_efficient_CSS Writing efficient CSS]
 * [http://csswizardry.com/2011/09/writing-efficient-css-selectors/ Writing efficient CSS selectors]
+
+=== Images ===
+* [http://www.slideshare.net/guypod/a-picture-costs-a-thousand-words18062013 A picture costs a thousand words]
