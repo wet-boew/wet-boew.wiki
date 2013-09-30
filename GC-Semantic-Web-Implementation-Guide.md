@@ -229,7 +229,7 @@ General contact sheet:
 				<span property="streetAddress">240, Sparks Street</span>,
 				<span property="addressLocality">Ottawa</span>, 
 				<span property="addressRegion">ON</span>,
-				<span property="addressRegion">CANADA</span>
+				<span property="addressCountry">CANADA</span>
 				<span property="postalCode">K1A 0G6</span>
 			</span>
 		</span>
@@ -265,7 +265,7 @@ Expanded organization description:
 				<span property="streetAddress">Parliament of Canada</span>,
 				<span property="addressLocality">Ottawa</span>, 
 				<span property="addressRegion">ON</span>,
-				<span property="addressRegion">CANADA</span>
+				<span property="addressCountry">CANADA</span>
 				<span property="postalCode">K1A 0A9</span>
 			</span><br>
 
@@ -298,7 +298,7 @@ Minimum place address:
 			<span property="streetAddress">Parliament of Canada</span>,
 			<span property="addressLocality">Ottawa</span>, 
 			<span property="addressRegion">ON</span>,
-			<span property="addressRegion">CANADA</span>
+			<span property="addressCountry">CANADA</span>
 			<span property="postalCode">K1A 0A9</span>
 		</span>
 	</span>
@@ -320,7 +320,7 @@ Extended place example:
 			<span property="streetAddress">Parliament of Canada</span>,
 			<span property="addressLocality">Ottawa</span>, 
 			<span property="addressRegion">ON</span>,
-			<span property="addressRegion">CANADA</span>
+			<span property="addressCountry">CANADA</span>
 			<span property="postalCode">K1A 0A9</span>
 		</span><br>
 
