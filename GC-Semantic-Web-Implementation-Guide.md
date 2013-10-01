@@ -133,10 +133,10 @@ The WebPage type is intended to expose the core elements HTML pages as to unique
 				<!-- main content -->
 			</div>
 
-			<span typeof="SiteNavigationElement">
+			<nav typeof="SiteNavigationElement">
 				Navigation 
 				<!-- navigational elements -->
-			</span>
+			</nav>
 
 			Date modified: <time property="dateModified" datetime="2013-07-01T00:00:01+00:00">2013-07-01</time>
 
