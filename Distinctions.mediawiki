@@ -127,4 +127,7 @@ Le but de cette page est de compiler une liste de distinctions et mentions posit
 |-
 | Plan de surveillance générale du Nunavut (PSGN)
 | http://ngmp.ca/
+|-
+| Colleges de l'Ontario
+| http://www.collegesdelontario.ca/
 |}
