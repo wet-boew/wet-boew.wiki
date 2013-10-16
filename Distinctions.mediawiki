@@ -19,6 +19,11 @@ Le but de cette page est de compiler une liste de distinctions et mentions posit
 | Ben Balter
 | GitHub
 |-
+| [http://www.spydergrrl.com/2013/08/wxt-codefest-today-keep-calm-and-hack.html WxT Codefest Today: Keep Calm and Hack the Government ]
+| 2013-08-08
+| Tanya Snook
+| spyderrgirl.com
+|-
 | [http://myeinsteinjob.blogspot.ca/2013/07/the-non-stereoptypical-public-servant.html How the Web Experience Toolkit is changing how we view Public Servants]
 | 2013-07-23
 | Richard Pietro
