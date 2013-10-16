@@ -81,6 +81,14 @@ Le but de cette page est de compiler une liste de distinctions et mentions posit
 ! &Eacute;vénement
 ! Temps de référence à la BOEW
 |-
+| [http://www.youtube.com/watch?feature=player_embedded&v=51hN1trnpXA Web Experience Toolkit CodeFest 2013 - Day 2]
+| CLA Ottawa Network
+| Whole video
+|-
+| [http://www.youtube.com/watch?feature=player_embedded&v=E-AxzfaZQVc Web Experience Toolkit CodeFest 2013 - Day 1]
+| CLA Ottawa Network
+| Whole video
+|-
 | [http://www.howto.gov/training/classes/canada-web-experience-toolkit Exploring Canada's Web Experience Toolkit]
 | Webinaire HowTo.gov
 | Vidéo complète. Il y aussi un <a href="http://blog.howto.gov/2013/04/19/how-canada-is-revolutionizing-digital-governance/">blogue lié</a>.
