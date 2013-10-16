@@ -90,11 +90,11 @@ The goal of this page is to compile a list of accolades and positive mentions fo
 | Whole video
 |-
 | [https://socialcam.com/v/us8JTfi6?autostart=true&fs=twitter&fsk=AisVCfse @TonyclementCPC speaking about the new open gig platform used on www.data.gc.ca... With a throw out to #wxt] 
-| socialcam (Richard Pietro)
+| socialcam (Richard Pietro, 2013-06-18)
 | Whole video
 |-
 | [http://www.howto.gov/training/classes/canada-web-experience-toolkit Exploring Canada's Web Experience Toolkit]
-| HowTo.gov Webinar
+| HowTo.gov Webinar (2013-04-17)
 | Whole video. There's also a <a href="http://blog.howto.gov/2013/04/19/how-canada-is-revolutionizing-digital-governance/">blog post about it</a>.
 |-
 | [http://www.youtube.com/watch?v=JamPu5mvKp0&feature=youtu.be Nick Schonning & Laura Wesley present WET at A11yTO Meet-up] video by HTML5_Toronto
