@@ -19,6 +19,10 @@ The goal of this page is to compile a list of accolades and positive mentions fo
 | Ben Balter
 | GitHub
 |-
+| [http://www.spydergrrl.com/2013/08/wxt-codefest-today-keep-calm-and-hack.html WxT Codefest Today: Keep Calm and Hack the Government ]
+| Tanya Snook
+| spyderrgirl.com
+|-
 | [http://myeinsteinjob.blogspot.ca/2013/07/the-non-stereoptypical-public-servant.html How the Web Experience Toolkit is changing how we view Public Servants]
 | 2013-07-23
 | Richard Pietro
@@ -75,6 +79,14 @@ The goal of this page is to compile a list of accolades and positive mentions fo
 ! Title
 ! Event
 ! Time of WET reference
+|-
+| [http://www.youtube.com/watch?feature=player_embedded&v=51hN1trnpXA Web Experience Toolkit CodeFest 2013 - Day 2]
+| CLA Ottawa Network
+| Whole video
+|-
+| [http://www.youtube.com/watch?feature=player_embedded&v=E-AxzfaZQVc Web Experience Toolkit CodeFest 2013 - Day 1]
+| CLA Ottawa Network
+| Whole video
 |-
 | [https://socialcam.com/v/us8JTfi6?autostart=true&fs=twitter&fsk=AisVCfse @TonyclementCPC speaking about the new open gig platform used on www.data.gc.ca... With a throw out to #wxt] 
 | socialcam (Richard Pietro)
