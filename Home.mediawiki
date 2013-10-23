@@ -15,6 +15,7 @@ __TOC__
 ==Key resources==
 * [http://wet-boew.github.io/wet-boew/index-en.html#benefits Benefits]
 * [http://wet-boew.github.io/wet-boew/demos/index-en.html Working examples]
+* [http://wet-boew.github.io/v4.0-ci/demos/index-en.html Working examples - v4.0]
 * [[Home#documentation-for-implementers|Documentation]]
 * [[Downloads]]
 * [https://github.com/wet-boew/wet-boew/ Main project]
