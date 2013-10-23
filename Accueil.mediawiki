@@ -17,6 +17,7 @@ __TOC__
 ==Ressources clés==
 * [http://wet-boew.github.io/wet-boew/index-fr.html#avantages Avantages]
 * [http://wet-boew.github.io/wet-boew/demos/index-fr.html Exemples pratiques]
+* [http://wet-boew.github.io/v4.0-ci/demos/index-fr.html Exemples pratiques - v4.0]
 * [[Accueil#Documentation|Documentation]]
 * [[Téléchargements]]
 * [https://github.com/wet-boew/wet-boew/ Projet principal]
