@@ -9,6 +9,11 @@ The goal of this page is to compile a list of accolades and positive mentions fo
 ! Author
 ! Publication
 |-
+| [http://mashable.com/2013/10/15/github-government/ GitHub Takes on the Government ]
+| 2013-10-15
+| Todd Wasserman
+| Mashable
+|-
 | [http://www.fastcompany.com/3020096/fast-feed/fork-your-government-github-opens-a-portal-for-wonks Fork Your Government: Github Opens A Portal For Wonks]
 | 2013-10-16
 | Anya Kamenetz
@@ -22,7 +27,7 @@ The goal of this page is to compile a list of accolades and positive mentions fo
 | [http://www.spydergrrl.com/2013/08/wxt-codefest-today-keep-calm-and-hack.html WxT Codefest Today: Keep Calm and Hack the Government ]
 | 2013-08-08
 | Tanya Snook
-| spyderrgirl.com
+| spyderrgrrl.com
 |-
 | [http://myeinsteinjob.blogspot.ca/2013/07/the-non-stereoptypical-public-servant.html How the Web Experience Toolkit is changing how we view Public Servants]
 | 2013-07-23
