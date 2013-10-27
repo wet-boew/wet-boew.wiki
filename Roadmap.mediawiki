@@ -21,10 +21,10 @@
 |-
 |v3.0.x release
 |-
-|rowspan="2"|October 2013
-|v3.1.5 release
+|rowspan="2"|November 2013
+|v3.1.6 release
 |-
-|v3.0.11 release
+|v3.0.12 release
 |}
 
 ==Past milestones==
@@ -32,7 +32,12 @@
 ! Date
 ! Milestones
 |-
-|rowspan="2"|2013-09-017
+|rowspan="2"|2013-10-27
+|[[v3.1.5 release notes|v3.1.5 released]]
+|-
+|[[v3.0.11 release notes|v3.0.11 released]]
+|-
+|rowspan="2"|2013-09-17
 |[[v3.1.4 release notes|v3.1.4 released]]
 |-
 |[[v3.0.10 release notes|v3.0.10 released]]
