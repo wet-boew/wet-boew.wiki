@@ -7,7 +7,7 @@
 
 ==What's New==
 * Form validation: Fixed for attribute, ariaLive and clearing errors
-* Session timeout: Improved usability of timeout message and fixed numeours bugs
+* Session timeout: Improved usability of timeout message and fixed numerous bugs
 * Tabbed interface: Fixed mobile tab creation
 * Removed all -eng and -fra files except for the ones in the root and the demos folder root
 
