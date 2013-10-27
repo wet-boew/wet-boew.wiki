@@ -636,11 +636,12 @@ Implementation rolling out, examples will follow as WET advances.
 
 ## Known issues
 
-* None
+* Care Of examples would be better described as Organization if organization had a contact point
 
 ## Notes
 
-* This is a beta document solely for internal use
+* A simplified document has been requested, is planed for end of November 2013
+* Version 1.0 requires a translation
 
 ## Version
 
