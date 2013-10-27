@@ -216,6 +216,7 @@ Minimum contact:
 	    <a href="mailto:John.Doe@parl.gc.ca"><span property="email">John.Doe@parl.gc.ca</span></a>
 	</p>
 ```
+
 General contact sheet:
 ```html
 	<p typeof="Person">
@@ -236,6 +237,39 @@ General contact sheet:
 
 		<span property="telephone">(888) 123-4567</span><br>
 		<a href="mailto:John.Doe@parl.gc.ca"><span property="email">John.Doe@parl.gc.ca</span></a>
+	</p>
+```
+
+"Care Of" minimal where email not availalbe:
+```html
+John Doe, Director Generals Office c/o
+	<p typeof="Person">
+		Health Canada - General Information
+		<meta property="name" content="Deptartment-name Info / Info Nom-de-Deptartement">
+		<a href="mailto: Info@dept-dept.ca"><span property="email">Info@dept-dept.ca</span></a>
+	</p>
+```
+
+"Care Of" where email not availalbe:
+```html
+John Doe, Director Generals Office c/o
+	<p typeof="Person">
+		Deptartment-name - General Information
+		<meta property="name" content="Health Canada Info / Info Santé Canada">
+		<span property="location" typeof="Place">
+			<span property="address" typeof="PostalAddress">
+				<span property="streetAddress">240, Sparks Street</span>,
+				<span property="addressLocality">Ottawa</span>, 
+				<span property="addressRegion">ON</span>,
+				<span property="addressCountry">CANADA</span>
+				<span property="postalCode">K1A 0G6</span>
+			</span>
+		</span>
+
+		Toll-free ( Canada ): <span property="telephone">(866) 123-4567</span><br>
+		Telephone :  <span property="telephone">(613) 123-4567</span><br>
+		TTY: <span property="telephone">(800) 123-4567</span><br>
+		<a href="mailto: Info@dept-dept.ca"><span property="email">Info@dept-dept.ca</span></a>
 	</p>
 ```
 
