@@ -1,5 +1,17 @@
 <p align="right">''[[Changelog de v3.0 | français]]''</p>
 
+==v3.0.11==
+* '''Release date:''' 2013-10-27 [[v3.0.11 release notes]]
+* '''Downloads'''
+** [https://github.com/wet-boew/wet-boew/archive/v3.0.11.zip Source code] ('''Repository:''' wet-boew, '''Git tag:''' v3.0.11)
+** [https://github.com/wet-boew/wet-boew-dist/archive/v3.0.11.zip Production files] ('''Repository:''' wet-boew-dist, '''Git tag:''' v3.0.11
+
+===What's New===
+* Form validation: Fixed for attribute, ariaLive and clearing errors
+* Session timeout: Improved usability of timeout message and fixed numerous bugs
+* Tabbed interface: Fixed mobile tab creation
+* Removed all -eng and -fra files except for the ones in the root and the demos folder root
+
 ==v3.0.10==
 * '''Release date:''' 2013-09-17 [[v3.0.10 release notes]]
 * '''Downloads'''
