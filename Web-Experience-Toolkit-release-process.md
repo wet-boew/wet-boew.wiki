@@ -32,7 +32,7 @@ Production files (Repository: wet-boew-dist, Git tag: v3.1.6)
 23. Generate the list of commits between tags (e.g., git log v3.1.5..v3.1.6 "--pretty=format:* [https://github.com/wet-boew/wet-boew/commit/%h] %an, %ci, %s" --reverse --no-merges > changelog.log)
 24. Update the changelog for the branch (e.g., v3.1 changelog) with the highlights for the new release, including breaking changes
 24. Update the WET roadmap to reflect the release date and the target for the next release.
-25. Update the tag for the release on the releases tab with an upload of the production files ('''file name''': v3.1.6-dist.zip, '''link text:''' Production files (zip)) and the following links:
+25. Update the tag for the release on the releases tab with an upload of the production files (**file name**: "v3.1.6-dist.zip", **link text:** "Production files (zip)") and the following links:
 ```
 v3.1.6 release notes
 v3.1 changelog
