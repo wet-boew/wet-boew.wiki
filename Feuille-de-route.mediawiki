@@ -21,16 +21,21 @@
 |-
 |Lancement de v3.0.x
 |-
-|rowspan="2"|Octobre 2013
-|Lancement de v3.1.5
+|rowspan="2"|Novembre 2013
+|Lancement de v3.1.6
 |-
-|Lancement de v3.0.11
+|Lancement de v3.0.12
 |}
 
 ==Jalons passés==
 {|
 ! Date
 ! Jalons
+|-
+|rowspan="2"|2013-10-27
+|[[v3.1.5 release notes|Lancement de v3.1.5]]
+|-
+|[[v3.0.11 release notes|Lancement de v3.0.11]]
 |-
 |rowspan="2"|2013-09-17
 |[[v3.1.4 release notes|Lancement de v3.1.4]]
