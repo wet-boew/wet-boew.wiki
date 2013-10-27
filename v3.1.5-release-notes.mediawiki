@@ -6,6 +6,12 @@
 ** [https://github.com/wet-boew/wet-boew-dist/archive/v3.1.5.zip Production files] ('''Repository:''' wet-boew-dist, '''Git tag:''' v3.1.5)
 
 ==What's New==
+* Form validation: Fixed for attribute, ariaLive and clearing errors
+* Session timeout: Improved usability of timeout message and fixed numeours bugs
+* Tabbed interface: Fixed mobile tab creation
+* Lightbox: Fixed bugs that prevented WAI-ARIA enhancement and POST actions
+* i18n: Updated strings
+* Removed all -eng and -fra files except for the ones in the root and the demos folder root
 
 ==Known Issue==
 '''Charts plugin - Inner white circle bug on certain pie charts'''
@@ -48,7 +54,6 @@
 * [https://github.com/wet-boew/wet-boew/commit/762ad93] Jeremy S, 2013-10-23 12:19:15 -0400, Added link to 4.0 working examples
 * [https://github.com/wet-boew/wet-boew/commit/e9fd511] Jeremy S, 2013-10-23 12:53:08 -0400, Examples: Add v4.0 working example links
 * [https://github.com/wet-boew/wet-boew/commit/fd436d3] Paul Jackson, 2013-10-25 12:06:38 -0400, Form validation: Fixed ariaLive and clearing errors (fixes #3074)
-* [https://github.com/wet-boew/wet-boew/commit/0f76462] Paul Jackson, 2013-10-25 13:08:00 -0400, Fixed merge conflicts
 * [https://github.com/wet-boew/wet-boew/commit/c6e92ff] Pat Heard, 2013-10-25 13:32:09 -0400, Session: usability improvements to timeout message (#3190)
 * [https://github.com/wet-boew/wet-boew/commit/0bdba94] Laurent Goderre, 2013-10-26 19:35:29 -0400, Fix #3186
 * [https://github.com/wet-boew/wet-boew/commit/667f389] pjackson28, 2013-10-26 23:44:13 -0400, Removed all -eng and -fra files except for the ones in the root and the demos folder root
