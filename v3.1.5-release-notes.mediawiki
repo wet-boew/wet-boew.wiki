@@ -16,3 +16,39 @@
 * '''What is the workaround?''' Either keep donut and regular pie charts on different Web pages or ensure that regular pie charts precede the donut pie charts.
 
 ==Under the Hood (list of commits)==
+* '''Number of commits:'''
+** [https://github.com/pjackson28 @pjackson28]: 42 commits
+** [https://github.com/nschonni @nschonni]: 9 commits
+** [https://github.com/EricDunsworth @EricDunsworth]: 5 commits
+** [https://github.com/LaurentGoderre @LaurentGoderre]: 3 commits
+** [https://github.com/jvanulde @jeresiv]: 2 commits
+** [https://github.com/patheard @chyne]: 1 commit
+** [https://github.com/patheard @sgdowney]: 1 commit
+* [https://github.com/wet-boew/wet-boew/commit/b837027] Paul Jackson, 2013-09-17 12:17:04 -0400, Updated build version to v3.0.11-development.
+* [https://github.com/wet-boew/wet-boew/commit/308c200] Paul Jackson, 2013-09-17 12:31:44 -0400, Updated build version to v3.1.5-development.
+* [https://github.com/wet-boew/wet-boew/commit/1418e51] Paul Jackson, 2013-09-17 14:46:26 -0400, Charts: Cleaned up the known issue description.
+* [https://github.com/wet-boew/wet-boew/commit/0f6f371] Paul Jackson, 2013-09-18 15:47:08 -0400, Session timeout: Added missing ajaxLimiter variable.
+* [https://github.com/wet-boew/wet-boew/commit/b29321e] Christopher Hyne, 2013-09-18 18:05:42 -0400, Update sessiontimeout.js
+* [https://github.com/wet-boew/wet-boew/commit/f4b6988] Paul Jackson, 2013-09-19 12:04:54 -0400, Grids: Removed default text shadow for th elements.
+* [https://github.com/wet-boew/wet-boew/commit/8d0c6be] Paul Jackson, 2013-09-20 12:38:06 -0400, Slideout: Added missing space in toggle link.
+* [https://github.com/wet-boew/wet-boew/commit/fcdd5e4] Paul Jackson, 2013-09-20 12:44:26 -0400, Slideout: Converted space from v3.0 to i18n interword space.
+* [https://github.com/wet-boew/wet-boew/commit/f498fbe] Paul Jackson, 2013-09-20 12:59:26 -0400, Slideout: Fixed JSHint issue.
+* [https://github.com/wet-boew/wet-boew/commit/ce5ac61] Paul Jackson, 2013-09-20 15:15:54 -0400, i18n: Added missing i18n mappings for full-stop, list-comma-space and interword-space.
+* [https://github.com/wet-boew/wet-boew/commit/bc71770] Nick Schonning, 2013-09-23 21:05:36 -0400, Form Validation: "for" attribute only on labels
+* [https://github.com/wet-boew/wet-boew/commit/f3de326] Eric Dunsworth, 2013-10-02 22:16:29 -0400, Fixed spacing/tabbing issues in certain plugins' source code. Prevents building from modifying these source files.
+* [https://github.com/wet-boew/wet-boew/commit/210af3a] Paul Jackson, 2013-10-07 16:11:18 -0400, i18n: Updated strings
+* [https://github.com/wet-boew/wet-boew/commit/9fd2cfc] Paul Jackson, 2013-10-07 16:49:52 -0400, i18n: Updated plugins to use new i18n strings with key commands
+* [https://github.com/wet-boew/wet-boew/commit/a99f7df] Eric Dunsworth, 2013-10-07 21:49:01 -0400, Fixed broken links to Twitter Bootstrap and CLF2 theme's FIP images.
+* [https://github.com/wet-boew/wet-boew/commit/9a1b43d] pjackson28, 2013-10-08 02:37:48 -0400, i18n: Removed a few unused i18n items (v3.1)
+* [https://github.com/wet-boew/wet-boew/commit/d5f5965] Pat Heard, 2013-10-08 22:57:43 -0400, Tabbed Interface: fix mobile tab creation
+* [https://github.com/wet-boew/wet-boew/commit/941b559] Eric Dunsworth, 2013-10-15 11:20:21 -0400, Grids SCSS: Adjusted module-news-article's padding/margin properties. Prevents a "double" top spacing effect when images aren't used.
+* [https://github.com/wet-boew/wet-boew/commit/30a982c] Eric Dunsworth, 2013-10-15 16:22:18 -0400, Slide out tab SCSS: Redeclared display block placeholder selector in IE7-8. Prevents details/summary elements from being treated as inline by IE7-8. The :not pseudo-selector's presence in the standard SCSS file causes the entire placeholder selector's outputted rule to be ignored by those browsers.
+* [https://github.com/wet-boew/wet-boew/commit/8c0a8c8] sgdowney, 2013-10-16 11:05:54 -0400, Session: Remove double activation time on page load.
+* [https://github.com/wet-boew/wet-boew/commit/e022035] Eric Dunsworth, 2013-10-21 21:05:42 -0400, Grids demos/SCSS: Added support for, and examples of external mailto: links.
+* [https://github.com/wet-boew/wet-boew/commit/762ad93] Jeremy S, 2013-10-23 12:19:15 -0400, Added link to 4.0 working examples
+* [https://github.com/wet-boew/wet-boew/commit/e9fd511] Jeremy S, 2013-10-23 12:53:08 -0400, Examples: Add v4.0 working example links
+* [https://github.com/wet-boew/wet-boew/commit/fd436d3] Paul Jackson, 2013-10-25 12:06:38 -0400, Form validation: Fixed ariaLive and clearing errors (fixes #3074)
+* [https://github.com/wet-boew/wet-boew/commit/0f76462] Paul Jackson, 2013-10-25 13:08:00 -0400, Fixed merge conflicts
+* [https://github.com/wet-boew/wet-boew/commit/c6e92ff] Pat Heard, 2013-10-25 13:32:09 -0400, Session: usability improvements to timeout message (#3190)
+* [https://github.com/wet-boew/wet-boew/commit/0bdba94] Laurent Goderre, 2013-10-26 19:35:29 -0400, Fix #3186
+* [https://github.com/wet-boew/wet-boew/commit/667f389] pjackson28, 2013-10-26 23:44:13 -0400, Removed all -eng and -fra files except for the ones in the root and the demos folder root
