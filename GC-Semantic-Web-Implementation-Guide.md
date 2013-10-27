@@ -620,6 +620,8 @@ Till there is clarification on elevation standards the unit is to be added in as
 
 ## <a id="l2-FullPageSamp"></a>Full page samples 
 
+Implementation rolling out, examples will follow as WET advances.
+
 * TBS WIWG - HTML Data core implemented in WET 4.0
 * TBS MEWG T2 - Developing strategy for standards, potential replacement for Dublin Core
 
