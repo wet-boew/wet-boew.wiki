@@ -9,6 +9,11 @@ The goal of this page is to compile a list of accolades and positive mentions fo
 ! Author
 ! Publication
 |-
+| [http://www.cco-bcc.gc.ca/news-nouvelles/newsdetails-detailsnouvelles-eng.aspx?nid=715]
+| 2013-10-30
+| Meghan Hellstern & Laura Wesley
+| Communications Community Newsletter
+|-
 | [http://mashable.com/2013/10/15/github-government/ GitHub Takes on the Government ]
 | 2013-10-15
 | Todd Wasserman
