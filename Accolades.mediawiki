@@ -9,7 +9,7 @@ The goal of this page is to compile a list of accolades and positive mentions fo
 ! Author
 ! Publication
 |-
-| [http://www.cco-bcc.gc.ca/news-nouvelles/newsdetails-detailsnouvelles-eng.aspx?nid=715]
+| [http://www.cco-bcc.gc.ca/news-nouvelles/newsdetails-detailsnouvelles-eng.aspx?nid=715 Codefest 2013: Lessons Learned ]
 | 2013-10-30
 | Meghan Hellstern & Laura Wesley
 | Communications Community Newsletter
