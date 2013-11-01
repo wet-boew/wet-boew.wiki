@@ -8,6 +8,11 @@
 ! Fichiers de production
 ! Notes d'utilisation
 |-
+|v3.1.6
+|[https://github.com/wet-boew/wet-boew/archive/v3.1.6.zip Télécharger]
+|[https://github.com/wet-boew/wet-boew-dist/archive/v3.1.6.zip Télécharger]
+|[[v3.1.6 release notes | Notes d'utilisation]]
+|-
 |v3.1.5
 |[https://github.com/wet-boew/wet-boew/archive/v3.1.5.zip Télécharger]
 |[https://github.com/wet-boew/wet-boew-dist/archive/v3.1.5.zip Télécharger]
