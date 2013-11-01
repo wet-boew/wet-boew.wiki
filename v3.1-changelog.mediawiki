@@ -1,12 +1,21 @@
 <p align="right">''[[Changelog de v3.1 | français]]''</p>
 
+==v3.1.6==
+* '''Release date:''' 2013-11-01
+* '''Downloads'''
+** [https://github.com/wet-boew/wet-boew/archive/v3.1.6.zip Source code] ('''Repository:''' wet-boew, '''Git tag:''' v3.1.6)
+** [https://github.com/wet-boew/wet-boew-dist/archive/v3.1.6.zip Production files] ('''Repository:''' wet-boew-dist, '''Git tag:''' v3.1.6)
+
+===What's New===
+Session timeout: added missing timeout messages (fixes #3354)
+
 ==v3.1.5==
 * '''Release date:''' 2013-10-27 ([[v3.1.5 release notes]])
 * '''Downloads'''
 ** [https://github.com/wet-boew/wet-boew/archive/v3.1.5.zip Source code] ('''Repository:''' wet-boew, '''Git tag:''' v3.1.5)
 ** [https://github.com/wet-boew/wet-boew-dist/archive/v3.1.5.zip Production files] ('''Repository:''' wet-boew-dist, '''Git tag:''' v3.1.5)
 
-==What's New==
+===What's New===
 * Form validation: Fixed for attribute, ariaLive and clearing errors
 * Session timeout: Improved usability of timeout message and fixed numeours bugs
 * Tabbed interface: Fixed mobile tab creation
