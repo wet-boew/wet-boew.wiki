@@ -33,7 +33,7 @@
 ! Milestones
 |-
 |2013-11-01
-|v3.1.6 release
+|[[v3.1.6 release notes|v3.1.6 released]]
 |-
 |rowspan="2"|2013-10-27
 |[[v3.1.5 release notes|v3.1.5 released]]
