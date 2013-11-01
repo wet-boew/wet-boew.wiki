@@ -21,8 +21,8 @@
 |-
 |Lancement de v3.0.x
 |-
-|rowspan="2"|Novembre 2013
-|Lancement de v3.1.6
+|rowspan="2"|Décembre 2013
+|Lancement de v3.1.7
 |-
 |Lancement de v3.0.12
 |}
@@ -31,6 +31,9 @@
 {|
 ! Date
 ! Jalons
+|-
+|rowspan="2"|2013-11-01
+|[[v3.1.6 release notes|Lancement de v3.1.6]]
 |-
 |rowspan="2"|2013-10-27
 |[[v3.1.5 release notes|Lancement de v3.1.5]]
