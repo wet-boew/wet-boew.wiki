@@ -5,7 +5,7 @@
 ! Date (estimaté)
 ! Jalons
 |-
-|rowspan="4"|Automne/hiver 2013
+|rowspan="4"|Hiver 2013/14
 |Lancement de v4.0.0
 |-
 |Lancement de v3.1.x
@@ -14,7 +14,7 @@
 |-
 |Fin du soutien pour IE8
 |-
-|rowspan="3"|Automne 2013
+|rowspan="3"|Automne/hiver 2013
 |Lancement de v4.0.0 Bêta
 |-
 |Lancement de v3.1.x
