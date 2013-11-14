@@ -1,5 +1,17 @@
 <p align="right">''[[Downloads | english]]''</p>
 
+== Version 4.0 ==
+===En développement===
+{|
+! Version
+! Code source
+! Fichiers de production
+|-
+|Latest changes
+|[https://github.com/wet-boew/wet-boew/archive/v4.0.zip Télécharger]
+|[https://github.com/wet-boew/wet-boew-dist/archive/v4.0-dist.zip Télécharger]
+|}
+
 == Version 3.1 ==
 ===Versions stables===
 {|
