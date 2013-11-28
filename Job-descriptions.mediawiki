@@ -41,6 +41,7 @@ What are the skills required to create usable, accessible, interoperable website
 
 
 ==Public Sector Job Descriptions==
+*[https://jobs.civilservice.gov.uk/company/nghr/jobs.cgi?SID=b3duZXI9NTA1MDAwMCZvd25lcnR5cGU9ZmFpciZqY29kZT0xMzgzMDA2Jg Head of Policy Lab, Government Innovation Group]
 *[http://www.howto.gov/web-content/governance/roles-and-responsibilities/position-descriptions Sample positions for web staff from howto.gov (US Government)]
 ** [http://www.howto.gov/sites/default/files/first-fridays-usability-detailee-entry-level.docx Usability and User Experience Specialist, entry-level (.docx)]
 ** [http://www.howto.gov/sites/default/files/usability-and-user-experience-intern.docx Usability and User Experience Intern (.docx)]
