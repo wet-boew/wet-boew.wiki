@@ -86,7 +86,7 @@ Here are the options that can be included in the options object (all optional) t
 
 For example, if you just want to load the tabbed interface plugin on $('.target') then you would call the following:
 <pre>
-$(document).on('my-event-name', function () {
+pe.document.on('my-event-name', function () {
 ... do something ...
 });
 pe.wb_load({'plugins': {'tabbedinterface': $('.target')}}, 'my-event-name');
@@ -110,7 +110,7 @@ pe.polyfills.enhance('detailssummary', tblSrcContainer); // where tblSrcContaine
 Otherwise, to load a polyfill only on request, you would just do this:
 
 <pre>
-$(document).on('my-event-name', function () {
+pe.document.on('my-event-name', function () {
 ... do something ...
 });
 pe.wb_load({'datepicker', "my-event-name");
@@ -120,7 +120,7 @@ pe.wb_load({'datepicker', "my-event-name");
 Pour charger un library dépendante, vous pouvez faire ce qui suit:
 
 <pre>
-$(document).on('my-event-name', function () {
+pe.document.on('my-event-name', function () {
 ... votre code ici ...
 });
 pe.wb_load({'dep': ['parserTable']}, 'my-event-name');
@@ -135,7 +135,7 @@ pe.wb_load({'dep': ['parserTable']}, 'my-event-name');
 Well, as previously described in the section "Executing Plugins on Unenhanced Content" you would just do this to load a dependency:
 
 <pre>
-$(document).on('my-event-name', function () {
+pe.document.on('my-event-name', function () {
 ... do something ...
 });
 pe.wb_load({'dep': ['parserTable']}, 'my-event-name');
