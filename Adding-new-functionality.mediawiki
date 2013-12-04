@@ -85,44 +85,44 @@ Here are the options that can be included in the options object (all optional) t
 
 For example, if you just want to load the tabbed interface plugin on $('.target') then you would call the following:
 ```js
-_pe.document.on('my-event-name', function () {
+pe.document.on('my-event-name', function () {
 //... do something ...
 });
-_pe.wb_load({'plugins': {'tabbedinterface': $('.target')}}, 'my-event-name');
+pe.wb_load({'plugins': {'tabbedinterface': $('.target')}}, 'my-event-name');
 ```
 
 To load a polyfill when it's already '''declared in your plugin,''' you would just do this:
 
 ```js
-_pe.polyfills.enhance('polyfill_name', objs);
+pe.polyfills.enhance('polyfill_name', objs);
 ```
 
 Where '''polyfill_name''' is the key in _pe.polyfills.polyfill and '''objs''' is either a DOM object (preferred) or a jQuery object. For example:
 
 ```js
-_pe.polyfills.enhance('detailssummary', document.getElementsByTagName('details'));
+pe.polyfills.enhance('detailssummary', document.getElementsByTagName('details'));
 ```
 [or]
 ```js
-_pe.polyfills.enhance('detailssummary', tblSrcContainer); // where tblSrcContainer is already a jQuery object
+pe.polyfills.enhance('detailssummary', tblSrcContainer); // where tblSrcContainer is already a jQuery object
 ```
 
 Otherwise, to load a polyfill only on request, you would just do this:
 
 ```js
-_pe.document.on('my-event-name', function () {
+pe.document.on('my-event-name', function () {
 //... do something ...
 });
-_pe.wb_load({'datepicker', "my-event-name");
+pe.wb_load({'datepicker', "my-event-name");
 ```
 
 To load a dependency, you would just do this:
 
 ```js
-_pe.document.on('my-event-name', function () {
+pe.document.on('my-event-name', function () {
 //... do something ...
 });
-_pe.wb_load({'dep': ['parserTable']}, 'my-event-name');
+pe.wb_load({'dep': ['parserTable']}, 'my-event-name');
 ```
 
 
@@ -136,10 +136,10 @@ _pe.wb_load({'dep': ['parserTable']}, 'my-event-name');
 Well, as previously described in the section "Executing Plugins on Unenhanced Content" you would just do this to load a dependency:
 
 ```js
-_pe.document.on('my-event-name', function () {
+pe.document.on('my-event-name', function () {
 //... do something ...
 });
-_pe.wb_load({'dep': ['parserTable']}, 'my-event-name');
+pe.wb_load({'dep': ['parserTable']}, 'my-event-name');
 ```
 
 The rule is simple, make sure that your make '''only one call to load the dependency'''. So the previous code snippet would do the work as long it's not included in a loop.
