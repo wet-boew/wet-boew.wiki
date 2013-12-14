@@ -20,6 +20,11 @@
 ! Fichiers de production
 ! Notes d'utilisation
 |-
+|v3.1.7
+|[https://github.com/wet-boew/wet-boew/archive/v3.1.7.zip Télécharger]
+|[https://github.com/wet-boew/wet-boew-dist/archive/v3.1.7.zip Télécharger]
+|[[v3.1.7 release notes | Notes d'utilisation]]
+|-
 |v3.1.6
 |[https://github.com/wet-boew/wet-boew/archive/v3.1.6.zip Télécharger]
 |[https://github.com/wet-boew/wet-boew-dist/archive/v3.1.6.zip Télécharger]
@@ -74,6 +79,11 @@
 ! Code source
 ! Fichiers de production
 ! Notes d'utilisation
+|-
+|v3.0.12
+|[https://github.com/wet-boew/wet-boew/archive/v3.0.12.zip Télécharger]
+|[https://github.com/wet-boew/wet-boew-dist/archive/v3.0.12.zip Télécharger]
+|[[v3.0.12 release notes | Notes d'utilisation]]
 |-
 |v3.0.11
 |[https://github.com/wet-boew/wet-boew/archive/v3.0.11.zip Télécharger]
