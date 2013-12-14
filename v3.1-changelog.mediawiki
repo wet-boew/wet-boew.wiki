@@ -1,5 +1,25 @@
 <p align="right">''[[Changelog de v3.1 | français]]''</p>
 
+==v3.1.7==
+* '''Release date:''' 2013-12-14
+* '''Downloads'''
+** [https://github.com/wet-boew/wet-boew/archive/v3.1.7.zip Source code] ('''Repository:''' wet-boew, '''Git tag:''' v3.1.7)
+** [https://github.com/wet-boew/wet-boew-dist/archive/v3.1.7.zip Production files] ('''Repository:''' wet-boew-dist, '''Git tag:''' v3.1.7)
+
+===What's New===
+* Session timeout: Reverted back to displaying the time that the session will expire
+* Session timeout: Added missing language translations
+* Multimedia player: Reverted back to the pseudo-streaming functionality for the Flash fallback
+* Tabbed interface: Fixed tabs roller issue with tabs-style-2 in IE8
+* Table enhancement: Prevented overlapping of text and sorting buttons for narrow columns
+* Datepicker: Enhanced date format example for screen reader users and removed from the toggle button alt text
+* Events Calendar: Fixed off-by-one error in multi-day events
+* Grids: Added line height classes to print CSS
+* GC Web Usability theme: Fixed theme.js to consider Coat of Arms as well as the standard FIP signature
+* Fixed left padding issue in dual icon scenarios
+* Fixed legend element font sizing
+* Fixed jQuery Mobile bugs with certain form fields (.data-group input, .data-group button, input[search])
+
 ==v3.1.6==
 * '''Release date:''' 2013-11-01
 * '''Downloads'''
