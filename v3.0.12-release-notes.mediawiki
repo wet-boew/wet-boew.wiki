@@ -15,7 +15,7 @@
 * Fixed jQuery Mobile bugs with certain form fields (.data-group input, .data-group button, input[search])
 
 ==Under the Hood (list of commits)==
-* '''Number of commits:'''
+* '''Number of commits:''' 35
 ** [https://github.com/pjackson28 @pjackson28]: 18 commits
 ** [https://github.com/nschonni @nschonni]: 5 commits
 ** [https://github.com/patheard @patheard]: 4 commits
