@@ -87,6 +87,7 @@ There are no upcoming events.
 ==Version History==
 ===v3.1===
 * [[v3.1 changelog]]
+* [[v3.1.7 release notes]]
 * [[v3.1.6 release notes]]
 * [[v3.1.5 release notes]]
 * [[v3.1.4 release notes]]
@@ -101,6 +102,7 @@ There are no upcoming events.
 
 ===v3.0===
 * [[v3.0 changelog]]
+* [[v3.0.12 release notes]]
 * [[v3.0.11 release notes]]
 * [[v3.0.10 release notes]]
 * [[v3.0.9 release notes]]
