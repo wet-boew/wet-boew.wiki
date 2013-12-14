@@ -13,7 +13,7 @@
 * Added keyboard support for numbers through the numpad, punctuation and various symbols (affects Autocomplete, Menu bar, Share widget and Slideout tag)
 
 ==Under the Hood (list of commits)==
-* '''Number of commits:'''
+* '''Number of commits:''' 76
 ** [https://github.com/pjackson28 @pjackson28]: 46 commits
 ** [https://github.com/nschonni @nschonni]: 17 commits
 ** [https://github.com/EricDunsworth @EricDunsworth]: 7 commits
