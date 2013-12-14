@@ -23,7 +23,7 @@
 * '''What is the workaround?''' Either keep donut and regular pie charts on different Web pages or ensure that regular pie charts precede the donut pie charts.
 
 ==Under the Hood (list of commits)==
-* '''Number of commits:'''
+* '''Number of commits:''' 166
 ** [https://github.com/pjackson28 @pjackson28]: 103 commits
 ** [https://github.com/nschonni @nschonni]: 23 commits
 ** [https://github.com/EricDunsworth @EricDunsworth]: 11 commits
