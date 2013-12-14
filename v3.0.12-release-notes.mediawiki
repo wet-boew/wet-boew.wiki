@@ -6,6 +6,13 @@
 ** [https://github.com/wet-boew/wet-boew-dist/archive/v3.0.12.zip Production files] ('''Repository:''' wet-boew-dist, '''Git tag:''' v3.0.12)
 
 ==What's New==
+* Session timeout: Reverted back to displaying the time that the session will expire
+* Multimedia player: Reverted back to the pseudo-streaming functionality for the Flash fallback
+* Tabbed interface: Fixed tabs roller issue with tabs-style-2 in IE8
+* Datepicker: Enhanced date format example for screen reader users and removed from the toggle button alt text
+* Fixed left padding issue in dual icon scenarios
+* Fixed legend element font sizing
+* Fixed jQuery Mobile bugs with certain form fields (.data-group input, .data-group button, input[search])
 
 ==Under the Hood (list of commits)==
 * '''Number of commits:'''
@@ -17,7 +24,6 @@
 ** [https://github.com/LaurentGoderre @LaurentGoderre]: 2 commits
 ** [https://github.com/josephconti31 @josephconti31]: 1 commit
 * [https://github.com/wet-boew/wet-boew/commit/8366504] pjackson28, 2013-10-27 00:44:47 -0400, Updated the build version to v3.0.12-development
-* [https://github.com/wet-boew/wet-boew/commit/c79792f] Paul Jackson, 2013-11-01 02:00:12 -0400, Updated home page and readme for v3.1.6 release.
 * [https://github.com/wet-boew/wet-boew/commit/242d6c3] Pat Heard, 2013-11-05 15:44:21 -0500, Session: revert to displaying time that session expires
 * [https://github.com/wet-boew/wet-boew/commit/5cf4a38] Laurent Goderre, 2013-11-07 14:39:42 -0500, Reverted the pseudostreaming functionality form the Flash fallback
 * [https://github.com/wet-boew/wet-boew/commit/67ae87d] Pat Heard, 2013-11-13 08:16:12 -0500, Slider: removed window.console call
