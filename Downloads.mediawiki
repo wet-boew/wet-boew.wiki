@@ -81,13 +81,13 @@
 ! Release notes
 |-
 |v3.0.12
-|[https://github.com/wet-boew/wet-boew/archive/v3.0.12-release-src.zip Download]
-|[https://github.com/wet-boew/wet-boew-dist/archive/v3.0.12-release-dist.zip Download]
+|[https://github.com/wet-boew/wet-boew/archive/v3.0.12.zip Download]
+|[https://github.com/wet-boew/wet-boew-dist/archive/v3.0.12.zip Download]
 |[[v3.0.12 release notes | Release notes]]
 |-
 |v3.0.11
-|[https://github.com/wet-boew/wet-boew/archive/v3.0.11-release-src.zip Download]
-|[https://github.com/wet-boew/wet-boew-dist/archive/v3.0.11-release-dist.zip Download]
+|[https://github.com/wet-boew/wet-boew/archive/v3.0.11.zip Download]
+|[https://github.com/wet-boew/wet-boew-dist/archive/v3.0.11.zip Download]
 |[[v3.0.11 release notes | Release notes]]
 |-
 |v3.0.10
