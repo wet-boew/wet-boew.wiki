@@ -6,6 +6,13 @@
 ** [https://github.com/wet-boew/wet-boew-dist/archive/v3.1.7.zip Production files] ('''Repository:''' wet-boew-dist, '''Git tag:''' v3.1.7)
 
 ==What's New==
+* Session timeout: Reverted back to displaying the time that the session will expire
+* Multimedia player: Reverted back to the pseudo-streaming functionality for the Flash fallback
+* Tabbed interface: Fixed tabs roller issue with tabs-style-2 in IE8
+* Datepicker: Enhanced date format example for screen reader users and removed from the toggle button alt text
+* Fixed left padding issue in dual icon scenarios
+* Fixed legend element font sizing
+* Fixed jQuery Mobile bugs with certain form fields (.data-group input, .data-group button, input[search])
 
 ==Known Issue==
 '''Charts plugin - Inner white circle bug on certain pie charts'''
@@ -16,7 +23,12 @@
 * '''What is the workaround?''' Either keep donut and regular pie charts on different Web pages or ensure that regular pie charts precede the donut pie charts.
 
 ==Under the Hood (list of commits)==
-* '''Number of commits:'''
-** [https://github.com/pjackson28 @pjackson28]: 5 commits
-** [https://github.com/nschonni @nschonni]: 1 commit
-** [https://github.com/patheard @patheard]: 1 commit
+* '''Number of commits:''' 72
+** [https://github.com/pjackson28 @pjackson28]: 37 commits
+** [https://github.com/nschonni @nschonni]: 10 commits
+** [https://github.com/patheard @patheard]: 6 commits
+** [https://github.com/EricDunsworth @EricDunsworth]: 4 commits
+** [https://github.com/LaurentGoderre @LaurentGoderre]: 4 commits
+** [https://github.com/thomasgohard @thomasgohard]: 4 commits
+** [https://github.com/josephconti31 @josephconti31]: 4 commits
+** [https://github.com/berubs @berubs]: 3 commits
