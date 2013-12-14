@@ -1,0 +1,19 @@
+<p align="right">''[[Notes de version pour la version 3.0.12 | français]]''</p>
+
+* '''Release date:''' 2013-12-14
+* '''Downloads'''
+** [https://github.com/wet-boew/wet-boew/archive/v3.0.12.zip Source code] ('''Repository:''' wet-boew, '''Git tag:''' v3.0.12)
+** [https://github.com/wet-boew/wet-boew-dist/archive/v3.0.12.zip Production files] ('''Repository:''' wet-boew-dist, '''Git tag:''' v3.0.12)
+
+==What's New==
+
+==Under the Hood (list of commits)==
+* '''Number of commits:'''
+** [https://github.com/pjackson28 @pjackson28]: 18 commits
+** [https://github.com/EricDunsworth @EricDunsworth]: 5 commits
+** [https://github.com/nschonni @nschonni]: 5 commits
+** [https://github.com/jeresiv @jeresiv]: 2 commits
+** [https://github.com/patheard @patheard]: 2 commits
+** [https://github.com/chyne @chyne]: 1 commit
+** [https://github.com/LaurentGoderre @LaurentGoderre]: 1 commit
+** [https://github.com/sgdowney @sgdowney]: 1 commit
