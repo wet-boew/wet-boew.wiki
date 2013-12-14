@@ -12,7 +12,7 @@
 * Removed all -eng and -fra files except for the ones in the root and the demos folder root
 
 ==Under the Hood (list of commits)==
-* '''Number of commits:'''
+* '''Number of commits:''' 35
 ** [https://github.com/pjackson28 @pjackson28]: 18 commits
 ** [https://github.com/EricDunsworth @EricDunsworth]: 5 commits
 ** [https://github.com/nschonni @nschonni]: 5 commits
