@@ -14,23 +14,31 @@
 |-
 |Fin du soutien pour IE8
 |-
-|rowspan="3"|Automne/hiver 2013
-|Lancement de v4.0.0 Bêta
+|rowspan="3"|Hiver 2013/14
+|Lancement de v4.0.0 Bêta 2
 |-
 |Lancement de v3.1.x
 |-
 |Lancement de v3.0.x
 |-
-|rowspan="2"|Décembre 2013
-|Lancement de v3.1.7
+|rowspan="2"|Janvier 2013
+|Lancement de v3.1.8
 |-
-|Lancement de v3.0.12
+|Lancement de v3.0.13
+|-
+|2013-12-16
+|Lancement de v4.0.0 Bêta 1
 |}
 
 ==Jalons passés==
 {|
 ! Date
 ! Jalons
+|-
+|rowspan="2"|2013-12-14
+|[[v3.1.7 release notes|Lancement de v3.1.7]]
+|-
+|[[v3.0.12 release notes|Lancement de v3.0.12]]
 |-
 |rowspan="2"|2013-11-01
 |[[v3.1.6 release notes|Lancement de v3.1.6]]
