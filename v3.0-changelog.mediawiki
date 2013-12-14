@@ -1,5 +1,20 @@
 <p align="right">''[[Changelog de v3.0 | français]]''</p>
 
+==v3.0.12==
+* '''Release date:''' 2013-12-14 [[v3.0.12 release notes]]
+* '''Downloads'''
+** [https://github.com/wet-boew/wet-boew/archive/v3.0.12.zip Source code] ('''Repository:''' wet-boew, '''Git tag:''' v3.0.12)
+** [https://github.com/wet-boew/wet-boew-dist/archive/v3.0.12.zip Production files] ('''Repository:''' wet-boew-dist, '''Git tag:''' v3.0.12
+
+===What's New===
+* Session timeout: Reverted back to displaying the time that the session will expire
+* Multimedia player: Reverted back to the pseudo-streaming functionality for the Flash fallback
+* Tabbed interface: Fixed tabs roller issue with tabs-style-2 in IE8
+* Datepicker: Enhanced date format example for screen reader users and removed from the toggle button alt text
+* Fixed left padding issue in dual icon scenarios
+* Fixed legend element font sizing
+* Fixed jQuery Mobile bugs with certain form fields (.data-group input, .data-group button, input[search])
+
 ==v3.0.11==
 * '''Release date:''' 2013-10-27 [[v3.0.11 release notes]]
 * '''Downloads'''
