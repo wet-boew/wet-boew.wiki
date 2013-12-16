@@ -1,6 +1,20 @@
 <p align="right">''[[Téléchargements | français]]''</p>
 
 == Version 4.0 ==
+
+===Stable releases===
+{|
+! Version
+! Source code
+! Production files
+! Release notes
+|-
+|v4.0.0-b1
+|[https://github.com/wet-boew/wet-boew/archive/v4.0.0-b1.zip Download]
+|[https://github.com/wet-boew/wet-boew-dist/archive/v4.0.0-b1.zip Download]
+|[[v4.0.0 Beta 1 release notes | Release notes]]
+|}
+
 ===Development releases===
 {|
 ! Version
@@ -10,11 +24,6 @@
 |Latest changes
 |[https://github.com/wet-boew/wet-boew/archive/v4.0.zip Download]
 |[https://github.com/wet-boew/wet-boew-dist/archive/v4.0-dist.zip Download]
-|-
-|v4.0.0-b1
-|[https://github.com/wet-boew/wet-boew/archive/v4.0.0-b1.zip Download]
-|[https://github.com/wet-boew/wet-boew-dist/archive/v4.0.0-b1.zip Download]
-|[[v4.0.0 Beta 1 release notes | Release notes]]
 |}
 
 == Version 3.1 ==
