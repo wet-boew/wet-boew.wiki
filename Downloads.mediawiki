@@ -10,6 +10,11 @@
 |Latest changes
 |[https://github.com/wet-boew/wet-boew/archive/v4.0.zip Download]
 |[https://github.com/wet-boew/wet-boew-dist/archive/v4.0-dist.zip Download]
+|-
+|v4.0.0-b1
+|[https://github.com/wet-boew/wet-boew/archive/v4.0.0-b1.zip Download]
+|[https://github.com/wet-boew/wet-boew-dist/archive/v4.0.0-b1.zip Download]
+|[[v4.0.0 Beta 1 release notes | Release notes]]
 |}
 
 == Version 3.1 ==
