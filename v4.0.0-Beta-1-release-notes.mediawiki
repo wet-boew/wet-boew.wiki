@@ -252,7 +252,7 @@
 * [https://github.com/wet-boew/wet-boew/commit/6207487] Pat Heard, 2013-10-14 20:27:29 -0400, Modal: inital commit of modal plugin
 * [https://github.com/wet-boew/wet-boew/commit/1273924] Pat Heard, 2013-10-15 09:42:02 -0400, Session: converted to use modal plugin
 * [https://github.com/wet-boew/wet-boew/commit/761812f] Pat Heard, 2013-10-15 12:48:21 -0400, Test: updated session timeout unit tests
-* [https://github.com/wet-boew/wet-boew/commit/3495bce] Pat Heard, 2013-10-15 12:48:50 -0400, Test: moved test resources to `</body>`
+* [https://github.com/wet-boew/wet-boew/commit/3495bce] Pat Heard, 2013-10-15 12:48:50 -0400, Test: moved test resources to </body>
 * [https://github.com/wet-boew/wet-boew/commit/25806b2] Pat Heard, 2013-10-15 16:25:36 -0400, Modal: use $.extend to build modal settings object
 * [https://github.com/wet-boew/wet-boew/commit/5f9c0a6] Pat Heard, 2013-10-15 16:25:49 -0400, Session: fix modal-dialog behaviour of "timed out" message
 * [https://github.com/wet-boew/wet-boew/commit/3cce0ba] Nick Schonning, 2013-10-15 16:36:24 -0400, Vapour: Fix IE8 script tag
