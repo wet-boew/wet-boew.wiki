@@ -85,6 +85,9 @@ There are no upcoming events.
 *[[Accolades#wiki-ArticlesBlogs|Articles, blogs, videos, implementations of WET]]
 
 ==Version History==
+===v4.0===
+* [[v4.0.0 Beta 1 release notes]]
+
 ===v3.1===
 * [[v3.1 changelog]]
 * [[v3.1.7 release notes]]
