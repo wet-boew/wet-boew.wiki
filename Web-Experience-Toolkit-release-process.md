@@ -6,7 +6,7 @@ WET v3.1.4 was released on September 17, 2013 (v3.1.4 release notes)
 La version 3.1.6 de la BOEW a été lancée le 17 septembre 2013 (v3.1.6 - notes d'utilisation)
 ```
 4. Update the date modified values in the root index-en.html and index-fr.html files.
-5. Update the wet-boew-build.version value in build\build-tasks.xml to buildversion (e.g., v3.1.6)
+5. Update the wet-boew-build.version value in build\build-tasks.xml to buildversion (e.g., v3.1.6). In WET v4.0, instead update version in bower.json and package.json (both in the root).
 6. Commit the changes (e.g., git commit -m "Updated files for the v3.1.6 maintenance release")
 7. Push the changes (e.g., git push origin newrelease)
 8. Create a pull request then merge it in
