@@ -86,6 +86,7 @@ There are no upcoming events.
 
 ==Version History==
 ===v4.0===
+* [[v4.0 changelog]]
 * [[v4.0.0 Beta 1 release notes]]
 
 ===v3.1===
