@@ -25,9 +25,6 @@
 |Lancement de v3.1.8
 |-
 |Lancement de v3.0.13
-|-
-|2013-12-16
-|Lancement de v4.0.0 Bêta 1
 |}
 
 ==Jalons passés==
