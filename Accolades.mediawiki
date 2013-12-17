@@ -29,6 +29,11 @@ The goal of this page is to compile a list of accolades and positive mentions fo
 | Ben Balter
 | GitHub
 |-
+| [http://blog.howto.gov/2013/09/12/mobile-code-sharing-catalog-snippet-web-experience-toolkit-wet/ Mobile Code Sharing Catalog Snippet: Web Experience Toolkit]
+| 2013-09-12
+| Jacob Parcell
+| Howto.gov
+|-
 | [http://www.spydergrrl.com/2013/08/wxt-codefest-today-keep-calm-and-hack.html WxT Codefest Today: Keep Calm and Hack the Government ]
 | 2013-08-08
 | Tanya Snook
