@@ -12,6 +12,7 @@ This page is a stub for any information related to Web performance. Please add t
 * [http://bit.ly/mobilecrp Optimizing the Critical Rending Path - Velocity SC 2013]
 * [http://dev.opera.com/articles/view/better-performance-with-requestanimationframe/ Better performance with requestAnimationFrame]
 * [http://www.lukew.com/ff/entry.asp?1793 Smashing Conf: 60 Frames Per Second]
+* [Performance Tooling by Paul Irish (video recording from SFHTML5)](https://www.youtube.com/watch?v=HAqjyCH_LOE)
 
 === Optimisation ===
 * [http://timkadlec.com/2013/06/why-we-need-responsive-images/ Why We Need Responsive Images]
