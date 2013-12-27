@@ -11,3 +11,20 @@ elm.setAttribute("open", "open")
 elm.offsetHeight
 elm.removeAttribute("open")
 ```
+
+**Determining if at least two expanded details/summary pairs exist on the same baseline:**
+```JavaScript
+var i,
+    count = 0;
+
+for (i = row.length -1; row !== -1; i -= 1) {
+    if (row[i].hasAttribute("open")) {
+        count += 1;
+    }
+
+    if (count === 2) {
+        return true;
+    }
+}
+return false;
+```
