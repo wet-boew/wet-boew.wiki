@@ -14,17 +14,36 @@ elm.removeAttribute("open")
 
 **Determining if at least two expanded details/summary pairs exist on the same baseline:**
 ```JavaScript
-var i,
-    count = 0;
+function rowHasMultipleExpandedElements(row) {
+    var i,
+        count = 0;
 
-for (i = row.length -1; row !== -1; i -= 1) {
-    if (row[i].hasAttribute("open")) {
-        count += 1;
+    for (i = row.length -1; row !== -1; i -= 1) {
+        if (row[i].hasAttribute("open")) {
+            count += 1;
+        }
+
+        if (count === 2) {
+            return true;
+        }
     }
 
-    if (count === 2) {
-        return true;
+    return false;
+}
+```
+
+**Storing the height to trigger when the detail/summary is expanded:**
+```JavaScript
+$elm.data("min-height", height);
+```
+
+**Triggering the equal height:**
+```JavaScript
+var i;
+
+if (rowHasMultipleExpandedElements(row)) {
+    for (i = row.length -1; i !== -1; i -= 1) {
+        row[i].style.minHeight = $(row[i]).data("min-height");
     }
 }
-return false;
 ```
