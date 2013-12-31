@@ -1,6 +1,4 @@
 <p align="right">''[[Themes and Style| english]]''</p>
-==Vue d'ensemble==
-Il y a actuellement trois thèmes disponibles dans la BOEW. 
 
 ==Thèmes==
 * [[Thème de base]] (v3.1.0) - Un modèle de thème pour la création de nouveaux thèmes.
