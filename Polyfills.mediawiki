@@ -1,8 +1,7 @@
 <p align="right">''[[Correctifs | français]]''</p>
-==Overview==
+
 The poly-fills are javascript components that mimic the behaviour of HTML5 tags in browsers that do not recognized such tags. They provide backwards compatibility for HTML5 in browsers that do not support HTML5.
 
-==Current Polyfills==
 * [[Auto complete]] - Adds auto-complete functionality to specific text input fields by dynamically displaying a list of words that match the user's input.
 * [[Date picker]] - This feature dynamically generates a calendar interface for selecting a date in a form.
 * [[Expandable collapsible content]] 
@@ -12,8 +11,3 @@ The poly-fills are javascript components that mimic the behaviour of HTML5 tags 
 * [[Progress bar]] 
 * [[Session Storage]] (v3.1)
 * [[Slider Control]] 
-
-==Polyfills in Development==
-* [[Custom typography | Custom Typography]] 
-* [[Dialog box | Dialog Box]] 
-* [[Geo-Targeting]] 
