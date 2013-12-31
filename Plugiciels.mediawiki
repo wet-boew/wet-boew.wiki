@@ -1,13 +1,8 @@
 <p align="right">''[[Plugins | english]]''</p>
 
-==Vue d'ensemble==
 '''Needs translation'''
 A WET plugin provides various types of functionality useful to a website and provided by calling the function in the class attribute of an HTML tag.
 
-==Plugiciels==
-Les suivants sont tous les plugiciels reliés à la BOEW.
-
-===Plugiciels actuels===
 * [[Augmentation des tableaux]] (v3.1)
 * [[Barre de menu]] - Fournit une barre de menu avec des sous-menus facultatifs en forme de mégamenus.
 * [[Calendrier d'événements]] - Permet de produire de façon dynamique une interface de calendrier pour parcourir une liste d'événements 
@@ -29,15 +24,3 @@ Les suivants sont tous les plugiciels reliés à la BOEW.
 * [[Rayage du zèbre]] - Permet l’ajout du rayage du zèbre aux listes et aux tableaux en colorant un élément de liste et une rangée de tableau sur deux.
 * [[Sélecteur de langue]] - Permet d’établir des liens de façon automatique vers différentes versions linguistiques de la même page, dans les méthodes de conception ASP, Javascript, Perl et PHP. 
 * [[Validation de formulaires]] - Fournit la validation générique et le soutien de message d'erreur générique pour les formulaires Web. 
-
-===Plugiciels en développement===
-* [[Amélioration des formulaires]]
-* [[Contenu filtrable]]
-* '''&Eacute;valuer cette page'''
-* [[Suivi des modifications]]
-
-===Plugiciels dans les versions antérieurs===
-* '''Amélioration de liste de case à cocher''' - Merged into the core and CSS grids system
-* '''Coulisse Coda''' - Merged into tabbed interface
-* '''Interface personnalisable'''
-* '''Panorama''' - Merged into tabbed interface
