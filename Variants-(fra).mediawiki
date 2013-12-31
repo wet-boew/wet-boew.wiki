@@ -1,14 +1,7 @@
 <p align="right">''[[Variants| english]]''</p>
-==Vue d'ensemble==
-Voice les variants divers de la BOEW.
 
-==Variants actuels==
 * [https://github.com/wet-boew/wet-boew-drupal/wiki Variant Drupal]
 * [[Variant pour Java et Maven]]
 * [[Variant pour PHP]]
 * [[Variant pour SSI]]
 * [[Variant pour Wordpress]]
-
-==Variants en développement==
-* [https://github.com/wet-boew/wet-boew-dotnet Variant pour .NET]
-* [https://github.com/wet-boew/wet-boew-dotnetnuke Variant pour DotNetNuke]
