@@ -42,7 +42,7 @@ If you wish to [[Creating Documentation | create or edit the existing documentat
 * [[Themes and Style]]
 * [[Plugins]]
 * [[Polyfills]]
-
+* [[Other Components]]
 * [[External Projects used in WET]]
 
 ==Events==
