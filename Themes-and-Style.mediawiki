@@ -1,6 +1,4 @@
 <p align="right">''[[Thèmes et style| français]]''</p>
-==Overview==
-There are currently three themes available in WET.
 
 ==Themes==
 * [[CLF 2.0 Theme]] - The CLF 2.0 theme was developed to comply with CLF 2.0, while working with the WET toolkit.
