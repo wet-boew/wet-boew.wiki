@@ -5,7 +5,6 @@ These WET components provide various types of information and functionality that
 ===Current components===
 * [[Accessibility Responsibility Breakdown]] - Provides a breakdown of WCAG 2.0 accessibility responsibilities throughout the Web production chain.
 * [http://wet-boew.github.io/wet-boew/demos/tableparser/validator-htmltable.html HTML Table Validator (Optimal Content Development Tools)] (v3.1)
-* [http://wet-boew.github.io/wet-boew/demos/opt-cont/index-en.html Optimal content examples]
 * [[Web Accessibility Assessment Methodology]] - Provides an assessment methodology that assists with measuring conformance to the Web Content Accessibility Guidelines (WCAG) 2.0 Level A, AA, and AAA Success Criteria.
 * [https://github.com/wet-boew/wet-boew-wpss Web Monitoring and Management]
 
