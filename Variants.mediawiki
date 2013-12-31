@@ -1,14 +1,7 @@
 <p align="right">''[[Variants (fra)| français]]''</p>
-==Overview==
-These are the various variants of WET.
 
-==Current variants==
 * [https://github.com/wet-boew/wet-boew-drupal/wiki Drupal Variant]
 * [[Java & Maven Variant]]
 * [[PHP Variant]]
 * [[SSI Variant]]
 * [[WordPress Variant]]
-
-==Variants in development==
-* [https://github.com/wet-boew/wet-boew-dotnet .NET Variant]
-* [https://github.com/wet-boew/wet-boew-dotnetnuke DotNetNuke Variant]
