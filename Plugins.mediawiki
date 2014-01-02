@@ -20,7 +20,7 @@ A WET plugin provides various types of functionality useful to a website and pro
 * [[Share Widget | Share Widget ]] - Facilitates sharing Web content on social media platforms.
 * [[Slide-Out Tab | Slide-Out Tab]] - Provides a tab at the edge of the content area that can slide out to show content.
 * [[Tabbed Interface | Tabbed Interface]] - Dynamically transforms multiple sections of content into a tabbed interface. 
-* [[Table enhancement]] (v3.1)
+* [[Table enhancement]] (v3.1) - Integrates the DataTables plugin into WET providing searching, sorting, filtering, pagination and other advanced features for tables.
 * [[Text Highlighting]] - Automatically highlights certain words on a Web page. The words to highlight can be set through the query string.
 * [[Web Feeds | Web Feeds]] - Aggregates and displays entries from one or more web feeds.
 * [[Zebra Striping | Zebra Striping]] - Adds alternating highlights to rows in lists or tables.
