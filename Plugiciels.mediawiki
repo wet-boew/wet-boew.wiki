@@ -3,7 +3,7 @@
 '''Needs translation'''
 A WET plugin provides various types of functionality useful to a website and provided by calling the function in the class attribute of an HTML tag.
 
-* [[Augmentation des tableaux]] (v3.1)
+* [[Augmentation des tableaux]] (v3.1) - Ajoutes des fonctionnalités aux tableaux telles que la recherche, le tri, le filtrage et la pagination.
 * [[Barre de menu]] - Fournit une barre de menu avec des sous-menus facultatifs en forme de mégamenus.
 * [[Calendrier d'événements]] - Permet de produire de façon dynamique une interface de calendrier pour parcourir une liste d'événements 
 * [[Contenu archivé]] - Fournit un avis « archivé » pour votre contenu archivé. L’avis apparaît au haut de la fenêtre du navigateur lorsque l’utilisateur fait défiler vers le bas de la page.
