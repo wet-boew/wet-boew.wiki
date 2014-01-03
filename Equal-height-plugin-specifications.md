@@ -16,3 +16,11 @@ The equal height plugin has no user interface.
 * Window width resize
 * Window height resize
 * DataTable draw
+
+## Functionality
+
+### Determining if two elements are on the same baseline
+
+`t' <= (t + h) && (t' + h') >= t`
+
+The top of the target element is not beyond the combined top and height of the base element and the combined top and height of the target element are not beyond the top of the base element.
