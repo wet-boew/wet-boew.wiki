@@ -19,7 +19,7 @@ The equal height plugin has no user interface.
 
 ## Assumptions
 1. The elements for which the height is to be equalised have a fixed width, but not all necessarily the same width.
-2. The elements for which the height is to be equalised have a CSS `display` value of `block`, `inline-block` or `inline-table`. No other `display` value can produce a list of fixed-width elements that wraps.
+2. The elements for which the height is to be equalised have a CSS `display` value of `inline-block` or `inline-table`. No other `display` value can produce a list of fixed-width elements that wraps.
 
 ## Functionality
 
