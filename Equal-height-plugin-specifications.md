@@ -26,4 +26,5 @@ The equal height plugin has no user interface.
 The top of the target element is not beyond the combined top and height of the base element and the combined top and height of the target element are not beyond the top of the base element.
 
 **Cost:** 4 redraws per comparison to get the `offsetTop` and `offsetHeight` of each element.
+
 **Number of comparisons:** `r(n - 1)` where `r` is the number of rows and `n` is the number of elements per row.
