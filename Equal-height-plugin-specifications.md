@@ -18,8 +18,9 @@ The equal height plugin has no user interface.
 * DataTable draw
 
 ## Assumptions
-1. The elements for which the height is to be equalised have a fixed width, but not all necessarily the same width.
+1. The elements for which the height is to be equalised have a fixed width that is less than 100%, for at least two sequential elements, but not all necessarily have the same width. A width of 100% for all elements would mean that all elements are on their own baseline and therefore there is no need to equalise them.
 2. The elements for which the height is to be equalised have a CSS `display` value of `inline-block` or `inline-table`. No other `display` value can produce a list of fixed-width elements that wraps.
+3. The elements for which the height is to be equalised have different heights.
 
 ## Functionality
 
