@@ -1,5 +1,5 @@
 <p align="right">''[[Cadre fondamental| français]]''</p>
-The Core Framework binds the themes, plugins, polyfills and other components together into a seamless tool-kit  that promotes <br/>accessibility, usability and a mobile conscious design.
+The Core framework binds the themes, plugins, polyfills and other components together into a seamless toolkit  that promotes accessibility, usability and a mobile conscious design.
 
 ==Overview==
 The Web Experience Toolkit (WET) emerged out of CLF (Common Look and Feel), but its current incarnation is focused on promoting accessible and usable solutions for web sites, by using best practices, meeting [http://www.w3.org/TR/WCAG/ WCAG]  requirements and following [http://www.w3.org/TR/wai-aria/ WAI-ARIA] guidelines set by the [http://www.w3.org W3C]. 
