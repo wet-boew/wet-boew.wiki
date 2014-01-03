@@ -33,3 +33,7 @@ The top of the target element is not beyond the combined top and height of the b
 **Cost:** 4 reflows + repaints per comparison to get the `offsetTop` and `offsetHeight` of each element.
 
 **Number of comparisons:** `r(n - 1)` where `r` is the number of rows and `n` is the number of elements per row.
+
+## Questions
+
+1. What is the default vertical alignment for `display: inline-block` and for `display: inline-table` for each browser?
