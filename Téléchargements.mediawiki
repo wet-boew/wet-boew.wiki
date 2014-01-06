@@ -11,7 +11,7 @@
 |v4.0.0-b1
 |[https://github.com/wet-boew/wet-boew/archive/v4.0.0-b1.zip Télécharger]
 |[https://github.com/wet-boew/wet-boew-dist/archive/v4.0.0-b1.zip Télécharger]
-|[[v3.1.7 release notes | Notes d'utilisation]]
+|[[v4.0.0 Beta 1 release notes | Notes d'utilisation]]
 |}
 
 ===En développement===
