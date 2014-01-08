@@ -2,8 +2,8 @@
 
 ==Folders Structure==
 '''root''' - The most important file to note in the root is the build.xml file.  This is what you will run to build the project. See [Building WET](#buildwet).
-
-'''build''' - This directory contains the resulting files/directories created using the WET 3.0 build process. This folder includes most of the code files that a web project using WET will need. (Such as the CSS and jQuery files). The original contents of build reside in the src folder.  This folder includes the components used to build a WET website.
+'''build''' - Contains the build scripts and build dependencies for WET.
+'''dist''' - This directory contains the resulting files/directories created using the WET 3.0 build process. This folder includes most of the code files that a web project using WET will need. (Such as the CSS and jQuery files). The original contents of build reside in the src folder.  This folder includes the components used to build a WET website.
 * '''grids:''' Includes CSS and images for Grid system. CSS files were originally coded in SASS, and then converted to CSS during the build process.
 * '''js:''' Includes files for JQuery functionality and CSS to style them.
 * '''lib:''' Contains libraries used as part of the build process. This folder is not necessary for implementation; but is important for WET developement.
