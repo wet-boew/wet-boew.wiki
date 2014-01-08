@@ -25,8 +25,6 @@ Create a user name and password at [http://www.github.com/register].
 
 Forking is copying an existing repository to another repository under your user name.  If you do not have read + write privileges, this is the first step to contributing to WET.
 
-[[https://github.com/MaddyDaigle/Wiki_Images/raw/master/git-readonly.JPG|right|frame|alt=You only have privileges to read from the wet-boew repository, not write to it.]]
-
 * Fork an existing repository by going to the repository page on GitHub. In this case, you will want to navigate to: [[https://github.com/wet-boew/wet-boew]].
 * Click on the "Fork" button on the top right. 
 ** This will create a copy of the repository on the Git website. This repository is under your user name and does not modify the original wet-boew repository if changes are made to it.
@@ -122,10 +120,7 @@ In order to inform the wet-boew/wet-boew group to add your files from the fork, 
 * Make sure that it is updated with all the content you'd like to add to the original repository. 
 * Click on the '''Pull Request''' button on the top right of the page and send your request. 
 
-[[https://github.com/MaddyDaigle/Wiki_Images/raw/master/git-pullrequestbutton.JPG|right|frame|alt=Select "pull request" when in your repository fork page.]]
-
 If your request is accepted, your changes will be merged with the WET repository on GitHub.
-
 
 ==Related Pages==
 
