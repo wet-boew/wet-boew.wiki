@@ -31,10 +31,10 @@ WET operates on the principle of progressive enhancement, and implements well es
 If you wish to [[Creating Documentation | create or edit the existing documentation]] please follow the guidelines.
 
 ===Getting Started===
-* [[Getting Started with WET]]
-** [[Using Github for WET]]
-** [[Implementing WET]]
-** [[Developing for WET]]
+* [http://wet-boew.github.io/wet-boew/docs/gettingstarted/index-en.html Getting Started with WET]
+** [http://wet-boew.github.io/wet-boew/docs/gettingstarted/github-en.html Using Github for WET]
+** [http://wet-boew.github.io/wet-boew/docs/gettingstarted/implementing-en.html Implementing WET]
+** [http://wet-boew.github.io/wet-boew/docs/gettingstarted/developing-en.html Developing for WET]
 
 ===Reference===
 * [[Core Framework]]
