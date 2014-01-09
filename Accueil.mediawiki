@@ -24,7 +24,7 @@ __TOC__
 * [http://wet-boew.github.io/wet-boew/Licence-fr.html Conditions régissant l'utilisation]
 * [[Développer-pour-la-boew#wiki-Lignes_directrices_pour_les_contributeurs|Lignes directrices pour les contributeurs]]
 * [[Contrôle des versions]]
-* [http://wet-boew.github.io/wet-boew/demos/index-fr.html#historique-des-versions Historique des versions]
+* [http://wet-boew.github.io/wet-boew/docs/versions/index-en.html Historique des versions]
 * [[Feuille de route]]
 
 ==Documentation==
@@ -75,41 +75,3 @@ Les événements relatif à la BOEW sont listés ci-bas.
 
 ===Projets passés===
 * [[Calendrier d'essai des sous projets (v3.0)]]
-
-==Historique==
-===v4.0===
-* [[v4.0 changelog|ChangeLog de la version 4.0]]
-* [[v4.0.0 Beta 1 release notes|v4.0.0 Bêta 1 - notes d'utilisation]]
-
-===v3.1===
-* [[v3.1 changelog|ChangeLog de la version 3.1]]
-* [[v3.1.7 release notes|v3.1.7 - notes d'utilisation]]
-* [[v3.1.6 release notes|v3.1.6 - notes d'utilisation]]
-* [[v3.1.5 release notes|v3.1.5 - notes d'utilisation]]
-* [[v3.1.4 release notes|v3.1.4 - notes d'utilisation]]
-* [[v3.1.3 release notes|v3.1.3 - notes d'utilisation]]
-* [[v3.1.2 release notes|v3.1.2 - notes d'utilisation]]
-* [[v3.1.1 release notes|v3.1.1 - notes d'utilisation]]
-* [[v3.1.0 release notes|v3.1.0 - notes d'utilisation]]
-* [[v3.1.0 Release Candidate 1 release notes|v3.1.0 Candidate 1 - notes d'utilisation]]
-* [[v3.1.0 Beta 2 release notes|v3.1.0 Bêta 2 - notes d'utilisation]]
-* [[v3.1.0 Beta 1 release notes|v3.1.0 Bêta 1 - notes d'utilisation]]
-* [[v3.1.0 Alpha 1 release notes|v3.1.0 Alpha 1 - notes d'utilisation]]
-
-===v3.0===
-* [[v3.0 changelog|ChangeLog de la version 3.0]]
-* [[v3.0.12 release notes|v3.0.12 - notes d'utilisation]]
-* [[v3.0.11 release notes|v3.0.11 - notes d'utilisation]]
-* [[v3.0.10 release notes|v3.0.10 - notes d'utilisation]]
-* [[v3.0.9 release notes|v3.0.9 - notes d'utilisation]]
-* [[v3.0.8 release notes|v3.0.8 - notes d'utilisation]]
-* [[v3.0.7 release notes|v3.0.7 - notes d'utilisation]]
-* [[v3.0.6 release notes|v3.0.6 - notes d'utilisation]]
-* [[v3.0.5 release notes|v3.0.5 - notes d'utilisation]]
-* [[v3.0.4 release notes|v3.0.4 - notes d'utilisation]]
-* [[v3.0.3 release notes|v3.0.3 - notes d'utilisation]]
-* [[v3.0.2 release notes|v3.0.2 - notes d'utilisation]]
-* [[v3.0.1 release notes|v3.0.1 - notes d'utilisation]]
-* [[v3.0 release notes|v3.0 - notes d'utilisation]]
-* [[Changements proposés de la version 2.x à la version 3.x]]
-* [[Modifications proposées visant la mise à niveau de la version 2.x à la version 3.x]]
