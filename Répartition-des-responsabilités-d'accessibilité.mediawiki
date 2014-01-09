@@ -1,26 +1,3 @@
-<p align="right">''[[ Accessibility Responsibility Breakdown | english]]''</p>
+Cette page est maintenant à http://wet-boew.github.io/wet-boew/docs/ref/arb-rra/arb-rra-fr.html
 
-Ce composant présente une répartition des responsabilités en matière d'accessibilité à chaque étape de la chaîne de production Web en conformité avec WCAG 2.0.
-
-== Aperçu ==
-'''Responsable du projet : ''' Denis Boudreau ([[@dboudreau | https://github.com/dboudreau]])
-
-=== Avantages ===
-* Permet d’établir les responsabilités liées à chacun des rôles de la chaîne de production Web 
-* Présente une interface basée sur des onglets pour trouver rapidement le rôle pertinent de la chaîne de production Web 
-* Respecte WCAG 2.0 AA 
-* Repose sur WAI-ARIA pour améliorer l’accessibilité 
-* Approche d’améliorations progressives 
-
-===Utilisation recommandée===
-* Établir les responsabilités en lien avec l’accessibilité pour chacun des éléments de la chaîne de production Web
-
-==Mise en œuvre==
-Migrer les dossiers *.html selon la présentation et le format du site Web. 
-
-==Élaboration==
-La distribution des responsabilités pour l’accessibilité dépend de [http://accessibiliteweb.com/fr/accessibilite/repartitions/wcag-2-0.html articles de la Coopérative AccessibilitéWeb] ([https://github.com/wet-boew/wet-boew/wiki/R%C3%A9partition-des-responsabilit%C3%A9s-d%27accessibilit%C3%A9---Bo%C3%AEte-%C3%A0-outils-de-l%27exp%C3%A9rience-Web-(BOEW)---Conditions-r%C3%A9gissant-l%27utilisation Licence MIT])
-
-===Enjeux connus===
-* Certaines chaînes de production Web peuvent utiliser des terminologies différentes 
-* Certaines chaînes de production Web peuvent diviser les rôles et les responsabilités de différentes façons 
+S'il vous plaît mettre à jour vos signets.
