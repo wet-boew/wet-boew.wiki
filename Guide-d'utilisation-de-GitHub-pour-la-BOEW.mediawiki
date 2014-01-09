@@ -1,1 +1,3 @@
-<p align="right">''[[Using-Github-for-WET | english]]''</p>
+Cette page est maintenant à http://wet-boew.github.io/wet-boew/docs/gs-cd/github-fr.html
+
+S'il vous plaît mettre à jour vos signets.
