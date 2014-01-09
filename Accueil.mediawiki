@@ -28,8 +28,6 @@ __TOC__
 * [http://wet-boew.github.io/wet-boew/docs/versions/rdmp-fr.html Feuille de route]
 
 ==Documentation==
-===Introduction===
-
 WET operates on the principle of progressive enhancement, and implements well established techniques increasing the accessibility and usability of web content. If you are new to WET, please begin with our ''Getting Started'' section, which contains all the information anyone new requires to access, implement or contribute to the toolkit. Otherwise, see the ''Reference'' section.
 
 Voici quelques lignes directrices si vous désirez créer ou modifier de la documentation existante :
