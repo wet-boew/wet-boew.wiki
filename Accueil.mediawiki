@@ -38,7 +38,7 @@ Si vous désirez [[Créer des documents | créer ou modifier de la documentation
 * [http://wet-boew.github.io/wet-boew/docs/gettingstarted/index-fr.html Comment démarrer avec la BOEW]
 ** [http://wet-boew.github.io/wet-boew/docs/gettingstarted/github-fr.html Guide d'utilisation de GitHub pour la BOEW]
 ** [http://wet-boew.github.io/wet-boew/docs/gettingstarted/implementing-fr.html Mise en œuvre de la BOEW]
-** [http://wet-boew.github.io/wet-boew/docs/gettingstarted/developing-en.html Développer pour la BOEW]
+** [http://wet-boew.github.io/wet-boew/docs/gettingstarted/developing-fr.html Développer pour la BOEW]
 
 ===Référence===
 * [[Cadre fondamental]]
@@ -47,7 +47,6 @@ Si vous désirez [[Créer des documents | créer ou modifier de la documentation
 * [[Correctifs]]
 * [[Variants (fra)|Variants]]
 * [[Autres composants]]
-
 * [[Projets externes utilisés par la BOEW]]
 
 ===Événements à venir===
