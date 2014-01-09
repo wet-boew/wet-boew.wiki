@@ -35,10 +35,10 @@ WET operates on the principle of progressive enhancement, and implements well es
 Si vous désirez [[Créer des documents | créer ou modifier de la documentation existante]], SVP consultez les lignes directrices.
 
 ===Comment démarrer===
-* [[Comment démarrer avec la BOEW]]
-** [[Guide d'utilisation de GitHub pour la BOEW]]
-** [[Mise en œuvre de la BOEW]]
-** [[Développer pour la BOEW]]
+* [http://wet-boew.github.io/wet-boew/docs/gettingstarted/index-fr.html Comment démarrer avec la BOEW]
+** [http://wet-boew.github.io/wet-boew/docs/gettingstarted/github-fr.html Guide d'utilisation de GitHub pour la BOEW]
+** [http://wet-boew.github.io/wet-boew/docs/gettingstarted/implementing-fr.html Mise en œuvre de la BOEW]
+** [http://wet-boew.github.io/wet-boew/docs/gettingstarted/developing-en.html Développer pour la BOEW]
 
 ===Référence===
 * [[Cadre fondamental]]
