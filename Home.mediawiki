@@ -31,7 +31,7 @@ WET operates on the principle of progressive enhancement, and implements well es
 The following are some guidelines if you wish to create or edit the existing documentation:
 
 * Any and all descriptions, guides, or instructions for WET should be included as HTML files in this repository.
-* Follow the <a href="http://wet-boew.github.io/wet-boew/docs/ref/docstmpl-en.html">documentation example template</a>.
+* Follow the [http://wet-boew.github.io/wet-boew/docs/ref/docstmpl-en.html documentation example template].
 * At least one working example should be provided for each WET feature, theme or component. Additional examples should be provided for each parameter or option.
 
 ===Getting Started===
