@@ -32,7 +32,12 @@ __TOC__
 
 WET operates on the principle of progressive enhancement, and implements well established techniques increasing the accessibility and usability of web content. If you are new to WET, please begin with our ''Getting Started'' section, which contains all the information anyone new requires to access, implement or contribute to the toolkit. Otherwise, see the ''Reference'' section.
 
-Si vous désirez [[Créer des documents | créer ou modifier de la documentation existante]], SVP consultez les lignes directrices.
+Voici quelques lignes directrices si vous désirez créer ou modifier de la documentation existante :
+
+* Verser tous les guides, les descriptions ou les directives pour la BOEW dans le répertoire de GitHub.
+* Suivre le [modèle de documentation](http://wet-boew.github.io/wet-boew/docs/ref/docstmpl-fr.html).
+* Fournir au moins un exemple pour chaque attribut, thème ou élément de la BOEW. D’autres exemples doivent être donnés pour chaque paramètre ou option.
+
 
 ===Comment démarrer===
 * [http://wet-boew.github.io/wet-boew/docs/gs-cd/index-fr.html Comment démarrer avec la BOEW]
