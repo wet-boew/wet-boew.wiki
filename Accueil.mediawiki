@@ -25,7 +25,7 @@ __TOC__
 * [http://wet-boew.github.io/wet-boew/docs/gs-cd/contrib-fr.html Lignes directrices pour les contributeurs]
 * [http://wet-boew.github.io/wet-boew/docs/versions/version-info-fr.html Contrôle des versions]
 * [http://wet-boew.github.io/wet-boew/docs/versions/index-fr.html Historique des versions]
-* [[Feuille de route]]
+* [http://wet-boew.github.io/wet-boew/docs/versions/rdmp-fr.html Feuille de route]
 
 ==Documentation==
 ===Introduction===
