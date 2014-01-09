@@ -17,11 +17,11 @@ __TOC__
 * [http://wet-boew.github.io/wet-boew/demos/index-en.html Working examples]
 * [http://wet-boew.github.io/v4.0-ci/demos/index-en.html Working examples - v4.0]
 * [[Home#documentation-for-implementers|Documentation]]
-* [[Downloads]]
+* [http://wet-boew.github.io/wet-boew/docs/versions/dwnld-en.html Downloads]
 * [https://github.com/wet-boew/wet-boew/ Main project]
 * [http://wet-boew.github.io/wet-boew/License-en.html Terms and conditions]
 * [http://wet-boew.github.io/wet-boew/docs/gs-cd/contrib-en.html Contributor guidelines]
-* [[Versioning]]
+* [http://wet-boew.github.io/wet-boew/docs/versions/version-info-en.html Versioning]
 * [http://wet-boew.github.io/wet-boew/docs/versions/index-en.html Version history]
 * [[Roadmap]]
 
