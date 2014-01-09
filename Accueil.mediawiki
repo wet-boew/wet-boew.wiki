@@ -35,7 +35,7 @@ WET operates on the principle of progressive enhancement, and implements well es
 Voici quelques lignes directrices si vous désirez créer ou modifier de la documentation existante :
 
 * Verser tous les guides, les descriptions ou les directives pour la BOEW dans le répertoire de GitHub.
-* Suivre le [modèle de documentation](http://wet-boew.github.io/wet-boew/docs/ref/docstmpl-fr.html).
+* Suivre le [http://wet-boew.github.io/wet-boew/docs/ref/docstmpl-fr.html modèle de documentation].
 * Fournir au moins un exemple pour chaque attribut, thème ou élément de la BOEW. D’autres exemples doivent être donnés pour chaque paramètre ou option.
 
 
