@@ -22,7 +22,7 @@ __TOC__
 * [[Téléchargements]]
 * [https://github.com/wet-boew/wet-boew/ Projet principal]
 * [http://wet-boew.github.io/wet-boew/Licence-fr.html Conditions régissant l'utilisation]
-* [[Développer-pour-la-boew#wiki-Lignes_directrices_pour_les_contributeurs|Lignes directrices pour les contributeurs]]
+* [http://wet-boew.github.io/wet-boew/docs/gs-cd/contrib-fr.html Lignes directrices pour les contributeurs]
 * [[Contrôle des versions]]
 * [http://wet-boew.github.io/wet-boew/docs/versions/index-en.html Historique des versions]
 * [[Feuille de route]]
@@ -35,10 +35,10 @@ WET operates on the principle of progressive enhancement, and implements well es
 Si vous désirez [[Créer des documents | créer ou modifier de la documentation existante]], SVP consultez les lignes directrices.
 
 ===Comment démarrer===
-* [http://wet-boew.github.io/wet-boew/docs/gettingstarted/index-fr.html Comment démarrer avec la BOEW]
-** [http://wet-boew.github.io/wet-boew/docs/gettingstarted/github-fr.html Guide d'utilisation de GitHub pour la BOEW]
-** [http://wet-boew.github.io/wet-boew/docs/gettingstarted/implementing-fr.html Mise en œuvre de la BOEW]
-** [http://wet-boew.github.io/wet-boew/docs/gettingstarted/developing-fr.html Développer pour la BOEW]
+* [http://wet-boew.github.io/wet-boew/docs/gs-cd/index-fr.html Comment démarrer avec la BOEW]
+** [http://wet-boew.github.io/wet-boew/docs/gs-cd/github-fr.html Guide d'utilisation de GitHub pour la BOEW]
+** [http://wet-boew.github.io/wet-boew/docs/gs-cd/impl-fr.html Mise en œuvre de la BOEW]
+** [http://wet-boew.github.io/wet-boew/docs/gs-cd/dev-fr.html Développer pour la BOEW]
 
 ===Référence===
 * [[Cadre fondamental]]
