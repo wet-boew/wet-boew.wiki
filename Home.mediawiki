@@ -28,7 +28,11 @@ __TOC__
 ==Documentation for Implementers==
 WET operates on the principle of progressive enhancement, and implements well established techniques increasing the accessibility and usability of web content. If you are new to WET, please begin with our ''Getting Started'' section, which contains all the information anyone new requires to access, implement or contribute to the toolkit. Otherwise, see the ''Reference'' section.
 
-If you wish to [[Creating Documentation | create or edit the existing documentation]] please follow the guidelines.
+The following are some guidelines if you wish to create or edit the existing documentation:
+
+* Any and all descriptions, guides, or instructions for WET should be included as HTML files in this repository.
+* Follow the documentation example template.
+* At least one working example should be provided for each WET feature, theme or component. Additional examples should be provided for each parameter or option.
 
 ===Getting Started===
 * [http://wet-boew.github.io/wet-boew/docs/gs-cd/index-en.html Getting Started with WET]
