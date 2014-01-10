@@ -1,26 +1,3 @@
-<p align="right">''[[Plugiciels | français]]''</p>
+This page has moved to http://wet-boew.github.io/wet-boew/docs/ref/plugins-en.html
 
-A WET plugin provides various types of functionality useful to a website and provided by calling the function in the class attribute of an HTML tag.
-
-* [[Archiving Content]] - Helps users identify Web pages that have been archived online.
-* [[Charts and Graphs | Charts and Graphs]] - Dynamically generates charts from table data.
-* [[Events calendar]] - Dynamically generates a calendar interface for navigating a list of events.
-* [[Expand Collapse All Content | Expand/Collapse All Content]] - (v3.1) Creates buttons that expand and collapse all details elements on a page.
-* [[Feedback Form | Feedback Form]] - Allows users to submit feedback for a specific Web page or the Web site in general.
-* [[Footnotes | Footnotes]] - Provides a consistent, accessible way of handling footnotes across websites.
-* [[Form Validation | Form Validation]] - Provides generic validation and error message handling for Web forms.
-* [[Geomap]] (v3.1) - Displays a dynamic map over which information from additinal sources can be overlaid.
-* [[Language Selector]] - Provides ASP, Javascript, Perl, and PHP approaches for automatically linking to different language versions of the current page.
-* [[Light Box]] - Helps you build a photo gallery on a web page.
-* [[Menu Bar | Menu Bar]] - Provides an interactive menu bar with optional mega menu sub-menus.
-* [[Multimedia Player]] - Provides a multimedia player for embedding accessible video and audio into web pages.
-* [[Prettify]] - Provides syntax highlighting of source code snippets in an html page using google-code-prettify.
-* [[Responsive Images | Responsive Images]] (v3.1) - Provides support for responsive images by emulating the proposed [[HTML5 &lt;picture&gt; | http://picture.responsiveimages.org/]] element.
-* [[Session Timeout | Session Timeout]] - Helps Web asset owners to provide session timeout and inactivity timeout functionality.
-* [[Share Widget | Share Widget ]] - Facilitates sharing Web content on social media platforms.
-* [[Slide-Out Tab | Slide-Out Tab]] - Provides a tab at the edge of the content area that can slide out to show content.
-* [[Tabbed Interface | Tabbed Interface]] - Dynamically transforms multiple sections of content into a tabbed interface. 
-* [[Table enhancement]] (v3.1) - Integrates the DataTables plugin into WET providing searching, sorting, filtering, pagination and other advanced features for tables.
-* [[Text Highlighting]] - Automatically highlights certain words on a Web page. The words to highlight can be set through the query string.
-* [[Web Feeds | Web Feeds]] - Aggregates and displays entries from one or more web feeds.
-* [[Zebra Striping | Zebra Striping]] - Adds alternating highlights to rows in lists or tables.
+Please update your bookmarks.
