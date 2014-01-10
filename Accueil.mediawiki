@@ -5,7 +5,7 @@ __TOC__
 ==Qu’est-ce que la Boîte à outils de l’expérience Web?==
 
 * Un projet à source ouverte collaboratif dirigé par le Gouvernement du Canada
-* Une bibliothèque de code [https://github.com/wet-boew/wet-boew/wiki/Distinctions#wiki-Primes primée] pour construire des sites Web innovants&#160;:
+* Une bibliothèque de code [http://wet-boew.github.io/wet-boew/docs/ref/accolades-fr.html#primes primée] pour construire des sites Web innovants&#160;:
 ** [http://wet-boew.github.io/wet-boew/index-fr.html#accessibilit Accessibles], [http://wet-boew.github.io/wet-boew/index-fr.html#facilit-demploi faciles d'emploi] et [http://wet-boew.github.io/wet-boew/index-fr.html#interoprabilit interopérables]
 ** [http://wet-boew.github.io/wet-boew/index-fr.html#conception-optimise-pour-les-appareils-mobiles-et-ractive Optimisés pour les appareils mobiles]
 ** [http://wet-boew.github.io/wet-boew/index-fr.html#multilingue Multilingues]
@@ -18,7 +18,7 @@ __TOC__
 * [http://wet-boew.github.io/wet-boew/index-fr.html#avantages Avantages]
 * [http://wet-boew.github.io/wet-boew/demos/index-fr.html Exemples pratiques]
 * [http://wet-boew.github.io/v4.0-ci/demos/index-fr.html Exemples pratiques - v4.0]
-* [[Accueil#Documentation|Documentation]]
+* [http://wet-boew.github.io/wet-boew/docs/index-fr.html Documentation]
 * [http://wet-boew.github.io/wet-boew/docs/versions/dwnld-fr.html Téléchargements]
 * [https://github.com/wet-boew/wet-boew/ Projet principal]
 * [http://wet-boew.github.io/wet-boew/Licence-fr.html Conditions régissant l'utilisation]
@@ -26,31 +26,6 @@ __TOC__
 * [http://wet-boew.github.io/wet-boew/docs/versions/version-info-fr.html Contrôle des versions]
 * [http://wet-boew.github.io/wet-boew/docs/versions/index-fr.html Historique des versions]
 * [http://wet-boew.github.io/wet-boew/docs/versions/rdmp-fr.html Feuille de route]
-
-==Documentation==
-WET operates on the principle of progressive enhancement, and implements well established techniques increasing the accessibility and usability of web content. If you are new to WET, please begin with our ''Getting Started'' section, which contains all the information anyone new requires to access, implement or contribute to the toolkit. Otherwise, see the ''Reference'' section.
-
-Voici quelques lignes directrices si vous désirez créer ou modifier de la documentation existante :
-
-* Verser tous les guides, les descriptions ou les directives pour la BOEW dans le répertoire de GitHub.
-* Suivre le [http://wet-boew.github.io/wet-boew/docs/ref/docstmpl-fr.html modèle de documentation].
-* Fournir au moins un exemple pour chaque attribut, thème ou élément de la BOEW. D’autres exemples doivent être donnés pour chaque paramètre ou option.
-
-
-===Comment démarrer===
-* [http://wet-boew.github.io/wet-boew/docs/gs-cd/index-fr.html Comment démarrer avec la BOEW]
-** [http://wet-boew.github.io/wet-boew/docs/gs-cd/github-fr.html Guide d'utilisation de GitHub pour la BOEW]
-** [http://wet-boew.github.io/wet-boew/docs/gs-cd/impl-fr.html Mise en œuvre de la BOEW]
-** [http://wet-boew.github.io/wet-boew/docs/gs-cd/dev-fr.html Développer pour la BOEW]
-
-===Référence===
-* [[Cadre fondamental]]
-* [[Thèmes et style]]
-* [[Plugiciels]]
-* [[Correctifs]]
-* [[Variants (fra)|Variants]]
-* [[Autres composants]]
-* [[Projets externes utilisés par la BOEW]]
 
 ===Événements à venir===
 Les événements relatif à la BOEW sont listés ci-bas.
