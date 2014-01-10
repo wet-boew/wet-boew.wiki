@@ -1,14 +1,3 @@
-<p align="right">''[[Polyfills | english]]''</p>
+Cette page est maintenant à http://wet-boew.github.io/wet-boew/docs/ref/polyfills-fr.html
 
-'''Needs translation'''
-The poly-fills are JavaScript components that mimic the behaviour of HTML5 tags in browsers that do not recognized such tags. They provide backwards compatibility for HTML5 in browsers that do not support HTML5.
-
-* [[Affichage de formules mathématiques et scientifiques]] 
-* [[Barre coulissante]]
-* [[Barre de progression]] 
-* [[Compteur]] (v3.1)
-* [[Contenu affichable/masquable]] 
-* [[Mémoire de session]] (v3.1)
-* [[Mémoire persistente]]
-* [[Saisie automatique]] 
-* [[Sélecteur de date]] - Permet de produire de façon dynamique une interface de calendrier pour sélectionner une date dans un formulaire
+S'il vous plaît mettre à jour vos signets.
