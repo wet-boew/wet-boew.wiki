@@ -1,9 +1,3 @@
-<p align="right">''[[Other components | english]]''</p>
+Cette page est maintenant à http://wet-boew.github.io/wet-boew/docs/ref/other-fr.html
 
-'''Needs translation'''
-These WET components provide various types of information and functionality that is useful to developing and managing websites.
-
-* [[Méthodologie d’évaluation sur l’accessibilité des sites Web]] - Fournit une méthodologie d’évaluation qui aide à mesurer les critères de succès de niveau A, AA et AAA des Règles pour l’accessibilité des contenus Web (WCAG) 2.0. 
-* [https://github.com/wet-boew/wet-boew-wpss Surveillance et gestion Web]
-* [[Répartition des responsabilités d'accessibilité]] - Présente une répartition des responsabilités en matière d'accessibilité à chaque étape de la chaîne de production Web en conformité avec WCAG 2.0. 
-* [http://wet-boew.github.io/wet-boew/demos/tableparser/validator-htmltable.html Validateur des tables HTML (Outils optimaux de contenu)] (v3.1)
+S'il vous plaît mettre à jour vos signets.
