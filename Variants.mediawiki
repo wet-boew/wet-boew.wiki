@@ -1,7 +1,3 @@
-<p align="right">''[[Variants (fra)| français]]''</p>
+This page has moved to http://wet-boew.github.io/wet-boew/docs/ref/variants-en.html
 
-* [https://github.com/wet-boew/wet-boew-drupal/wiki Drupal Variant]
-* [[Java & Maven Variant]]
-* [[PHP Variant]]
-* [[SSI Variant]]
-* [[WordPress Variant]]
+Please update your bookmarks.
