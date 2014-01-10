@@ -3,7 +3,7 @@ Welcome to the Wiki for the Web Experience Toolkit (WET).
 __TOC__
 ==What is the Web Experience Toolkit?==
 * Collaborative open source project led by the Government of Canada
-* [[Accolades#wiki-Awards|Award winning]] code library for building innovative websites that are:
+* [http://wet-boew.github.io/wet-boew/docs/ref/accolades-en.html#awards Award winning]] code library for building innovative websites that are:
 ** [http://wet-boew.github.io/wet-boew/index-en.html#accessibility Accessible], [http://wet-boew.github.io/wet-boew/index-en.html#usability usable] and [http://wet-boew.github.io/wet-boew/index-en.html#interoperability interoperable]
 ** [http://wet-boew.github.io/wet-boew/index-en.html#mobile-friendly-responsive-design Mobile friendly]
 ** [http://wet-boew.github.io/wet-boew/index-en.html#multilingual Multilingual]
@@ -16,7 +16,7 @@ __TOC__
 * [http://wet-boew.github.io/wet-boew/index-en.html#benefits Benefits]
 * [http://wet-boew.github.io/wet-boew/demos/index-en.html Working examples]
 * [http://wet-boew.github.io/v4.0-ci/demos/index-en.html Working examples - v4.0]
-* [[Home#documentation-for-implementers|Documentation]]
+* [http://wet-boew.github.io/wet-boew/docs/index-en.html Documentation]
 * [http://wet-boew.github.io/wet-boew/docs/versions/dwnld-en.html Downloads]
 * [https://github.com/wet-boew/wet-boew/ Main project]
 * [http://wet-boew.github.io/wet-boew/License-en.html Terms and conditions]
@@ -24,30 +24,6 @@ __TOC__
 * [http://wet-boew.github.io/wet-boew/docs/versions/version-info-en.html Versioning]
 * [http://wet-boew.github.io/wet-boew/docs/versions/index-en.html Version history]
 * [http://wet-boew.github.io/wet-boew/docs/versions/rdmp-en.html Roadmap]
-
-==Documentation for Implementers==
-WET operates on the principle of progressive enhancement, and implements well established techniques increasing the accessibility and usability of web content. If you are new to WET, please begin with our ''Getting Started'' section, which contains all the information anyone new requires to access, implement or contribute to the toolkit. Otherwise, see the ''Reference'' section.
-
-The following are some guidelines if you wish to create or edit the existing documentation:
-
-* Any and all descriptions, guides, or instructions for WET should be included as HTML files in this repository.
-* Follow the [http://wet-boew.github.io/wet-boew/docs/ref/docstmpl-en.html documentation example template].
-* At least one working example should be provided for each WET feature, theme or component. Additional examples should be provided for each parameter or option.
-
-===Getting Started===
-* [http://wet-boew.github.io/wet-boew/docs/gs-cd/index-en.html Getting Started with WET]
-** [http://wet-boew.github.io/wet-boew/docs/gs-cd/github-en.html Using Github for WET]
-** [http://wet-boew.github.io/wet-boew/docs/gs-cd/impl-en.html Implementing WET]
-** [http://wet-boew.github.io/wet-boew/docs/gs-cd/dev-en.html Developing for WET]
-
-===Reference===
-* [[Core Framework]]
-* [[Variants]]
-* [[Themes and Style]]
-* [[Plugins]]
-* [[Polyfills]]
-* [[Other Components]]
-* [[External Projects used in WET]]
 
 ==Events==
 Events related to WET are listed here with links to more information where available.
@@ -81,9 +57,6 @@ There are no upcoming events.
 ===Past projects===
 * [[Sub project testing schedule (v3.0)]]
 
-==Web Management and Monitoring==
-* [[Other components|WET projects for Web management]]
-
 ==Communication Materials==
 * [[Promotional material]]
-*[[Accolades#wiki-ArticlesBlogs|Articles, blogs, videos, implementations of WET]]
+* [http://wet-boew.github.io/wet-boew/docs/ref/accolades-en.html Articles, blogs, videos, implementations of WET]
