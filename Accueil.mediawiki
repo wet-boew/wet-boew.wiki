@@ -54,5 +54,5 @@ Les événements relatif à la BOEW sont listés ci-bas.
 * [[Calendrier d'essai des sous projets (v3.0)]]
 
 ==Communication Materials==
-* [[Promotional material]]
+* [[Matériel promotionnel]]
 * [http://wet-boew.github.io/wet-boew/docs/ref/accolades-fr.html Articles, blogues, vidéos, mise en œuvres de WET]
