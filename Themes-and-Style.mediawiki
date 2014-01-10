@@ -1,13 +1,3 @@
-<p align="right">''[[Thèmes et style| français]]''</p>
+This page has moved to http://wet-boew.github.io/wet-boew/docs/ref/themesstyles-en.html
 
-==Themes==
-* [[CLF 2.0 Theme]] - The CLF 2.0 theme was developed to comply with CLF 2.0, while working with the WET toolkit.
-* [[Base Theme]] (v3.1.0) - The base theme was developed to provide a template for creating other themes.
-* [[GC Web Usability Theme]] - The GC Web Usability theme was developed to comply with the Standard on Web Usability and is recommended for use with all Government of Canada websites.
-* [[GC Web Usability Intranet Theme]] - The GC Web Usability Intranet theme adapts the GC Web Usability theme for intranet sites.
-* [[OGPL Theme]] (v3.1.2) - The OGPL theme was developed to support the Open Government Platform (OGPL).
-* [[WET Theme]] (v3.1.0) - The WET theme was developed to provide an example implementation of the Base theme.
-
-==Style==
-* [http://wet-boew.github.io/wet-boew/demos/opt-cont/index-en.html Optimal Content Examples] - Provides examples and explanations for how Web pages should be coded.
-* [http://wet-boew.github.io/wet-boew/demos/guide-design/guide-en.html Design guide] (v3.1.0) - Any website using a WET template should adhere to this guide.
+Please update your bookmarks.
