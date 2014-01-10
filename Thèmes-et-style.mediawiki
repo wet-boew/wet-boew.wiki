@@ -1,13 +1,3 @@
-<p align="right">''[[Themes and Style| english]]''</p>
+Cette page est maintenant à http://wet-boew.github.io/wet-boew/docs/ref/themesstyles-fr.html
 
-==Thèmes==
-* [[Thème de base]] (v3.1.0) - Un modèle de thème pour la création de nouveaux thèmes.
-* [[Thème de la facilité d'emploi Web GC]] - Un thème qui met en place la mise en page et la mise en forme exigés par la Norme sur la facilité des sites Web. Il est recommandé de se servir de ce thème sur les sites Web du gouvernement du Canada.
-* [[Thème de la facilité d’emploi Web GC pour les sites intranet]] - Une version du thème de la facilité d'emploi des sites Web du GC pour les sites intranet.
-* [[Thème de la BOEW]] (v3.1.0) - Un exemple de thème conçu à partir du thème de base.
-* [[Thème de la NSI 2.0]] - Le thème de la NSI 2.0 a été créé pour assurer la conformité à la NSI 2.0.
-* [[Thème de la PGO]] (v3.1.2) - Un thème qui met en place la mise en page et la mise en forme pour la Plate-forme de gouvernement ouvert (PGO).
-
-==Style==
-* [http://wet-boew.github.io/wet-boew/demos/opt-cont/index-en.html Exemples optimaux de contenu] - Provides examples and explanations for how Web pages should be coded.
-* [http://wet-boew.github.io/wet-boew/demos/guide-design/guide-en.html Guide de conception] (v3.1.0) - Une description de l'utilisation prévue des éléments CSS et des scripts de la Boîte à outils de l'expérience Web.
+S'il vous plaît mettre à jour vos signets.
