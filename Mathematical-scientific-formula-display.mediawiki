@@ -1,17 +1,3 @@
-<p align="right">''[[Affichage de formules mathématiques et scientifiques | français]]''</p>
-==Overview==
-'''Project lead:''' Thomas Gohard ([https://github.com/thomasgohard @thomasgohard])
-===Purpose===
-The MathML polyfill emulates MathML support in browsers that lack MathML support.
-===Rationale===
-With the exception of Firefox, most browsers lack MathML support. This makes it difficult to include mathematical or scientific formulas on the Web in an accessible manner.
-==Implementation==
-Code any formulas to include in a Web page in MathML and insert the MathML code into the HTML code using the &lt;math&gt; element. The polyfill is automatically loaded in browsers that lack MathML support.
-===Parameters/options===
-None at this time.
-==Development==
-The MathML polyfill depends on [http://www.mathjax.org/ MathJax] ([http://cdn.mathjax.org/mathjax/2.0-latest/LICENSE Apache License, Version 2.0]) which is loaded from the MathJaX CDN.
-==Known issues==
-Performance under certain browsers (Internet Explorer 8 in particular) and mobile devices can be poor. Pages with lots of formulas can take a long time to load (up to several minutes).
-==References==
-* [http://www.mathjax.org/ MathJax]
+This page has moved to http://wet-boew.github.io/wet-boew/docs/ref/mathlib/mathlib-en.html
+
+Please update your bookmarks.
