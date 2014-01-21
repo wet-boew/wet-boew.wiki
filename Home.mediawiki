@@ -29,7 +29,7 @@ __TOC__
 Events related to WET are listed here with links to more information where available.
 
 ===Upcoming Events===
-There are no upcoming events.
+<a href="https://github.com/wet-boew/wet-boew/issues/4357">Code sprint, 22 January 2014</a>.
 
 ===Past Events===
 * [http://wet-boew.github.io/codefest2.0/ WET Codefest 2.0] (August 8-9, 2013)
