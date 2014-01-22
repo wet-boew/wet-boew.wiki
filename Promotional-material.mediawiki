@@ -1,29 +1,3 @@
-<p align="right">''[[Matériel promotionnel | français]]''</p>
+This page has moved to http://wet-boew.github.io/wet-boew/docs/ref/promo-en.html
 
-Use the material on this page when promoting the Web Experience Toolkit. Unless otherwise noted, all the material on this page is available under the same [https://raw.github.com/wet-boew/wet-boew/master/License-en.html terms and conditions] as the Web Experience Toolkit.
-
-If you develop additional promotional material, please share it on this page for others to use.
-
-==Swag==
-
-Make or buy a tshirt!
-*[http://www.cafepress.com/cp/customize/product2.aspx?number=845431608 Sample Men's tshirt on CafePress] 
-*[http://www.cafepress.com/cp/customize/product2.aspx?number=845440330 Sample Women's tshirt on CafePress]
-
-== Logo ==
-
-[[https://raw.github.com/wet-boew/wet-boew-attachments/master/Promo/WET_Logo.png|width=200px|alt=Logo for the Web Experience Toolkit.]]
-
-Available in:
-* [https://raw.github.com/wet-boew/wet-boew-attachments/master/Promo/WET_Logo.png PNG format]
-* [https://raw.github.com/wet-boew/wet-boew-attachments/master/Promo/WET%20Logo%20-%20Full%20Bleed.svg SVG format - Full Bleed]
-* [https://raw.github.com/wet-boew/wet-boew-attachments/master/Promo/WET%20Logo%20-%20Safe%20Area.svg SVG format - Safe Area]
-
-== Poster ==
-
-<span style="padding: 1em;">[[https://raw.github.com/wet-boew/wet-boew-attachments/master/Promo/WET_Poster_Preview_English.png|width=300px|alt=English poster for the Web Experience Toolkit.]]</span>
-<span style="padding: 1em;">[[https://raw.github.com/wet-boew/wet-boew-attachments/master/Promo/WET_Poster_Preview_French.png|width=300px|alt=French poster for the Web Experience Toolkit.]]</span>
-
-Available in:
-* [https://github.com/wet-boew/wet-boew-attachments/raw/master/Promo/WET_Poster_English.pdf English PDF format]
-* [https://github.com/wet-boew/wet-boew-attachments/raw/master/Promo/WET_Poster_French.pdf French PDF format]
+Please update your bookmarks.
