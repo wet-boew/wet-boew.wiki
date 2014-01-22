@@ -1,7 +1,7 @@
 <p align="right">''[[Changelog de v4.0 | français]]''</p>
 
 ==v4.0.0 Beta 1==
-* '''Release date:''' 2013-12-16
+* '''Release date:''' 2013-12-16 ([[v4.0.0 Beta 1 release notes]])
 * '''Downloads'''
 ** [https://github.com/wet-boew/wet-boew/archive/v4.0.0-b1.zip Source code] ('''Repository:''' wet-boew, '''Git tag:''' v4.0.0-b1)
 ** [https://github.com/wet-boew/wet-boew-dist/archive/v4.0.0-b1.zip Production files] ('''Repository:''' wet-boew-dist, '''Git tag:''' v4.0.0-b1)
