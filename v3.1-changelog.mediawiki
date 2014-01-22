@@ -1,7 +1,7 @@
 <p align="right">''[[Changelog de v3.1 | français]]''</p>
 
 ==v3.1.7==
-* '''Release date:''' 2013-12-14
+* '''Release date:''' 2013-12-14 ([[v3.1.7 release notes]])
 * '''Downloads'''
 ** [https://github.com/wet-boew/wet-boew/archive/v3.1.7.zip Source code] ('''Repository:''' wet-boew, '''Git tag:''' v3.1.7)
 ** [https://github.com/wet-boew/wet-boew-dist/archive/v3.1.7.zip Production files] ('''Repository:''' wet-boew-dist, '''Git tag:''' v3.1.7)
@@ -21,7 +21,7 @@
 * Fixed jQuery Mobile bugs with certain form fields (.data-group input, .data-group button, input[search])
 
 ==v3.1.6==
-* '''Release date:''' 2013-11-01
+* '''Release date:''' 2013-11-01 ([[v3.1.6 release notes]])
 * '''Downloads'''
 ** [https://github.com/wet-boew/wet-boew/archive/v3.1.6.zip Source code] ('''Repository:''' wet-boew, '''Git tag:''' v3.1.6)
 ** [https://github.com/wet-boew/wet-boew-dist/archive/v3.1.6.zip Production files] ('''Repository:''' wet-boew-dist, '''Git tag:''' v3.1.6)
