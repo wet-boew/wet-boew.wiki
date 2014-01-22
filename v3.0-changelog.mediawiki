@@ -16,7 +16,7 @@
 * Fixed jQuery Mobile bugs with certain form fields (.data-group input, .data-group button, input[search])
 
 ==v3.0.11==
-* '''Release date:''' 2013-10-27 ([[v3.0.11 release notes]])
+* '''Release date:''' 2013-10-27 ([http://wet-boew.github.io/wet-boew/docs/versions/v3.0/v3.0.11-en.html v3.0.11 release notes])
 * '''Downloads'''
 ** [https://github.com/wet-boew/wet-boew/archive/v3.0.11.zip Source code] ('''Repository:''' wet-boew, '''Git tag:''' v3.0.11)
 ** [https://github.com/wet-boew/wet-boew-dist/archive/v3.0.11.zip Production files] ('''Repository:''' wet-boew-dist, '''Git tag:''' v3.0.11
