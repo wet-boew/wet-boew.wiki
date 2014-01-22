@@ -1,7 +1,7 @@
 <p align="right">''[[Changelog de v3.0 | français]]''</p>
 
 ==v3.0.12==
-* '''Release date:''' 2013-12-14 [http://wet-boew.github.io/wet-boew/docs/versions/v3.0/v3.0.12-en.html v3.0.12 release notes]
+* '''Release date:''' 2013-12-14 ([http://wet-boew.github.io/wet-boew/docs/versions/v3.0/v3.0.12-en.html v3.0.12 release notes])
 * '''Downloads'''
 ** [https://github.com/wet-boew/wet-boew/archive/v3.0.12.zip Source code] ('''Repository:''' wet-boew, '''Git tag:''' v3.0.12)
 ** [https://github.com/wet-boew/wet-boew-dist/archive/v3.0.12.zip Production files] ('''Repository:''' wet-boew-dist, '''Git tag:''' v3.0.12
@@ -16,7 +16,7 @@
 * Fixed jQuery Mobile bugs with certain form fields (.data-group input, .data-group button, input[search])
 
 ==v3.0.11==
-* '''Release date:''' 2013-10-27 [[v3.0.11 release notes]]
+* '''Release date:''' 2013-10-27 ([[v3.0.11 release notes]])
 * '''Downloads'''
 ** [https://github.com/wet-boew/wet-boew/archive/v3.0.11.zip Source code] ('''Repository:''' wet-boew, '''Git tag:''' v3.0.11)
 ** [https://github.com/wet-boew/wet-boew-dist/archive/v3.0.11.zip Production files] ('''Repository:''' wet-boew-dist, '''Git tag:''' v3.0.11
@@ -28,7 +28,7 @@
 * Removed all -eng and -fra files except for the ones in the root and the demos folder root
 
 ==v3.0.10==
-* '''Release date:''' 2013-09-17 [[v3.0.10 release notes]]
+* '''Release date:''' 2013-09-17 ([[v3.0.10 release notes]])
 * '''Downloads'''
 ** [https://github.com/wet-boew/wet-boew/archive/v3.0.10-release-src.zip Source code] ('''Git tag:''' v3.0.10-release-src)
 ** [https://github.com/wet-boew/wet-boew-dist/archive/v3.0.10-release-dist.zip Production files] ('''Git tag:''' v3.0.10-release-dist)
@@ -41,7 +41,7 @@
 * Added keyboard support for numbers through the numpad, punctuation and various symbols (affects Autocomplete, Menu bar, Share widget and Slideout tag)
 
 ==v3.0.9==
-* '''Release date:''' 2013-08-06 [[v3.0.9 release notes]]
+* '''Release date:''' 2013-08-06 ([[v3.0.9 release notes]])
 * '''Downloads'''
 ** [https://github.com/wet-boew/wet-boew/archive/v3.0.9-release-src.zip Source code] ('''Git tag:''' v3.0.9-release-src)
 ** [https://github.com/wet-boew/wet-boew-dist/archive/v3.0.9-release-dist.zip Production files] ('''Git tag:''' v3.0.9-release-dist)
@@ -53,7 +53,7 @@
 * Fixed WCAG 2.0 issues with Grids form labels and .module-related links
 
 ==v3.0.8==
-* '''Release date:''' 2013-06-27 [[v3.0.8 release notes]]
+* '''Release date:''' 2013-06-27 ([[v3.0.8 release notes]])
 * '''Downloads'''
 ** [https://github.com/wet-boew/wet-boew/archive/v3.0.8-release-src.zip Source code] ('''Git tag:''' v3.0.8-release-src)
 ** [https://github.com/wet-boew/wet-boew-dist/archive/v3.0.8-release-dist.zip Production files] ('''Git tag:''' v3.0.8-release-dist)
@@ -77,7 +77,7 @@
 * Corrected Government of Canada navigation bar and footer links
 
 ==v3.0.7==
-* '''Release date:''' 2013-05-16 [[v3.0.7 release notes]]
+* '''Release date:''' 2013-05-16 ([[v3.0.7 release notes]])
 * '''Downloads'''
 ** [https://github.com/wet-boew/wet-boew/archive/v3.0.7-release-src.zip Source code] ('''Git tag:''' v3.0.7-release-src)
 ** [https://github.com/wet-boew/wet-boew-dist/archive/v3.0.7-release-dist.zip Production files] ('''Git tag:''' v3.0.7-release-dist)
@@ -87,40 +87,40 @@
 * Web Feeds widget Twitter feed now uses the Twitter Embedded Timeline since the Twitter API v1.0 is being discontinued. This means markup changes and requires timelines to be created in a Twitter account to be referenced by the widget.
 
 ==v3.0.6==
-* '''Release date:''' 2013-04-11 [[v3.0.6 release notes]]
+* '''Release date:''' 2013-04-11 ([[v3.0.6 release notes]])
 * '''Downloads'''
 ** [https://github.com/wet-boew/wet-boew/archive/v3.0.6-release-src.zip Source code] ('''Git tag:''' v3.0.6-release-src)
 ** [https://github.com/wet-boew/wet-boew-dist/archive/v3.0.6-release-dist.zip Production files] ('''Git tag:''' v3.0.6-release-dist)
 
 ==v3.0.5==
-* '''Release date:''' 2013-02-15 [[v3.0.5 release notes]]
+* '''Release date:''' 2013-02-15 ([[v3.0.5 release notes]])
 * '''Downloads'''
 ** [https://github.com/wet-boew/wet-boew/archive/v3.0.5-release-src.zip Source code] ('''Git tag:''' v3.0.5-release-src)
 ** [https://github.com/wet-boew/wet-boew-dist/archive/v3.0.5-release-dist.zip Production files] ('''Git tag:''' v3.0.5-release-dist)
 
 ==v3.0.4==
-* '''Release date:''' 2013-01-24 [[v3.0.4 release notes]]
+* '''Release date:''' 2013-01-24 ([[v3.0.4 release notes]])
 * '''Downloads'''
 ** [https://github.com/wet-boew/wet-boew/archive/v3.0.4-release-src.zip Source code] ('''Git tag:''' v3.0.4-release-src)
 ** [https://github.com/wet-boew/wet-boew-dist/archive/v3.0.4-release-dist.zip Production files] ('''Git tag:''' v3.0.4-release-dist)
 
 ==v3.0.3==
-* '''Release date:''' 2012-12-21 [[v3.0.3 release notes]]
+* '''Release date:''' 2012-12-21 ([[v3.0.3 release notes]])
 * '''Downloads'''
 ** [https://github.com/wet-boew/wet-boew/archive/v3.0.3-release-src.zip Source code] ('''Git tag:''' v3.0.3-release-src)
 ** [https://github.com/wet-boew/wet-boew-dist/archive/v3.0.3-release-dist.zip Production files] ('''Git tag:''' v3.0.3-release-dist)
 
 ==v3.0.2==
-* '''Release date:''' 2012-11-15 [[v3.0.2 release notes]]
+* '''Release date:''' 2012-11-15 ([[v3.0.2 release notes]])
 * '''Downloads'''
 ** [https://github.com/wet-boew/wet-boew/archive/v3.0.2-release.zip Source code + Production files] ('''Git tag:''' v3.0.2-release)
 
 ==v3.0.1==
-* '''Release date:''' 2012-10-09 [[v3.0.1 release notes]]
+* '''Release date:''' 2012-10-09 ([[v3.0.1 release notes]])
 * '''Downloads'''
 ** [https://github.com/wet-boew/wet-boew/archive/v3.0.1-release.zip Source code + Production files] ('''Git tag:''' v3.0.1-release)
 
 ==v3.0.0==
-* '''Release date:''' 2012-09-17 [[v3.0 release notes]]
+* '''Release date:''' 2012-09-17 ([[v3.0 release notes]])
 * '''Downloads'''
 ** [https://github.com/wet-boew/wet-boew/archive/v3.0.0-release.zip Source code + Production files] ('''Git tag:''' v3.0.0-release)
