@@ -28,7 +28,7 @@
 * Removed all -eng and -fra files except for the ones in the root and the demos folder root
 
 ==v3.0.10==
-* '''Release date:''' 2013-09-17 ([[v3.0.10 release notes]])
+* '''Release date:''' 2013-09-17 ([http://wet-boew.github.io/wet-boew/docs/versions/v3.0/v3.0.10-en.html v3.0.10 release notes])
 * '''Downloads'''
 ** [https://github.com/wet-boew/wet-boew/archive/v3.0.10-release-src.zip Source code] ('''Git tag:''' v3.0.10-release-src)
 ** [https://github.com/wet-boew/wet-boew-dist/archive/v3.0.10-release-dist.zip Production files] ('''Git tag:''' v3.0.10-release-dist)
@@ -41,7 +41,7 @@
 * Added keyboard support for numbers through the numpad, punctuation and various symbols (affects Autocomplete, Menu bar, Share widget and Slideout tag)
 
 ==v3.0.9==
-* '''Release date:''' 2013-08-06 ([[v3.0.9 release notes]])
+* '''Release date:''' 2013-08-06 ([http://wet-boew.github.io/wet-boew/docs/versions/v3.0/v3.0.9-en.html v3.0.9 release notes])
 * '''Downloads'''
 ** [https://github.com/wet-boew/wet-boew/archive/v3.0.9-release-src.zip Source code] ('''Git tag:''' v3.0.9-release-src)
 ** [https://github.com/wet-boew/wet-boew-dist/archive/v3.0.9-release-dist.zip Production files] ('''Git tag:''' v3.0.9-release-dist)
