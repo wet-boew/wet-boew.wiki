@@ -1,6 +1,6 @@
 <p align="right">''[[Notes de version pour la version 3.0.9 | français]]''</p>
 
-* '''Release date:''' 2013-08-06 ([[v3.0.9 release notes]])
+* '''Release date:''' 2013-08-06
 * '''Downloads'''
 ** [https://github.com/wet-boew/wet-boew/archive/v3.0.9-release-src.zip Source code] ('''Git tag:''' v3.0.9-release-src)
 ** [https://github.com/wet-boew/wet-boew-dist/archive/v3.0.9-release-dist.zip Production files] ('''Git tag:''' v3.0.9-release-dist)
