@@ -26,6 +26,7 @@ __TOC__
 * [http://wet-boew.github.io/wet-boew/docs/versions/version-info-fr.html Contrôle des versions]
 * [http://wet-boew.github.io/wet-boew/docs/versions/index-fr.html Historique des versions]
 * [http://wet-boew.github.io/wet-boew/docs/versions/rdmp-fr.html Feuille de route]
+* [http://wet-boew.github.io/wet-boew/docs/index-fr.html#comms Matériel de communications]
 
 ===Événements à venir===
 Les événements relatif à la BOEW sont listés ci-bas.
@@ -52,7 +53,3 @@ Les événements relatif à la BOEW sont listés ci-bas.
 ===Projets passés===
 * [[Calendrier d'essai des sous projets (v3.1)]]
 * [[Calendrier d'essai des sous projets (v3.0)]]
-
-==Communication Materials==
-* [[Matériel promotionnel]]
-* [http://wet-boew.github.io/wet-boew/docs/ref/accolades-fr.html Articles, blogues, vidéos, mise en œuvres de WET]
