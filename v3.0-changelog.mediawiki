@@ -1,7 +1,7 @@
 <p align="right">''[[Changelog de v3.0 | français]]''</p>
 
 ==v3.0.12==
-* '''Release date:''' 2013-12-14 [[v3.0.12 release notes]]
+* '''Release date:''' 2013-12-14 [http://wet-boew.github.io/wet-boew/docs/versions/v3.0/v3.0.12-en.html v3.0.12 release notes]
 * '''Downloads'''
 ** [https://github.com/wet-boew/wet-boew/archive/v3.0.12.zip Source code] ('''Repository:''' wet-boew, '''Git tag:''' v3.0.12)
 ** [https://github.com/wet-boew/wet-boew-dist/archive/v3.0.12.zip Production files] ('''Repository:''' wet-boew-dist, '''Git tag:''' v3.0.12
