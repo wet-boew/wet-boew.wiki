@@ -1,30 +1,3 @@
-<p align="right">''[[Promotional material | english]]''</p>
+Cette page est maintenant à http://wet-boew.github.io/wet-boew/docs/ref/promo-fr.html
 
-Servez-vous du matériel disponible sur cette page lorsque vous faite la promotion de la Boîte à outils de l'expérience Web. Sauf indication contraire, tout le matériel sur cette page est disponible sous les mêmes [https://raw.github.com/wet-boew/wet-boew/master/Licence-fr.html conditions] que celles de la Boîte à outils de l'expérience Web.
-
-Si vous développez du matériel promotionnel additionnel, veuillez le partager sur cette page pour que d'autres puissent s'en servir.
-
-==Marchandise==
-
-Faire ou acheter un t-shirt!
-*[http://www.cafepress.com/cp/customize/product2.aspx?number=845431608 Exemple d'un t-shirt d'homme sur CafePress] (en anglais seulement)
-*[http://www.cafepress.com/cp/customize/product2.aspx?number=845440330 Exemple d'un t-shirt de femme sur CafePress] (en anglais seulement)
-
-
-== Logo ==
-
-[[https://raw.github.com/wet-boew/wet-boew-attachments/master/Promo/WET_Logo.png|width=200px|alt=Logo pour la Boîte à outils de l'expérience Web.]]
-
-Disponible en :
-* [https://raw.github.com/wet-boew/wet-boew-attachments/master/Promo/WET_Logo.png format PNG]
-* [https://raw.github.com/wet-boew/wet-boew-attachments/master/Promo/WET%20Logo%20-%20Full%20Bleed.svg format SVG - &#171;&#160;Full Bleed&#160;&#187;]
-* [https://raw.github.com/wet-boew/wet-boew-attachments/master/Promo/WET%20Logo%20-%20Safe%20Area.svg format SVG - &#171;&#160;Safe Area&#160;&#187;]
-
-== Poster ==
-
-<span style="padding: 1em;">[[https://raw.github.com/wet-boew/wet-boew-attachments/master/Promo/WET_Poster_Preview_French.png|width=300px|alt=Poster en français pour la Boîte à outils de l'expérience Web.]]</span>
-<span style="padding: 1em;">[[https://raw.github.com/wet-boew/wet-boew-attachments/master/Promo/WET_Poster_Preview_English.png|width=300px|alt=Poster en anglais pour la Boîte à outils de l'expérience Web.]]</span>
-
-Disponible en :
-* [https://github.com/wet-boew/wet-boew-attachments/raw/master/Promo/WET_Poster_French.pdf français, en format PDF]
-* [https://github.com/wet-boew/wet-boew-attachments/raw/master/Promo/WET_Poster_English.pdf anglais, en format PDF]
+S'il vous plaît mettre à jour vos signets.
