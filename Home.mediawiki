@@ -24,6 +24,7 @@ __TOC__
 * [http://wet-boew.github.io/wet-boew/docs/versions/version-info-en.html Versioning]
 * [http://wet-boew.github.io/wet-boew/docs/versions/index-en.html Version history]
 * [http://wet-boew.github.io/wet-boew/docs/versions/rdmp-en.html Roadmap]
+* [http://wet-boew.github.io/wet-boew/docs/index-en.html#comms Communications material]
 
 ==Events==
 Events related to WET are listed here with links to more information where available.
@@ -56,7 +57,3 @@ Events related to WET are listed here with links to more information where avail
 ===Past projects===
 * [[Sub project testing schedule (v3.1)]]
 * [[Sub project testing schedule (v3.0)]]
-
-==Communication Materials==
-* [[Promotional material]]
-* [http://wet-boew.github.io/wet-boew/docs/ref/accolades-en.html Articles, blogs, videos, implementations of WET]
