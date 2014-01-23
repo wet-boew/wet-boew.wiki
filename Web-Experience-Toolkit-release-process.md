@@ -29,9 +29,7 @@ Source code (Repository: wet-boew, Git tag: v3.1.6)
 Production files (Repository: wet-boew-dist, Git tag: v3.1.6)
 ```
 22. Include the number of commits per author between tags and add to the release notes (e.g., git shortlog -s -n v3.1.5..v3.1.6 > log.log)
-23. Generate the list of commits between tags:
-```
-git log v3.1.5..v3.1.6 "--pretty=format:<li><a href=\"https://github.com/wet-boew/wet-boew/commit/%h\">%s</a> - %an, %ci</li>" --reverse --no-merges > changelog.log > changelog.log
+23. Generate the list of commits between tags (e.g., git log v3.1.5..v3.1.6 "--pretty=format:&lt;li&gt;&lt;a href=\"https:&#47;&#47;github.com&#47;wet-boew&#47;wet-boew&#47;commit&#47;%h\"&gt;%s&lt;/a&gt; - %an, %ci&lt;/li&gt;" --reverse --no-merges > changelog.log > changelog.log
 ```
 24. Update the changelog for the branch (e.g., v3.1 changelog) with the highlights for the new release, including breaking changes
 24. Update the WET roadmap to reflect the release date and the target for the next release.
