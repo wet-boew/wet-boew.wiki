@@ -1,4 +1,3 @@
-<p align="right">''[[Geomap | english]]''</p>
+Cette page est maintenant à http://wet-boew.github.io/wet-boew/docs/ref/geomap/geomap-fr.html
 
-==Vue d'ensemble==
-Affiche une carte dynamique sur laquell des informations de sources supplémentaires peuvent être superposées.
+S'il vous plaît mettre à jour vos signets.
