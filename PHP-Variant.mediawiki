@@ -1,22 +1,3 @@
-<p align="right">''[[ Variant pour PHP | français]]''</p>
+This page has moved to http://wet-boew.github.io/wet-boew/docs/ref/variants/php-en.html
 
-Adapts WET for use with PHP.
-
-__TOC__
-
-==Overview==
-'''Project lead:''' Jeff Gordon ([[@jeffdavidgordon | https://github.com/jeffdavidgordon]])
-
-===Benefits===
-* Helps to minimize the duplication of content and code (such as titles and dates) 
-* Provides central control of the left and right columns 
-* Improves consistency by separating content from the template code 
-* Automates the breadcrumb trail 
-* Conforms to WCAG 2.0 AA 
-* Uses WAI-ARIA to enhance accessibility 
-
-===Recommended usage===
-* Used as a replacement to the core markup structure static HTML files. 
-
-==Known Issues==
-* Any potential security vulnerabilities associated with using PHP 
+Please update your bookmarks.
