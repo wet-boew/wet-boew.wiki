@@ -1,20 +1,3 @@
-<p align="right">''[[ SSI Variant | english]]''</p>
+Cette page est maintenant à http://wet-boew.github.io/wet-boew/docs/ref/variants/javamaven-fr.html
 
-Ce composant adapte la BOEW pour le SSI.
-
-== Vue d’ensemble ==
-'''Chef du projet&#160;:''' Jeff Gordon ([[@jeffdavidgordon | https://github.com/jeffdavidgordon]])
-
-=== Avantages ===
-* Permet de réduire le dédoublement de contenu et de codes (comme dans les titres et les dates). 
-* Permet un contrôle central des colonnes de gauche et de droite. 
-* Améliore l’uniformité en séparant le contenu du code de gabarit. 
-* Automatise le fil d’Ariane (chemin de navigation). 
-* Conformes à WCAG 2.0 AA 
-* Recours aux WAI-ARIA pour accroître l’accessibilité 
-
-===Utilisation recommandée===
-* Utilisée pour remplacer les fichiers HTML statiques du support de balisage principal. 
-
-===Risques possibles===
-* Toute vulnérabilité potentielle de sécurité associée à l’utilisation du langage SSI 
+S'il vous plaît mettre à jour vos signets.
