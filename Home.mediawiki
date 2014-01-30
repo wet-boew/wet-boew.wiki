@@ -3,7 +3,7 @@ Welcome to the Wiki for the Web Experience Toolkit (WET).
 __TOC__
 ==What is the Web Experience Toolkit?==
 * Collaborative open source project led by the Government of Canada
-* [http://wet-boew.github.io/wet-boew/docs/ref/accolades-en.html#awards Award winning]] code library for building innovative websites that are:
+* [http://wet-boew.github.io/wet-boew/docs/ref/accolades-en.html#awards Award winning] code library for building innovative websites that are:
 ** [http://wet-boew.github.io/wet-boew/index-en.html#accessibility Accessible], [http://wet-boew.github.io/wet-boew/index-en.html#usability usable] and [http://wet-boew.github.io/wet-boew/index-en.html#interoperability interoperable]
 ** [http://wet-boew.github.io/wet-boew/index-en.html#mobile-friendly-responsive-design Mobile friendly]
 ** [http://wet-boew.github.io/wet-boew/index-en.html#multilingual Multilingual]
