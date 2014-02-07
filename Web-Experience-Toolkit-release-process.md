@@ -19,17 +19,13 @@
 19. Push the changes (e.g., git push origin master)
 20. Build the release notes for the version in docs/versions/vX.X (e.g., docs/versions/v3.1). Highlight any important changes, especially any breaking changes.
 21. Include the tag and link to the zip file for the source code and production files (part before the brackets is linked to the associated zip file):
-```
-Source code (Repository: wet-boew, Git tag: v3.1.6)
-Production files (Repository: wet-boew-dist, Git tag: v3.1.6)
-```
+ * Source code (Repository: wet-boew, Git tag: v3.1.6)
+ * Production files (Repository: wet-boew-dist, Git tag: v3.1.6)
 22. Include the number of commits per author between tags and add to the release notes (e.g., git shortlog -s -n v3.1.5..v3.1.6 > log.log)
 23. Generate the list of commits between tags (e.g., git log v3.1.5..v3.1.6 "--pretty=format:&lt;li&gt;&lt;a href=\"https:&#47;&#47;github.com&#47;wet-boew&#47;wet-boew&#47;commit&#47;%h\"&gt;%s&lt;/a&gt; - %an, %ci&lt;/li&gt;" --reverse --no-merges > changelog.log > changelog.log)
 24. Update the changelog for the branch (e.g., docs/versions/v3.1/v3.1-changelog-*.html) with the highlights for the new release, including breaking changes
 25. Update the WET roadmap (docs/versions/rdmp-*) to reflect the release date and the target for the next release.
 26. Update the tag for the release on the releases tab with an upload of the production files (**file name**: "v3.1.6-dist.zip", **link text:** "Production files (zip)") and the following links:
-```
-v3.1.6 release notes
-v3.1 changelog
-```
+ * v3.1.6 release notes
+ * v3.1 changelog
 27. Update the downloads page (docs/versions/dwnld-*) with an entry for the new release.
