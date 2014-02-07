@@ -26,6 +26,6 @@
 25. Update the wet-boew-build.version value in build\build-tasks.xml to nextbuildversion-development (e.g., v3.1.7-development). In WET v4.0, instead update the version in bower.json and package.json (both in the root).
 26. Commit the changes (e.g., git commit -m "Updated the build version to v3.1.7-development")
 27. Push the changes (e.g., git push origin master)
-28. Update the tag for the release on the releases tab with an upload of the production files (**file name**: "v3.1.6-dist.zip", **link text:** "Production files (zip)") and the following links:
+28. Update the tag for the release on the releases tab with an upload of the production files (**file name**: "v3.1.6-dist.zip") and the following links:
  * v3.1.6 release notes
  * v3.1 changelog
