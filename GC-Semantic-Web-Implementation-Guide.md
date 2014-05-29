@@ -70,7 +70,7 @@ In the following example an Event defines three speakers which are linked to the
 		</span>
 
 		<span property="telephone">(888) 123-4567</span>
-		<a href="mailto:John.Doe@parl.gc.ca"><span property="email">John.Doe@parl.gc.ca</span></a>
+		<a property="email" href="mailto:John.Doe@parl.gc.ca">John.Doe@parl.gc.ca</a>
 	</p>
 
 	<p typeof="Person">
@@ -82,7 +82,7 @@ In the following example an Event defines three speakers which are linked to the
 		</span>
 
 		<span property="telephone">(888) 123-4567</span>
-		<a href="mailto:John.Doe@parl.gc.ca"><span property="email">John.Doe@parl.gc.ca</span></a>
+		<a property="email" href="mailto:John.Doe@parl.gc.ca">John.Doe@parl.gc.ca</a>
 	</p>
 
 	<p typeof="Person">
@@ -92,7 +92,7 @@ In the following example an Event defines three speakers which are linked to the
 		<span property="location" typeof="Place">...</span>
 
 		<span property="telephone">(888) 123-4567</span>
-		<a href="mailto:John.Doe@parl.gc.ca"><span property="email">John.Doe@parl.gc.ca</span></a>
+		<a property="email" href="mailto:John.Doe@parl.gc.ca">John.Doe@parl.gc.ca</a>
 	</p>
 ```
 
@@ -213,7 +213,7 @@ Minimum contact:
 ```html
 	<p typeof="Person">
 		<span property="name">John D. Doe</span>
-	    <a href="mailto:John.Doe@parl.gc.ca"><span property="email">John.Doe@parl.gc.ca</span></a>
+	    <a property="email" href="mailto:John.Doe@parl.gc.ca">John.Doe@parl.gc.ca</a>
 	</p>
 ```
 
@@ -236,7 +236,7 @@ General contact sheet:
 		</span>
 
 		<span property="telephone">(888) 123-4567</span><br>
-		<a href="mailto:John.Doe@parl.gc.ca"><span property="email">John.Doe@parl.gc.ca</span></a>
+		<a property="email" href="mailto:John.Doe@parl.gc.ca">John.Doe@parl.gc.ca</a>
 	</p>
 ```
 
@@ -246,7 +246,7 @@ John Doe, Director Generals Office c/o
 	<p typeof="Person">
 		Health Canada - General Information
 		<meta property="name" content="Deptartment-name Info / Info Nom-de-Deptartement">
-		<a href="mailto: Info@dept-dept.ca"><span property="email">Info@dept-dept.ca</span></a>
+		<a property="email" href="mailto:Info@dept-dept.ca">Info@dept-dept.ca</a>
 	</p>
 ```
 
@@ -269,7 +269,7 @@ John Doe, Director Generals Office c/o
 		Toll-free ( Canada ): <span property="telephone">(866) 123-4567</span><br>
 		Telephone :  <span property="telephone">(613) 123-4567</span><br>
 		TTY: <span property="telephone">(800) 123-4567</span><br>
-		<a href="mailto: Info@dept-dept.ca"><span property="email">Info@dept-dept.ca</span></a>
+		<a property="email" href="mailto:Info@dept-dept.ca">Info@dept-dept.ca</a>
 	</p>
 ```
 
@@ -306,7 +306,7 @@ Expanded organization description:
 			Toll-free ( Canada ): <span property="telephone">(866) 599-4999</span><br>
 			Telephone :  <span property="telephone">(613) 992-4793</span><br>
 			TTY: <span property="telephone">(613) 995-2266</span><br>
-			<a href="mailto:info@parl.gc.ca"><span property="email">info@parl.gc.ca</span></a>
+			<a property="email" href="mailto:info@parl.gc.ca">info@parl.gc.ca</a>
 		</span>
 
 	</p>
@@ -361,7 +361,7 @@ Extended place example:
 		Toll-free ( Canada ): <span property="telephone">(866) 599-4999</span><br>
 		Telephone :  <span property="telephone">(613) 992-4793</span><br>
 		TTY: <span property="telephone">(613) 995-2266</span><br>
-		<a href="mailto:info@parl.gc.ca"><span property="email">info@parl.gc.ca</span></a>		
+		<a property="email" href="mailto:info@parl.gc.ca">info@parl.gc.ca</a>		
 	</span>
 ```
 
@@ -529,7 +529,7 @@ Extended datacatalog to include datasets, contact information and a modification
 		Toll-free ( Canada ): <span property="telephone">(866) 599-4999</span><br>
 		Telephone :  <span property="telephone">(613) 992-4793</span><br>
 		TTY: <span property="telephone">(613) 995-2266</span><br>
-		<a href="mailto:info@parl.gc.ca"><span property="email">info@parl.gc.ca</span></a>
+		<a property="email" href="mailto:info@parl.gc.ca">info@parl.gc.ca</a>
 
 	</span>
 ```
@@ -646,9 +646,9 @@ Implementation rolling out, examples will follow as WET advances.
 ## Version
 
 * 0.5 Multiple updates, code validation, 
-<span vocab="http://schema.org" typeof="Person"><span property="givenName">Christopher</span> <span property="familyName">Majewski</span>, <a href="mailto:Christopher.Majewski@NRCan-RNCan.gc.ca"><span property="email">Christopher.Majewski@NRCan-RNCan.gc.ca</span></a></span>
+<span vocab="http://schema.org" typeof="Person"><span property="givenName">Christopher</span> <span property="familyName">Majewski</span>, <a property="email" href="mailto:Christopher.Majewski@NRCan-RNCan.gc.ca">Christopher.Majewski@NRCan-RNCan.gc.ca</a></span>
 * 0.1 Initial draft
-<span vocab="http://schema.org" typeof="Person"><span property="givenName">Christopher</span> <span property="familyName">Majewski</span>, <a href="mailto:Christopher.Majewski@NRCan-RNCan.gc.ca"><span property="email">Christopher.Majewski@NRCan-RNCan.gc.ca</span></a></span>
+<span vocab="http://schema.org" typeof="Person"><span property="givenName">Christopher</span> <span property="familyName">Majewski</span>, <a property="email" href="mailto:Christopher.Majewski@NRCan-RNCan.gc.ca">Christopher.Majewski@NRCan-RNCan.gc.ca</a></span>
 
 ## References
 * [HTML data for basic Web page template](https://github.com/wet-boew/wet-boew/wiki/HTML-data-for-basic-Web-page-template)
