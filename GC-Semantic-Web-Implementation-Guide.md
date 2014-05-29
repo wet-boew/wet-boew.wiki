@@ -126,12 +126,12 @@ The WebPage type is intended to expose the core elements HTML pages as to unique
 				<!-- breadcrumb elements -->
 			</span>
 
-			<div property="mainContentOfPage">
+			<main property="mainContentOfPage">
 				<h1 property="name">Name of document</h1>
 
 				mainContentOfPage
 				<!-- main content -->
-			</div>
+			</main>
 
 			<nav typeof="SiteNavigationElement">
 				Navigation 
