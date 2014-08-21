@@ -52,6 +52,17 @@
  20. Update the tag for the release on the releases tab with an upload of the production files and the following links:
    * v4.0.5 release notes
     * v4.0 changelog
+26. Do the following for the generator-wet-boew-theme repository:
+ 1. Go to the project root in your fork for the generator-wet-boew-theme (e.g., myname/generator-wet-boew-theme) and pull the latest files (e.g., git pull upstream master)
+ 2. Create a new branch (e.g., git checkout -b newrelease)
+ 3. Update "version" in package.json
+ 4. Commit the changes (e.g., git commit -m "Updated files for the v4.0.5 maintenance release")
+ 5. Push the changes (e.g., git push origin newrelease)
+ 6. Create a pull request then merge it in
+ 7. Go to the project root of the main theme repository (e.g., wet-boew/generator-wet-boew-theme)
+ 8. Pull the latest files (e.g., git pull origin master)
+ 9. Tag the branch (e.g., git tag -a v4.0.5 -m "v4.0.5 maintenance release.")
+ 10. Push the tag (git push --tags)
 
 ## v3.1.x ##
 
