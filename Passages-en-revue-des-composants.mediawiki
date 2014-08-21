@@ -2,4 +2,4 @@
 
 == Outils ==
 * [[Modèle de cas d'utilisation]]
-* [[Modèle (passage en revue du composant)}}
+* [[Modèle (passage en revue du composant)]]
