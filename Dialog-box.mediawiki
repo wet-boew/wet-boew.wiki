@@ -1,5 +1,0 @@
-<p align="right">''[[| français]]''</p>
-==Overview==
-'''Project Lead:''' Charles Morin ([[@charlesmorin| https://github.com/charlesmorin]])
-
-Coming in WET v3.1
