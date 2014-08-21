@@ -1,6 +1,0 @@
-<p align="right">''[[Suivi des modifications | français]]''</p>
-
-==Overview==
-'''Project lead:''' Thomas Gohard ([[@thomasgohard | https://github.com/thomasgohard]])
-
-''Coming soon''

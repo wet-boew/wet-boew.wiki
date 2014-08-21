@@ -1,6 +1,0 @@
-<p align="right">''[[  | français]]''</p>
-
-==Overview==
-'''Project Lead:''' Peter Crane ([[@cranepr| https://github.com/cranepr]])
-
-Coming in WET v3.1

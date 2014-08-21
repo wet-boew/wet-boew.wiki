@@ -1,5 +1,0 @@
-<p align="right">''[[Modifications apportées au balisage entre les versions 3.0 et 3.1 | français]]''</p>
-
-==GC Web Usability theme==
-* [[English content page changes]]
-* [[French content page changes]]
