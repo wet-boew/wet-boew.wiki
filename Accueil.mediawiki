@@ -39,7 +39,6 @@ Les événements relatif à la BOEW sont listés ci-bas.
 * [[Journée de découverte de la Boîte à outils de l’expérience Web (BOEW)]] (17 août 2012) - une session pour les dévelopeurs qui sont nouveau à la BOEW
 * Journée de découverte de la facilité d'emploi pour les CE(19 juillet 2012) - une session sur la conception axé sur l'utilisateur et autres concepts de facilité d'emploi
 * [[Journée de codage de la BOEW]] (10 juillet 2012) - un festival pour coder, contribuer et apprendre à propos de la BOEW
-* [[Calendrier d'essai des sous projets (v3.0)]]
 * [[WxT-Brainstorming-Session---new-components | Brainstorming new WxT components]]
 
 ==Projets==
@@ -49,7 +48,3 @@ Les événements relatif à la BOEW sont listés ci-bas.
 *[[HTML data for basic Web page template]]
 *[[Proactive disclosure HTML data]]
 * [[Passages en revue des composants]]
-
-===Projets passés===
-* [[Calendrier d'essai des sous projets (v3.1)]]
-* [[Calendrier d'essai des sous projets (v3.0)]]
