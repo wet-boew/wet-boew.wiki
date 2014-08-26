@@ -53,7 +53,3 @@ Events related to WET are listed here with links to more information where avail
 * [[HTML data for basic Web page template]]
 ** [[Draft HTML pilots guide ]]
 * [[Component reviews]]
-
-===Past projects===
-* [[Sub project testing schedule (v3.1)]]
-* [[Sub project testing schedule (v3.0)]]
