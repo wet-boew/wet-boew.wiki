@@ -240,7 +240,7 @@ General contact sheet:
 	</p>
 ```
 
-"Care Of" minimal where email not availalbe:
+"Care Of" minimal where person specific email not available:
 ```html
 John Doe, Director Generals Office c/o
 	<p typeof="Person">
@@ -250,7 +250,7 @@ John Doe, Director Generals Office c/o
 	</p>
 ```
 
-"Care Of" where email not availalbe:
+"Care Of" where person specific email not available:
 ```html
 John Doe, Director Generals Office c/o
 	<p typeof="Person">
