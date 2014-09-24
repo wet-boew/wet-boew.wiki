@@ -46,7 +46,7 @@
  14. Tag the branch (e.g., git tag -a v4.0.5-theme-base -m "Production files for the v4.0.5 maintenance release of the Base theme.")
  15. Push the tag (git push --tags)
  16. Return to the project root of the main theme repository (e.g., wet-boew/theme-base)
- 17. Update "version" in bower.json and package.json (increment version number and append "-development"). Also update "devDependencies" - "wet-boew" to "https://github.com/wet-boew/wet-boew/tarball/master"
+ 17. Update "version" in bower.json and package.json (increment version number and append "-development"). Also update "devDependencies" - "wet-boew" to "https://github.com/wet-boew/wet-boew.git#master"
  18. Commit the changes (e.g., git commit -m "Updated the build version to v4.0.6-development")
  19. Push the changes (e.g., git push origin master)
  20. Update the tag for the release on the releases tab with an upload of the production files and the following links:
