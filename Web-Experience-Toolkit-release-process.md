@@ -14,7 +14,24 @@ Before starting, go to the project root in your fork (e.g., myname/wet-boew) and
 5. Update the WET roadmap (site/pages/docs/versions/rdmp-*) to reflect the release date and the target for the next release.
 6. Update the downloads page (site/pages/docs/docs/versions/dwnld-*) with an entry for the new release, including each of the additional themes.
 
-### Manual Release ###
+### Automated Release Process ###
+
+1. Install the release script (<code>npm install -g wet-boew-release</code>)
+2. In your project folder, run the release script (<code>wet-boew-release</code>)
+3. In the project for every theme run the release script (<code>wet-boew-release</code>)
+4. Do the following for the generator-wet-boew-theme repository:
+ 1. Go to the project root in your fork for the generator-wet-boew-theme (e.g., myname/generator-wet-boew-theme) and pull the latest files (e.g., git pull upstream master)
+ 2. Create a new branch (e.g., git checkout -b newrelease)
+ 3. Update "version" in package.json
+ 4. Commit the changes (e.g., git commit -m "Updated files for the v4.0.5 maintenance release")
+ 5. Push the changes (e.g., git push origin newrelease)
+ 6. Create a pull request then merge it in
+ 7. Go to the project root of the main theme repository (e.g., wet-boew/generator-wet-boew-theme)
+ 8. Pull the latest files (e.g., git pull origin master)
+ 9. Tag the branch (e.g., git tag -a v4.0.5 -m "v4.0.5 maintenance release.")
+ 10. Push the tag (git push --tags)
+
+### Manual Release Process ###
 
 1. Create a new branch (e.g., git checkout -b newrelease)
 2. Update "version" in bower.json and package.json (remove "-development").
