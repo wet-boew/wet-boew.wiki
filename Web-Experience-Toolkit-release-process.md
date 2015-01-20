@@ -1,35 +1,42 @@
 ## v4.0 ##
 
-1. Go to the project root in your fork (e.g., myname/wet-boew) and pull the latest files (e.g., git pull upstream master)
-2. Create a new branch (e.g., git checkout -b newrelease)
-3. Update site/pages/docs/versions/index-* with the new release information.
-4. Update the WET roadmap (site/pages/docs/versions/rdmp-*) to reflect the release date and the target for the next release.
-5. Update the downloads page (site/pages/docs/docs/versions/dwnld-*) with an entry for the new release, including each of the additional themes.
-6. Update "version" in bower.json and package.json (remove "-development").
-7. Build the release notes for the version in docs/versions/vX.X (e.g., docs/versions/v4.0). Highlight any important changes, especially any breaking changes. Use a previous version as a template to speed up the process.
- 1. Include the release date and link to the associated anchor on the download page.
- 2. Include the number of commits per author since the last tag and add to the release notes (e.g., git shortlog -s -n --no-merges v4.0.4.. > log.log)
- 3. Generate the list of commits since the last tag (e.g., git log v4.0.4.. "--pretty=format:&lt;li&gt;&lt;a href=\"https:&#47;&#47;github.com&#47;wet-boew&#47;wet-boew&#47;commit&#47;%h\"&gt;%s&lt;/a&gt; - %an, %ci&lt;/li&gt;" --reverse --no-merges > changelog.log)
-8. Update the changelog for the branch (e.g., docs/versions/v4.0/v4.0-changelog-*.html) with the highlights for the new release, including breaking changes
-9. Commit the changes (e.g., git commit -m "Updated files for the v4.0.5 maintenance release")
-10. Push the changes (e.g., git push origin newrelease)
-11. Create a pull request then merge it in
-12. Go to the project root of the main repository (wet-boew/wet-boew)
-13. Pull the latest files (e.g., git pull origin master)
-14. Tag the branch (e.g., git tag -a v4.0.5 -m "Source files for the v4.0.5 maintenance release.")
-15. Push the tag (git push --tags)
-16. Once the v4.0-dist branch of wet-boew/wet-boew-dist has been updated with the previous pull request, go to the project root and checkout the v4.0-dist branch (e.g., git checkout v4.0-dist)
-17. Pull the latest changes (e.g., pull origin v4.0-dist)
-18. Tag the branch (e.g., git tag -a v4.0.5 -m "Production files for the v4.0.5 maintenance release.")
-19. Push the tag (git push --tags)
-20. Return to the project root of the main repository (wet-boew/wet-boew)
-21. Update "version" in bower.json and package.json (increment version number and append "-development")
-22. Commit the changes (e.g., git commit -m "Updated the build version to v4.0.6-development")
-23. Push the changes (e.g., git push origin master)
-24. Update the tag for the release on the releases tab with an upload of the production files and the following links:
+Before starting, go to the project root in your fork (e.g., myname/wet-boew) and pull the latest files (e.g., git pull upstream master)
+
+### Release Notes and Documentation ###
+
+1. Create a new branch for the release notes (e.g., git checkout -b newrelease-releasenotes)
+2. Build the release notes for the version in docs/versions/vX.X (e.g., docs/versions/v4.0). Highlight any important changes, especially any breaking changes. Use a previous version as a template to speed up the process.
+  1. Include the release date and link to the associated anchor on the download page.
+  2. Include the number of commits per author since the last tag and add to the release notes (e.g., git shortlog -s -n --no-merges v4.0.4.. > log.log)
+  3. Generate the list of commits since the last tag (e.g., git log v4.0.4.. "--pretty=format:&lt;li&gt;&lt;a href=\"https:&#47;&#47;github.com&#47;wet-boew&#47;wet-boew&#47;commit&#47;%h\"&gt;%s&lt;/a&gt; - %an, %ci&lt;/li&gt;" --reverse --no-merges > changelog.log)
+3. Update the changelog for the branch (e.g., docs/versions/v4.0/v4.0-changelog-*.html) with the highlights for the new release, including breaking changes
+4. Update site/pages/docs/versions/index-* with the new release information.
+5. Update the WET roadmap (site/pages/docs/versions/rdmp-*) to reflect the release date and the target for the next release.
+6. Update the downloads page (site/pages/docs/docs/versions/dwnld-*) with an entry for the new release, including each of the additional themes.
+
+### Manual Release ###
+
+1. Create a new branch (e.g., git checkout -b newrelease)
+2. Update "version" in bower.json and package.json (remove "-development").
+3. Commit the changes (e.g., git commit -m "Updated files for the v4.0.5 maintenance release")
+4. Push the changes (e.g., git push origin newrelease)
+5. Create a pull request then merge it in
+6. Go to the project root of the main repository (wet-boew/wet-boew)
+7. Pull the latest files (e.g., git pull origin master)
+8. Tag the branch (e.g., git tag -a v4.0.5 -m "Source files for the v4.0.5 maintenance release.")
+9. Push the tag (git push --tags)
+10. Once the v4.0-dist branch of wet-boew/wet-boew-dist has been updated with the previous pull request, go to the project root and checkout the v4.0-dist branch (e.g., git checkout v4.0-dist)
+11. Pull the latest changes (e.g., pull origin v4.0-dist)
+12. Tag the branch (e.g., git tag -a v4.0.5 -m "Production files for the v4.0.5 maintenance release.")
+13. Push the tag (git push --tags)
+14. Return to the project root of the main repository (wet-boew/wet-boew)
+15. Update "version" in bower.json and package.json (increment version number and append "-development")
+16. Commit the changes (e.g., git commit -m "Updated the build version to v4.0.6-development")
+17. Push the changes (e.g., git push origin master)
+18. Update the tag for the release on the releases tab with an upload of the production files and the following links:
  * v4.0.5 release notes
  * v4.0 changelog
-25. Do the following steps for each additional theme (e.g., Base theme):
+19. Do the following steps for each additional theme (e.g., Base theme):
  1. Go to the project root in your fork for the theme (e.g., myname/theme-base) and pull the latest files (e.g., git pull upstream master)
  2. Create a new branch (e.g., git checkout -b newrelease)
  3. Update "version" in bower.json and package.json (remove "-development"). Also update "devDependencies" - "wet-boew" to the latest tag on wet-boew/wet-boew (e.g., "git://github.com/wet-boew/wet-boew.git#v4.0.5")
@@ -52,7 +59,7 @@
  20. Update the tag for the release on the releases tab with an upload of the production files and the following links:
    * v4.0.5 release notes
     * v4.0 changelog
-26. Do the following for the generator-wet-boew-theme repository:
+20. Do the following for the generator-wet-boew-theme repository:
  1. Go to the project root in your fork for the generator-wet-boew-theme (e.g., myname/generator-wet-boew-theme) and pull the latest files (e.g., git pull upstream master)
  2. Create a new branch (e.g., git checkout -b newrelease)
  3. Update "version" in package.json
