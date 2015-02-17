@@ -18,74 +18,74 @@ Before starting, go to the project root in your fork (e.g., `myname/wet-boew`) a
 
 ### Automated Release Process ###
 
-1. Install the release script (<code>npm install -g wet-boew-release</code>)
-2. In your project folder, run the release script (<code>wet-boew-release</code>)
-3. In the project for every theme run the release script (<code>wet-boew-release</code>)
+1. Install the release script (`npm install -g wet-boew-release`)
+2. In your project folder, run the release script (`wet-boew-release`)
+3. In the project for every theme run the release script (`wet-boew-release`)
 4. Do the following for the generator-wet-boew-theme repository:
- 1. Go to the project root in your fork for the generator-wet-boew-theme (e.g., myname/generator-wet-boew-theme) and pull the latest files (e.g., git pull upstream master)
- 2. Create a new branch (e.g., git checkout -b newrelease)
- 3. Update "version" in package.json
- 4. Commit the changes (e.g., git commit -m "Updated files for the v4.0.5 maintenance release")
- 5. Push the changes (e.g., git push origin newrelease)
+ 1. Go to the project root in your fork for the generator-wet-boew-theme (e.g., `myname/generator-wet-boew-theme`) and pull the latest files (e.g., `git pull upstream master`)
+ 2. Create a new branch (e.g., `git checkout -b newrelease`)
+ 3. Update `"version"` in `package.json`
+ 4. Commit the changes (e.g., `git commit -m "Updated files for the v4.0.5 maintenance release"`)
+ 5. Push the changes (e.g., `git push origin newrelease`)
  6. Create a pull request then merge it in
- 7. Go to the project root of the main theme repository (e.g., wet-boew/generator-wet-boew-theme)
- 8. Pull the latest files (e.g., git pull origin master)
- 9. Tag the branch (e.g., git tag -a v4.0.5 -m "v4.0.5 maintenance release.")
- 10. Push the tag (git push --tags)
+ 7. Go to the project root of the main theme repository (e.g., `wet-boew/generator-wet-boew-theme`)
+ 8. Pull the latest files (e.g., `git pull origin master`)
+ 9. Tag the branch (e.g., `git tag -a v4.0.5 -m "v4.0.5 maintenance release."`)
+ 10. Push the tag (`git push --tags`)
 
 ### Manual Release Process ###
 
-1. Create a new branch (e.g., git checkout -b newrelease)
-2. Update "version" in bower.json and package.json (remove "-development").
-3. Commit the changes (e.g., git commit -m "Updated files for the v4.0.5 maintenance release")
-4. Push the changes (e.g., git push origin newrelease)
+1. Create a new branch (e.g., `git checkout -b newrelease`)
+2. Update `"version"` in `bower.json` and `package.json` (remove `"-development"`).
+3. Commit the changes (e.g., `git commit -m "Updated files for the v4.0.5 maintenance release"`)
+4. Push the changes (e.g., `git push origin newrelease`)
 5. Create a pull request then merge it in
-6. Go to the project root of the main repository (wet-boew/wet-boew)
-7. Pull the latest files (e.g., git pull origin master)
-8. Tag the branch (e.g., git tag -a v4.0.5 -m "Source files for the v4.0.5 maintenance release.")
-9. Push the tag (git push --tags)
-10. Once the v4.0-dist branch of wet-boew/wet-boew-dist has been updated with the previous pull request, go to the project root and checkout the v4.0-dist branch (e.g., git checkout v4.0-dist)
-11. Pull the latest changes (e.g., pull origin v4.0-dist)
-12. Tag the branch (e.g., git tag -a v4.0.5 -m "Production files for the v4.0.5 maintenance release.")
-13. Push the tag (git push --tags)
-14. Return to the project root of the main repository (wet-boew/wet-boew)
-15. Update "version" in bower.json and package.json (increment version number and append "-development")
-16. Commit the changes (e.g., git commit -m "Updated the build version to v4.0.6-development")
-17. Push the changes (e.g., git push origin master)
+6. Go to the project root of the main repository (`wet-boew/wet-boew`)
+7. Pull the latest files (e.g., `git pull origin master`)
+8. Tag the branch (e.g., `git tag -a v4.0.5 -m "Source files for the v4.0.5 maintenance release."`)
+9. Push the tag (`git push --tags`)
+10. Once the `v4.0-dist` branch of `wet-boew/wet-boew-dist` has been updated with the previous pull request, go to the project root and checkout the `v4.0-dist` branch (e.g., `git checkout v4.0-dist`)
+11. Pull the latest changes (e.g., `pull origin v4.0-dist`)
+12. Tag the branch (e.g., `git tag -a v4.0.5 -m "Production files for the v4.0.5 maintenance release."`)
+13. Push the tag (`git push --tags`)
+14. Return to the project root of the main repository (`wet-boew/wet-boew`)
+15. Update `"version"` in `bower.json` and `package.json` (increment version number and append `"-development"`)
+16. Commit the changes (e.g., `git commit -m "Updated the build version to v4.0.6-development"`)
+17. Push the changes (e.g., `git push origin master`)
 18. Update the tag for the release on the releases tab with an upload of the production files and the following links:
  * v4.0.5 release notes
  * v4.0 changelog
 19. Do the following steps for each additional theme (e.g., Base theme):
- 1. Go to the project root in your fork for the theme (e.g., myname/theme-base) and pull the latest files (e.g., git pull upstream master)
- 2. Create a new branch (e.g., git checkout -b newrelease)
- 3. Update "version" in bower.json and package.json (remove "-development"). Also update "devDependencies" - "wet-boew" to the latest tag on wet-boew/wet-boew (e.g., "git://github.com/wet-boew/wet-boew.git#v4.0.5")
- 4. Commit the changes (e.g., git commit -m "Updated files for the v4.0.5 maintenance release")
- 5. Push the changes (e.g., git push origin newrelease)
+ 1. Go to the project root in your fork for the theme (e.g., `myname/theme-base`) and pull the latest files (e.g., `git pull upstream master`)
+ 2. Create a new branch (e.g., `git checkout -b newrelease`)
+ 3. Update `"version"` in `bower.json` and `package.json` (remove `"-development"`). Also update `"devDependencies"` - `"wet-boew"` to the latest tag on `wet-boew/wet-boew` (e.g., `"git://github.com/wet-boew/wet-boew.git#v4.0.5"`)
+ 4. Commit the changes (e.g., `git commit -m "Updated files for the v4.0.5 maintenance release"`)
+ 5. Push the changes (e.g., `git push origin newrelease`)
  6. Create a pull request then merge it in
- 7. Go to the project root of the main theme repository (e.g., wet-boew/theme-base)
- 8. Pull the latest files (e.g., git pull origin master)
- 9. Tag the branch (e.g., git tag -a v4.0.5 -m "Source files for the v4.0.5 maintenance release.")
- 10. Push the tag (git push --tags)
- 11. Once the theme's branch on wet-boew/themes-dist has been updated with the previous pull request, go to the project root wet-boew/themes-dist
- 12. Checkout the theme's branch (e.g., git checkout theme-base)
- 13. Pull the latest changes (e.g., pull origin theme-base)
- 14. Tag the branch (e.g., git tag -a v4.0.5-theme-base -m "Production files for the v4.0.5 maintenance release of the Base theme.")
- 15. Push the tag (git push --tags)
- 16. Return to the project root of the main theme repository (e.g., wet-boew/theme-base)
- 17. Update "version" in bower.json and package.json (increment version number and append "-development"). Also update "devDependencies" - "wet-boew" to "https://github.com/wet-boew/wet-boew.git#master"
- 18. Commit the changes (e.g., git commit -m "Updated the build version to v4.0.6-development")
- 19. Push the changes (e.g., git push origin master)
+ 7. Go to the project root of the main theme repository (e.g., `wet-boew/theme-base`)
+ 8. Pull the latest files (e.g., `git pull origin master`)
+ 9. Tag the branch (e.g., `git tag -a v4.0.5 -m "Source files for the v4.0.5 maintenance release."`)
+ 10. Push the tag (`git push --tags`)
+ 11. Once the theme's branch on `wet-boew/themes-dist` has been updated with the previous pull request, go to the project root `wet-boew/themes-dist`
+ 12. Checkout the theme's branch (e.g., `git checkout theme-base`)
+ 13. Pull the latest changes (e.g., `pull origin theme-base`)
+ 14. Tag the branch (e.g., `git tag -a v4.0.5-theme-base -m "Production files for the v4.0.5 maintenance release of the Base theme."`)
+ 15. Push the tag (`git push --tags`)
+ 16. Return to the project root of the main theme repository (e.g., `wet-boew/theme-base`)
+ 17. Update `"version"` in `bower.json` and `package.json` (increment version number and append `"-development"`). Also update `"devDependencies"` - `"wet-boew"` to `"https://github.com/wet-boew/wet-boew.git#master"`
+ 18. Commit the changes (e.g., `git commit -m "Updated the build version to v4.0.6-development"`)
+ 19. Push the changes (e.g., `git push origin master`)
  20. Update the tag for the release on the releases tab with an upload of the production files and the following links:
    * v4.0.5 release notes
     * v4.0 changelog
-20. Do the following for the generator-wet-boew-theme repository:
- 1. Go to the project root in your fork for the generator-wet-boew-theme (e.g., myname/generator-wet-boew-theme) and pull the latest files (e.g., git pull upstream master)
- 2. Create a new branch (e.g., git checkout -b newrelease)
- 3. Update "version" in package.json
- 4. Commit the changes (e.g., git commit -m "Updated files for the v4.0.5 maintenance release")
- 5. Push the changes (e.g., git push origin newrelease)
+20. Do the following for the `generator-wet-boew-theme` repository:
+ 1. Go to the project root in your fork for the `generator-wet-boew-theme` (e.g., `myname/generator-wet-boew-theme`) and pull the latest files (e.g., `git pull upstream master`)
+ 2. Create a new branch (e.g., `git checkout -b newrelease`)
+ 3. Update `"version"` in `package.json`
+ 4. Commit the changes (e.g., `git commit -m "Updated files for the v4.0.5 maintenance release"`)
+ 5. Push the changes (e.g., `git push origin newrelease`)
  6. Create a pull request then merge it in
- 7. Go to the project root of the main theme repository (e.g., wet-boew/generator-wet-boew-theme)
- 8. Pull the latest files (e.g., git pull origin master)
- 9. Tag the branch (e.g., git tag -a v4.0.5 -m "v4.0.5 maintenance release.")
- 10. Push the tag (git push --tags)
+ 7. Go to the project root of the main theme repository (e.g., `wet-boew/generator-wet-boew-theme`)
+ 8. Pull the latest files (e.g., `git pull origin master`)
+ 9. Tag the branch (e.g., `git tag -a v4.0.5 -m "v4.0.5 maintenance release."`)
+ 10. Push the tag (`git push --tags`)
