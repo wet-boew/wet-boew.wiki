@@ -1,10 +1,10 @@
 ## v4.0 ##
 
-Before starting, go to the project root in your fork (e.g., myname/wet-boew) and pull the latest files (e.g., git pull upstream master)
+Before starting, go to the project root in your fork (e.g., `myname/wet-boew`) and pull the latest files (e.g., `git pull upstream master`)
 
 ### Release Notes and Documentation ###
 
-1. Create a new branch for the release notes (e.g., git checkout -b newrelease-releasenotes)
+1. Create a new branch for the release notes (e.g., `git checkout -b newrelease-releasenotes`)
 2. Build the release notes for the version in docs/versions/vX.X (e.g., docs/versions/v4.0). Highlight any important changes, especially any breaking changes. Use a previous version as a template to speed up the process.
   1. Include the release date and link to the associated anchor on the download page.
   2. Include the number of commits per author since the last tag and add to the release notes<br>
@@ -12,9 +12,9 @@ Before starting, go to the project root in your fork (e.g., myname/wet-boew) and
   3. Generate the list of commits since the last tag<br>
   ``git log v4.0.4.. "--pretty=format:&lt;li&gt;&lt;a href=\"https:&#47;&#47;github.com&#47;wet-boew&#47;wet-boew&#47;commit&#47;%h\"&gt;%s&lt;/a&gt; - %an, %ci&lt;/li&gt;" --reverse --no-merges > changelog.log```
 3. Update the changelog for the branch (e.g., docs/versions/v4.0/v4.0-changelog-*.html) with the highlights for the new release, including breaking changes
-4. Update site/pages/docs/versions/index-* with the new release information.
-5. Update the WET roadmap (site/pages/docs/versions/rdmp-*) to reflect the release date and the target for the next release.
-6. Update the downloads page (site/pages/docs/docs/versions/dwnld-*) with an entry for the new release, including each of the additional themes.
+4. Update `site/pages/docs/versions/index-*` with the new release information.
+5. Update the WET roadmap (`site/pages/docs/versions/rdmp-*`) to reflect the release date and the target for the next release.
+6. Update the downloads page (`site/pages/docs/docs/versions/dwnld-*`) with an entry for the new release, including each of the additional themes.
 
 ### Automated Release Process ###
 
