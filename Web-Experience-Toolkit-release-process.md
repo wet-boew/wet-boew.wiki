@@ -7,9 +7,9 @@ Before starting, go to the project root in your fork (e.g., myname/wet-boew) and
 1. Create a new branch for the release notes (e.g., git checkout -b newrelease-releasenotes)
 2. Build the release notes for the version in docs/versions/vX.X (e.g., docs/versions/v4.0). Highlight any important changes, especially any breaking changes. Use a previous version as a template to speed up the process.
   1. Include the release date and link to the associated anchor on the download page.
-  2. Include the number of commits per author since the last tag and add to the release notes
+  2. Include the number of commits per author since the last tag and add to the release notes<br>
   ```git shortlog -s -n --no-merges v4.0.4.. > log.log```
-  3. Generate the list of commits since the last tag
+  3. Generate the list of commits since the last tag<br>
   ``git log v4.0.4.. "--pretty=format:&lt;li&gt;&lt;a href=\"https:&#47;&#47;github.com&#47;wet-boew&#47;wet-boew&#47;commit&#47;%h\"&gt;%s&lt;/a&gt; - %an, %ci&lt;/li&gt;" --reverse --no-merges > changelog.log```
 3. Update the changelog for the branch (e.g., docs/versions/v4.0/v4.0-changelog-*.html) with the highlights for the new release, including breaking changes
 4. Update site/pages/docs/versions/index-* with the new release information.
