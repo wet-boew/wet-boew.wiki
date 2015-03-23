@@ -20,7 +20,7 @@ __TOC__
 * [http://wet-boew.github.io/wet-boew/docs/versions/dwnld-en.html Downloads]
 * [https://github.com/wet-boew/wet-boew/ Main project]
 * [http://wet-boew.github.io/wet-boew/License-en.html Terms and conditions]
-* [http://wet-boew.github.io/wet-boew/docs/gs-cd/contrib-en.html Contributor guidelines]
+* [http://wet-boew.github.io/wet-boew/docs/start-en.html Contributor guidelines]
 * [http://wet-boew.github.io/wet-boew/docs/versions/version-info-en.html Versioning]
 * [http://wet-boew.github.io/wet-boew/docs/versions/index-en.html Version history]
 * [http://wet-boew.github.io/wet-boew/docs/versions/rdmp-en.html Roadmap]
