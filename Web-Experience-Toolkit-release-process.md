@@ -82,7 +82,7 @@ Before starting, go to the project root in your fork (e.g., `myname/wet-boew`) a
  1. Go to the project root in your fork for the `generator-wet-boew-theme` (e.g., `myname/generator-wet-boew-theme`) and pull the latest files (e.g., `git pull upstream master`)
  2. Create a new branch (e.g., `git checkout -b newrelease`)
  3. Update `"version"` in `package.json`
- 4. Commit the changes (e.g., `git commit -m "Updated files for the v4.0.5 maintenance release"`)
+ 4. Commit the changes (e.g., `git commit -am "Updated files for the v4.0.5 maintenance release"`)
  5. Push the changes (e.g., `git push origin newrelease`)
  6. Create a pull request then merge it in
  7. Go to the project root of the main theme repository (e.g., `wet-boew/generator-wet-boew-theme`)
