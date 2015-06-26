@@ -79,13 +79,17 @@ Before starting, go to the project root in your fork (e.g., `myname/wet-boew`) a
    * v4.0.5 release notes
     * v4.0 changelog
 20. Do the following for the `generator-wet-boew-theme` repository:
- 1. Go to the project root in your fork for the `generator-wet-boew-theme` (e.g., `myname/generator-wet-boew-theme`) and pull the latest files (e.g., `git pull upstream master`)
- 2. Create a new branch (e.g., `git checkout -b newrelease`)
- 3. Update `"version"` in `package.json`
- 4. Commit the changes (e.g., `git commit -am "Updated files for the v4.0.5 maintenance release"`)
- 5. Push the changes (e.g., `git push origin newrelease`)
- 6. Create a pull request then merge it in
- 7. Go to the project root of the main theme repository (e.g., `wet-boew/generator-wet-boew-theme`)
- 8. Pull the latest files (e.g., `git pull origin master`)
- 9. Tag the branch (e.g., `git tag -a v4.0.5 -m "v4.0.5 maintenance release."`)
- 10. Push the tag (`git push --tags`)
+ 1. Go to the project root in your fork for the `generator-wet-boew-theme` (e.g., `myname/generator-wet-boew-theme`)
+ 2. Clone (`git clone https://github.com/myname/generator-wet-boew-theme.git`)
+ 3. Create `upstream` remote (e.g. `git remote add upstream https://github.com/wet-boew/generator-wet-boew-theme.git`)
+ 4. Pull the latest files (e.g., `git pull upstream master`)
+ 5. Create a new branch (e.g., `git checkout -b newrelease`)
+ 6. Update `"version"` in `package.json`
+ 7. Commit the changes (e.g., `git commit -am "Updated files for the v4.0.5 maintenance release"`)
+ 8. Push the changes (e.g., `git push origin newrelease`)
+ 9. Create a pull request then merge it in
+ 10. Go to the project root of the main theme repository (e.g., `wet-boew/generator-wet-boew-theme`)
+ 11. Checkout the `master` branch (`git checkout master`)
+ 12. Pull the latest files (e.g., `git pull upstream master`)
+ 13. Tag the branch (e.g., `git tag -a v4.0.5 -m "v4.0.5 maintenance release."`)
+ 14. Push the tag (`git push upstream --tags`)
