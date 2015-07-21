@@ -36,7 +36,7 @@ Before starting, go to the project root in your fork (e.g., `myname/wet-boew`) a
  9. Tag the branch (e.g., `git tag -a v4.0.5 -m "v4.0.5 maintenance release."`)
  10. Push the tag (`git push --tags`)
 
-### Manual Release Process ###
+### Alternate (Manual) Release Process ###
 
 1. Create a new branch (e.g., `git checkout -b newrelease`)
 2. Update `"version"` in `bower.json` and `package.json` (remove `"-development"`).
@@ -96,3 +96,37 @@ Before starting, go to the project root in your fork (e.g., `myname/wet-boew`) a
  12. Pull the latest files (e.g., `git pull upstream master`)
  13. Tag the branch (e.g., `git tag -a v4.0.5 -m "v4.0.5 maintenance release."`)
  14. Push the tag (`git push upstream --tags`)
+
+### GitHub Release
+
+These steps finalize the release process
+
+#### Core ####
+
+1. Go the [release list on the core distribution repo ](https://github.com/wet-boew/wet-boew-dist/releases) and download the package for the current release (Note this may take up to half an hour for the package to get uploaded).
+
+2. Go to the [Milestones section of the core repo](https://github.com/wet-boew/wet-boew/milestones) and close the milestone for the release. (If there are still outstanding issues, they should be reassigned for the next version)
+
+3. Go to the [list of releases for the core repo](https://github.com/wet-boew/wet-boew/releases) and select `Edit` on the previous release. Copy the content of the release
+
+4. Go back to the list of release and click the `Draft a new release` button.
+
+5. For the `Tag version` and `Release title` enter the version of the new release (ex: v4.0.4). Paste the copied release information and change all the version number references to the new release.
+
+6. Attach the downloaded package for the release and select Publish Release
+
+#### Themes ####
+
+For each themes, follow the following instructions. 
+
+1. Go the [release list on the themes distribution repo ](https://github.com/wet-boew/themes-dist/releases) and download the each theme package for the current release (Note this may take up to half an hour for the packages to get uploaded).
+
+2. Go to the Milestones section of the theme repo (Select Milestone from the Issues page) and close the milestone for the release. (If there are still outstanding issues, they should be reassigned for the next version)
+
+3. Go to the list of releases for the theme repo and select `Edit` on the previous release. Copy the content of the release
+
+4. Go back to the list of release and click the `Draft a new release` button.
+
+5. For the `Tag version` and `Release title` enter the version of the new release (ex: v4.0.4). Paste the copied release information and change all the version number references to the new release.
+
+6. Attach the downloaded package for the release and select Publish Release
