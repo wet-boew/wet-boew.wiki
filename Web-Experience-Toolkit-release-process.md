@@ -15,6 +15,8 @@ Before starting, go to the project root in your fork (e.g., `myname/wet-boew`) a
 4. Update `site/pages/docs/versions/index-*` with the new release information.
 5. Update the WET roadmap (`site/pages/docs/versions/rdmp-*`) to reflect the release date and the target for the next release.
 6. Update the downloads page (`site/pages/docs/docs/versions/dwnld-*`) with an entry for the new release, including each of the additional themes.
+7. Push the  release branch to your origin and open a pull request with the changes
+8. Wait for the pull request to get merge before proceeding.
 
 ### Automated Release Process ###
 
