@@ -119,7 +119,7 @@ These steps finalize the release process
 
 For each themes, follow the following instructions. 
 
-1. Go the [release list on the themes distribution repo ](https://github.com/wet-boew/themes-dist/releases) and download the each theme package for the current release (Note this may take up to half an hour for the packages to get uploaded).
+1. Go the [release list on the themes distribution repo ](https://github.com/wet-boew/themes-dist/releases) and the [release list on the themes cdn repo ](https://github.com/wet-boew/themes-cdn/releases) and download the package for each theme for the current release (Note this may take up to half an hour for the packages to get uploaded).
 
 2. Go to the Milestones section of the theme repo (Select Milestone from the Issues page) and close the milestone for the release. (If there are still outstanding issues, they should be reassigned for the next version)
 
@@ -129,4 +129,4 @@ For each themes, follow the following instructions.
 
 5. For the `Tag version` and `Release title` enter the version of the new release (ex: v4.0.4). Paste the copied release information and change all the version number references to the new release.
 
-6. Attach the downloaded package for the release and select Publish Release
+6. Attach the downloaded dist and cdn package for the release and select Publish Release
