@@ -1,9 +1,16 @@
 <p align="right">''[[Home | english]]''</p>
 Bienvenue au Wiki de la Boîte à outils de l'expérience Web (BOEW).
-__TOC__
 
-==Qu’est-ce que la Boîte à outils de l’expérience Web?==
-
+## Table des matières
+<ul>
+<li><a href="https://github.com/wet-boew/wet-boew/wiki/Accueil#Questce_que_la_Bote__outils_de_lexprience_Web">Qu’est-ce que la Boîte à outils de l’expérience Web?</a></li>
+<li><a href="https://github.com/wet-boew/wet-boew/wiki/Accueil#Ressources_cls">Ressources clés</a><ul>
+<li><a href="https://github.com/wet-boew/wet-boew/wiki/Accueil#vnements__venir">Événements à venir</a></li>
+<li><a href="https://github.com/wet-boew/wet-boew/wiki/Accueil#Pass">Passé</a></li>
+</ul></li>
+<li><a href="https://github.com/wet-boew/wet-boew/wiki/Accueil#Projets">Projets en cours et discussions</a></li>
+</ul>
+## Qu’est-ce que la Boîte à outils de l’expérience Web?
 * Un projet à source ouverte collaboratif dirigé par le Gouvernement du Canada
 * Une bibliothèque de code [http://wet-boew.github.io/wet-boew/docs/ref/accolades-fr.html#primes primée] pour construire des sites Web innovants&#160;:
 ** [http://wet-boew.github.io/wet-boew/index-fr.html#accessibilit Accessibles], [http://wet-boew.github.io/wet-boew/index-fr.html#facilit-demploi faciles d'emploi] et [http://wet-boew.github.io/wet-boew/index-fr.html#interoprabilit interopérables]
@@ -14,11 +21,12 @@ __TOC__
 ** Libre d'utilisation à des fins commerciales et non commerciales (licence MIT - [http://wet-boew.github.io/wet-boew/License-fr.html Conditions régissant l'utilisation])
 ** [http://wet-boew.github.io/wet-boew/index-fr.html#approche-collaborative Développé ouvertement sur GitHub par la communauté]
 
-==Ressources clés==
-* [http://wet-boew.github.io/wet-boew/index-fr.html#avantages Avantages]
-* [http://wet-boew.github.io/wet-boew/demos/index-fr.html Exemples pratiques]
-* [http://wet-boew.github.io/v4.0-ci/demos/index-fr.html Exemples pratiques - v4.0]
-* [http://wet-boew.github.io/wet-boew/docs/index-fr.html Documentation]
+## Ressources clés
+<ul>
+<li><a href="http://wet-boew.github.io/wet-boew/index-fr.html#avantages">Avantages</a></li>
+<li><a href="http://wet-boew.github.io/wet-boew/demos/index-fr.html">Exemples pratiques</a></li>
+<li><a href="http://wet-boew.github.io/wet-boew/demos/index-fr.html">Exemples pratiques - v4.0</li>
+<li><a href="http://wet-boew.github.io/wet-boew/docs/index-fr.html">Documentation</a></li>
 * [http://wet-boew.github.io/wet-boew/docs/versions/dwnld-fr.html Téléchargements]
 * [https://github.com/wet-boew/wet-boew/ Projet principal]
 * [http://wet-boew.github.io/wet-boew/Licence-fr.html Conditions régissant l'utilisation]
@@ -27,7 +35,7 @@ __TOC__
 * [http://wet-boew.github.io/wet-boew/docs/versions/index-fr.html Historique des versions]
 * [http://wet-boew.github.io/wet-boew/docs/versions/rdmp-fr.html Feuille de route]
 * [http://wet-boew.github.io/wet-boew/docs/index-fr.html#comms Matériel de communications]
-
+</ul>
 ===Événements à venir===
 Les événements relatif à la BOEW sont listés ci-bas.
 * la planification [[WET codefest 2.0 Summer 2013|notre deuxième journée de codage de la BOEW]] (en anglais seulement) a commencé. Restez à l'écoute pour connaître les dates d'inscription et d'appel des bénévoles.
