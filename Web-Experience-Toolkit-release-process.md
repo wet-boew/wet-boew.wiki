@@ -11,7 +11,7 @@ Before starting, go to the project root in your fork (e.g., `myname/wet-boew`) a
   3. Include the number of commits per author since the last tag and add to the release notes<br>
   ```git shortlog -s -n --no-merges v4.0.4.. > log.log```
   4. Generate the list of commits since the last tag<br>
-  ``git log v4.0.4.. "--pretty=format:&lt;li&gt;&lt;a href=\"https:&#47;&#47;github.com&#47;wet-boew&#47;wet-boew&#47;commit&#47;%h\"&gt;%s&lt;/a&gt; - %an, %ci&lt;/li&gt;" --reverse --no-merges > changelog.log```
+  ```git log v4.0.4.. "--pretty=format:&lt;li&gt;&lt;a href=\"https:&#47;&#47;github.com&#47;wet-boew&#47;wet-boew&#47;commit&#47;%h\"&gt;%s&lt;/a&gt; - %an, %ci&lt;/li&gt;" --reverse --no-merges > changelog.log```
 3. Update the changelog for the branch (e.g., docs/versions/v4.0/v4.0-changelog-*.html) with the highlights for the new release, including breaking changes
 4. Update `site/pages/docs/versions/index-*` with the new release information.
 5. Update the WET roadmap (`site/pages/docs/versions/rdmp-*`) to reflect the release date and the target for the next release.
