@@ -28,11 +28,7 @@ __TOC__
 
 ==Events==
 Events related to WET are listed here with links to more information where available.
-
-===Upcoming Events===
-<a href="https://github.com/wet-boew/wet-boew/issues/4357">Code sprint, 22 January 2014</a>.
-
-===Past Events===
+* <a href="https://github.com/wet-boew/wet-boew/issues/4357">Code sprint, 22 January 2014</a>.
 * [http://wet-boew.github.io/codefest2.0/ WET Codefest 2.0] (August 8-9, 2013)
 * [https://github.com/wet-boew/wet-boew/wiki/WET-PreCodefest-2.0-Events Pre-Codefest Events]
 * Exploring Canada's Web Experience Toolkit - webinar with Paul Jackson, Web Standards Office: http://www.howto.gov/training/classes/canada-web-experience-toolkit/ (April 17, 2013) - FREE
