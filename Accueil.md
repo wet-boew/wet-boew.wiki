@@ -10,6 +10,7 @@ Bienvenue au Wiki de la Boîte à outils de l'expérience Web (BOEW).
 </ul></li>
 <li><a href="https://github.com/wet-boew/wet-boew/wiki/Accueil#Projets">Projets en cours et discussions</a></li>
 </ul>
+
 ## Qu’est-ce que la Boîte à outils de l’expérience Web?
 <ul>
 <li>Un projet à source ouverte collaboratif dirigé par le Gouvernement du Canada</li>
@@ -39,11 +40,9 @@ Bienvenue au Wiki de la Boîte à outils de l'expérience Web (BOEW).
 <li><a href="http://wet-boew.github.io/wet-boew/docs/versions/rdmp-fr.html">Feuille de route</a></li>
 <li><a href="http://wet-boew.github.io/wet-boew/docs/index-fr.html#comms">Matériel de communications</a></li>
 </ul>
-===Événements à venir===
-Les événements relatif à la BOEW sont listés ci-bas.
-* la planification [[WET codefest 2.0 Summer 2013|notre deuxième journée de codage de la BOEW]] (en anglais seulement) a commencé. Restez à l'écoute pour connaître les dates d'inscription et d'appel des bénévoles.
 
-===Passé===
+### Événements
+* la planification [[WET codefest 2.0 Summer 2013|notre deuxième journée de codage de la BOEW]] (en anglais seulement) a commencé. Restez à l'écoute pour connaître les dates d'inscription et d'appel des bénévoles.
 * [http://a11ymtl.org/presentation/laurentgoderre-thomasgohard La Boîte à outils de l’expérience Web : L’approche du Gouvernement du Canada en matière d’accessibilité et de facilité d’emploi et d’interopérabilité des sites Web] (23 novembre, 2012; [https://github.com/wet-boew/wet-boew-attachments/raw/master/Presentations/a11yMTL2012-LaurentGoderre-ThomasGohard.pdf diapositives en format PDF])
 * [[WET Community Group Strategy & Governance Meeting]] (November 14, 2012)
 * [http://www.gtec.ca/fr/ GTEC 2012] (5-8 novembre 2012) - the Government Technology Exhibition and Conference, this year WET is an honouree as part of Web Renewal in the Federal Awards Tier
@@ -52,10 +51,10 @@ Les événements relatif à la BOEW sont listés ci-bas.
 * [[Journée de codage de la BOEW]] (10 juillet 2012) - un festival pour coder, contribuer et apprendre à propos de la BOEW
 * [[WxT-Brainstorming-Session---new-components | Brainstorming new WxT components]]
 
-==Projets==
+## Projets
 * [[WxT-Brainstorming-Session---new-components | Brainstorm new WxT components]] Add an idea or a request.
 * [[Job Descriptions]] What are the skills and roles needed to produce usable, accessible websites? Add a sample public sector job description or help write one.
 * [[Testing]] Repository of on-going and planned testing efforts.
-*[[HTML data for basic Web page template]]
-*[[Proactive disclosure HTML data]]
+* [[HTML data for basic Web page template]]
+* [[Proactive disclosure HTML data]]
 * [[Passages en revue des composants]]
