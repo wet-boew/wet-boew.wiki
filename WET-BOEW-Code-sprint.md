@@ -22,7 +22,7 @@ Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait 
 
 ## Pour ce joindre / To join
 
-...Un lien vers l'application Zoom sera disponible sous peu / Zoom link will be provided soon...
+2020-09-15 - [MS Team](https://teams.microsoft.com/l/meetup-join/19%3a06c7811bec0a4f63869712e3ff49c2f2%40thread.tacv2/1599677147326?context=%7b%22Tid%22%3a%229ed55846-8a81-4246-acd8-b1a01abfc0d1%22%2c%22Oid%22%3a%22b655e5cd-4afd-42d7-a0a8-e28b778bd06e%22%7d)
 
 
 ## Comment être à l'horaire / How to request a booking
