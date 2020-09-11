@@ -9,7 +9,7 @@ Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait 
 * **13h45 - 14h30:** Dependant bot SASS update – Integration test, ensure the style render as expected (ref. wet-boew/8925; gcweb/1721; gcweb/1722)
 * **14h30 - 15h00:** Provisional checkbox/radio style - Review code + test locally (ref. gcweb/1709)
 * **15h00 - 15h15:** Discussion libre / Open discussion
-* **15h15 - 16h00:** [Disponible / Available]
+* **15h15 - 16h00:** Discussion à propos des formulaires général de GCWeb et changement du font-size
 
 ### 2020-09-22
 
