@@ -2,15 +2,6 @@ Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait 
 
 ## Ordre du jour / Agenda
 
-### 2020-09-15
-
-* **13h00 - 13h15:** Discussion libre / Open discussion
-* **13h15 - 13h45:** Exit script plugin - Review JS/HTML code + test locally (ref. wet-boew/8894)
-* **13h45 - 14h30:** Dependant bot SASS update – Integration test, ensure the style render as expected (ref. wet-boew/8925; gcweb/1721; gcweb/1722)
-* **14h30 - 15h00:** Provisional checkbox/radio style - Review code + test locally (ref. gcweb/1709)
-* **15h00 - 15h15:** Discussion libre / Open discussion
-* **15h15 - 16h00:** Discussion à propos des formulaires général de GCWeb et changement du font-size
-
 ### 2020-09-22
 
 * **13h00 - 13h30:** Discussion libre / Open discussion
