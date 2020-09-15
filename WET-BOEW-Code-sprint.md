@@ -13,12 +13,23 @@ Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait 
 
 ### 2020-09-22
 
-* **13h00 - 14h00:** [Disponible / Available]
+* **13h00 - 13h30:** Discussion libre / Open discussion
+* **13h30 - 14h00:** [Disponible / Available]
 * **14h00 - 16h00:** [Disponible / Available]
-* **15h00 - 16h00:** [Disponible / Available]
+* **15h00 - 15h15:** Discussion libre / Open discussion
+* **15h15 - 16h00:** [Disponible / Available]
 
 ### 2020-09-29
-* à planifier le ou après / plannable on or after: 2020-09-15
+
+* **13h00 - 13h30:** Discussion libre / Open discussion
+* **13h30 - 14h00:** [Disponible / Available]
+* **14h00 - 16h00:** [Disponible / Available]
+* **15h00 - 15h15:** Discussion libre / Open discussion
+* **15h15 - 16h00:** [Disponible / Available]
+
+### 2020-10-06
+
+* à planifier le ou après / plannable on or after: 2020-09-22
 
 ***
 
@@ -29,6 +40,7 @@ Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait 
 
 ## Comment être à l'horaire / How to request a booking
 
+* Les périodes de temps disponible et pour les discussions libres sont à titre indicatif et seront ajusté selon les besoins.
 * Soumettre un PR qui nécessite une revue technique. Certaine de ces revus sera plannifié lors que la revue technique hebdomaire.
 * Contacter l'éditeur principal de Service Canada via leur formulaire de requête.
 * Faire une demande lors de la revue technique hebdomadaire ou de la rencontre mensuelle du WET Roadmap
