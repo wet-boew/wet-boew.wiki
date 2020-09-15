@@ -14,7 +14,7 @@ Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait 
 ### 2020-09-22
 
 * **13h00 - 13h30:** Discussion libre / Open discussion
-* **13h30 - 14h00:** [Disponible / Available]
+* **13h30 - 14h00:** Do wet-boew setup with Martyna
 * **14h00 - 16h00:** [Disponible / Available]
 * **15h00 - 15h15:** Discussion libre / Open discussion
 * **15h15 - 16h00:** [Disponible / Available]
