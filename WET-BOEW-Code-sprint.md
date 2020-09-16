@@ -6,7 +6,7 @@ Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait 
 
 * **13h00 - 13h30:** Discussion libre / Open discussion
 * **13h30 - 14h00:** Finalize wet-boew setup of Martyna
-* **14h00 - 16h00:** [Disponible / Available]
+* **14h00 - 15h00:** Review Exit link plugin from wet-boew PR# 8894
 * **15h00 - 15h15:** Discussion libre / Open discussion
 * **15h15 - 16h00:** [Disponible / Available]
 
@@ -26,7 +26,7 @@ Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait 
 
 ## Pour ce joindre / To join
 
-2020-09-15 - [MS Team](https://teams.microsoft.com/l/meetup-join/19%3a06c7811bec0a4f63869712e3ff49c2f2%40thread.tacv2/1599677147326?context=%7b%22Tid%22%3a%229ed55846-8a81-4246-acd8-b1a01abfc0d1%22%2c%22Oid%22%3a%22b655e5cd-4afd-42d7-a0a8-e28b778bd06e%22%7d)
+2020-09-22 - [Zoom meeting (ID: 954 3024 0023)](https://zoom.us/j/95430240023?pwd=andlSExuclMwdlF5S212TWRKcUV0Zz09) ([Call in](https://zoom.us/u/a1huXs4NF)) Passcode: 731530
 
 
 ## Comment être à l'horaire / How to request a booking
