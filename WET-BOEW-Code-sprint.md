@@ -2,15 +2,15 @@ Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait 
 
 ## Ordre du jour / Agenda
 
-### 2020-09-22
+### 2020-09-29
 
 * **13h00 - 13h30:** Discussion libre / Open discussion
-* **13h30 - 14h00:** Review RDFa ressource - PR# 8930, bubble plugin GCWeb PR# 1725
-* **14h00 - 15h00:** Review Exit link plugin from wet-boew PR# 8894
+* **13h30 - 14h00:** [Disponible / Available]
+* **14h00 - 16h00:** [Disponible / Available]
 * **15h00 - 15h15:** Discussion libre / Open discussion
-* **15h15 - 16h00:** [Disponible / Available]
+* **15h15 - 16h00:** Do and complete GCWeb build setup of Martyna
 
-### 2020-09-29
+### 2020-10-06
 
 * **13h00 - 13h30:** Discussion libre / Open discussion
 * **13h30 - 14h00:** [Disponible / Available]
@@ -18,9 +18,9 @@ Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait 
 * **15h00 - 15h15:** Discussion libre / Open discussion
 * **15h15 - 16h00:** [Disponible / Available]
 
-### 2020-10-06
+### 2020-10-13
 
-* à planifier le ou après / plannable on or after: 2020-09-22
+* à planifier le ou après / plannable on or after: 2020-09-29
 
 ***
 
