@@ -5,7 +5,7 @@ Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait 
 ### 2020-09-22
 
 * **13h00 - 13h30:** Discussion libre / Open discussion
-* **13h30 - 14h00:** Finalize wet-boew setup of Martyna
+* **13h30 - 14h00:** Review RDFa ressource - PR# 8930, bubble plugin GCWeb PR# 1725
 * **14h00 - 15h00:** Review Exit link plugin from wet-boew PR# 8894
 * **15h00 - 15h15:** Discussion libre / Open discussion
 * **15h15 - 16h00:** [Disponible / Available]
