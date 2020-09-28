@@ -26,7 +26,7 @@ Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait 
 
 ## Pour ce joindre / To join
 
-2020-09-22 - [Zoom meeting (ID: 954 3024 0023)](https://zoom.us/j/95430240023?pwd=andlSExuclMwdlF5S212TWRKcUV0Zz09) ([Call in](https://zoom.us/u/a1huXs4NF)) Passcode: 731530
+2020-09-29 - [Teams meeting](https://teams.microsoft.com/l/meetup-join/19%3a06c7811bec0a4f63869712e3ff49c2f2%40thread.tacv2/1601300525884?context=%7b%22Tid%22%3a%229ed55846-8a81-4246-acd8-b1a01abfc0d1%22%2c%22Oid%22%3a%22982d0413-9b81-416c-b9ce-2c6985b2a5b8%22%7d)
 
 
 ## Comment être à l'horaire / How to request a booking
