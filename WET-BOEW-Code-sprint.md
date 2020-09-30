@@ -8,7 +8,7 @@ Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait 
 * **13h30 - 14h00:** Beta theme & topic template code review
 * **14h00 - 16h00:** "Add to calendar" plugin development
 * **15h00 - 15h15:** Discussion libre / Open discussion
-* **15h15 - 16h00:** [Disponible / Available]
+* **15h15 - 16h00:** Eric Dunsworth's "Draft" Pull requests revisit and form font sizes discussion.
 
 ### 2020-10-13
 
