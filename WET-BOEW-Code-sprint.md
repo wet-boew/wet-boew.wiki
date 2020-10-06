@@ -2,15 +2,15 @@ Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait 
 
 ## Ordre du jour / Agenda
 
-### 2020-10-06
-
-* **13h00 - 13h30:** Discussion libre / Open discussion
-* **13h30 - 14h00:** Beta theme & topic template code review
-* **14h00 - 15h00:** "Add to calendar" plugin development
-* **15h00 - 15h30:** Puzzle feature
-* **15h30 - 16h00:** Eric Dunsworth's "Draft" Pull requests revisit and form font sizes discussion
-
 ### 2020-10-13
+
+* **13h00 - 13h30:** Nick F. - Talk about wet-boew PCH needs
+* **13h30 - 14h00:** Discussion libre / Open discussion
+* **14h00 - 16h00:** [Disponible / Available]
+* **15h00 - 15h15:** Discussion libre / Open discussion
+* **15h15 - 16h00:** [Disponible / Available]
+
+### 2020-10-20
 
 * **13h00 - 13h30:** Discussion libre / Open discussion
 * **13h30 - 14h00:** [Disponible / Available]
@@ -18,9 +18,9 @@ Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait 
 * **15h00 - 15h15:** Discussion libre / Open discussion
 * **15h15 - 16h00:** [Disponible / Available]
 
-### 2020-10-20
+### 2020-10-27
 
-* À planifier le ou après / To be planned on or after: 2020-10-06
+* À planifier le ou après / To be planned on or after: 2020-10-13
 
 ***
 
