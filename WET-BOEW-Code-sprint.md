@@ -6,7 +6,7 @@ Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait 
 
 * **13h00 - 13h30:** Nick F. - Talk about wet-boew PCH needs
 * **13h30 - 14h00:** Discussion libre / Open discussion
-* **14h00 - 16h00:** [Disponible / Available]
+* **14h00 - 15h00:** GCWeb - Build: Remove provisional task/rules/conditions/CSS #1693
 * **15h00 - 15h15:** Discussion libre / Open discussion
 * **15h15 - 16h00:** [Disponible / Available]
 
