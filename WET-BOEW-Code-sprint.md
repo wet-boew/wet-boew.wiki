@@ -8,7 +8,7 @@ Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait 
 * **13h30 - 14h00:** Discussion libre / Open discussion
 * **14h00 - 15h00:** GCWeb - Build: Remove provisional task/rules/conditions/CSS #1693
 * **15h00 - 15h15:** Discussion libre / Open discussion
-* **15h15 - 16h00:** [Disponible / Available]
+* **15h15 - 16h00:** GET with forms
 
 ### 2020-10-20
 
