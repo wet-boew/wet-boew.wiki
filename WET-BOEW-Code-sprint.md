@@ -2,14 +2,6 @@ Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait 
 
 ## Ordre du jour / Agenda
 
-### 2020-10-13
-
-* **13h00 - 13h30:** Nick F. - Talk about wet-boew PCH needs
-* **13h30 - 14h00:** Discussion libre / Open discussion
-* **14h00 - 15h00:** GCWeb - Build: Remove provisional task/rules/conditions/CSS #1693
-* **15h00 - 15h15:** Discussion libre / Open discussion
-* **15h15 - 16h00:** GET with forms
-
 ### 2020-10-20
 
 * **13h00 - 13h30:** Discussion libre / Open discussion
@@ -20,13 +12,21 @@ Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait 
 
 ### 2020-10-27
 
-* À planifier le ou après / To be planned on or after: 2020-10-13
+* **13h00 - 13h30:** Discussion libre / Open discussion
+* **13h30 - 14h00:** [Disponible / Available]
+* **14h00 - 16h00:** [Disponible / Available]
+* **15h00 - 15h15:** Discussion libre / Open discussion
+* **15h15 - 16h00:** [Disponible / Available]
+
+### 2020-11-03
+
+* À planifier le ou après / To be planned on or after: 2020-10-20
 
 ***
 
 ## Pour ce joindre / To join
 
-2020-09-29 - [Teams meeting](https://teams.microsoft.com/l/meetup-join/19%3a06c7811bec0a4f63869712e3ff49c2f2%40thread.tacv2/1601300525884?context=%7b%22Tid%22%3a%229ed55846-8a81-4246-acd8-b1a01abfc0d1%22%2c%22Oid%22%3a%22982d0413-9b81-416c-b9ce-2c6985b2a5b8%22%7d)
+[Teams meeting](https://teams.microsoft.com/l/meetup-join/19%3a06c7811bec0a4f63869712e3ff49c2f2%40thread.tacv2/1601300525884?context=%7b%22Tid%22%3a%229ed55846-8a81-4246-acd8-b1a01abfc0d1%22%2c%22Oid%22%3a%22982d0413-9b81-416c-b9ce-2c6985b2a5b8%22%7d)
 
 
 ## Comment être à l'horaire / How to request a booking
