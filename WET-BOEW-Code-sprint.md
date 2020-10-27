@@ -5,16 +5,15 @@ Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait 
 ### 2020-10-27
 
 * **13h00 - 13h30:** Discussion libre / Open discussion
-* **13h30 - 14h00:** Invitation manager review with Djamila
-* **14h00 - 15h00:** Exit script plugin with Ilya
-* **15h00 - 15h30:** Discussion libre / Open discussion
+* **13h30 - 15h00:** Invitation manager review with Djamila
+* **15h00 - 15h30:** Exit script plugin with Ilya
 * **15h30 - 16h00:** PCH - Puzzle and lightbox
 
 ### 2020-11-03
 
 * **13h00 - 13h30:** Discussion libre / Open discussion
 * **13h30 - 14h00:** Add to calendar provisional feature
-* **14h00 - 15h00:** [Disponible / Available]
+* **14h00 - 15h00:** Invitation manager review with Djamila
 * **15h00 - 15h15:** Discussion libre / Open discussion
 * **15h15 - 16h00:** [Disponible / Available]
 
