@@ -5,8 +5,8 @@ Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait 
 ### 2020-11-03
 
 * **13h00 - 13h30:** Discussion libre / Open discussion
-* **13h30 - 14h00:** Add to calendar provisional feature
-* **14h00 - 15h00:** Invitation manager review with Djamila
+* **13h30 - 14h30:** Add to calendar provisional feature
+* **14h30 - 15h00:** Discussion libre / Open discussion
 * **IMPORTANT:** Le Code sprint se termine à 15h pour des raisons exceptionnelles / Code sprint ends at 3pm for exceptional reasons.
 
 ### 2020-11-10
