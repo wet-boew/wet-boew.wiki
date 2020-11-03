@@ -2,14 +2,15 @@ Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait 
 
 ## Ordre du jour / Agenda
 
-### 2020-11-03
+### 2020-11-10
 
 * **13h00 - 13h30:** Discussion libre / Open discussion
-* **13h30 - 14h30:** Add to calendar provisional feature
-* **14h30 - 15h00:** Discussion libre / Open discussion
-* **IMPORTANT:** Le Code sprint se termine à 15h pour des raisons exceptionnelles / Code sprint ends at 3pm for exceptional reasons.
+* **13h30 - 14h00:** Add to calendar plugin development
+* **14h00 - 15h00:** [Disponible / Available]
+* **15h00 - 15h15:** Discussion libre / Open discussion
+* **15h15 - 16h00:** [Disponible / Available]
 
-### 2020-11-10
+### 2020-11-17
 
 * **13h00 - 13h30:** Discussion libre / Open discussion
 * **13h30 - 14h00:** [Disponible / Available]
@@ -17,9 +18,9 @@ Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait 
 * **15h00 - 15h15:** Discussion libre / Open discussion
 * **15h15 - 16h00:** [Disponible / Available]
 
-### 2020-11-17
+### 2020-11-24
 
-* À planifier le ou après / To be planned on or after: 2020-11-03
+* À planifier le ou après / To be planned on or after: 2020-11-10
 
 ***
 
