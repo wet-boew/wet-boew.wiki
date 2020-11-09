@@ -6,7 +6,7 @@ Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait 
 
 * **13h00 - 13h30:** Discussion libre / Open discussion
 * **13h30 - 14h00:** Add to calendar plugin development
-* **14h00 - 15h00:** [Disponible / Available]
+* **14h00 - 15h00:** GCWeb setup for Djamila
 * **15h00 - 15h15:** Discussion libre / Open discussion
 * **15h15 - 16h00:** [Disponible / Available]
 
