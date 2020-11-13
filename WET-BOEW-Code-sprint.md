@@ -7,7 +7,7 @@ Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait 
 * **13h00 - 13h30:** Discussion libre / Open discussion
 * **13h30 - 14h00:** Add to calendar plugin development
 * **14h00 - 15h00:** [Disponible / Available]
-* **14h45 - 15h30:** Discussion libre / Open discussion
+* **14h45 - 15h30:** GC Subway and structured data with David Elisma (DTO)
 * **15h30 - 16h00:** [Disponible / Available]
 
 ### 2020-11-24
