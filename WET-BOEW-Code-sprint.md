@@ -4,7 +4,7 @@ Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait 
 
 ### 2020-11-24
 
-* **13h00 - 13h10:** Discussion libre / Open discussion
+* **13h00 - 13h30:** Discussion libre / Open discussion
 * **13h30 - 14h00:** Ilya - Fix typo in exit script
 * **14h00 - 15h00:** David - GC subway navigation
 * **15h00 - 15h15:** Discussion libre / Open discussion
