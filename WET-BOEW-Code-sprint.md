@@ -11,7 +11,6 @@ Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait 
 * **14h45 - 15h30:** Discussion libre / Open discussion
 * **15h30 - 16h00:** [Disponible / Available]
 
-
 ### 2020-12-08
 
 * **13h00 - 13h10:** Discussion libre / Open discussion
@@ -20,6 +19,8 @@ Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait 
 * **14h00 - 14h45:** [Disponible / Available]
 * **14h45 - 15h30:** Discussion libre / Open discussion
 * **15h30 - 16h00:** [Disponible / Available]
+
+### 2020-12-15
 
 * À planifier le ou après / To be planned on or after: 2020-12-01
 
