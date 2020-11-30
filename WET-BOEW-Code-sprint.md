@@ -2,19 +2,10 @@ Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait 
 
 ## Ordre du jour / Agenda
 
-### 2020-11-24
-
-* **13h00 - 13h30:** Discussion libre / Open discussion
-* **13h30 - 14h00:** Ilya - Fix typo in exit script
-* **14h00 - 15h00:** David - GC subway navigation
-* **15h00 - 15h15:** Discussion libre / Open discussion
-* **15h15 - 15h45:** Talk about technical accessibility issue with Max (BDO)
-* **15h45 - 16h00:** Discussion libre / Open discussion
-
 ### 2020-12-01
 
 * **13h00 - 13h10:** Discussion libre / Open discussion
-* **13h10 - 13h30:** Add to calendar plugin development
+* **13h10 - 13h30:** [Disponible / Available]
 * **13h30 - 14h00:** [Disponible / Available]
 * **14h00 - 14h45:** [Disponible / Available]
 * **14h45 - 15h30:** Discussion libre / Open discussion
@@ -23,7 +14,14 @@ Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait 
 
 ### 2020-12-08
 
-* À planifier le ou après / To be planned on or after: 2020-11-17
+* **13h00 - 13h10:** Discussion libre / Open discussion
+* **13h10 - 13h30:** [Disponible / Available]
+* **13h30 - 14h00:** [Disponible / Available]
+* **14h00 - 14h45:** [Disponible / Available]
+* **14h45 - 15h30:** Discussion libre / Open discussion
+* **15h30 - 16h00:** [Disponible / Available]
+
+* À planifier le ou après / To be planned on or after: 2020-12-01
 
 ***
 
