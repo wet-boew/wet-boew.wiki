@@ -2,14 +2,6 @@ Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait 
 
 ## Ordre du jour / Agenda
 
-### 2020-12-08
-
-* **13h00 - 13h15:** Discussion libre / Open discussion
-* **13h15 - 14h00:** Checklist with David E.
-* **14h00 - 15h00:** [Disponible / Available]
-* **15h00 - 15h30:** Discussion libre / Open discussion
-* **15h30 - 16h00:** [Disponible / Available]
-
 ### 2020-12-15
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
@@ -20,7 +12,15 @@ Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait 
 
 ### 2020-12-22
 
-* À planifier le ou après / To be planned on or after: 2020-12-08
+* **13h00 - 13h15:** Discussion libre / Open discussion
+* **13h15 - 14h00:** [Disponible / Available]
+* **14h00 - 15h00:** [Disponible / Available]
+* **15h00 - 15h30:** Discussion libre / Open discussion
+* **15h30 - 16h00:** [Disponible / Available]
+
+### 2020-12-29
+
+* À planifier le ou après / To be planned on or after: 2020-12-15
 
 ***
 
