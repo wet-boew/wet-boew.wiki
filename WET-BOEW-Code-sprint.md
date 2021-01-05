@@ -6,7 +6,7 @@ Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait 
 
 * **13h00 - 13h30:** GC checklist avec David 
 * **13h30 - 14h00:** Bubble with Weiquan
-* **14h00 - 15h00:** [Disponible / Available]
+* **14h00 - 15h00:** Pattern attribute and custom CSS with Nick
 * **15h00 - 15h30:** Discussion libre / Open discussion
 * **15h30 - 16h00:** [Disponible / Available]
 
