@@ -6,7 +6,7 @@ Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait 
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h00:** [Disponible / Available]
-* **14h00 - 15h00:** [Disponible / Available]
+* **14h00 - 15h00:** GC Subway pattern & GCWeb setup with CRA 
 * **15h00 - 15h30:** Discussion libre / Open discussion
 * **15h30 - 16h00:** [Disponible / Available]
 
