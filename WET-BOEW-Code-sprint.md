@@ -7,8 +7,8 @@ Toutes les heures sont en Heure Normale de l’Est. / All times are in Eastern S
 ### 2021-02-23
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
-* **13h15 - 14h00:** Defining the GCWeb Jekyll public API according to semantic versioning 2.0
-* **14h00 - 15h00:** [Disponible / Available]
+* **13h15 - 14h30:** Defining the GCWeb Jekyll public API according to semantic versioning 2.0
+* **14h30 - 15h00:** [Disponible / Available]
 * **15h00 - 15h30:** Discussion libre / Open discussion
 * **15h30 - 16h00:** [Disponible / Available]
 
