@@ -4,14 +4,6 @@ Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait 
 Toutes les heures sont en Heure Normale de l’Est. / All times are in Eastern Standard Time.
 
 
-### 2021-02-23
-
-* **13h00 - 13h15:** Discussion libre / Open discussion
-* **13h15 - 14h30:** Defining the GCWeb Jekyll public API according to semantic versioning 2.0
-* **14h30 - 15h00:** [Disponible / Available]
-* **15h00 - 15h30:** Discussion libre / Open discussion
-* **15h30 - 16h00:** [Disponible / Available]
-
 ### 2021-03-02
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
@@ -22,7 +14,15 @@ Toutes les heures sont en Heure Normale de l’Est. / All times are in Eastern S
 
 ### 2021-03-09
 
-* À planifier le ou après / To be planned on or after: 2020-02-09
+* **13h00 - 13h15:** Discussion libre / Open discussion
+* **13h15 - 14h30:** [Disponible / Available]
+* **14h30 - 15h00:** [Disponible / Available]
+* **15h00 - 15h30:** Discussion libre / Open discussion
+* **15h30 - 16h00:** [Disponible / Available]
+
+### 2021-03-16
+
+* À planifier le ou après / To be planned on or after: 2021-03-02
 
 ***
 
