@@ -9,8 +9,7 @@ Toutes les heures sont en Heure Normale de l’Est. / All times are in Eastern S
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h00:** [Disponible / Available]
 * **14h00 - 14h30:** [Disponible / Available]
-* **14h30 - 15h00:** Discussion libre / Open discussion
-* **15h00 - 16h00:** [Disponible / Available]
+* **14h30:** FIN prématurée de la rencontre / Premature END of meeting
 
 ### 2021-03-09
 
