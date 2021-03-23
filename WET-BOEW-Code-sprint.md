@@ -9,7 +9,7 @@ Toutes les heures sont en Heure Normale de l’Est. / All times are in Eastern S
 * **13h15 - 14h30:** [Disponible / Available]
 * **14h30 - 15h00:** [Disponible / Available]
 * **15h00 - 15h30:** Discussion libre / Open discussion
-* **15h30 - 16h00:** [Disponible / Available]
+* **15h30 - 16h00:** [Details / Summary headings (#9048)](https://github.com/wet-boew/wet-boew/pull/9045) with Eric
 
 ### 2021-03-30
 
