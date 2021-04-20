@@ -9,7 +9,7 @@ Toutes les heures sont en Heure Normale de l’Est. / All times are in Eastern S
 * **13h15 - 14h30:** HTML to Data
 * **14h30 - 15h00:** Add to calendar plugin
 * **15h30 - 15h30:** Questions from David (TBS)
-* **15h30 - 16h00:** [Disponible / Available]
+* **15h30 - 16h00:** Discussion libre / Open discussion
 
 ### 2021-04-27
 
