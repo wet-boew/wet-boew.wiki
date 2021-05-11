@@ -6,7 +6,7 @@ Toutes les heures sont en Heure Normale de l’Est. / All times are in Eastern S
 ### 2021-05-11
 
 * **13h00 - 13h15:** Discussion libre / Open discussion (Components styling practices)
-* **13h15 - 14h30:** [Disponible / Available]
+* **13h15 - 14h30:** Use URL mapping + JSON Manager for ESDC publication
 * **14h30 - 15h00:** Chat Bot & Méli-mélo with ESDC
 * **15h00 - 15h30:** Discussion libre / Open discussion
 * **15h30 - 16h00:** [Disponible / Available]
