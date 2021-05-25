@@ -10,7 +10,7 @@ Toutes les heures sont en Heure Normale de l’Est. / All times are in Eastern S
 * **13h15 - 14h30:** Implement custom red colour CSS (PCH)
 * **14h30 - 15h00:** [Disponible / Available]
 * **15h00 - 15h30:** Discussion libre / Open discussion
-* **15h30 - 16h00:** [Disponible / Available]
+* **15h30 - 16h00:** Discuss some of @EricDunsworth's PRs ([wet-boew/wet-boew#9045](https://github.com/wet-boew/wet-boew/pull/9045), [wet-boew/GCWeb#1786](https://github.com/wet-boew/GCWeb/pull/1786) and [wet-boew/GCWeb#1816](https://github.com/wet-boew/GCWeb/pull/1816))
 
 ### 2021-06-01
 
