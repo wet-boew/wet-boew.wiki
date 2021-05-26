@@ -4,14 +4,6 @@ Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait 
 Toutes les heures sont en Heure Normale de l’Est. / All times are in Eastern Standard Time.
 
 
-### 2021-05-25
-
-* **13h00 - 13h15:** Discussion libre / Open discussion
-* **13h15 - 14h30:** Implement custom red colour CSS (PCH)
-* **14h30 - 15h00:** [Disponible / Available]
-* **15h00 - 15h30:** Discussion libre / Open discussion
-* **15h30 - 16h00:** Discuss some of @EricDunsworth's PRs ([wet-boew/wet-boew#9045](https://github.com/wet-boew/wet-boew/pull/9045), [wet-boew/GCWeb#1786](https://github.com/wet-boew/GCWeb/pull/1786) and [wet-boew/GCWeb#1816](https://github.com/wet-boew/GCWeb/pull/1816))
-
 ### 2021-06-01
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
@@ -20,18 +12,25 @@ Toutes les heures sont en Heure Normale de l’Est. / All times are in Eastern S
 * **15h00 - 15h30:** Discussion libre / Open discussion
 * **15h30 - 16h00:** [Disponible / Available]
 
-
 ### 2021-06-08
-
-* À planifier le ou après le prochain code sprint / To be planned on or after the next code sprint.
-
-### Au dernier Code sprint / Last week @ Code sprint
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h30:** [Disponible / Available]
 * **14h30 - 15h00:** [Disponible / Available]
 * **15h00 - 15h30:** Discussion libre / Open discussion
 * **15h30 - 16h00:** [Disponible / Available]
+
+### 2021-06-15
+
+* À planifier le ou après le prochain code sprint / To be planned on or after the next code sprint.
+
+### Au dernier Code sprint / Last week @ Code sprint
+
+* **13h00 - 13h15:** Discussion libre / Open discussion
+* **13h15 - 14h30:** Implement custom red colour CSS (PCH)
+* **14h30 - 15h00:** [Disponible / Available]
+* **15h00 - 15h30:** Discussion libre / Open discussion
+* **15h30 - 16h00:** Discuss some of @EricDunsworth's PRs ([wet-boew/wet-boew#9045](https://github.com/wet-boew/wet-boew/pull/9045), [wet-boew/GCWeb#1786](https://github.com/wet-boew/GCWeb/pull/1786) and [wet-boew/GCWeb#1816](https://github.com/wet-boew/GCWeb/pull/1816))
 
 
 ***
