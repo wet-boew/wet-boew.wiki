@@ -3,31 +3,31 @@ Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait 
 ## Ordre du jour / Agenda
 Toutes les heures sont en Heure Normale de l’Est. / All times are in Eastern Standard Time.
 
-### 2021-06-08
-
-* **13h00 - 13h15:** Discussion libre / Open discussion
-* **13h15 - 14h30:** [Disponible / Available]
-* **14h30 - 15h00:** [Disponible / Available]
-* **15h00 - 15h30:** Discussion libre / Open discussion
-* **15h30 - 16h00:** [Disponible / Available]
-
-### 2021-06-15
-
-* **13h00 - 13h15:** Discussion libre / Open discussion
-* **13h15 - 14h30:** [Disponible / Available]
-* **14h30 - 15h00:** [Disponible / Available]
-* **15h00 - 15h30:** Discussion libre / Open discussion
-* **15h30 - 16h00:** [Disponible / Available]
-
 ### 2021-06-22
+
+* **13h00 - 13h15:** Discussion libre / Open discussion
+* **13h15 - 14h30:** [Disponible / Available]
+* **14h30 - 15h00:** [Disponible / Available]
+* **15h00 - 15h30:** Discussion libre / Open discussion
+* **15h30 - 16h00:** [Disponible / Available]
+
+### 2021-06-29
+
+* **13h00 - 13h15:** Discussion libre / Open discussion
+* **13h15 - 14h30:** [Disponible / Available]
+* **14h30 - 15h00:** [Disponible / Available]
+* **15h00 - 15h30:** Discussion libre / Open discussion
+* **15h30 - 16h00:** [Disponible / Available]
+
+### 2021-07-06
 
 * À planifier le ou après le prochain code sprint / To be planned on or after the next code sprint.
 
 ### Au dernier Code sprint / Last week @ Code sprint
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
-* **13h15 - 14h00:** PCH - Canada Day thematic review
-* **14h00 - 15h00:** Review Fieldflow PR and Checkbox PR
+* **13h15 - 14h30:** [Disponible / Available]
+* **14h30 - 15h00:** [Disponible / Available]
 * **15h00 - 15h30:** Discussion libre / Open discussion
 * **15h30 - 16h00:** [Disponible / Available]
 
