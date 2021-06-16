@@ -6,7 +6,7 @@ Toutes les heures sont en Heure Normale de l’Est. / All times are in Eastern S
 ### 2021-06-22
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
-* **13h15 - 14h30:** [Disponible / Available]
+* **13h15 - 14h30:** PMPS (URL mapping and JSON transform use case) with ESDC
 * **14h30 - 15h00:** [Disponible / Available]
 * **15h00 - 15h30:** Discussion libre / Open discussion
 * **15h30 - 16h00:** [Disponible / Available]
