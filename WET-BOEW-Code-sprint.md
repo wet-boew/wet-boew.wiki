@@ -3,15 +3,15 @@ Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait 
 ## Ordre du jour / Agenda
 Toutes les heures sont en Heure Normale de l’Est. / All times are in Eastern Standard Time.
 
-### 2021-06-22
+### 2021-07-06 (will exceptionally be hold from 1:30pm to 3:30pm)
 
-* **13h00 - 13h15:** Discussion libre / Open discussion (.gc-featured-link: H2 vs P with Éric G., David and Pierre)
-* **13h15 - 14h30:** [Disponible / Available]
+* **13h00 - 13h30:** ABSENT / AWAY
+* **13h30 - 14h30:** [Disponible / Available]
 * **14h30 - 15h00:** [Disponible / Available]
 * **15h00 - 15h30:** Discussion libre / Open discussion
-* **15h30 - 16h00:** [Disponible / Available]
+* **15h30 - 16h00:** ABSENT / AWAY
 
-### 2021-06-29
+### 2021-07-13
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h30:** [Disponible / Available]
@@ -19,7 +19,7 @@ Toutes les heures sont en Heure Normale de l’Est. / All times are in Eastern S
 * **15h00 - 15h30:** Discussion libre / Open discussion
 * **15h30 - 16h00:** [Disponible / Available]
 
-### 2021-07-06
+### 2021-07-20
 
 * À planifier le ou après le prochain code sprint / To be planned on or after the next code sprint.
 
