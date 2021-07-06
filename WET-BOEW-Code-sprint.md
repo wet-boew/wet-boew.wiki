@@ -1,14 +1,13 @@
 Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait avant mars 2020 à la place du Portage à Gatineau. Comme toujours tous sont bienvenu et peuvent y participer mais nous avons planifier certain sujets de travaux à l'avance. Voir les details ci-dessous. /// This is the new formula which is similar to the in-person experience we had before March 2020 at Place du Portage in Gatineau. Just like before, everyone is welcome and can participate. However, this time we have planned certain work subjects in advance. See details below.
 
 ## Ordre du jour / Agenda
-Toutes les heures sont en Heure Normale de l’Est. / All times are in Eastern Standard Time.
+Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
-### 2021-07-06 (will exceptionally be hold from 1:30pm to 3:30pm)
+### 2021-07-06 (will exceptionally be hold from 2:00pm to 3:30pm)
 
-* **13h00 - 13h30:** ABSENT / AWAY
-* **13h30 - 14h30:** [Disponible / Available]
-* **14h30 - 15h00:** [Disponible / Available]
-* **15h00 - 15h30:** Discussion libre / Open discussion
+* **13h00 - 14h00:** ABSENT / AWAY
+* **14h00 - 15h00:** [Disponible / Available]
+* **15h00 - 15h30:** [Disponible / Available]
 * **15h30 - 16h00:** ABSENT / AWAY
 
 ### 2021-07-13
