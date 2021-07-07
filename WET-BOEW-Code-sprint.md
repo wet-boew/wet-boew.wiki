@@ -6,8 +6,8 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 ### 2021-07-06 (will exceptionally be hold from 2:00pm to 3:30pm)
 
 * **13h00 - 14h00:** ABSENT / AWAY
-* **14h00 - 15h00:** [Disponible / Available]
-* **15h00 - 15h30:** [Disponible / Available]
+* **14h00 - 15h00:** WET-BOEW & GCWeb issues review
+* **15h00 - 15h30:** Featured link and Features with DTO
 * **15h30 - 16h00:** ABSENT / AWAY
 
 ### 2021-07-13
