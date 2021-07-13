@@ -8,7 +8,8 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 * **13h00 - 13h30:** Discussion libre / Open discussion
 * **13h30 - 14h30:** [Disponible / Available]
 * **14h30 - 15h00:** [Disponible / Available]
-* **15h00 - 16h00:** Step Form & GC Subway with CRA
+* **15h00 - 15h45:** Step Form & GC Subway with CRA
+* **15h45:** Meeting ends
 
 ### 2021-07-20
 
