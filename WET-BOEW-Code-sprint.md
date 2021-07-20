@@ -6,9 +6,9 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 ### 2021-07-20
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
-* **13h15 - 14h00:** Reviewing Pull requests
+* **13h15 - 14h00:** Canada.ca Visual typography with DTO
 * **14h00 - 15h00:** UNAVAILABLE (Coffee break)
-* **15h00 - 15h30:** Canada.ca Visual typography with DTO
+* **15h00 - 15h30:** Reviewing Pull requests
 * **15h30 - 16h00:** [Disponible / Available]
 
 ### 2021-07-27
