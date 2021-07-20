@@ -3,34 +3,28 @@ Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait 
 ## Ordre du jour / Agenda
 Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
-### 2021-07-20
+### 2021-07-27
+
+* **13h00 - 13h15:** Discussion libre / Open discussion
+* **13h15 - 14h30:** [Disponible / Available]
+* **14h30 - 15h30:** GC Subway and Steps Form with CRA
+* **15h30 - 16h00:** [Disponible / Available]
+
+### 2021-08-03
+
+* **CANCELLED**
+
+### 2021-08-10
+
+* À planifier le ou après le prochain code sprint / To be planned on or after the next code sprint.
+
+### Au dernier Code sprint / Last week @ Code sprint
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h00:** Canada.ca Visual typography with DTO
 * **14h00 - 15h00:** UNAVAILABLE (Coffee break)
 * **15h00 - 15h30:** Reviewing Pull requests
 * **15h30 - 16h00:** [Disponible / Available]
-
-### 2021-07-27
-
-* **13h00 - 13h15:** Discussion libre / Open discussion
-* **13h15 - 14h30:** [Disponible / Available]
-* **14h30 - 15h00:** [Disponible / Available]
-* **15h00 - 15h30:** Discussion libre / Open discussion
-* **15h30 - 16h00:** [Disponible / Available]
-
-### 2021-08-03
-
-* À planifier le ou après le prochain code sprint / To be planned on or after the next code sprint.
-
-### Au dernier Code sprint / Last week @ Code sprint
-
-* **13h15:** Start of meeting
-* **13h15 - 13h30:** Discussion libre / Open discussion
-* **13h30 - 14h30:** [Disponible / Available]
-* **14h30 - 15h00:** [Disponible / Available]
-* **15h00 - 15h45:** Step Form & GC Subway with CRA
-* **15h45:** End of meeting
 
 ***
 
