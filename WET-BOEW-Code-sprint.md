@@ -3,7 +3,15 @@ Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait 
 ## Ordre du jour / Agenda
 Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
-### 2021-07-21
+### 2021-07-20
+
+* **13h00 - 13h15:** Discussion libre / Open discussion
+* **13h15 - 14h00:** Reviewing Pull requests
+* **14h00 - 15h00:** UNAVAILABLE (Coffee break)
+* **15h00 - 15h30:** Canada.ca Visual typography with DTO
+* **15h30 - 16h00:** [Disponible / Available]
+
+### 2021-07-27
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h30:** [Disponible / Available]
@@ -11,15 +19,7 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 * **15h00 - 15h30:** Discussion libre / Open discussion
 * **15h30 - 16h00:** [Disponible / Available]
 
-### 2021-07-28
-
-* **13h00 - 13h15:** Discussion libre / Open discussion
-* **13h15 - 14h30:** [Disponible / Available]
-* **14h30 - 15h00:** [Disponible / Available]
-* **15h00 - 15h30:** Discussion libre / Open discussion
-* **15h30 - 16h00:** [Disponible / Available]
-
-### 2021-08-04
+### 2021-08-03
 
 * À planifier le ou après le prochain code sprint / To be planned on or after the next code sprint.
 
