@@ -6,7 +6,7 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 ### 2021-07-27
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
-* **13h15 - 14h30:** [Disponible / Available]
+* **13h15 - 14h30:** PR Review
 * **14h30 - 15h30:** GC Subway and Steps Form with CRA
 * **15h30 - 16h00:** [Disponible / Available]
 
