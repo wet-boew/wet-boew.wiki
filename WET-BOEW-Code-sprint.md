@@ -32,11 +32,11 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 * [Code sprint hebdomadaire du mardi après-midi / Afternoon Tuesday weekly code sprint: 
   MS Teams meeting](https://teams.microsoft.com/l/meetup-join/19%3a06c7811bec0a4f63869712e3ff49c2f2%40thread.tacv2/1601300525884?context=%7b%22Tid%22%3a%229ed55846-8a81-4246-acd8-b1a01abfc0d1%22%2c%22Oid%22%3a%22982d0413-9b81-416c-b9ce-2c6985b2a5b8%22%7d)
 * [Revue technique hebdomadaire (mercredi à 10h-11h EST) / Technical weekly review (Wednesday at 10-11am EAST):
-  MS Teams meeting](https://teams.microsoft.com/l/meetup-join/19%3a12a76f16ae244729bda36ae0a1c32d6c%40thread.tacv2/1601924253544?context=%7b%22Tid%22%3a%229ed55846-8a81-4246-acd8-b1a01abfc0d1%22%2c%22Oid%22%3a%22982d0413-9b81-416c-b9ce-2c6985b2a5b8%22%7d)
+  MS Teams meeting](https://teams.microsoft.com/l/meetup-join/19%3a12a76f16ae244729bda36ae0a1c32d6c%40thread.tacv2/1601924253544?context=%7b%22Tid%22%3a%229ed55846-8a81-4246-acd8-b1a01abfc0d1%22%2c%22Oid%22%3a%22982d0413-9b81-416c-b9ce-2c6985b2a5b8%22%7d) EXCEPTIONALLY FROM 10:30 to 11:00 ON JULY 28, 2021
 
 ## Comment être à l'horaire / How to request a booking
 
-* Soumettre un PR qui nécessite une revue technique. Certaines de ces revues seront planifiées lors que la revue technique hebdomaire (qui se trouve à être une autre rencontre récurrente). /// Submit a PR that needs a technical review. Some of these reviews will be planned during the weekly technical review (which is another recurring meeting).
+* Soumettre un PR qui nécessite une revue technique. Certaines de ces revues seront planifiées lors de la revue technique hebdomadaire (qui se trouve à être une autre rencontre récurrente). /// Submit a PR that needs a technical review. Some of these reviews will be planned during the weekly technical review (which is another recurring meeting).
 * Contacter l'éditeur principal de Service Canada via leur formulaire de requête. /// Contact Service Canada Principal publisher through their service desk.
 * Faire une demande lors de la revue technique hebdomadaire ou de la rencontre mensuelle du WET Roadmap /// Ask for a booking during weekly technical review or monthly WET-BOEW roadmap meeting.
 * En dernier lieu, par courriel à l'adresse au bas de cette page. Les demandes faites via le formulaire de requêtes à l'éditeur principal sera préféré. /// As a last resort, by email at the address below. Requests done through Principal publisher's service desk are preferred.
