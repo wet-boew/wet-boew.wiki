@@ -3,27 +3,27 @@ Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait 
 ## Ordre du jour / Agenda
 Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
-### 2021-08-03
-
-* **CANCELLED**
-
 ### 2021-08-10
+
+* **13h00 - 14h00:** UNAVAILABLE, Please join at 2pm
+* **14h00 - 14h30:** Discussion libre / Open discussion
+* **14h30 - 15h30:** [Disponible / Available]
+* **15h30 - 16h00:** [Disponible / Available]
+
+### 2021-08-17
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h30:** [Disponible / Available]
 * **14h30 - 15h30:** [Disponible / Available]
 * **15h30 - 16h00:** [Disponible / Available]
 
-### 2021-08-17
+### 2021-08-24
 
 * À planifier le ou après le prochain code sprint / To be planned on or after the next code sprint.
 
 ### Au dernier Code sprint / Last week @ Code sprint
 
-* **13h00 - 13h15:** Discussion libre / Open discussion
-* **13h15 - 14h30:** PR Review
-* **14h30 - 15h30:** GC Subway and Steps Form with CRA
-* **15h30 - 16h00:** [Disponible / Available]
+* WAS CANCELLED
 
 ***
 
@@ -32,7 +32,7 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 * [Code sprint hebdomadaire du mardi après-midi / Afternoon Tuesday weekly code sprint: 
   MS Teams meeting](https://teams.microsoft.com/l/meetup-join/19%3a06c7811bec0a4f63869712e3ff49c2f2%40thread.tacv2/1601300525884?context=%7b%22Tid%22%3a%229ed55846-8a81-4246-acd8-b1a01abfc0d1%22%2c%22Oid%22%3a%22982d0413-9b81-416c-b9ce-2c6985b2a5b8%22%7d)
 * [Revue technique hebdomadaire (mercredi à 10h-11h EST) / Technical weekly review (Wednesday at 10-11am EAST):
-  MS Teams meeting](https://teams.microsoft.com/l/meetup-join/19%3a12a76f16ae244729bda36ae0a1c32d6c%40thread.tacv2/1601924253544?context=%7b%22Tid%22%3a%229ed55846-8a81-4246-acd8-b1a01abfc0d1%22%2c%22Oid%22%3a%22982d0413-9b81-416c-b9ce-2c6985b2a5b8%22%7d) EXCEPTIONALLY AT 10:30 ON JULY 28
+  MS Teams meeting](https://teams.microsoft.com/l/meetup-join/19%3a12a76f16ae244729bda36ae0a1c32d6c%40thread.tacv2/1601924253544?context=%7b%22Tid%22%3a%229ed55846-8a81-4246-acd8-b1a01abfc0d1%22%2c%22Oid%22%3a%22982d0413-9b81-416c-b9ce-2c6985b2a5b8%22%7d)
 
 ## Comment être à l'horaire / How to request a booking
 
