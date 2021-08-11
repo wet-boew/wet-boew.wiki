@@ -3,27 +3,30 @@ Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait 
 ## Ordre du jour / Agenda
 Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
-### 2021-08-10
+### 2021-08-17
 
 * **13h00 - 14h00:** UNAVAILABLE, Please join at 2pm
-* **14h00 - 14h30:** Discussion libre / Open discussion
+* **14h00 - 14h30:** [Disponible / Available]
 * **14h30 - 15h30:** [Disponible / Available]
-* **15h30 - 16h00:** [Disponible / Available]
+* **15h30 - 16h00:** UNAVAILABLE, Code sprint ends at 3:30pm
 
-### 2021-08-17
+### 2021-08-24
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h30:** [Disponible / Available]
 * **14h30 - 15h30:** [Disponible / Available]
 * **15h30 - 16h00:** [Disponible / Available]
 
-### 2021-08-24
+### 2021-08-31
 
 * À planifier le ou après le prochain code sprint / To be planned on or after the next code sprint.
 
 ### Au dernier Code sprint / Last week @ Code sprint
 
-* WAS CANCELLED
+* **13h00 - 14h00:** UNAVAILABLE, Please join at 2pm
+* **14h00 - 14h30:** Discussion libre / Open discussion
+* **14h30 - 15h30:** [Disponible / Available]
+* **15h30 - 16h00:** [Disponible / Available]
 
 ***
 
