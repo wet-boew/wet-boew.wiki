@@ -6,7 +6,7 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 ### 2021-08-17
 
 * **13h00 - 14h00:** UNAVAILABLE, Please join at 2pm
-* **14h00 - 14h30:** [Disponible / Available]
+* **14h00 - 14h30:** Date filters with PCH
 * **14h30 - 15h30:** [Disponible / Available]
 * **15h30 - 16h00:** UNAVAILABLE, Code sprint ends at 3:30pm
 
