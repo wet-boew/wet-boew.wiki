@@ -6,7 +6,7 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 ### 2021-08-24
 
 * **13h00 - 14h00:** UNAVAILABLE
-* **14h00 - 14h30:** [Disponible / Available]
+* **14h00 - 14h30:** Local environment on an ESDC computer?
 * **14h30 - 15h30:** [Disponible / Available]
 * **15h30 - 16h00:** [Disponible / Available]
 
