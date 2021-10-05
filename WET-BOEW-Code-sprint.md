@@ -5,8 +5,8 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
 ### 2021-09-28
 
-* **13h00 - 13h15:** Discussion libre / Open discussion
-* **13h15 - 14h30:** [Disponible / Available]
+* **13h00 - 14h00:** Page success widget with DTO
+* **14h00 - 14h30:** [Disponible / Available]
 * **14h30 - 15h30:** [Disponible / Available]
 * **15h30 - 16h00:** [Disponible / Available]
 
