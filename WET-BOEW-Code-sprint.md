@@ -5,10 +5,9 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
 ### 2021-10-12
 
-* **13h00 - 13h15:** Discussion libre / Open discussion
-* **13h15 - 14h30:** [Disponible / Available]
-* **14h30 - 15h30:** [Disponible / Available]
-* **15h30 - 16h00:** [Disponible / Available]
+* **13h00 - 13h30:** Discussion libre / Open discussion
+* **13h30 - 14h45:** [Disponible / Available]
+* **14h45 - 16h00:** UNAVAILABLE -> Code sprint exceptionally ends at 2:45pm
 
 ### 2021-10-19
 
