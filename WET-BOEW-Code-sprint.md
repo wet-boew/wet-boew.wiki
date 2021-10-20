@@ -3,13 +3,14 @@ Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait 
 ## Ordre du jour / Agenda
 Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
-### 2021-10-12
+### 2021-10-26
 
-* **13h00 - 13h30:** Discussion libre / Open discussion
-* **13h30 - 14h45:** [Disponible / Available]
-* **14h45 - 16h00:** UNAVAILABLE -> Code sprint exceptionally ends at 2:45pm
+* **13h00 - 13h15:** Discussion libre / Open discussion
+* **13h15 - 14h30:** [Disponible / Available]
+* **14h30 - 15h30:** [Disponible / Available]
+* **15h30 - 16h00:** [Disponible / Available]
 
-### 2021-10-19
+### 2021-11-02
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h30:** [Disponible / Available]
@@ -22,10 +23,7 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
 ### Au dernier Code sprint / Last week @ Code sprint
 
-* **13h00 - 14h00:** Page success widget with DTO
-* **14h00 - 14h30:** [Disponible / Available]
-* **14h30 - 15h30:** [Disponible / Available]
-* **15h30 - 16h00:** [Disponible / Available]
+* Discussed about the integration of new feature (Form validation warning) to support the upcoming GC Feedback component
 
 ***
 
