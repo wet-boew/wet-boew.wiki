@@ -13,9 +13,9 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 ### 2021-11-23
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
-* **13h15 - 14h30:** [Disponible / Available]
-* **14h30 - 15h30:** [Disponible / Available]
-* **15h30 - 16h00:** [Disponible / Available]
+* **13h15 - 14h00:** Success stories with PacifiCan (June)
+* **14h00 - 15h00:** [Disponible / Available]
+* **15h00 - 16h00:** [Disponible / Available]
 
 ### The week after / La semaine suivante
 
