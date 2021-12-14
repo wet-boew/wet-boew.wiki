@@ -7,14 +7,15 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h00:** [Disponible / Available]
-* **14h00 - 15h00:** [Disponible / Available]
-* **15h00 - 16h00:** [Disponible / Available]
+* **14h00 - 14h45:** Chris Oakes - CRA
+* **14h45 - 15h45:** WET 4 Lightboxes - AGR
+* **15h45 - 16h00:** [Disponible / Available]
 
 ### 2021-12-21
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h00:** [Disponible / Available]
-* **14h00 - 15h00:** Chris Oakes - CRA
+* **14h00 - 15h00:** [Disponible / Available]
 * **15h00 - 16h00:** [Disponible / Available]
 
 ### The week after / La semaine suivante
