@@ -3,15 +3,18 @@ Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait 
 ## Ordre du jour / Agenda
 Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
-### 2021-12-14
+### 2021-12-21
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h00:** [Disponible / Available]
-* **14h00 - 14h45:** DOMPurify - CRA
-* **14h45 - 15h45:** WET 4 Lightboxes - AGR
-* **15h45 - 16h00:** [Disponible / Available]
+* **14h00 - 15h00:** [Disponible / Available]
+* **15h00 - 16h00:** [Disponible / Available]
 
-### 2021-12-21
+### 2021-12-28
+
+* **Cancelled:** Statutory holiday 
+
+### 2022-01-04
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h00:** [Disponible / Available]
@@ -24,9 +27,12 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
 ### Au dernier Code sprint / Last week @ Code sprint
 
-* **13h00 - 13h30:** Nested Fieldflows and their limitations, with TBS
-* **14h30 - 15h00:** [Disponible / Available]
-* **15h00 - 16h00:** [Disponible / Available]
+
+* **13h00 - 13h15:** Discussion libre / Open discussion
+* **13h15 - 14h00:** [Disponible / Available]
+* **14h00 - 14h45:** DOMPurify - CRA
+* **14h45 - 15h45:** WET 4 Lightboxes - AGR
+* **15h45 - 16h00:** [Disponible / Available]
 
 
 ***
