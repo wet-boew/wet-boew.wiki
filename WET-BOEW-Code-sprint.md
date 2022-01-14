@@ -3,15 +3,11 @@ Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait 
 ## Ordre du jour / Agenda
 Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
-### 2022-01-11
-
-* **13h00 - 13h15:** Discussion libre / Open discussion
-* **13h15 - 14h00:** CADC website moving to Canada.ca theme
-* **14h00 - 14h30:** [Disponible / Available]
-* **14h30 - 15h00:** [Disponible / Available]
-* **15h00 - 16h00:** [Disponible / Available]
-
 ### 2022-01-18
+
+* CANCELLED / ANNULÉ
+
+### 2022-01-25
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h00:** [Disponible / Available]
@@ -25,7 +21,7 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
 ### Au dernier Code sprint / Last week @ Code sprint
 
-* **13h15 - 14h00:** Implement GCWeb and how to include custom CSS+JS (PCH)
+* **13h15 - 14h00:** CADC website moving to Canada.ca theme
 
 ***
 
