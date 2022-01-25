@@ -3,11 +3,15 @@ Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait 
 ## Ordre du jour / Agenda
 Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
-### 2022-01-18
-
-* CANCELLED / ANNULÉ
-
 ### 2022-01-25
+
+* **13h00 - 13h15:** Discussion libre / Open discussion
+* **13h15 - 14h00:** [Disponible / Available]
+* **14h00 - 14h30:** [Disponible / Available]
+* **14h30 - 15h00:** [Disponible / Available]
+* **15h00 - 16h00:** [Disponible / Available]
+
+### 2022-02-01
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h00:** [Disponible / Available]
@@ -21,7 +25,7 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
 ### Au dernier Code sprint / Last week @ Code sprint
 
-* **13h15 - 14h00:** CADC website moving to Canada.ca theme
+* WAS CANCELLED
 
 ***
 
@@ -30,7 +34,7 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 * [Code sprint hebdomadaire du mardi après-midi / Afternoon Tuesday weekly code sprint: 
   MS Teams meeting](https://teams.microsoft.com/l/meetup-join/19%3a06c7811bec0a4f63869712e3ff49c2f2%40thread.tacv2/1601300525884?context=%7b%22Tid%22%3a%229ed55846-8a81-4246-acd8-b1a01abfc0d1%22%2c%22Oid%22%3a%22982d0413-9b81-416c-b9ce-2c6985b2a5b8%22%7d)
 * [Revue technique hebdomadaire (mercredi à 13h30-14h30 EST) / Technical weekly review (Wednesday at 1:30-2:30pm EST):
-  MS Teams meeting](https://teams.microsoft.com/l/meetup-join/19%3a12a76f16ae244729bda36ae0a1c32d6c%40thread.tacv2/1601924253544?context=%7b%22Tid%22%3a%229ed55846-8a81-4246-acd8-b1a01abfc0d1%22%2c%22Oid%22%3a%22982d0413-9b81-416c-b9ce-2c6985b2a5b8%22%7d) (CANCELLED on January 5)
+  MS Teams meeting](https://teams.microsoft.com/l/meetup-join/19%3a12a76f16ae244729bda36ae0a1c32d6c%40thread.tacv2/1601924253544?context=%7b%22Tid%22%3a%229ed55846-8a81-4246-acd8-b1a01abfc0d1%22%2c%22Oid%22%3a%22982d0413-9b81-416c-b9ce-2c6985b2a5b8%22%7d)
 
 ## Comment être à l'horaire / How to request a booking
 
