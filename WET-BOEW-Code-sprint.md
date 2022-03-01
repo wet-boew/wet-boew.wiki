@@ -5,7 +5,7 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
 ### 2022-03-01
 
-* **13h00 - 13h15:** Discussion libre / Open discussion
+* **13h00 - 13h15:** Breadcrumbs with DECD
 * **13h15 - 14h00:** [Disponible / Available]
 * **14h00 - 15h00:** CRA - Discuss about gc-subway pattern
 * **15h00 - 16h00:** [Disponible / Available]
