@@ -1,2 +1,2 @@
-* [Office hours agenda](https://github.com/wet-boew/wet-boew/wiki/WET-BOEW-Code-sprint)
+* [Office hours agenda](https://github.com/wet-boew/wet-boew/wiki/WET-Office-hours,-Heures-de-service-de-la-BOEW)
 * [Roadmap summary](https://wet-boew.github.io/wet-boew-documentation/governance/meeting.html)
