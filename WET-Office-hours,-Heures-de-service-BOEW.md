@@ -1,4 +1,4 @@
-**Formerly known as WET-BOEW Code sprint.**
+** Anciennement connu sous le nom de / Formerly known as: WET-BOEW Code sprint.**
 
 Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait avant mars 2020 à la place du Portage à Gatineau. Comme toujours tous sont bienvenu et peuvent y participer mais nous avons planifier certain sujets de travaux à l'avance. Voir les details ci-dessous. /// This is the new formula which is similar to the in-person experience we had before March 2020 at Place du Portage in Gatineau. Just like before, everyone is welcome and can participate. However, this time we have planned certain work subjects in advance. See details below.
 
