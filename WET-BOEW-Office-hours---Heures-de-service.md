@@ -1,9 +1,11 @@
+**Formerly known as WET-BOEW Code sprint.**
+
 Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait avant mars 2020 à la place du Portage à Gatineau. Comme toujours tous sont bienvenu et peuvent y participer mais nous avons planifier certain sujets de travaux à l'avance. Voir les details ci-dessous. /// This is the new formula which is similar to the in-person experience we had before March 2020 at Place du Portage in Gatineau. Just like before, everyone is welcome and can participate. However, this time we have planned certain work subjects in advance. See details below.
 
 ## Ordre du jour / Agenda
 Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
-### 2022-03-08
+### 2022-03-15
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h00:** [Disponible / Available]
@@ -11,7 +13,7 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 * **14h30 - 15h00:** [Disponible / Available]
 * **15h00 - 16h00:** [Disponible / Available]
 
-### 2022-03-15
+### 2022-03-22
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h00:** [Disponible / Available]
