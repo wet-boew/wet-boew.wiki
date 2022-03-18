@@ -8,9 +8,8 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 ### 2022-03-22
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
-* **13h15 - 14h00:** Lightbox and tables with Polar Knowledge Canada
-* **14h00 - 14h30:** [Disponible / Available]
-* **14h30 - 15h00:** [Disponible / Available]
+* **13h15 - 14h00:** Lightbox and datatables with Polar Knowledge Canada
+* **14h00 - 15h00:** Datatables and local setup with Analytics
 * **15h00 - 16h00:** [Disponible / Available]
 
 ### 2022-03-29
