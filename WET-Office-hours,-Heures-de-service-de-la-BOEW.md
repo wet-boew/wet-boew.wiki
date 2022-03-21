@@ -10,7 +10,8 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h00:** Lightbox and datatables with Polar Knowledge Canada
 * **14h00 - 15h00:** Datatables and local setup with Analytics
-* **15h00 - 16h00:** [Disponible / Available]
+* **15h00 - 15h45:** WCBSN database project - PacifiCan/PaririesCan
+* **15h45 - 16h00:** Discussion libre / Open discussion
 
 ### 2022-03-29
 
