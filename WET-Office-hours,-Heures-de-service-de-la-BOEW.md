@@ -5,15 +5,15 @@ Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait 
 ## Ordre du jour / Agenda
 Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
-### 2022-03-22
+### 2022-03-29
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
-* **13h15 - 14h00:** Lightbox and datatables with Polar Knowledge Canada
-* **14h00 - 15h00:** Datatables and local setup with Analytics
-* **15h00 - 15h45:** WCBSN database project - PacifiCan/PaririesCan
-* **15h45 - 16h00:** Discussion libre / Open discussion
+* **13h15 - 14h00:** [Disponible / Available]
+* **14h00 - 14h30:** [Disponible / Available]
+* **14h30 - 15h00:** [Disponible / Available]
+* **15h00 - 16h00:** [Disponible / Available]
 
-### 2022-03-29
+### 2022-04-05
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h00:** [Disponible / Available]
@@ -27,7 +27,11 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
 ### Aux dernières Heures de service / Last week @ Office hours
 
-* **14h30 - 15h00:** Freestyle template with Office of the Taxpayers' Ombudsman
+* **13h00 - 13h15:** Discussion libre / Open discussion
+* **13h15 - 14h00:** Lightbox and datatables with Polar Knowledge Canada
+* **14h00 - 15h00:** Datatables and local setup with Analytics
+* **15h00 - 15h45:** WCBSN database project - PacifiCan/PaririesCan
+* **15h45 - 16h00:** Discussion libre / Open discussion
 
 ***
 
