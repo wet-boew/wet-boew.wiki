@@ -5,16 +5,17 @@ Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait 
 ## Ordre du jour / Agenda
 Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
-### 2022-04-05
+
+### 2022-04-12
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
-* **13h15 - 14h00:** Implementing the beta institutional profile page - ISC
-* **14h00 - 14h30:** Script on freestyle - CRA
+* **13h15 - 14h00:** [Disponible / Available]
+* **14h00 - 14h30:** Discussion libre / Open discussion
 * **14h30 - 15h00:** [Disponible / Available]
 * **15h00 - 16h00:** [Disponible / Available]
 
 
-### 2022-04-12
+### 2022-04-19
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h00:** [Disponible / Available]
@@ -29,10 +30,10 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 ### Aux dernières Heures de service / Last week @ Office hours
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
-* **13h15 - 14h00:** Lightbox and datatables with Polar Knowledge Canada
-* **14h00 - 15h00:** Datatables and local setup with Analytics
-* **15h00 - 15h45:** WCBSN database project - PacifiCan/PaririesCan
-* **15h45 - 16h00:** Discussion libre / Open discussion
+* **13h15 - 14h00:** Implementing the beta institutional profile page - ISC
+* **14h00 - 14h30:** Script on freestyle - CRA
+* **14h30 - 15h00:** [Disponible / Available]
+* **15h00 - 16h00:** [Disponible / Available]
 
 ***
 
