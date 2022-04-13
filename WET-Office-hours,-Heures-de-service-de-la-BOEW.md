@@ -6,7 +6,7 @@ Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait 
 Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
 
-### 2022-04-12
+### 2022-04-19
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h00:** [Disponible / Available]
@@ -15,7 +15,7 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 * **15h00 - 16h00:** [Disponible / Available]
 
 
-### 2022-04-19
+### 2022-04-26
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h00:** [Disponible / Available]
