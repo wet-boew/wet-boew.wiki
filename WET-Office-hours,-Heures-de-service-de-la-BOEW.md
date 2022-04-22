@@ -6,14 +6,6 @@ Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait 
 Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
 
-### 2022-04-19
-
-* **13h00 - 13h15:** Discussion libre / Open discussion
-* **13h15 - 14h00:** [Disponible / Available]
-* **14h00 - 14h30:** Discussion libre / Open discussion
-* **14h30 - 15h00:** [Disponible / Available]
-* **15h00 - 16h00:** CDTS DotNet with Forces
-
 
 ### 2022-04-26
 
@@ -23,6 +15,16 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 * **14h30 - 15h00:** [Disponible / Available]
 * **15h00 - 16h00:** [Disponible / Available]
 
+
+### 2022-05-03
+
+* **13h00 - 13h15:** Discussion libre / Open discussion
+* **13h15 - 14h00:** [Disponible / Available]
+* **14h00 - 14h30:** Discussion libre / Open discussion
+* **14h30 - 15h00:** [Disponible / Available]
+* **15h00 - 16h00:** [Disponible / Available]
+
+
 ### The week after / La semaine suivante
 
 * À planifier le ou après les prochaines Heures de service / To be planned on or after the next Office hours.
@@ -30,10 +32,10 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 ### Aux dernières Heures de service / Last week @ Office hours
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
-* **13h15 - 14h00:** Implementing the beta institutional profile page - ISC
-* **14h00 - 14h30:** Script on freestyle - CRA
+* **13h15 - 14h00:** [Disponible / Available]
+* **14h00 - 14h30:** Discussion libre / Open discussion
 * **14h30 - 15h00:** [Disponible / Available]
-* **15h00 - 16h00:** [Disponible / Available]
+* **15h00 - 16h00:** CDTS DotNet with Forces
 
 ***
 
