@@ -12,6 +12,9 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h00:** Moodle Compatibility with Dominique
 * **14h00 - 14h45:** BDM - Review estimator to implement as Méli-mélo - Define an early strategy plan
+  - https://canadian-old-age-benefits-estimator.vercel.app/eligibility
+  - https://www.figma.com/file/Q9p7J0SCI3Xn5M1QUVdiT2/DS-Usability-testing
+  - https://github.com/DTS-STN/eligibility-estimator
 * **14h45 - 15h00:** [Disponible / Available]
 * **15h00 - 16h00:** [Disponible / Available]
 
