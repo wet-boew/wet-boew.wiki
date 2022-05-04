@@ -9,7 +9,7 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h00:** Moodle Compatibility with WET
-* **14h00 - 14h30:** [Disponible / Available]
+* **14h00 - 14h30:** 2 columns footer #1947 with ESDC (tentative)
 * **14h30 - 15h15:** CRA Overlay CSS fix and Beta Theme/topic template question
 * **15h15 - 16h00:** [Disponible / Available]
 
