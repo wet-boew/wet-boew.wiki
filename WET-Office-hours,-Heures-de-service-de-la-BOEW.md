@@ -5,13 +5,15 @@ Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait 
 ## Ordre du jour / Agenda
 Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
-### 2022-05-10
-
-* **13h15 - 14h00:** Moodle Compatibility with WET
-
-
-
 ### 2022-05-17
+
+* **13h00 - 13h15:** Discussion libre / Open discussion
+* **13h15 - 14h00:** Moodle Compatibility with WET
+* **14h00 - 14h45:** [Disponible / Available]
+* **14h45 - 15h30:** [Disponible / Available]
+* **15h30 - 16h00:** Discussion libre / Open discussion
+
+### 2022-05-24
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h00:** [Disponible / Available]
