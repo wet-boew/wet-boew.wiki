@@ -7,11 +7,9 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
 ### 2022-05-10
 
-* **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h00:** Moodle Compatibility with WET
-* **14h00 - 14h30:** 2 columns footer #1947 with ESDC (tentative)
-* **14h30 - 15h15:** CRA Overlay CSS fix and Beta Theme/topic template question
-* **15h15 - 16h00:** [Disponible / Available]
+
+
 
 ### 2022-05-17
 
@@ -27,8 +25,9 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
 ### Aux dernières Heures de service / Last week @ Office hours
 
-* **13h15 - 15h00:** Thang - Update GCWeb Online Archive reference implementation
-* **15h00 - 16h00:** PCH - Canada Day thématique
+* **13h00 - 13h15:** Discussion libre / Open discussion
+* **14h30 - 15h15:** CRA Overlay CSS fix and Beta Theme/topic template question
+* **15h15 - 16h00:** 2 columns footer #1947 with ESDC (tentative)
 
 ***
 
