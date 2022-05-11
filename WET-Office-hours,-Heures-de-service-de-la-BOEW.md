@@ -11,7 +11,7 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 * **13h15 - 14h00:** Moodle Compatibility with WET
 * **14h00 - 14h45:** [Disponible / Available]
 * **14h45 - 15h30:** [Disponible / Available]
-* **15h30 - 16h00:** Discussion libre / Open discussion
+* **15h30 - 16h00:** GC Subway Stabilization Discussion with CRA
 
 ### 2022-05-24
 
