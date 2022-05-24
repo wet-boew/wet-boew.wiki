@@ -5,18 +5,18 @@ Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait 
 ## Ordre du jour / Agenda
 Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
-### 2022-05-17
-
-* **13h00 - 13h15:** Discussion libre / Open discussion
-* **13h15 - 14h15:** DTO wants to start the discussion on how we could sync the Canada.ça design system documentation and the GCWeb documentation. 
-* **14h15 - 14h45:** [Disponible / Available]
-* **14h45 - 15h30:** [Disponible / Available]
-* **15h30 - 16h00:** GC Subway Stabilization Discussion with CRA
-
 ### 2022-05-24
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h00:** Moodle Compatibility with WET
+* **14h00 - 14h45:** [Disponible / Available]
+* **14h45 - 15h30:** [Disponible / Available]
+* **15h30 - 16h00:** Discussion libre / Open discussion
+
+### 2022-05-31
+
+* **13h00 - 13h15:** Discussion libre / Open discussion
+* **13h15 - 14h00:** [Disponible / Available]
 * **14h00 - 14h45:** [Disponible / Available]
 * **14h45 - 15h30:** [Disponible / Available]
 * **15h30 - 16h00:** Discussion libre / Open discussion
@@ -28,8 +28,8 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 ### Aux dernières Heures de service / Last week @ Office hours
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
-* **14h30 - 15h15:** CRA Overlay CSS fix and Beta Theme/topic template question
-* **15h15 - 16h00:** 2 columns footer #1947 with ESDC (tentative)
+* **13h15 - 14h15:** DTO wants to start the discussion on how we could sync the Canada.ça design system documentation and the GCWeb documentation. 
+* **15h30 - 16h00:** GC Subway Stabilization Discussion with CRA
 
 ***
 
