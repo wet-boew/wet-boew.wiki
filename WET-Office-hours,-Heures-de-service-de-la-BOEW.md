@@ -5,21 +5,22 @@ Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait 
 ## Ordre du jour / Agenda
 Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
-### 2022-05-31
+### 2022-06-07
+
+* **13h00 - 13h15:** Discussion libre / Open discussion
+* **13h15 - 14h00:** [Disponible / Available]
+* **14h00 - 15h00:** PCH - Banner take over and custom script
+* **15h00 - 15h15:** [Disponible / Available]
+* **15h15 - 16h00:** Using JSON Transform component on AEM page with dynamic data
+
+### 2022-06-14
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h00:** [Disponible / Available]
 * **14h00 - 14h30:** [Disponible / Available]
 * **14h30 - 15h15:** [Disponible / Available]
-* **15h15 - 16h00:** Using JSON Transform component on AEM page with dynamic data
+* **15h15 - 16h00:** [Disponible / Available]
 
-### 2022-06-07
-
-* **13h00 - 13h15:** Discussion libre / Open discussion
-* **13h15 - 14h00:** [Disponible / Available]
-* **14h00 - 14h45:** [Disponible / Available]
-* **14h45 - 15h30:** [Disponible / Available]
-* **15h30 - 16h00:** Discussion libre / Open discussion
 
 ### The week after / La semaine suivante
 
@@ -28,7 +29,10 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 ### Aux dernières Heures de service / Last week @ Office hours
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
-* **13h15 - 14h00:** Moodle Compatibility with WET
+* **13h15 - 14h00:** [Disponible / Available]
+* **14h00 - 14h30:** [Disponible / Available]
+* **14h30 - 15h15:** [Disponible / Available]
+* **15h15 - 16h00:** Using JSON Transform component on AEM page with dynamic data
 
 ***
 
