@@ -5,15 +5,15 @@ Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait 
 ## Ordre du jour / Agenda
 Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
-### 2022-06-14
+### 2022-06-21
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
-* **13h15 - 14h00:** How to use Facebook plugin - Army
-* **14h00 - 14h30:** CRA - jQuery and DOMPurify
+* **13h15 - 14h00:** [Disponible / Available]
+* **14h00 - 14h30:** [Disponible / Available]
 * **14h30 - 15h15:** [Disponible / Available]
 * **15h15 - 16h00:** [Disponible / Available]
 
-### 2022-06-21
+### 2022-06-28
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h00:** [Disponible / Available]
@@ -29,10 +29,10 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 ### Aux dernières Heures de service / Last week @ Office hours
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
-* **13h15 - 14h00:** CRA - jQuery and DOMPurify
-* **14h00 - 15h00:** PCH - Banner take over and custom script
-* **15h00 - 15h15:** [Disponible / Available]
-* **15h15 - 16h00:** Using JSON Transform component on AEM page with dynamic data
+* **13h15 - 14h00:** How to use Facebook plugin - Army
+* **14h00 - 14h30:** CRA - jQuery and DOMPurify
+* **14h30 - 15h15:** [Disponible / Available]
+* **15h15 - 16h00:** [Disponible / Available]
 
 ***
 
@@ -42,6 +42,33 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
   MS Teams meeting](https://teams.microsoft.com/l/meetup-join/19%3a06c7811bec0a4f63869712e3ff49c2f2%40thread.tacv2/1601300525884?context=%7b%22Tid%22%3a%229ed55846-8a81-4246-acd8-b1a01abfc0d1%22%2c%22Oid%22%3a%22982d0413-9b81-416c-b9ce-2c6985b2a5b8%22%7d)
 * [Revue technique hebdomadaire (mercredi à 13h30-14h30 EST) / Technical weekly review (Wednesday at 1:30-2:30pm EST):
   MS Teams meeting](https://teams.microsoft.com/l/meetup-join/19%3a12a76f16ae244729bda36ae0a1c32d6c%40thread.tacv2/1601924253544?context=%7b%22Tid%22%3a%229ed55846-8a81-4246-acd8-b1a01abfc0d1%22%2c%22Oid%22%3a%22982d0413-9b81-416c-b9ce-2c6985b2a5b8%22%7d) (Cancelled on May 25, 2022)
+
+### Mise à jour mensuelle de la BOEW / WET Monthly Update
+
+Prochaine rencontre: **23 juin 2022** de 10h à 11h heure de l'EST.
+
+Next meeting: **June 23, 2022** from 10h to 11h Eastern time
+
+But / Goal : Discuter des mises à jour de BOEW & GCWeb, puis survoler les projets/activités. / Discuss updates to WET & GCWeb and provide oversight on projects/activities.
+
+Agenda :
+          1. Général - Compte rendu de la revue technique, des déploiements et mentions honorables
+          2. Projets - Suivi de l’état des projets en cours
+          3. Expérimentation - Revue et suivi de l’état des fonctionnalités provisionnelles, ainsi que mélis-mélos & thématiques
+          4. Registre - Survol des décisions de conception : nouvelles entrées, soumissions, obsolètes, ...
+          5. Communauté - Questions & Commentaires
+
+
+Meeting agenda:
+          1. General - Debrief on the technical review, releases and honourable mentions
+          2. Projects - Status updates on ongoing project
+          3. Experiments - Review and status updates on provisional features as well as mélis-mélos & thematics
+          4. Registry - Overview of design decisions: new entry, proposal, deprecated, …
+          5. Community - Questions & Comments
+
+
+**Lien MS team / MS team link:** https://teams.microsoft.com/l/meetup-join/19%3ameeting_YWYwNjgwMWYtNzg4MC00M2NlLTlhMGMtNzQ5MzdkY2YxYjli%40thread.v2/0?context=%7b%22Tid%22%3a%229ed55846-8a81-4246-acd8-b1a01abfc0d1%22%2c%22Oid%22%3a%22982d0413-9b81-416c-b9ce-2c6985b2a5b8%22%7d
+
 
 ## Comment être à l'horaire / How to request a booking
 
