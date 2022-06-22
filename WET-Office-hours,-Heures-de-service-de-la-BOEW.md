@@ -9,7 +9,7 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h00:** [Disponible / Available]
-* **14h00 - 14h30:** [Disponible / Available]
+* **14h00 - 14h30:** Revue/discussion au sujet de GCWeb PR #1608 - Build: Update grunt-bootlint to ^0.12.3 (Eric Dunsworth)
 * **14h30 - 15h15:** [Disponible / Available]
 * **15h15 - 16h00:** [Disponible / Available]
 
@@ -17,7 +17,7 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h00:** [Disponible / Available]
-* **14h00 - 14h30:** [Disponible / Available]
+* **14h00 - 14h30:** Review/discuss GCWeb PR #1608 - Build: Update grunt-bootlint to ^0.12.3 (Eric Dunsworth)
 * **14h30 - 15h15:** [Disponible / Available]
 * **15h15 - 16h00:** [Disponible / Available]
 
