@@ -5,21 +5,21 @@ Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait 
 ## Ordre du jour / Agenda
 Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
-### 2022-06-21
-
-* **13h00 - 13h15:** Discussion libre / Open discussion
-* **13h15 - 14h00:** [Disponible / Available]
-* **14h00 - 14h30:** Revue/discussion au sujet de GCWeb PR #1608 - Build: Update grunt-bootlint to ^0.12.3 (Eric Dunsworth)
-* **14h30 - 15h15:** [Disponible / Available]
-* **15h15 - 16h00:** [Disponible / Available]
-
 ### 2022-06-28
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h00:** [Disponible / Available]
 * **14h00 - 14h30:** Review/discuss GCWeb PR #1608 - Build: Update grunt-bootlint to ^0.12.3 (Eric Dunsworth)
 * **14h30 - 15h15:** [Disponible / Available]
+* **15h15 - 16h00:** List steps design - [Méli-mélo project 2021-05-steps](https://wet-boew.github.io/gcweb-compiled-demos/m%C3%A9li-m%C3%A9lo-demos/2022-06-banff/2021-05-steps/index.html) - CRA
+
+### 2022-07-05
+* **13h00 - 13h15:** Discussion libre / Open discussion
+* **13h15 - 14h00:** [Disponible / Available]
+* **14h00 - 14h30:** [Disponible / Available]
+* **14h30 - 15h15:** [Disponible / Available]
 * **15h15 - 16h00:** [Disponible / Available]
+
 
 
 ### The week after / La semaine suivante
@@ -29,8 +29,8 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 ### Aux dernières Heures de service / Last week @ Office hours
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
-* **13h15 - 14h00:** How to use Facebook plugin - Army
-* **14h00 - 14h30:** CRA - jQuery and DOMPurify
+* **13h15 - 14h00:** [Disponible / Available]
+* **14h00 - 14h30:** Revue/discussion au sujet de GCWeb PR #1608 - Build: Update grunt-bootlint to ^0.12.3 (Eric Dunsworth)
 * **14h30 - 15h15:** [Disponible / Available]
 * **15h15 - 16h00:** [Disponible / Available]
 
@@ -41,13 +41,13 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 * [Heures de service hebdomadaires du mardi après-midi / Afternoon Tuesday weekly Office hours: 
   MS Teams meeting](https://teams.microsoft.com/l/meetup-join/19%3a06c7811bec0a4f63869712e3ff49c2f2%40thread.tacv2/1601300525884?context=%7b%22Tid%22%3a%229ed55846-8a81-4246-acd8-b1a01abfc0d1%22%2c%22Oid%22%3a%22982d0413-9b81-416c-b9ce-2c6985b2a5b8%22%7d)
 * [Revue technique hebdomadaire (mercredi à 13h30-14h30 EST) / Technical weekly review (Wednesday at 1:30-2:30pm EST):
-  MS Teams meeting](https://teams.microsoft.com/l/meetup-join/19%3a12a76f16ae244729bda36ae0a1c32d6c%40thread.tacv2/1601924253544?context=%7b%22Tid%22%3a%229ed55846-8a81-4246-acd8-b1a01abfc0d1%22%2c%22Oid%22%3a%22982d0413-9b81-416c-b9ce-2c6985b2a5b8%22%7d) (Cancelled on May 25, 2022)
+  MS Teams meeting](https://teams.microsoft.com/l/meetup-join/19%3a12a76f16ae244729bda36ae0a1c32d6c%40thread.tacv2/1601924253544?context=%7b%22Tid%22%3a%229ed55846-8a81-4246-acd8-b1a01abfc0d1%22%2c%22Oid%22%3a%22982d0413-9b81-416c-b9ce-2c6985b2a5b8%22%7d)
 
 ### Mise à jour mensuelle de la BOEW / WET Monthly Update
 
-Prochaine rencontre: **23 juin 2022** de 10h à 11h heure de l'EST.
+Prochaine rencontre: **mi/fin Juillet 2022**
 
-Next meeting: **June 23, 2022** from 10h to 11h Eastern time
+Next meeting: **mid-end July 2022**
 
 But / Goal : Discuter des mises à jour de BOEW & GCWeb, puis survoler les projets/activités. / Discuss updates to WET & GCWeb and provide oversight on projects/activities.
 
@@ -67,7 +67,9 @@ Meeting agenda:
           5. Community - Questions & Comments
 
 
-**Lien MS team / MS team link:** https://teams.microsoft.com/l/meetup-join/19%3ameeting_YWYwNjgwMWYtNzg4MC00M2NlLTlhMGMtNzQ5MzdkY2YxYjli%40thread.v2/0?context=%7b%22Tid%22%3a%229ed55846-8a81-4246-acd8-b1a01abfc0d1%22%2c%22Oid%22%3a%22982d0413-9b81-416c-b9ce-2c6985b2a5b8%22%7d
+**Lien MS team / MS team link:** À venir/To come
+
+**Meeting summaries**: https://wet-boew.github.io/wet-boew-documentation/governance/meeting.html
 
 
 ## Comment être à l'horaire / How to request a booking
