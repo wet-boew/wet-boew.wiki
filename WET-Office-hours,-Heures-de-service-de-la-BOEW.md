@@ -8,7 +8,7 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 ### 2022-06-28
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
-* **13h15 - 14h00:** [Disponible / Available]
+* **13h15 - 14h00:** PCH - Méli-mélo for mailchimp
 * **14h00 - 14h30:** Review/discuss GCWeb PR #1608 - Build: Update grunt-bootlint to ^0.12.3 (Eric Dunsworth)
 * **14h30 - 15h15:** [Disponible / Available]
 * **15h15 - 16h00:** List steps design - [Méli-mélo project 2021-05-steps](https://wet-boew.github.io/gcweb-compiled-demos/m%C3%A9li-m%C3%A9lo-demos/2022-06-banff/2021-05-steps/index.html) - CRA
