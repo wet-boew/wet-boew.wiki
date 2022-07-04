@@ -6,11 +6,11 @@ Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait 
 Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
 ### 2022-07-05
-* **13h30:** OFFICE HOURS EXCEPTIONNALLY STARTS AT 1:30PM
-* **13h30 - 14h00:** [Disponible / Available]
+* **13h00 - 13h30:** Discussion libre / Open discussion
+* **13h30 - 14h00:** EXCEPTIONNALLY UNAVAILABLE FOR BOOKING
 * **14h00 - 14h30:** [Disponible / Available]
 * **14h30 - 15h30:** [Disponible / Available]
-* **15h30:** OFFICE HOURS EXCEPTIONNALLY ENDS AT 3:30PM
+* **15h30:** EXCEPTIONNALLY ENDS AT 3:30PM
 
 ### 2022-07-12
 * **13h00 - 13h15:** Discussion libre / Open discussion
