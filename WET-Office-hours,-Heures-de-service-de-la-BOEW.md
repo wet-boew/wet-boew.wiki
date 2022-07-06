@@ -5,14 +5,14 @@ Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait 
 ## Ordre du jour / Agenda
 Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
-### 2022-07-05
-* **13h00 - 13h30:** Discussion libre / Open discussion
-* **13h30 - 14h00:** EXCEPTIONNALLY UNAVAILABLE FOR BOOKING
-* **14h00 - 14h30:** [Disponible / Available]
-* **14h30 - 15h30:** [Disponible / Available]
-* **15h30:** EXCEPTIONNALLY ENDS AT 3:30PM
-
 ### 2022-07-12
+* **13h00 - 13h15:** Discussion libre / Open discussion
+* **13h15 - 14h00:** [Disponible / Available]
+* **14h00 - 14h30:** [Disponible / Available]
+* **14h30 - 15h15:** [Disponible / Available]
+* **15h15 - 16h00:** [Disponible / Available]
+
+### 2022-07-19
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h00:** [Disponible / Available]
 * **14h00 - 14h30:** [Disponible / Available]
