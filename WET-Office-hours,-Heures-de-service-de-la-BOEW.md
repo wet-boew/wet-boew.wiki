@@ -6,11 +6,7 @@ Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait 
 Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
 ### 2022-07-12
-* **13h00 - 13h15:** Discussion libre / Open discussion
-* **13h15 - 14h00:** [Disponible / Available]
-* **14h00 - 14h30:** [Disponible / Available]
-* **14h30 - 15h15:** [Disponible / Available]
-* **15h15 - 16h00:** [Disponible / Available]
+* SEMI-CANCELLED: Room will be open, but no booking is available.
 
 ### 2022-07-19
 * **13h00 - 13h15:** Discussion libre / Open discussion
@@ -39,7 +35,7 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 * [Heures de service hebdomadaires du mardi après-midi / Afternoon Tuesday weekly Office hours: 
   MS Teams meeting](https://teams.microsoft.com/l/meetup-join/19%3a06c7811bec0a4f63869712e3ff49c2f2%40thread.tacv2/1601300525884?context=%7b%22Tid%22%3a%229ed55846-8a81-4246-acd8-b1a01abfc0d1%22%2c%22Oid%22%3a%22982d0413-9b81-416c-b9ce-2c6985b2a5b8%22%7d)
 * [Revue technique hebdomadaire (mercredi à 13h30-14h30 EST) / Technical weekly review (Wednesday at 1:30-2:30pm EST):
-  MS Teams meeting](https://teams.microsoft.com/l/meetup-join/19%3a12a76f16ae244729bda36ae0a1c32d6c%40thread.tacv2/1601924253544?context=%7b%22Tid%22%3a%229ed55846-8a81-4246-acd8-b1a01abfc0d1%22%2c%22Oid%22%3a%22982d0413-9b81-416c-b9ce-2c6985b2a5b8%22%7d) (CANCELLED ON 2022-07-06)
+  MS Teams meeting](https://teams.microsoft.com/l/meetup-join/19%3a12a76f16ae244729bda36ae0a1c32d6c%40thread.tacv2/1601924253544?context=%7b%22Tid%22%3a%229ed55846-8a81-4246-acd8-b1a01abfc0d1%22%2c%22Oid%22%3a%22982d0413-9b81-416c-b9ce-2c6985b2a5b8%22%7d)
 
 ### Mise à jour mensuelle de la BOEW / WET Monthly Update
 
