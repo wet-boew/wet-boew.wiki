@@ -5,10 +5,10 @@ Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait 
 ## Ordre du jour / Agenda
 Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
-### 2022-07-12
-* SEMI-CANCELLED: Room will be open, but no booking is available.
+### 2022-07-26
+* CANCELLED: Sorry for the inconvenience | Désolé pour l'inconvénient
 
-### 2022-07-19
+### 2022-08-02
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h00:** [Disponible / Available]
 * **14h00 - 14h30:** [Disponible / Available]
