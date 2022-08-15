@@ -5,13 +5,18 @@ Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait 
 ## Ordre du jour / Agenda
 Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
-### 2022-08-09
-* **CANCELLED**
 
 ### 2022-08-16
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h00:** [Disponible / Available]
 * **14h00 - 14h30:** GC-AEM Méli-mélo and Charts & Graphs with PCH
+* **14h30 - 15h15:** [Disponible / Available]
+* **15h15 - 16h00:** [Disponible / Available]
+
+### 2022-08-23
+* **13h00 - 13h15:** Discussion libre / Open discussion
+* **13h15 - 14h00:** [Disponible / Available]
+* **14h00 - 14h30:** [Disponible / Available]
 * **14h30 - 15h15:** [Disponible / Available]
 * **15h15 - 16h00:** [Disponible / Available]
 
