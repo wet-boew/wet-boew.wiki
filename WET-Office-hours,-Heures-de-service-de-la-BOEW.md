@@ -39,9 +39,9 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
 ### Mise à jour mensuelle de la BOEW / WET Monthly Update
 
-Prochaine rencontre: **mi/fin Juillet 2022**
+Prochaine rencontre: **mi/fin Septembre 2022**
 
-Next meeting: **mid-end July 2022**
+Next meeting: **mid-end September 2022**
 
 But / Goal : Discuter des mises à jour de BOEW & GCWeb, puis survoler les projets/activités. / Discuss updates to WET & GCWeb and provide oversight on projects/activities.
 
