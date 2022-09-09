@@ -6,7 +6,8 @@ Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait 
 Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
 ### 2022-09-06
-* **13h00 - 14h00:** Pacifican Interactive map (collab with ISED)
+* **13h00 - 13h15:** Discussion libre / Open discussion
+* **13h15 - 14h00:** [Disponible / Available]
 * **14h00 - 14h30:** [Disponible / Available]
 * **14h30 - 15h15:** [Disponible / Available]
 * **15h15 - 16h00:** [Disponible / Available]
@@ -24,7 +25,7 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
 ### Aux dernières Heures de service / Last week @ Office hours
 
-* **14h00 - 14h30:** GC-AEM Méli-mélo and Charts & Graphs with PCH
+* **13h00 - 14h00:** Pacifican Interactive map (collab with ISED)
 
 
 ***
