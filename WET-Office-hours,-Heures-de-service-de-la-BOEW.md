@@ -5,13 +5,14 @@ Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait 
 ## Ordre du jour / Agenda
 Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
-### 2022-10-18
+### 2022-10-25
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h00:** [Disponible / Available]
-* **14h00 - 15h00:** GCWeb Implementation with SSHRC
-* **15h00 - 16h00:** [Disponible / Available]
+* **14h00 - 14h30:** [Disponible / Available]
+* **14h30 - 15h15:** [Disponible / Available]
+* **15h15 - 16h00:** [Disponible / Available]
 
-### 2022-10-25
+### 2022-11-01
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h00:** [Disponible / Available]
 * **14h00 - 14h30:** [Disponible / Available]
@@ -24,7 +25,7 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
 ### Aux dernières Heures de service / Last week @ Office hours
 
-* **13h00 - 14h00:** Pacifican Interactive map
+* **14h00 - 15h00:** GCWeb Implementation with SSHRC
 
 
 ***
