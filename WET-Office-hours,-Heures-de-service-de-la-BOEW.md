@@ -1,6 +1,6 @@
-**Anciennement connu sous le nom de / Formerly known as: WET-BOEW Code sprint.**
+**Remarque important / Important note**
 
-Ceci est la nouvelle formule similaire à l'expérience en personne qu'on avait avant mars 2020 à la place du Portage à Gatineau. Comme toujours tous sont bienvenu et peuvent y participer mais nous avons planifier certain sujets de travaux à l'avance. Voir les details ci-dessous. /// This is the new formula which is similar to the in-person experience we had before March 2020 at Place du Portage in Gatineau. Just like before, everyone is welcome and can participate. However, this time we have planned certain work subjects in advance. See details below.
+Le lien vers la réunion des heures de service a été mis à jour ([voir ci-dessous](https://github.com/wet-boew/wet-boew/wiki/WET-Office-hours,-Heures-de-service-de-la-BOEW#pour-ce-joindre--to-join)). / Link to the office hours meeting has been updated ([see below](https://github.com/wet-boew/wet-boew/wiki/WET-Office-hours,-Heures-de-service-de-la-BOEW#pour-ce-joindre--to-join)).
 
 ## Ordre du jour / Agenda
 Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
@@ -19,7 +19,7 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 * **14h30 - 15h15:** [Disponible / Available]
 * **15h15 - 16h00:** [Disponible / Available]
 
-### The week after / La semaine suivante
+### La semaine suivante / The week after
 
 * À planifier le ou après les prochaines Heures de service / To be planned on or after the next Office hours.
 
@@ -33,7 +33,7 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 ## Pour ce joindre / To join
 
 * [Heures de service hebdomadaires du mardi après-midi / Afternoon Tuesday weekly Office hours: 
-  MS Teams meeting](https://teams.microsoft.com/l/meetup-join/19%3a06c7811bec0a4f63869712e3ff49c2f2%40thread.tacv2/1601300525884?context=%7b%22Tid%22%3a%229ed55846-8a81-4246-acd8-b1a01abfc0d1%22%2c%22Oid%22%3a%22982d0413-9b81-416c-b9ce-2c6985b2a5b8%22%7d)
+  MS Teams meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YzRhODU4MzktNjljOC00ZjkwLWJjZDItMjEwYmE2ZWU3OGZm%40thread.v2/0?context=%7b%22Tid%22%3a%229ed55846-8a81-4246-acd8-b1a01abfc0d1%22%2c%22Oid%22%3a%22982d0413-9b81-416c-b9ce-2c6985b2a5b8%22%7d)
 * [Revue technique hebdomadaire (Maintenant le lundi à 10h00-11h00 EST) / Technical weekly review (Now on Monday at 10:00-11:00am EST):
   MS Teams meeting](https://teams.microsoft.com/l/meetup-join/19%3a12a76f16ae244729bda36ae0a1c32d6c%40thread.tacv2/1666282507871?context=%7b%22Tid%22%3a%229ed55846-8a81-4246-acd8-b1a01abfc0d1%22%2c%22Oid%22%3a%22b655e5cd-4afd-42d7-a0a8-e28b778bd06e%22%7d) [Reporté au lendemain si le lundi est une journée férié / Postponed to the next day if Monday is an holiday]  
 
