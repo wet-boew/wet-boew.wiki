@@ -1,4 +1,4 @@
-**Remarque important / Important note**
+**Remarque importante / Important notice**
 
 Le lien vers la réunion des heures de service a été mis à jour ([voir ci-dessous](https://github.com/wet-boew/wet-boew/wiki/WET-Office-hours,-Heures-de-service-de-la-BOEW#pour-ce-joindre--to-join)). / Link to the office hours meeting has been updated ([see below](https://github.com/wet-boew/wet-boew/wiki/WET-Office-hours,-Heures-de-service-de-la-BOEW#pour-ce-joindre--to-join)).
 
