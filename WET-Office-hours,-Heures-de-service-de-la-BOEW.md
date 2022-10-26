@@ -5,14 +5,14 @@ Le lien vers la réunion des heures de service a été mis à jour ([voir ci-des
 ## Ordre du jour / Agenda
 Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
-### 2022-10-25
+### 2022-11-01
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h00:** [Disponible / Available]
 * **14h00 - 14h30:** [Disponible / Available]
 * **14h30 - 15h15:** [Disponible / Available]
 * **15h15 - 16h00:** [Disponible / Available]
 
-### 2022-11-01
+### 2022-11-08
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h00:** [Disponible / Available]
 * **14h00 - 14h30:** [Disponible / Available]
