@@ -7,7 +7,7 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
 ### 2022-11-08
 * **13h00 - 13h15:** Discussion libre / Open discussion
-* **13h15 - 14h30:** PCH
+* **13h15 - 14h30:** PCH (Winterlude CSS + mega menu, AEM Contact us form using WET form validation and field flow)
 * **14h30 - 15h00:** [Disponible / Available]
 * **15h00 - 16h00:** CRA - Fixing the PR for the conjunction
 
