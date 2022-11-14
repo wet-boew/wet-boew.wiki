@@ -8,7 +8,7 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 ### 2022-11-15
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h00:** [Disponible / Available]
-* **14h00 - 15h00:** Feedback form - Discussion to complete the contribution
+* **14h00 - 15h00:** Feedback form - Discussion to complete the contribution (With DTO, ESDC, PP)
 * **15h00 - 15h15:** [Disponible / Available]
 * **15h15 - 16h00:** [Disponible / Available]
 
