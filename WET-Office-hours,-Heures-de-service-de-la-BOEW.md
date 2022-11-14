@@ -5,11 +5,13 @@ Le lien vers la réunion des heures de service a été mis à jour ([voir ci-des
 ## Ordre du jour / Agenda
 Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
-### 2022-11-08
+### 2022-11-15
 * **13h00 - 13h15:** Discussion libre / Open discussion
-* **13h15 - 14h30:** PCH (Winterlude CSS + mega menu, AEM Contact us form using WET form validation and field flow)
-* **14h30 - 15h00:** [Disponible / Available]
-* **15h00 - 16h00:** CRA - Fixing the PR for the conjunction
+* **13h15 - 14h00:** [Disponible / Available]
+* **14h00 - 15h00:** Feedback form - Discussion to complete the contribution
+* **15h00 - 15h15:** [Disponible / Available]
+* **15h15 - 16h00:** [Disponible / Available]
+
 
 ### 2022-11-15
 * **13h00 - 13h15:** Discussion libre / Open discussion
@@ -18,13 +20,19 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 * **14h30 - 15h15:** [Disponible / Available]
 * **15h15 - 16h00:** [Disponible / Available]
 
+
 ### La semaine suivante / The week after
 
 * À planifier le ou après les prochaines Heures de service / To be planned on or after the next Office hours.
 
 ### Aux dernières Heures de service / Last week @ Office hours
 
-* **14h00 - 15h00:** GCWeb Implementation with SSHRC
+
+### 2022-11-08
+* **13h00 - 13h15:** Discussion libre / Open discussion
+* **13h15 - 14h30:** PCH (Winterlude CSS + mega menu, AEM Contact us form using WET form validation and field flow)
+* **14h30 - 15h00:** [Disponible / Available]
+* **15h00 - 16h00:** CRA - Fixing the PR for the conjunction
 
 
 ***
