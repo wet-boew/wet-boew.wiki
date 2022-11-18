@@ -11,7 +11,7 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
   - Data table (hide data rows until sorted)
   - Overlay - add space to the bottom of the page so the overlay does not cover the GC footer
   - Custom Menu for campaigns (Make it reusable thématique feature)
-* **14h30 - 15h15:** [Disponible / Available]
+* **14h30 - 15h15:** Search with Datatables - Forces
 * **15h15 - 16h00:** [Disponible / Available]
 
 ### 2022-11-29
