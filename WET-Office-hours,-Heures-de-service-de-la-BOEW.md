@@ -12,7 +12,7 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
   - Overlay - add space to the bottom of the page so the overlay does not cover the GC footer
   - Custom Menu for campaigns (Make it reusable thématique feature)
 * **14h30 - 15h15:** Search with Datatables - Forces
-* **15h15 - 16h00:** JSON Patch on table - CRA
+* **15h15 - 16h00:** JSON Patch (and re-patch) on table - CRA
 
 ### 2022-11-29
 * **13h00 - 13h15:** Discussion libre / Open discussion
