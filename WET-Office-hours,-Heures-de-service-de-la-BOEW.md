@@ -6,15 +6,15 @@ Le lien vers la réunion des heures de service a été mis à jour ([voir ci-des
 
 Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
-### 2022-12-13
+### 2022-12-20
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h00:** [Disponible / Available]
 * **14h00 - 14h30:** [Disponible / Available]
-* **14h30 - 15h15:** CRA - talk about small issue with conjunction pattern with margins
+* **14h30 - 15h15:** [Disponible / Available]
 * **15h15 - 16h00:** [Disponible / Available]
 
-### 2022-12-20
+### 2022-12-27
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h00:** [Disponible / Available]
@@ -28,13 +28,7 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
 ### Aux dernières Heures de service / Last week @ Office hours
 
-* **13h00 - 13h15:** Discussion libre / Open discussion
-* **13h15 - 14h30:** Multiple items - PCH
-  - Data table (hide data rows until sorted)
-  - Overlay - add space to the bottom of the page so the overlay does not cover the GC footer
-  - Custom Menu for campaigns (Make it reusable thématique feature)
-* **14h30 - 15h15:** Search with Datatables - Forces
-* **15h15 - 16h00:** JSON Patch (and re-patch) on table - CRA
+* **14h30 - 15h15:** CRA - talk about small issue with conjunction pattern with margins
 
 ***
 
