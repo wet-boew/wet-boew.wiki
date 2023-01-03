@@ -41,7 +41,7 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
 ### Mise à jour mensuelle de la BOEW / WET Monthly Update
 
-Prochaine rencontre / Next meeting: **2023-01-26** @ 1:30pm (Eastern time). Invites to come in early January
+Prochaine rencontre / Next meeting: **2023-01-26** @ 1:30pm (Eastern time)
 
 But / Goal : Discuter des mises à jour de BOEW & GCWeb, puis survoler les projets/activités. / Discuss updates to WET & GCWeb and provide oversight on projects/activities.
 
