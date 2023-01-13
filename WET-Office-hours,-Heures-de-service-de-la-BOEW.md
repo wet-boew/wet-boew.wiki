@@ -10,7 +10,7 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h30:** WET Multimedia player on mobile - Lack of full screen video option
-* **14h30 - 15h15:** [Disponible / Available]
+* **14h30 - 15h15:** Geomap - Support for configuring Geomap and Kml files
 * **15h15 - 16h00:** [Disponible / Available]
 
 ### 2022-01-24
