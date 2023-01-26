@@ -6,16 +6,16 @@ Le lien vers la réunion des heures de service a été mis à jour ([voir ci-des
 
 Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
-### 2022-01-24
+### 2023-01-31
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
-* **13h15 - 14h00:** Geomap - Support for configuring Geomap and Kml files
-* **14h00 - 15h00:** Support use of do-action and url mapping
+* **13h15 - 14h00:** [Disponible / Available]
+* **14h00 - 15h00:** "Steps" méli-mélo and datalist with CRA
 * **15h00 - 15h15:** [Disponible / Available]
 * **15h15 - 16h00:** [Disponible / Available]
 
 
-### 2022-01-31
+### 2023-02-07
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h00:** [Disponible / Available]
@@ -29,6 +29,7 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
 ### Aux dernières Heures de service / Last week @ Office hours
 
+* Support use of do-action and url mapping
 * WET Multimedia player on mobile - Lack of full screen video option
 * Geomap - Support for configuring Geomap and Kml files
 
