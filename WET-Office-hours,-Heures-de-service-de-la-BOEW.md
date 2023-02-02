@@ -9,8 +9,8 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 ### 2023-02-07
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
-* **13h15 - 14h00:** [Disponible / Available]
-* **14h00 - 15h00:** [Disponible / Available]
+* **13h15 - 14h15:** How to code complex table - https://wet-boew.github.io/wet-boew-legacy/v3.1/demos/tableparser/index-en.html
+* **14h15 - 15h00:** [Disponible / Available]
 * **15h00 - 15h15:** [Disponible / Available]
 * **15h15 - 16h00:** "Steps" méli-mélo and datalist with CRA
 
