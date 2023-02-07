@@ -18,7 +18,7 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 ### 2023-02-14
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
-* **13h15 - 14h00:** [Disponible / Available]
+* **13h15 - 14h00:** Bill - Show the contribution process to WET for adding style to web form (spacing for radio button)
 * **14h00 - 14h30:** [Disponible / Available]
 * **14h30 - 15h15:** [Disponible / Available]
 * **15h15 - 16h00:** [Disponible / Available]
