@@ -6,16 +6,16 @@ Le lien vers la réunion des heures de service a été mis à jour ([voir ci-des
 
 Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
-### 2023-02-14
+### 2023-02-21
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
-* **13h15 - 14h00:** Bill - Show the contribution process to WET for adding style to web form (spacing for radio button)
-* **14h00 - 15h00:** GC Subway stabilization with CRA
-* **15h00 - 15h30:** [Disponible / Available]
-* **15h30 - 16h00:** [Disponible / Available]
+* **13h15 - 14h00:** [Disponible / Available]
+* **14h00 - 14h30:** [Disponible / Available]
+* **14h30 - 15h15:** [Disponible / Available]
+* **15h15 - 16h00:** [Disponible / Available]
 
 
-### 2023-02-21
+### 2023-02-28
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h00:** [Disponible / Available]
@@ -29,8 +29,7 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
 ### Aux dernières Heures de service / Last week @ Office hours
 
-* **13h15 - 14h15:** How to code complex table - https://wet-boew.github.io/wet-boew-legacy/v3.1/demos/tableparser/index-en.html
-* **15h15 - 16h00:** "Steps" méli-mélo and datalist with CRA
+Rien de planifié / Nothing planned
 
 ***
 
