@@ -6,7 +6,7 @@ Le lien vers la réunion des heures de service a été mis à jour ([voir ci-des
 
 Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
-### 2023-03-07
+### 2023-03-21
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h00:** [Disponible / Available]
@@ -15,7 +15,7 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 * **15h15 - 16h00:** [Disponible / Available]
 
 
-### 2023-03-14
+### 2023-03-28
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h00:** [Disponible / Available]
@@ -29,8 +29,7 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
 ### Aux dernières Heures de service / Last week @ Office hours
 
-* **13h15 - 14h00:** ESDC - New interaction pattern to show "completed" when condition are met (like when all checklist items are check) - https://www.canada.ca/en/employment-social-development/programs/disability/savings/apply.htmlPrototype example:  
-* **15h15 - 16h00:** GC Subway pattern - Discussion with CRA (pattern with `ol` vs `ul`)
+Nous avons seulement eu des gens sans rendez-vous / Only had walk-in people
 
 ***
 
