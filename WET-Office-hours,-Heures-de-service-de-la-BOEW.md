@@ -12,7 +12,7 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h30:** NRCAN - Adding promotional colours
 * **14h30 - 15h15:** [Disponible / Available]
-* **15h15 - 16h00:** [Disponible / Available]
+* **15h15 - 16h00:** TBS - Customization for the data table on "Find a government contact page"
 
 ### 2023-04-25
 
