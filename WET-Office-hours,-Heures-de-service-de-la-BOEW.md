@@ -41,7 +41,7 @@ Nous avons seulement eu des gens sans rendez-vous / Only had walk-in people
 
 ### Mise à jour mensuelle de la BOEW / WET Monthly Update
 
-Prochaine rencontre / Next meeting: **2023-02-23** @ 1:30pm (Eastern time)
+Prochaine rencontre / Next meeting: **2023-04-20** @ 1:30pm (Eastern time)
 
 But / Goal : Discuter des mises à jour de BOEW & GCWeb, puis survoler les projets/activités. / Discuss updates to WET & GCWeb and provide oversight on projects/activities.
 
@@ -61,7 +61,7 @@ Meeting agenda:
           5. Community - Questions & Comments
 
 
-**Lien MS team / MS team link:** https://teams.microsoft.com/l/meetup-join/19%3ameeting_YTE4ODFmYmQtOTY1MS00MTMzLWI4ZGUtN2NiMWUxMWM2M2Ex%40thread.v2/0?context=%7b%22Tid%22%3a%229ed55846-8a81-4246-acd8-b1a01abfc0d1%22%2c%22Oid%22%3a%22982d0413-9b81-416c-b9ce-2c6985b2a5b8%22%7d
+**Lien MS team / MS team link:** https://teams.microsoft.com/l/meetup-join/19:meeting_NTkzMzc1MjUtZDFlMS00Y2FhLWFmNWMtY2FmYmNmNDcxNzAx@thread.v2/0?context=%7B%22Tid%22:%229ed55846-8a81-4246-acd8-b1a01abfc0d1%22,%22Oid%22:%22982d0413-9b81-416c-b9ce-2c6985b2a5b8%22%7D
 
 **Meeting summaries**: https://wet-boew.github.io/wet-boew-documentation/governance/meeting.html
 
