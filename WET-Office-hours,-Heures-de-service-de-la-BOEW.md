@@ -7,14 +7,15 @@ Le lien vers la réunion des heures de service a été mis à jour ([voir ci-des
 Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
 
-### 2023-04-18
+### 2023-05-02
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
-* **13h15 - 14h30:** NRCAN - Adding promotional colours
+* **13h15 - 14h00:** Discuss on how we can merge this PR without creating false perception of "Official pattern" vs "Community pattern" vs "Trusted pattern" when presenting those working example.
+* **14h00 - 14h30:** [Disponible / Available]
 * **14h30 - 15h15:** [Disponible / Available]
-* **15h15 - 16h00:** TBS - Customization for the data table on "Find a government contact page"
+* **15h15 - 16h00:** [Disponible / Available]
 
-### 2023-04-25
+### 2023-05-09
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h00:** [Disponible / Available]
