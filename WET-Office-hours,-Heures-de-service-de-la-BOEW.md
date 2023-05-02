@@ -11,8 +11,8 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h00:** Discuss on how we can merge this PR without creating false perception of "Official pattern" vs "Community pattern" vs "Trusted pattern" when presenting those working example.
-* **14h00 - 14h30:** [Disponible / Available]
-* **14h30 - 15h15:** [Disponible / Available]
+* **14h00 - 14h45:** PCH - Canada Day thématique update
+* **14h45 - 15h15:** [Disponible / Available]
 * **15h15 - 16h00:** [Disponible / Available]
 
 ### 2023-05-09
