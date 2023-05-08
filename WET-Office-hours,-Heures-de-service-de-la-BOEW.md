@@ -10,8 +10,11 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h00:** ILP Beta template with CSC
-* **14h00 - 14h30:** [Disponible / Available]
-* **14h30 - 15h15:** [Disponible / Available]
+* **14h00 - 14h30:** PCH - Canada Day - Feature card (panel override) review
+* **14h30 - 15h15:** PCH - WET design pattern questions 
+  * `dl-horizontal` CSS class - Long word cause elipsis
+  * `table-responsive` CSS class - Should always use that pattern
+  * Reporting DOM validation errors found in WET examples.
 * **15h15 - 16h00:** [Disponible / Available]
 
 
