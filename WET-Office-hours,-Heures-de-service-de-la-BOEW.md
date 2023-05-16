@@ -6,26 +6,22 @@ Le lien vers la réunion des heures de service a été mis à jour ([voir ci-des
 
 Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
-### 2023-05-09
+### 2023-05-16
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
-* **13h15 - 14h00:** ILP Beta template with CSC
-* **14h00 - 14h30:** PCH - Canada Day - Feature card (panel override) review
-* **14h30 - 15h15:** PCH - WET design pattern questions 
-  * `dl-horizontal` CSS class - Long word cause elipsis
-  * `table-responsive` CSS class - Should always use that pattern
-  * Reporting DOM validation errors found in WET examples.
+* **13h15 - 14h00:** TBS - Configuring GCWeb
+* **14h00 - 14h30:** [Disponible / Available]
+* **14h30 - 15h15:** [Disponible / Available]
 * **15h15 - 16h00:** [Disponible / Available]
 
 
-### 2023-05-16
+### 2023-05-23
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h00:** [Disponible / Available]
 * **14h00 - 14h30:** [Disponible / Available]
 * **14h30 - 15h15:** [Disponible / Available]
 * **15h15 - 16h00:** [Disponible / Available]
-
 
 ### La semaine suivante / The week after
 
@@ -34,8 +30,12 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 ### Aux dernières Heures de service / Last week @ Office hours
 
 * Nous avons eu des gens sans rendez-vous / Had walk-in people
-* Discuss on how we can merge this PR without creating false perception of "Official pattern" vs "Community pattern" vs "Trusted pattern" when presenting those working example.
-* PCH - Canada Day thématique update
+* ILP Beta template with CSC
+* PCH - Canada Day - Feature card (panel override) review
+* PCH - WET design pattern questions 
+  * `dl-horizontal` CSS class - Long word cause ellipsis
+  * `table-responsive` CSS class - Should always use that pattern
+  * Reporting DOM validation errors found in WET examples.
 
 ***
 
