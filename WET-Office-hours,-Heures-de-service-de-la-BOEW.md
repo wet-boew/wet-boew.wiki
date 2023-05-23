@@ -6,7 +6,7 @@ Le lien vers la réunion des heures de service a été mis à jour ([voir ci-des
 
 Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
-### 2023-05-16
+### 2023-05-23
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h00:** TBS DTO - Configuring GCWeb
@@ -15,7 +15,7 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 * **15h30 - 16h00:** [Disponible / Available]
 
 
-### 2023-05-23
+### 2023-05-30
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h00:** [Disponible / Available]
@@ -30,12 +30,6 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 ### Aux dernières Heures de service / Last week @ Office hours
 
 * Nous avons eu des gens sans rendez-vous / Had walk-in people
-* ILP Beta template with CSC
-* PCH - Canada Day - Feature card (panel override) review
-* PCH - WET design pattern questions 
-  * `dl-horizontal` CSS class - Long word cause ellipsis
-  * `table-responsive` CSS class - Should always use that pattern
-  * Reporting DOM validation errors found in WET examples.
 
 ***
 
