@@ -18,9 +18,9 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 ### 2023-06-06
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
-* **13h15 - 14h00:** [Disponible / Available]
-* **14h00 - 14h30:** [Disponible / Available]
-* **14h30 - 15h15:** [Disponible / Available]
+* **13h15 - 14h00:** CRA - Material Angular + GCWeb & WET4
+* **14h00 - 14h45:** CRA - UX presentation - AT devices narration for new Canada Dental Plan pages - Section links and user confusion
+* **14h45 - 15h15:** [Disponible / Available]
 * **15h15 - 16h00:** [Disponible / Available]
 
 ### La semaine suivante / The week after
