@@ -6,22 +6,24 @@ Le lien vers la réunion des heures de service a été mis à jour ([voir ci-des
 
 Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
-### 2023-05-30
-
-* **13h00 - 13h15:** Discussion libre / Open discussion
-* **13h15 - 14h00:** PCH - Placement of `id=wb-cont` and adding alert before the main `h1`
-* **14h00 - 14h30:** [Disponible / Available]
-* **14h30 - 15h15:** [Disponible / Available]
-* **15h15 - 16h00:** [Disponible / Available]
-
-
 ### 2023-06-06
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h00:** CRA - Material Angular + GCWeb & WET4
 * **14h00 - 14h45:** CRA - UX presentation - AT devices narration for new Canada Dental Plan pages - Section links and user confusion
-* **14h45 - 15h15:** [Disponible / Available]
+* **15h00 - 15h45:** TBS - Discussion about component stabilisation
+* **15h45 - 16h00:** [Disponible / Available]
+
+
+### 2023-06-13
+
+* **13h00 - 13h15:** Discussion libre / Open discussion
+* **13h15 - 14h00:** [Disponible / Available]
+* **14h00 - 14h30:** [Disponible / Available]
+* **14h30 - 15h15:** [Disponible / Available]
 * **15h15 - 16h00:** [Disponible / Available]
+
+
 
 ### La semaine suivante / The week after
 
@@ -30,8 +32,7 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 ### Aux dernières Heures de service / Last week @ Office hours
 
 * Nous avons eu des gens sans rendez-vous / Had walk-in people
-* ESDC - Utilisation du plugiciel: Interface à onglets
-* TBS Web publishing - How to leverage méli-mélo, thématique and provisional space to host custom and experimental CSS.
+* PCH - Placement of `id=wb-cont` and adding alert before the main `h1`
 
 ***
 
