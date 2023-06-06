@@ -11,7 +11,7 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h00:** CRA - Material Angular + GCWeb & WET4
 * **14h00 - 14h45:** CRA - UX presentation - AT devices narration for new Canada Dental Plan pages - Section links and user confusion
-* **15h00 - 15h45:** TBS - Discussion about component stabilisation
+* **15h00 - 15h45:** TBS - Discussion about component stabilisation and contribution workflow
 * **15h45 - 16h00:** [Disponible / Available]
 
 
