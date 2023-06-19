@@ -10,7 +10,7 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h00:** [Disponible / Available]
-* **14h00 - 14h30:** [Disponible / Available]
+* **14h00 - 14h30:** GC Subway planning with CRA
 * **14h30 - 15h15:** [Disponible / Available]
 * **15h15 - 16h00:** [Disponible / Available]
 
