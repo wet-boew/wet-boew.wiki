@@ -6,15 +6,6 @@ Le lien vers la réunion des heures de service a été mis à jour ([voir ci-des
 
 Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
-### 2023-06-27
-
-* **13h00 - 13h15:** Discussion libre / Open discussion
-* **13h15 - 14h00:** [Disponible / Available]
-* **14h00 - 14h30:** [Disponible / Available]
-* **14h30 - 15h15:** [Disponible / Available]
-* **15h15 - 16h00:** [Disponible / Available]
-
-
 ### 2023-07-04
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
@@ -22,6 +13,15 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 * **14h00 - 14h30:** [Disponible / Available]
 * **14h30 - 15h15:** [Disponible / Available]
 * **15h15 - 16h00:** [Disponible / Available]
+
+### 2023-07-11
+
+* **13h00 - 13h15:** Discussion libre / Open discussion
+* **13h15 - 14h00:** [Disponible / Available]
+* **14h00 - 14h30:** [Disponible / Available]
+* **14h30 - 15h15:** [Disponible / Available]
+* **15h15 - 16h00:** [Disponible / Available]
+
 
 ### La semaine suivante / The week after
 
@@ -43,7 +43,7 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
 ### Mise à jour mensuelle de la BOEW / WET Monthly Update
 
-Prochaine rencontre / Next meeting: **2023-04-20** @ 1:30pm (Eastern time)
+Prochaine rencontre / Next meeting: **2023-09-??**  @ 1:30pm (Eastern time)
 
 But / Goal : Discuter des mises à jour de BOEW & GCWeb, puis survoler les projets/activités. / Discuss updates to WET & GCWeb and provide oversight on projects/activities.
 
