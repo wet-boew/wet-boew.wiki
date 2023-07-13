@@ -6,15 +6,11 @@ Le lien vers la réunion des heures de service a été mis à jour ([voir ci-des
 
 Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
-### 2023-07-11
-
-* **13h00 - 13h15:** Discussion libre / Open discussion
-* **13h15 - 14h00:** [Disponible / Available]
-* **14h00 - 14h30:** [Disponible / Available]
-* **14h30 - 15h15:** [Disponible / Available]
-* **15h15 - 16h00:** [Disponible / Available]
-
 ### 2023-07-18
+
+* **CANCELLED / ANNULÉ:** For any emergencies, please open a ticket through [Principal Publisher Service Desk](http://requestform.portal.gc.ca/tickets.html). Thank you for your understanding.
+
+### 2023-07-25
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h00:** [Disponible / Available]
