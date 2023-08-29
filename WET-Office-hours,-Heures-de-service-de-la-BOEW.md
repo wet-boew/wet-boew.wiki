@@ -6,16 +6,16 @@ Le lien vers la réunion des heures de service a été mis à jour ([voir ci-des
 
 Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
-### 2023-08-22
+
+### 2023-08-29
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h00:** [Disponible / Available]
 * **14h00 - 14h30:** [Disponible / Available]
-* **14h30 - 15h15:** [Disponible / Available]
+* **14h30 - 15h15:** PCH
 * **15h15 - 16h00:** [Disponible / Available]
 
-
-### 2023-08-29
+### 2023-09-05
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h00:** [Disponible / Available]
@@ -29,10 +29,7 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
 ### Aux dernières Heures de service / Last week @ Office hours
 
-* Distance calculator w/ Portfolio web
-* Contextual Search Page with PacifiCan
 * Nous avons eu des gens sans rendez-vous / Had walk-in people
-* Horizontal description lists with CRA
 
 ***
 
