@@ -42,7 +42,7 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
 ### Mise à jour mensuelle de la BOEW / WET Monthly Update
 
-Prochaine rencontre / Next meeting: **2023-09-??**  @ 1:30pm (Eastern time)
+Prochaine rencontre / Next meeting: **2023-10-05**  @ 1:30pm (Eastern time)
 
 But / Goal : Discuter des mises à jour de BOEW & GCWeb, puis survoler les projets/activités. / Discuss updates to WET & GCWeb and provide oversight on projects/activities.
 
@@ -62,7 +62,7 @@ Meeting agenda:
           5. Community - Questions & Comments
 
 
-**Lien MS team / MS team link:** https://teams.microsoft.com/l/meetup-join/19:meeting_NTkzMzc1MjUtZDFlMS00Y2FhLWFmNWMtY2FmYmNmNDcxNzAx@thread.v2/0?context=%7B%22Tid%22:%229ed55846-8a81-4246-acd8-b1a01abfc0d1%22,%22Oid%22:%22982d0413-9b81-416c-b9ce-2c6985b2a5b8%22%7D
+**Lien MS team / MS team link:** https://teams.microsoft.com/l/meetup-join/19%3ameeting_ODliMGJmN2EtMzQzYi00ZTc1LThkNjMtMmVjZGRlNzlkNWZj%40thread.v2/0?context=%7b%22Tid%22%3a%229ed55846-8a81-4246-acd8-b1a01abfc0d1%22%2c%22Oid%22%3a%22982d0413-9b81-416c-b9ce-2c6985b2a5b8%22%7d
 
 **Meeting summaries**: https://wet-boew.github.io/wet-boew-documentation/governance/meeting.html
 
