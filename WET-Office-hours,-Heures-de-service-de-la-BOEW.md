@@ -11,11 +11,11 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h00:** [Disponible / Available]
 * **14h00 - 14h30:** [Disponible / Available]
-* **14h30 - 15h00:** [Disponible / Available]
-* **15h00 - 16h00:** PCH / CRA - Méli-mélo project - Campaign menu
+* **14h30 - 15h15:** [Disponible / Available]
+* **15h15 - 16h00:** [Disponible / Available]
 
 
-### 2023-09-26
+### 2023-10-03
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h00:** [Disponible / Available]
@@ -29,6 +29,7 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
 ### Aux dernières Heures de service / Last week @ Office hours
 
+* PCH / CRA - Méli-mélo project - Campaign menu
 * Blurry Geomap with PacifiCan
 
 ***
