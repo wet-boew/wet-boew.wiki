@@ -6,7 +6,7 @@ Le lien vers la réunion des heures de service a été mis à jour ([voir ci-des
 
 Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
-### 2023-09-19
+### 2023-09-26
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h00:** [Disponible / Available]
