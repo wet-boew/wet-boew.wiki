@@ -29,9 +29,6 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
 ### Aux dernières Heures de service / Last week @ Office hours
 
-
-### 2023-09-26
-
 * PFT Early implementation w/ CDS
 * Geomap questions w/ PacifiCan
 * Walk-in participant
