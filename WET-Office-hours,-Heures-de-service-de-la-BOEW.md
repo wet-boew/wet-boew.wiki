@@ -10,9 +10,8 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 ### 2023-10-03
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
-* **13h15 - 14h00:** [Disponible / Available]
-* **14h00 - 14h30:** [Disponible / Available]
-* **14h30 - 15h15:** [Disponible / Available]
+* **13h15 - 14h15:** [Disponible / Available]
+* **14h15 - 15h15:** Uncovering Geomap w/ PacifiCan
 * **15h15 - 16h00:** [Disponible / Available]
 
 ### 2023-10-10
