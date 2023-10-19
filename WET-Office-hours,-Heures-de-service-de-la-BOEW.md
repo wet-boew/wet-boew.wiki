@@ -6,7 +6,7 @@ Le lien vers la réunion des heures de service a été mis à jour ([voir ci-des
 
 Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
-### 2023-10-10
+### 2023-10-24
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h00:** GC subway support for SAC-ISC
@@ -15,7 +15,7 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 * **15h15 - 16h00:** [Disponible / Available]
 
 
-### 2023-10-17
+### 2023-10-31
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h00:** [Disponible / Available]
