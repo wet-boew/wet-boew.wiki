@@ -9,7 +9,7 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 ### 2023-10-24
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
-* **13h15 - 14h00:** GC subway support for SAC-ISC
+* **13h15 - 14h00:** [Disponible / Available]
 * **14h00 - 14h30:** [Disponible / Available]
 * **14h30 - 15h15:** [Disponible / Available]
 * **15h15 - 16h00:** [Disponible / Available]
@@ -29,6 +29,7 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
 ### Aux dernières Heures de service / Last week @ Office hours
 
+* GC subway support for SAC-ISC
 * Geomap questions w/ PacifiCan
 
 ***
