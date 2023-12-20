@@ -6,14 +6,11 @@ Le lien vers la réunion des heures de service a été mis à jour ([voir ci-des
 
 Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
-### 2023-12-19
+### 2023-12-26
 
-* **13h00 - 13h15:** Discussion libre / Open discussion
-* **13h15 - 14h30:** Anthony Fox - GCWeb Hugo and other topics
-* **14h30 - 15h15:** [Disponible / Available]
-* **15h15 - 16h00:** [Disponible / Available]
+* **HOLIDAY / CONGÉ**
 
-### 2024-01-2
+### 2024-01-02
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h00:** [Disponible / Available]
@@ -28,7 +25,7 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
 ### Aux dernières Heures de service / Last week @ Office hours
 
-* Support for Geomap
+* Anthony Fox - GCWeb Hugo and other topics
 
 ***
 
