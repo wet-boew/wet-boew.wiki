@@ -6,15 +6,15 @@ Le lien vers la réunion des heures de service a été mis à jour ([voir ci-des
 
 Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
-### 2023-01-09
+### 2024-01-16
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h00:** [Disponible / Available]
 * **14h00 - 14h30:** [Disponible / Available]
-* **14h30 - 15h15:** Campaign menu, review changes
+* **14h30 - 15h15:** PSPC - Chart and graph
 * **15h15 - 16h00:** [Disponible / Available]
 
-### 2024-01-16
+### 2024-01-23
 
 * **13h00 - 13h15:** Discussion libre / Open discussion
 * **13h15 - 14h00:** [Disponible / Available]
@@ -29,7 +29,7 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
 ### Aux dernières Heures de service / Last week @ Office hours
 
-(Nothing to report)
+Campaign menu, review changes
 
 ***
 
