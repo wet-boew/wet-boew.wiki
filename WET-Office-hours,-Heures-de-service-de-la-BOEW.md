@@ -7,18 +7,22 @@ Le lien vers la réunion des heures de service a été mis à jour ([voir ci-des
 Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
 
-### 2024-02-20
+### 2024-03-05
 
-* **13h00 - 16h00:** CANCELLED / ANNULÉ
+* **13h15 - 14h00:** Discussion libre (Les réservations ne peuvent pas se faire a cette heure) / Open discussion (Reservations cannot be taken at this time)
+* **14h00 - 14h30:** [Disponible sur réservation préalable  / Available upon prior reservation]
+* **14h30 - 15h00:** [Disponible sur réservation préalable  / Available upon prior reservation]
+* **15h00 - 15h30:** [Disponible sur réservation préalable  / Available upon prior reservation]
+* **15h30 - 16h00:** [Disponible sur réservation préalable  / Available upon prior reservation]
 
 
-### 2024-02-27
+### 2024-03-12
 
-* **13h00 - 13h15:** Discussion libre / Open discussion
-* **13h15 - 14h00:** [Disponible / Available]
-* **14h00 - 14h30:** [Disponible / Available]
-* **14h30 - 15h15:** [Disponible / Available]
-* **15h15 - 16h00:** [Disponible / Available]
+* **13h15 - 14h00:** Discussion libre (Les réservations ne peuvent pas se faire a cette heure) / Open discussion (Reservations cannot be taken at this time)
+* **14h00 - 14h30:** [Disponible sur réservation préalable  / Available upon prior reservation]
+* **14h30 - 15h00:** [Disponible sur réservation préalable  / Available upon prior reservation]
+* **15h00 - 15h30:** [Disponible sur réservation préalable  / Available upon prior reservation]
+* **15h30 - 16h00:** [Disponible sur réservation préalable  / Available upon prior reservation]
 
 ### La semaine suivante / The week after
 
@@ -26,7 +30,7 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
 ### Aux dernières Heures de service / Last week @ Office hours
 
-- PCH - Convert data table into the tag filter
+- NA
 
 ***
 
@@ -44,19 +48,19 @@ Prochaine rencontre / Next meeting: **2023-10-05**  @ 1:30pm (Eastern time)
 But / Goal : Discuter des mises à jour de BOEW & GCWeb, puis survoler les projets/activités. / Discuss updates to WET & GCWeb and provide oversight on projects/activities.
 
 Agenda :
-          1. Général - Compte rendu de la revue technique, des déploiements et mentions honorables
-          2. Projets - Suivi de l’état des projets en cours
-          3. Expérimentation - Revue et suivi de l’état des fonctionnalités provisionnelles, ainsi que mélis-mélos & thématiques
-          4. Registre - Survol des décisions de conception : nouvelles entrées, soumissions, obsolètes, ...
-          5. Communauté - Questions & Commentaires
+1. Général - Compte rendu de la revue technique, des déploiements et mentions honorables
+2. Projets - Suivi de l’état des projets en cours
+3. Expérimentation - Revue et suivi de l’état des fonctionnalités provisionnelles, ainsi que mélis-mélos & thématiques
+4. Registre - Survol des décisions de conception : nouvelles entrées, soumissions, obsolètes, ...
+5. Communauté - Questions & Commentaires
 
 
 Meeting agenda:
-          1. General - Debrief on the technical review, releases and honourable mentions
-          2. Projects - Status updates on ongoing project
-          3. Experiments - Review and status updates on provisional features as well as mélis-mélos & thematics
-          4. Registry - Overview of design decisions: new entry, proposal, deprecated, …
-          5. Community - Questions & Comments
+1. General - Debrief on the technical review, releases and honourable mentions
+2. Projects - Status updates on ongoing project
+3. Experiments - Review and status updates on provisional features as well as mélis-mélos & thematics
+4. Registry - Overview of design decisions: new entry, proposal, deprecated, …
+5. Community - Questions & Comments
 
 
 **Lien MS team / MS team link:** https://teams.microsoft.com/l/meetup-join/19%3ameeting_ODliMGJmN2EtMzQzYi00ZTc1LThkNjMtMmVjZGRlNzlkNWZj%40thread.v2/0?context=%7b%22Tid%22%3a%229ed55846-8a81-4246-acd8-b1a01abfc0d1%22%2c%22Oid%22%3a%22982d0413-9b81-416c-b9ce-2c6985b2a5b8%22%7d
