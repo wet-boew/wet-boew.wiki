@@ -61,11 +61,11 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
 **Pour se joindre / To join:** [Lien MS team / MS team link](https://teams.microsoft.com/l/meetup-join/19%3a12a76f16ae244729bda36ae0a1c32d6c%40thread.tacv2/1666282507871?context=%7b%22Tid%22%3a%229ed55846-8a81-4246-acd8-b1a01abfc0d1%22%2c%22Oid%22%3a%22b655e5cd-4afd-42d7-a0a8-e28b778bd06e%22%7d) 
 
-### Mise à jour mensuelle de la BOEW / WET Monthly Update
-
-**Prochaine rencontre / Next meeting:** 2023-10-05  @ 1:30pm (Eastern time)
+### Mise à jour trimestrielle de la BOEW / WET Quarterly Update
 
 **But / Goal :** Discuter des mises à jour de BOEW & GCWeb, puis survoler les projets/activités. / Discuss updates to WET & GCWeb and provide oversight on projects/activities.
+
+**Public cible / Audience :** Tout le monde est la bienvenue à se joindre à nous ! / Everyone is welcome to join!
 
 **Ordre du jour :**
 1. Général - Compte rendu de la revue technique, des déploiements et mentions honorables
