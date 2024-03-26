@@ -14,14 +14,17 @@ Organization of WET Office hours has been modified, opening hour has changed to 
 
 Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
-### 2024-03-19
+### 2024-04-02
 
 * **13h15 - 14h00:** "Walk-ins" (Les réservations ne peuvent pas se faire a cette heure / Reservations cannot be taken at this time)
-* **14h00 :** Fin de la réunion [ Il n'y a pas de réservation préalablement effectuée] / End of the meeting [There is no prior reservation made]
+* **14h00 - 14h30:** [Disponible sur réservation préalable  / Available upon prior reservation]
+* **14h30 - 15h00:** [Disponible sur réservation préalable  / Available upon prior reservation]
+* **15h00 - 15h30:** [Disponible sur réservation préalable  / Available upon prior reservation]
+* **15h30 - 16h00:** [Disponible sur réservation préalable  / Available upon prior reservation]
 
 
 
-### 2024-03-26
+### 2024-04-09
 
 * **13h15 - 14h00:** "Walk-ins" (Les réservations ne peuvent pas se faire a cette heure / Reservations cannot be taken at this time)
 * **14h00 - 14h30:** [Disponible sur réservation préalable  / Available upon prior reservation]
