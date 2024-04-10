@@ -18,8 +18,7 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
 * **13h15 - 14h00:** "Walk-ins" (Les réservations ne peuvent pas se faire a cette heure / Reservations cannot be taken at this time)
 * **14h00 - 15h00:** [Réservation effectuée par pacifican: Révision du ILP beta code   / Reservation made by pacifican: Review ILP beta code]
-* **15h00 - 15h30:** [Disponible sur réservation préalable / Available upon prior reservation]
-* **15h30 - 16h00:** [Disponible sur réservation préalable / Available upon prior reservation]
+* **15h00 - 16h00:** Discussion about the stabilization of 2031-05-conjunction experimental project (CRA) / Discussion à propos de la stabilisation du projet expérimental 2021-05-conjunction (ARC)
 
 
 
