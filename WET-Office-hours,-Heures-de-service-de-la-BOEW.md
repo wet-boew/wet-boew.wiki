@@ -3,7 +3,7 @@
 ### Effectif maintenant !
 L'organisation des Heures de service de la BOEW a été modifiée, l'heure de l'ouverture est maintenant à 13h15, puis les "walk-in" sans réservation sont acceptés jusqu'à 14h00. 
 
-**Le changement le plus important est que la période de 14h00 à 16h00 ne sera accessible que sur réservation préalable** et sera divisée en blocs de 30 minutes en fonction de la complexité des de l'assistance nécessaire. Il convient également de mentionner que la réservation peut être prise jusqu'à la fin de la veille des Heures de service.
+**Le changement le plus important est que la période de 14h00 à 16h00 ne sera accessible que sur réservation préalable** et sera divisée en blocs de 30 minutes en fonction de la complexité des tâches/de l'assistance nécessaire. Il convient également de mentionner que la réservation peut être prise jusqu'à la fin de la veille des Heures de service.
 
 ### Effective now!
 Organization of WET Office hours has been modified, opening hour has changed to 1:15pm for walk-ins, and ends at 2:00pm. 
