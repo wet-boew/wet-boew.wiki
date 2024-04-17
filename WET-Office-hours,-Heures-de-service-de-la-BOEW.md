@@ -36,7 +36,7 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
 ### Aux dernières Heures de service / Last week @ Office hours
 
-* [Annulé / Cancelled]
+* [ ARC: La stabilisation du projet expérimental 2021-05-conjunction / CRA: The stabilization of 2021-05-conjunction experimental project]
 
 ***
 
