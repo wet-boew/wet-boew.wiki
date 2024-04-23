@@ -26,7 +26,7 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
 * **13h15 - 14h00:** "Walk-ins" (Les réservations ne peuvent pas se faire a cette heure / Reservations cannot be taken at this time)
 * **14h00 - 14h30:** [Réservation effectuée par RNCAN / Reservation made by NRCAN]
-* **14h30 - 15h00:** [Réservation effectuée par PACIFICAN / Reservation made by PACIFICAN]
+* **14h30 - 15h00:** [Disponible sur réservation préalable  / Available upon prior reservation]
 * **15h00 - 15h30:** [Disponible sur réservation préalable  / Available upon prior reservation]
 * **15h30 - 16h00:** [Disponible sur réservation préalable  / Available upon prior reservation]
 
