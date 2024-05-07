@@ -14,7 +14,7 @@ Organization of WET Office hours has been modified, opening hour has changed to 
 
 Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
-### 2024-04-30
+### 2024-05-14
 
 * **13h15 - 14h00:** "Walk-ins" (Les réservations ne peuvent pas se faire a cette heure / Reservations cannot be taken at this time)
 * **14h00 - 14h30:** [Disponible sur réservation préalable  / Available upon prior reservation]
@@ -23,7 +23,7 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 * **15h30 - 16h00:** [Disponible sur réservation préalable  / Available upon prior reservation]
 
 
-### 2024-05-07
+### 2024-05-21
 
 * **13h15 - 14h00:** "Walk-ins" (Les réservations ne peuvent pas se faire a cette heure / Reservations cannot be taken at this time)
 * **14h00 - 14h30:** [Disponible sur réservation préalable  / Available upon prior reservation]
@@ -37,7 +37,7 @@ Toutes les heures sont en Heure de l’Est. / All times are in Eastern Time.
 
 ### Aux dernières Heures de service / Last week @ Office hours
 
-* [RNCAN / NRCAN]
+* [Annulée /Cancelled]
 
 ***
 
