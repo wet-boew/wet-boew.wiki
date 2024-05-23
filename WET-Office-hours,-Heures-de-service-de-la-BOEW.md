@@ -1,6 +1,6 @@
 <div lang="fr">
 
-[L'anglais suit le français](#english)
+[L'anglais suit le français](#important-notice)
 
 ## Remarque importante
 
@@ -88,7 +88,7 @@ Notre adresse courriel : ESDC.SD.DEV-DEV.DS.EDSC@servicecanada.gc.ca
 
 </div>
 
-## English
+***
 
 ## Important notice
 
