@@ -122,7 +122,7 @@ All times are in Eastern Time.
 
 ### Last week @ Office hours
 
-* [CRA: Méli-mélo patterns for steps and conjunction]
+* [CRA: Meli-melo patterns for steps and conjunction]
 
 ***
 
