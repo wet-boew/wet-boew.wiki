@@ -35,7 +35,7 @@ Toutes les heures sont en Heure de l’Est..
 
 ### Aux dernières Heures de service
 
-* [Tpsgc: Fonctionalités méli-mélo]
+* [ARC: Modèles Méli-mélo pour steps et conjunction]
 
 ***
 
@@ -122,7 +122,7 @@ All times are in Eastern Time.
 
 ### Last week @ Office hours
 
-* [Pwgsc: Méli-mélo features]
+* [CRA: Méli-mélo patterns for steps and conjunction]
 
 ***
 
