@@ -17,15 +17,15 @@ Toutes les heures sont en Heure de l’Est..
 ### 2024-08-20
 
 * **13h15 - 14h00:** "Walk-ins" (Les réservations ne peuvent pas se faire a cette heure)
-* **14h00 - 15h00:** [Réservation effectuée par PACIFICAN ]
+* **14h00 - 14h30:** [Disponible sur réservation préalable]
+* **14h30 - 15h00:** [Disponible sur réservation préalable]
 * **15h00 - 15h30:** [Disponible sur réservation préalable]
 * **15h30 - 16h00:** [Disponible sur réservation préalable]
 
 ### 2024-08-27
 
 * **13h15 - 14h00:** "Walk-ins" (Les réservations ne peuvent pas se faire a cette heure)
-* **14h00 - 14h30:** [Disponible sur réservation préalable]
-* **14h30 - 15h00:** [Disponible sur réservation préalable]
+* **14h00 - 15h00:** [Réservation effectuée par PACIFICAN ]
 * **15h00 - 15h30:** [Disponible sur réservation préalable]
 * **15h30 - 16h00:** [Disponible sur réservation préalable]
 
@@ -104,7 +104,8 @@ All times are in Eastern Time.
 ### 2024-08-20
 
 * **1:15pm - 2:00pm:** "Walk-ins" (Reservations cannot be taken at this time)
-* **2:00pm - 3:00pm:** [Reservation made by PACIFICAN]
+* **2:00pm - 2:30pm:** [Available upon prior reservation]
+* **2:30pm - 3:00pm:** [Available upon prior reservation]
 * **3:00pm - 3:30pm:** [Available upon prior reservation]
 * **3:30pm - 4:00pm:** [Available upon prior reservation]
 
@@ -112,8 +113,7 @@ All times are in Eastern Time.
 ### 2024-08-27
 
 * **1:15pm - 2:00pm:** "Walk-ins" (Reservations cannot be taken at this time)
-* **2:00pm - 2:30pm:** [Available upon prior reservation]
-* **2:30pm - 3:00pm:** [Available upon prior reservation]
+* **2:00pm - 3:00pm:** [Reservation made by PACIFICAN]
 * **3:00pm - 3:30pm:** [Available upon prior reservation]
 * **3:30pm - 4:00pm:** [Available upon prior reservation]
 
