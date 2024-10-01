@@ -125,7 +125,7 @@ All times are in Eastern Time.
 
 ### Last week @ Office hours
 
-*[pwgsc]
+* [pwgsc]
 
 ***
 
