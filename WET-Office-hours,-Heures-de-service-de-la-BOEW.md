@@ -14,14 +14,14 @@ L'organisation des Heures de service de la BOEW a été modifiée, l'heure de l'
 
 Toutes les heures sont en Heure de l’Est..
 
-### 2024-11-26
+### 2024-12-10
 
 * **13h15 - 14h00:** "Walk-ins" (Les réservations ne peuvent pas se faire a cette heure)
-* **14h00 - 15h00:** [Réservée par pch]
+* **14h00 - 15h00:** [Réservée par SCT]
 * **15h00 - 15h30:** [Disponible sur réservation préalable]
 * **15h30 - 16h00:** [Disponible sur réservation préalable]
 
-### 2024-12-03
+### 2024-12-17
 
 * **13h15 - 14h00:** "Walk-ins" (Les réservations ne peuvent pas se faire a cette heure)
 * **14h00 - 14h30:** [Disponible sur réservation préalable]
@@ -101,10 +101,10 @@ Organization of WET Office hours has been modified, opening hour has changed to 
 
 All times are in Eastern Time.
 
-### 2024-11-12
+### 2024-12-17
 
 * **1:15pm - 2:00pm:** "Walk-ins" (Reservations cannot be taken at this time)
-* **2:00pm - 3:00pm:** [Reserved by pch]
+* **2:00pm - 3:00pm:** [Reserved by TBS]
 * **3:00pm - 3:30pm:** [Available upon prior reservation]
 * **3:30pm - 4:00pm:** [Available upon prior reservation]
 
