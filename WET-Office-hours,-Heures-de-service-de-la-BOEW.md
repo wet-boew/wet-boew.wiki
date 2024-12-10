@@ -101,7 +101,7 @@ Organization of WET Office hours has been modified, opening hour has changed to 
 
 All times are in Eastern Time.
 
-### 2024-12-17
+### 2024-12-10
 
 * **1:15pm - 2:00pm:** "Walk-ins" (Reservations cannot be taken at this time)
 * **2:00pm - 3:00pm:** [Reserved by TBS]
@@ -109,7 +109,7 @@ All times are in Eastern Time.
 * **3:30pm - 4:00pm:** [Available upon prior reservation]
 
 
-### 2024-11-19
+### 2024-12-17
 
 * **1:15pm - 2:00pm:** "Walk-ins" (Reservations cannot be taken at this time)
 * **2:00pm - 2:30pm:** [Available upon prior reservation]
