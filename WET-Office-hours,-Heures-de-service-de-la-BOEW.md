@@ -36,7 +36,7 @@ Toutes les heures sont en Heure de l’Est..
 
 ### Aux dernières Heures de service
 
-* [ANNULÉES]
+* [ARC]
 
 ***
 
@@ -126,7 +126,7 @@ All times are in Eastern Time.
 
 ### Last week @ Office hours
 
-* [CANCELLED]
+* [CRA]
 
 ***
 
