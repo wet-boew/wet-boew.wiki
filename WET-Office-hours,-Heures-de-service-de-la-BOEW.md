@@ -30,7 +30,7 @@ Toutes les heures sont en Heure de l’Est..
 * **13h15 - 14h00:** "Walk-ins" (Les réservations ne peuvent pas se faire a cette heure)
 * **14h00 - 14h30:** [Disponible sur réservation préalable]
 * **14h30 - 15h00:** [Disponible sur réservation préalable]
-* **15h00 - 15h30:** [Réservation faite par cra]
+* **15h00 - 15h30:** [Réservation faite par arc]
 * **15h30 - 16h00:** [Disponible sur réservation préalable]
 
 ### La semaine suivante
@@ -118,7 +118,7 @@ All times are in Eastern Time.
 * **1:15pm - 2:00pm:** "Walk-ins" (Reservations cannot be taken at this time)
 * **2:00pm - 2:30pm:** [Available upon prior reservation]
 * **2:30pm - 3:00pm:** [Available upon prior reservation]
-* **3:00pm - 3:30pm:** [Reservation made by arc]
+* **3:00pm - 3:30pm:** [Reservation made by cra]
 * **3:30pm - 4:00pm:** [Available upon prior reservation]
 
 
