@@ -18,7 +18,7 @@ Toutes les heures sont en Heure de l’Est..
 
 * **13h15 - 14h00:** "Walk-ins" (Les réservations ne peuvent pas se faire a cette heure)
 * **14h00 - 14h30:** [Disponible sur réservation préalable]
-* **14h30 - 15h00:** [Disponible sur réservation préalable]
+* **14h30 - 15h00:** Question about Most Requested Links coding - Lauren Gregor (HRSDC)
 * **15h00 - 15h30:** [Disponible sur réservation préalable]
 * **15h30 - 16h00:** [Disponible sur réservation préalable]
 
@@ -29,7 +29,7 @@ Toutes les heures sont en Heure de l’Est..
 
 * **13h15 - 14h00:** "Walk-ins" (Les réservations ne peuvent pas se faire a cette heure)
 * **14h00 - 14h30:** [Disponible sur réservation préalable]
-* **14h30 - 15h00:** [Disponible sur réservation préalable]
+* **14h30 - 15h00:** Question au sujet de la composante "En demande" - Lauren Gregor (HRSDC)
 * **15h00 - 15h30:** [Disponible sur réservation préalable]
 * **15h30 - 16h00:** [Disponible sur réservation préalable]
 
