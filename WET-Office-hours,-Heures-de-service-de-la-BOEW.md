@@ -14,10 +14,10 @@ L'organisation des Heures de service de la BOEW a été modifiée, l'heure de l'
 
 Toutes les heures sont en Heure de l’Est..
 
-### 2025-07-22
+### 2025-07-29
 
 * **13h15 - 14h00:** "Walk-ins" (Les réservations ne peuvent pas se faire a cette heure)
-* **14h00 - 14h30:** [Disponible sur réservation préalable]
+* **14h00 - 14h30:** Pacifican
 * **14h30 - 15h00:** [Disponible sur réservation préalable]
 * **15h00 - 15h30:** [Disponible sur réservation préalable]
 * **15h30 - 16h00:** [Disponible sur réservation préalable]
@@ -25,10 +25,10 @@ Toutes les heures sont en Heure de l’Est..
 
 
 
-### 2025-07-29
+### 2025-08-05
 
 * **13h15 - 14h00:** "Walk-ins" (Les réservations ne peuvent pas se faire a cette heure)
-* **14h00 - 14h30:** Pacifican
+* **14h00 - 14h30:** [Disponible sur réservation préalable]
 * **14h30 - 15h00:** [Disponible sur réservation préalable]
 * **15h00 - 15h30:** [Disponible sur réservation préalable]
 * **15h30 - 16h00:** [Disponible sur réservation préalable]
@@ -39,11 +39,11 @@ Toutes les heures sont en Heure de l’Est..
 
 ### Aux dernières Heures de service
 
-* [ANNULEES]
+* [ANNULÉES]
 
 ***
 
-## Pour ce joindre
+## Pour se joindre
 
 * [Heures de service hebdomadaires du mardi après-midi : 
   MS Teams meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YzRhODU4MzktNjljOC00ZjkwLWJjZDItMjEwYmE2ZWU3OGZm%40thread.v2/0?context=%7b%22Tid%22%3a%229ed55846-8a81-4246-acd8-b1a01abfc0d1%22%2c%22Oid%22%3a%22982d0413-9b81-416c-b9ce-2c6985b2a5b8%22%7d) 
