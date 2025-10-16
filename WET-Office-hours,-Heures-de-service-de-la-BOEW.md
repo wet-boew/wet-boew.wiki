@@ -105,7 +105,7 @@ All times are in Eastern Time.
 ### 2025-10-14
 
 * **1:15pm - 2:00pm:** "Walk-ins" (Reservations cannot be taken at this time)
-* **2:00pm - 3:00pm:** Booked  by HC-SC
+* **2:00pm - 3:00pm:** [Booked by HC-SC]
 * **3:00pm - 3:30pm:** [Available upon prior reservation]
 * **3:30pm - 4:00pm:** [Available upon prior reservation]
 
