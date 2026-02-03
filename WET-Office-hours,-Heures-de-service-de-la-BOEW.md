@@ -36,7 +36,7 @@ Toutes les heures sont en Heure de l’Est..
 
 ### Aux dernières Heures de service
 
-* **14h00 - 15h00:** [Pas de réservation préalable]
+* **14h00 - 14h30:** [justice]
 
 
 ***
@@ -126,7 +126,7 @@ All times are in Eastern Time.
 
 ### Last week @ Office hours
 
-* **2:00pm - 3:00pm:** [No prior reservation]
+* **2:00pm - 2:30pm:** [justice]
 
 
 
