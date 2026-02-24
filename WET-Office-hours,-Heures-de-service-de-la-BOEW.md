@@ -126,7 +126,7 @@ All times are in Eastern Time.
 
 ### Last week @ Office hours
 
-* **2:00pm - 2:30pm:** [tbs]
+* **2:00pm - 2:30pm:** [HC]
 
 
 
