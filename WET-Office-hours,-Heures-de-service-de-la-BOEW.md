@@ -36,7 +36,7 @@ Toutes les heures sont en Heure de l’Est..
 
 ### Aux dernières Heures de service
 
-* **14h00 - 14h30:** [sct]
+* **14h00 - 14h30:** [Annulées]
 
 
 ***
@@ -126,7 +126,7 @@ All times are in Eastern Time.
 
 ### Last week @ Office hours
 
-* **2:00pm - 2:30pm:** [HC]
+* **2:00pm - 2:30pm:** [cancelled]
 
 
 
