@@ -22,7 +22,7 @@ Toutes les heures sont en Heure de l’Est..
 * **15h00 - 15h30:** [Disponible sur réservation préalable]
 * **15h30 - 16h00:** [Disponible sur réservation préalable]
 
-### 2026-06-02 [ANNULEES]
+### 2026-06-02 [Annulées]
 
 
 ### La semaine suivante
@@ -116,7 +116,7 @@ All times are in Eastern Time.
 
 ### Last week @ Office hours
 
-* **2:00pm - 2:30pm:** [CANCELLED]
+* **2:00pm - 2:30pm:** [Cancelled]
 
 
 
