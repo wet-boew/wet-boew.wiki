@@ -64,7 +64,7 @@ Toutes les heures sont en Heure de l’Est..
 
 **But :** Révision et fusion des demandes de changements
 
-**Pour se joindre :** [Lien MS team](https://teams.microsoft.com/l/meetup-join/19%3a12a76f16ae244729bda36ae0a1c32d6c%40thread.tacv2/1666282507871?context=%7b%22Tid%22%3a%229ed55846-8a81-4246-acd8-b1a01abfc0d1%22%2c%22Oid%22%3a%22b655e5cd-4afd-42d7-a0a8-e28b778bd06e%22%7d) 
+**Pour se joindre :** [Lien MS team](https://teams.microsoft.com/meet/239037511145284?p=kvYlwksbwkTXBTGRCG) 
 
 ### Mise à jour trimestrielle de la BOEW
 
@@ -155,7 +155,7 @@ All times are in Eastern Time.
 
 **Goal:** Review and merge Pull requests
 
-**To join:** [MS team link](https://teams.microsoft.com/l/meetup-join/19%3a12a76f16ae244729bda36ae0a1c32d6c%40thread.tacv2/1666282507871?context=%7b%22Tid%22%3a%229ed55846-8a81-4246-acd8-b1a01abfc0d1%22%2c%22Oid%22%3a%22b655e5cd-4afd-42d7-a0a8-e28b778bd06e%22%7d) 
+**To join:** [MS team link](https://teams.microsoft.com/meet/239037511145284?p=kvYlwksbwkTXBTGRCG) 
 
 ### WET Quarterly Update
 
