@@ -37,7 +37,7 @@ Toutes les heures sont en Heure de l’Est..
 
 ### Aux dernières Heures de service
 
-* **14h00 - 14h30:** [ANNULEES]
+* **14h00 - 14h30:** [Annulées]
 
 
 ***
